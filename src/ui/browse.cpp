@@ -454,12 +454,18 @@ void BrowseView::fillList()
 
 void BrowseView::addPage()
 {
+    LayoutBatch batch;
+    PlainViews plain;
     const bool grid  = settings().gridView;
     // Four rows of tiles, or twelve cards: a screen and a half, so a tab opens quickly; the next page arrives as focus
     // nears the end.
     const size_t end = std::min(shown.size(), built + (grid ? GRID_COLUMNS * 4 : 12));
     std::vector<brls::View*> added;
     const size_t firstCard = cards.size();
+    // One box a page: adding it lays out the page, and the list's other pages come from yoga's cache; laid out tile
+    // by tile, every row the list had would be visited again each time.
+    auto* page = new CulledBox(brls::Axis::COLUMN);
+    page->setAlignItems(brls::AlignItems::STRETCH);
 
     if (!grid)
         for (size_t i = built; i < end; i++)
@@ -467,7 +473,14 @@ void BrowseView::addPage()
             if (const Port* port = Catalog::get().find(shown[i]))
             {
                 auto* row = new PortRow(*port);
-                list->addView(row);
+                // Up and down between pages go card to card: brls entering a page's box would pick the card focused
+                // there last.
+                if (added.empty() && !lastRow.empty())
+                {
+                    row->setCustomNavigationRoute(brls::FocusDirection::UP, lastRow.front());
+                    lastRow.front()->setCustomNavigationRoute(brls::FocusDirection::DOWN, row);
+                }
+                page->addView(row);
                 added.push_back(row);
                 cards.push_back(row);
             }
@@ -499,10 +512,16 @@ void BrowseView::addPage()
                     tiles[c]->setCustomNavigationRoute(brls::FocusDirection::UP, lastRow[std::min(c, lastRow.size() - 1)]);
             for (size_t c = 0; c < lastRow.size(); c++)
                 lastRow[c]->setCustomNavigationRoute(brls::FocusDirection::DOWN, tiles[std::min(c, tiles.size() - 1)]);
-            list->addView(row);
+            page->addView(row);
             lastRow = tiles;
             added.insert(added.end(), tiles.begin(), tiles.end());
         }
+    if (!grid && !added.empty())
+        lastRow = { added.back() };
+    if (added.empty())
+        delete page;
+    else
+        list->addView(page);
 
     built = end;
     readStates(firstCard);
@@ -542,6 +561,8 @@ void BrowseView::readStates(size_t from)
             return states;
         },
         [this, which, read = generation](States states) {
+            LayoutBatch batch;
+            PlainViews plain;
             if (read != generation)
                 return; // the list was rebuilt meanwhile
             for (size_t k = 0; k < which.size(); k++)
@@ -593,11 +614,13 @@ PortRow::~PortRow() { *alive = false; }
 
 void PortRow::showState(const Port& port, const PortState& state)
 {
+    const std::string tag  = portupdates::pending(port.info.id);
+    const std::string text = tag.empty() ? stateSummary(port, state) : brls::getStr("portzone/browse/update_tag", tag);
+    const NVGcolor color   = tag.empty() ? stateColor(stateGood(port, state), state.installed) : accentColor();
+    if (!changes(text, color))
+        return;
     statusSlot->clearViews();
-    if (const std::string tag = portupdates::pending(port.info.id); !tag.empty())
-        statusSlot->addView(pill(brls::getStr("portzone/browse/update_tag", tag), accentColor()));
-    else
-        statusSlot->addView(pill(stateSummary(port, state), stateColor(stateGood(port, state), state.installed)));
+    statusSlot->addView(pill(text, color));
 }
 
 PortTile::PortTile(const Port& port, float width)
@@ -614,8 +637,8 @@ PortTile::PortTile(const Port& port, float width)
     const float iconSize = width - 40;
     addView(remoteIcon(port.iconUrl(), port.info.title, port.info.id, iconSize, alive));
 
-    // Two lines at most, the same height on every tile so rows line up.
-    auto* title = label(port.info.title, 16);
+    // Two lines at most (a longer title ends in "…"), the same height on every tile so rows line up.
+    auto* title = label(fitLines(port.info.title, width - 24, 16, 2), 16);
     title->setHorizontalAlign(brls::HorizontalAlign::CENTER);
     title->setVerticalAlign(brls::VerticalAlign::TOP);
     title->setWidth(width - 24);
@@ -641,14 +664,13 @@ PortTile::~PortTile() { *alive = false; }
 
 void PortTile::showState(const Port& port, const PortState& state)
 {
-    if (const std::string tag = portupdates::pending(port.info.id); !tag.empty())
-    {
-        status->setText(brls::getStr("portzone/browse/update_tag", tag));
-        status->setTextColor(accentColor());
+    const std::string tag  = portupdates::pending(port.info.id);
+    const std::string text = tag.empty() ? stateShort(port, state) : brls::getStr("portzone/browse/update_tag", tag);
+    const NVGcolor color   = tag.empty() ? stateColor(stateGood(port, state), state.installed) : accentColor();
+    if (!changes(text, color))
         return;
-    }
-    status->setText(stateShort(port, state));
-    status->setTextColor(stateColor(stateGood(port, state), state.installed));
+    status->setText(text);
+    status->setTextColor(color);
 }
 
 } // namespace pz::ui

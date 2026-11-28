@@ -1,7 +1,11 @@
 #include "ui/widgets.hpp"
 
+#include <algorithm>
 #include <cctype>
+#include <cmath>
+#include <list>
 #include <utility>
+#include <vector>
 
 #include "images.hpp"
 
@@ -68,21 +72,32 @@ namespace
         return false;
     }
 
-    // An image filling `size`, with rounded corners; nullptr (and a log line naming `url`) when it can't be shown.
-    brls::Image* imageView(const images::Bytes& bytes, float radius, const std::string& url)
+    // `picture` on the GPU: 0 when it cannot be. Small (images::get shrinks them), so this is quick on the UI thread.
+    int makeTexture(const images::Picture& picture)
     {
-        auto* image = new brls::Image();
-        image->setImageFromMem(bytes->data(), int(bytes->size()));
-        if (image->getTexture() == 0)
-        {
-            brls::Logger::warning("Could not show the image from {}", url);
-            delete image;
-            return nullptr;
-        }
-        image->setScalingType(brls::ImageScalingType::FILL);
-        image->setClipsToBounds(true);
-        image->setCornerRadius(radius);
-        return image;
+        return picture ? nvgCreateImageRGBA(brls::Application::getNVGContext(), picture->width, picture->height, 0,
+                             picture->rgba.data()) :
+                         0;
+    }
+
+    // A texture covering the rectangle (cropped to its shape, centred), with rounded corners.
+    void paintTexture(NVGcontext* vg, int texture, int textureWidth, int textureHeight, float x, float y, float width,
+        float height, float radius, float alpha)
+    {
+        const float scale = std::max(width / float(textureWidth), height / float(textureHeight));
+        const float shownWidth = float(textureWidth) * scale, shownHeight = float(textureHeight) * scale;
+        const NVGpaint paint = nvgImagePattern(vg, x + (width - shownWidth) / 2, y + (height - shownHeight) / 2,
+            shownWidth, shownHeight, 0, texture, alpha);
+        nvgBeginPath(vg);
+        nvgRoundedRect(vg, x, y, width, height, radius);
+        nvgFillPaint(vg, paint);
+        nvgFill(vg);
+    }
+
+    // Pixels for a view `size` units across on this screen (1.5 a unit when docked at 1080p).
+    int pixelsFor(float size, int most)
+    {
+        return std::min(most, int(std::ceil(size * std::max(1.0f, brls::Application::windowScale))));
     }
 
 } // namespace
@@ -109,6 +124,33 @@ brls::Label* label(const std::string& text, float size, NVGcolor color)
     view->setFontSize(size);
     view->setTextColor(color);
     return view;
+}
+
+std::string fitLines(const std::string& text, float width, float size, int lines)
+{
+    NVGcontext* vg = brls::Application::getNVGContext();
+    nvgFontFaceId(vg, brls::Application::getDefaultFont());
+    nvgFontSize(vg, size);
+    nvgTextAlign(vg, NVG_ALIGN_LEFT | NVG_ALIGN_TOP);
+    const char* start = text.c_str();
+    const char* end   = start + text.size();
+    std::vector<NVGtextRow> rows(size_t(lines) + 1);
+    if (nvgTextBreakLines(vg, start, end, width, rows.data(), lines + 1) <= lines)
+        return text;
+
+    // The last line kept runs on to the end of the text, cut where it and the ellipsis fit.
+    static const std::string ELLIPSIS = "…";
+    float bounds[4];
+    const float ellipsisWidth = nvgTextBounds(vg, 0, 0, ELLIPSIS.c_str(), nullptr, bounds);
+    const char* last = rows[size_t(lines) - 1].start;
+    std::vector<NVGglyphPosition> glyphs(size_t(end - last));
+    const int count = nvgTextGlyphPositions(vg, 0, 0, last, end, glyphs.data(), int(glyphs.size()));
+    const char* cut = last;
+    for (int i = 0; i < count && glyphs[i].maxx + ellipsisWidth <= width; i++)
+        cut = i + 1 < count ? glyphs[i + 1].str : end;
+    std::string kept(start, cut);
+    kept.erase(kept.find_last_not_of(' ') + 1);
+    return kept + ELLIPSIS;
 }
 
 brls::Header* header(const std::string& title, const std::string& subtitle)
@@ -220,45 +262,110 @@ namespace
         box->addView(label(initials, size * 0.36f, tint));
     }
 
-    // The initials tile until its first draw; then it fetches its image and shows it once it is there.
-    class RemoteIcon : public brls::Box
+    // A picture painted over the box, covering it; nothing until it has one.
+    class TextureBox : public brls::Box
     {
       public:
-        RemoteIcon(std::string url, float size, AliveFlag alive)
+        explicit TextureBox(float radius)
             : brls::Box(brls::Axis::ROW)
-            , url(std::move(url))
-            , size(size)
-            , alive(std::move(alive))
+            , radius(radius)
         {
+        }
+        ~TextureBox() override { setPicture(nullptr); }
+
+        // Returns whether there is one now.
+        bool setPicture(const images::Picture& picture)
+        {
+            if (texture)
+                nvgDeleteImage(brls::Application::getNVGContext(), texture);
+            texture = makeTexture(picture);
+            if (texture)
+            {
+                textureWidth  = picture->width;
+                textureHeight = picture->height;
+            }
+            return texture != 0;
         }
 
         void draw(NVGcontext* vg, float x, float y, float width, float height, brls::Style style,
             brls::FrameContext* ctx) override
         {
-            if (!url.empty())
-                fetch(std::exchange(url, {}));
-            brls::Box::draw(vg, x, y, width, height, style, ctx);
+            if (texture)
+                paintTexture(vg, texture, textureWidth, textureHeight, x, y, width, height, radius, getAlpha());
+            else
+                brls::Box::draw(vg, x, y, width, height, style, ctx);
+        }
+
+      protected:
+        int texture = 0;
+        int textureWidth = 0, textureHeight = 0;
+        float radius;
+    };
+
+    class RemoteIcon;
+
+    // Icons holding a texture, the one drawn last first. Past MAX_ICON_TEXTURES the least recently drawn give theirs
+    // back (asking again when drawn), so a long scroll doesn't fill the GPU's memory.
+    constexpr size_t MAX_ICON_TEXTURES = 160;
+    std::list<RemoteIcon*>& iconsWithTextures()
+    {
+        static std::list<RemoteIcon*> icons;
+        return icons;
+    }
+
+    // The initials tile until its first draw; then its picture is made on a background thread, and drawn instead
+    // once it is there (no layout change: the tile keeps its size).
+    class RemoteIcon : public TextureBox
+    {
+      public:
+        RemoteIcon(std::string url, float size, AliveFlag alive)
+            : TextureBox(size * 0.24f)
+            , url(std::move(url))
+            , size(size)
+            , alive(std::move(alive))
+        {
+        }
+        ~RemoteIcon() override { dropTexture(); }
+
+        void draw(NVGcontext* vg, float x, float y, float width, float height, brls::Style style,
+            brls::FrameContext* ctx) override
+        {
+            if (texture)
+                iconsWithTextures().splice(iconsWithTextures().begin(), iconsWithTextures(), place);
+            else if (!asked && !url.empty())
+                ask();
+            TextureBox::draw(vg, x, y, width, height, style, ctx);
+        }
+
+        void dropTexture()
+        {
+            if (!texture)
+                return;
+            setPicture(nullptr);
+            iconsWithTextures().erase(place);
+            asked = false;
         }
 
       private:
-        void fetch(const std::string& from)
+        void ask()
         {
-            ui::background<images::Bytes>(alive, [from] { return images::get(from, 1 << 20); },
-                [this, from, size = size](images::Bytes bytes) {
-                    auto* image = bytes ? imageView(bytes, size * 0.24f, from) : nullptr;
-                    if (!image)
+            asked = true;
+            queued<images::Picture>(alive, [url = url, px = pixelsFor(size, 512)] { return images::get(url, 1 << 20, px); },
+                [this](images::Picture picture) {
+                    if (!setPicture(picture))
                         return; // keep the initials
-                    clearViews();
-                    setBackgroundColor(nvgRGBA(0, 0, 0, 0));
-                    image->setWidth(size);
-                    image->setHeight(size);
-                    addView(image);
+                    iconsWithTextures().push_front(this);
+                    place = iconsWithTextures().begin();
+                    while (iconsWithTextures().size() > MAX_ICON_TEXTURES)
+                        iconsWithTextures().back()->dropTexture();
                 });
         }
 
-        std::string url; // emptied once the download has started
+        std::string url;
         float size;
-        AliveFlag alive; // the owner's: this view lives as long as it does
+        AliveFlag alive;     // the owner's: this view lives as long as it does
+        bool asked = false;  // a picture is being made, or there is one
+        std::list<RemoteIcon*>::iterator place;
     };
 
 } // namespace
@@ -293,19 +400,16 @@ brls::Box* remoteIcon(const std::string& url, const std::string& title, const st
 
 brls::Box* remoteBanner(const std::string& url, float height, AliveFlag alive)
 {
-    auto* box = new brls::Box(brls::Axis::ROW);
+    auto* box = new TextureBox(12);
     box->setVisibility(brls::Visibility::GONE);
+    box->setHeight(height);
     if (url.empty())
         return box;
-    background<images::Bytes>(alive, [url] { return images::get(url, 2 << 20); }, [box, height, url](images::Bytes bytes) {
-        auto* image = bytes ? imageView(bytes, 12, url) : nullptr;
-        if (!image)
-            return;
-        image->setGrow(1);
-        image->setHeight(height);
-        box->addView(image);
-        box->setVisibility(brls::Visibility::VISIBLE);
-    });
+    queued<images::Picture>(alive, [url, px = pixelsFor(1280, 1920)] { return images::get(url, 2 << 20, px); },
+        [box](images::Picture picture) {
+            if (box->setPicture(picture))
+                box->setVisibility(brls::Visibility::VISIBLE);
+        });
     return box;
 }
 

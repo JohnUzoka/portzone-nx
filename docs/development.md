@@ -3,8 +3,11 @@
 ## Building
 
 Docker only; nothing is installed on the machine. `library/borealis` is a git submodule (xfangfang/borealis);
-`scripts/build.sh` fetches it on the first build and applies `patches/borealis.patch` (the emulator build's font
-switch) once.
+`scripts/build.sh` fetches it on the first build and applies `patches/borealis.patch` once: the emulator build's font
+switch, layout batches (`View::beginLayoutBatch`, used by `ui::LayoutBatch`: one layout for many changed views instead
+of one each) and `View::registerXMLAttributes` (used by `ui::PlainViews`: views built in code skip the hundred XML
+attribute registrations that were most of their cost). After editing `library/borealis`, regenerate the patch with
+`git -C library/borealis diff > patches/borealis.patch`.
 
 ```sh
 scripts/build.sh desktop          # build/portzone, Linux (runs under WSLg on Windows)
