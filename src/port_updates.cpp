@@ -1,5 +1,8 @@
 #include "port_updates.hpp"
 
+#include "config.hpp"
+#include "files.hpp"
+
 namespace pz::portupdates
 {
 
@@ -26,19 +29,58 @@ std::string newerTag(const Port& port, const InstallRecord& record, const std::v
     return "";
 }
 
+namespace
+{
+
+    // The tag of the release whose file named like the port's installed .nro has its SHA-256, or "". Only for a
+    // port whose .nro is a release file as published (copied, not unpacked or renamed): anything else matches none.
+    std::string tagOfInstalledFile(const Port& port, const std::vector<github::Release>& releases)
+    {
+        const fs::path binary = sdPath(port.manifest->binary);
+        const std::string name = binary.filename().string();
+        bool published = false; // a release has a file of that name with a SHA-256 to compare
+        for (const auto& release : releases)
+            for (const auto& asset : release.assets)
+                published |= asset.name == name && !asset.sha256.empty();
+        std::error_code ec;
+        if (!published || !fs::is_regular_file(binary, ec) || fs::file_size(binary, ec) > HASH_LIMIT)
+            return "";
+        const std::string hash = sha256Of(binary);
+        for (const auto& release : releases)
+            for (const auto& asset : release.assets)
+                if (asset.name == name && lower(asset.sha256) == hash)
+                    return release.tag;
+        return "";
+    }
+
+} // namespace
+
 Checked check(const std::vector<Port>& ports, const std::set<std::string>& testBuilds)
 {
     Checked out;
     for (const Port& port : ports)
     {
-        const auto record = loadRecord(port.info.id);
-        if (!record || !port.runsHere())
+        if (!port.runsHere())
+            continue;
+        auto record = loadRecord(port.info.id);
+        std::error_code ec;
+        const bool outside = !record && port.manifest && !port.manifest->installSteps.empty() &&
+            fs::exists(sdPath(port.manifest->binary), ec);
+        if (!record && !outside)
             continue;
         const github::Releases releases = github::fetchReleases(port.info.url);
         if (!releases.error.empty())
         {
             out.failed++;
             continue;
+        }
+        if (outside)
+        {
+            const std::string tag = tagOfInstalledFile(port, releases.releases);
+            if (tag.empty())
+                continue; // its version can't be told
+            out.detected[port.info.id] = tag;
+            record = InstallRecord{ port.info.id, tag, "", "", {} };
         }
         const std::string tag = newerTag(port, *record, releases.releases, testBuilds.count(port.info.id) > 0);
         if (!tag.empty())
@@ -53,13 +95,27 @@ std::map<std::string, std::string>& found()
     return instance;
 }
 
+std::map<std::string, std::string>& detected()
+{
+    static std::map<std::string, std::string> instance;
+    return instance;
+}
+
+std::string installedTag(const std::string& id)
+{
+    if (const auto record = loadRecord(id))
+        return record->tag;
+    const auto it = detected().find(id);
+    return it == detected().end() ? "" : it->second;
+}
+
 std::string pending(const std::string& id)
 {
     const auto it = found().find(id);
     if (it == found().end())
         return "";
-    const auto record = loadRecord(id);
-    return record && record->tag != it->second ? it->second : "";
+    const std::string tag = installedTag(id);
+    return !tag.empty() && tag != it->second ? it->second : "";
 }
 
 size_t count()

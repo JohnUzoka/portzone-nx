@@ -397,6 +397,8 @@ void HomeActivity::checkPortUpdates()
             // Added to what is known: a game GitHub didn't answer for keeps what its page found.
             for (auto& [id, tag] : checked->found)
                 portupdates::found()[id] = std::move(tag);
+            for (auto& [id, tag] : checked->detected)
+                portupdates::detected()[id] = std::move(tag);
             if (checked->failed)
                 retryPortCheck = std::chrono::steady_clock::now() + std::chrono::minutes(2);
             markInstalledTab();

@@ -408,11 +408,14 @@ void PortActivity::fillStatus(brls::Box* box)
             for (const auto& asset : picked->assets)
                 bytes += asset.size;
             const std::string size = formatSize(bytes);
-            if (state.record && state.record->tag == tag)
+            // The tag on the card: PortZone's record, or one the update check matched by the .nro's SHA-256.
+            const std::string have = portupdates::installedTag(id);
+            if (state.installed && have == tag)
                 actions->addView(button(brls::getStr("portzone/port/reinstall", tag), [this, plan] { install(plan); }));
             else if (state.installed)
             {
-                portupdates::found()[id] = tag; // so Installed and the lists show it too
+                if (!have.empty())
+                    portupdates::found()[id] = tag; // so Installed and the lists show it too
                 actions->addView(button(brls::getStr("portzone/common/update_to_size", tag, size), [this, plan] { install(plan); }, true));
             }
             else
