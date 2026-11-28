@@ -1,31 +1,10 @@
 {
   "0ad-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 15217,
-        "name": "0 Day"
-      },
-      {
-        "game": 5248416,
-        "name": "0 A.D. Empires Ascendant"
-      },
-      {
-        "game": 5459269,
-        "name": "A-Train 9 Version 5.0 Complete Pack DX+"
-      },
-      {
-        "game": 5389225,
-        "name": "LEVEL 0: A Backrooms Experience"
-      },
-      {
-        "game": 5512,
-        "name": "A-Train 9 V3.0 : Railway Simulator"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5248416,
+    "name": "0 A.D. Empires Ascendant",
+    "icon": "https://cdn2.steamgriddb.com/icon/bf15fc6473a38b79c0a233e9c6581775.png",
+    "candidates": []
   },
   "2ship2harkinian-switch": {
     "status": "auto",
@@ -35,32 +14,11 @@
     "candidates": []
   },
   "a5_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 5314380,
+    "name": "Asphalt 5",
     "icon": null,
-    "candidates": [
-      {
-        "game": 5314380,
-        "name": "Asphalt 5"
-      },
-      {
-        "game": 5276192,
-        "name": "Asphalt 3D"
-      },
-      {
-        "game": 5265744,
-        "name": "Asphalt 7: Heat"
-      },
-      {
-        "game": 34678,
-        "name": "Asphalt Legends"
-      },
-      {
-        "game": 5314377,
-        "name": "Asphalt: Urban GT"
-      }
-    ]
+    "candidates": []
   },
   "a6_nx": {
     "status": "auto",
@@ -77,32 +35,11 @@
     "candidates": []
   },
   "a8retry_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5250235,
-        "name": "Asphalt 8: Airborne"
-      },
-      {
-        "game": 5314377,
-        "name": "Asphalt: Urban GT"
-      },
-      {
-        "game": 5270722,
-        "name": "Asphalt: Urban GT 2"
-      },
-      {
-        "game": 5314378,
-        "name": "Asphalt 3: Street Rules"
-      },
-      {
-        "game": 5265744,
-        "name": "Asphalt 7: Heat"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5250235,
+    "name": "Asphalt 8: Airborne",
+    "icon": "https://cdn2.steamgriddb.com/icon/c5fc512665357271ba15f5e13c850d65.png",
+    "candidates": []
   },
   "abc_nx": {
     "status": "auto",
@@ -112,32 +49,11 @@
     "candidates": []
   },
   "abforever_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5258601,
-        "name": "Angry Birds Friends"
-      },
-      {
-        "game": 5258598,
-        "name": "Angry Birds Rio"
-      },
-      {
-        "game": 5258599,
-        "name": "Angry Birds 2"
-      },
-      {
-        "game": 5256824,
-        "name": "Angry Birds"
-      },
-      {
-        "game": 2007,
-        "name": "Angry Birds Space"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5256824,
+    "name": "Angry Birds",
+    "icon": "https://cdn2.steamgriddb.com/icon/bbf94b34eb32268ada57a3be5062fe7d.png",
+    "candidates": []
   },
   "abreloaded_nx": {
     "status": "auto",
@@ -147,88 +63,25 @@
     "candidates": []
   },
   "abspace_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 2007,
-        "name": "Angry Birds Space"
-      },
-      {
-        "game": 34986,
-        "name": "Angry Birds Star Wars"
-      },
-      {
-        "game": 5258599,
-        "name": "Angry Birds 2"
-      },
-      {
-        "game": 5256825,
-        "name": "Angry Birds Seasons"
-      },
-      {
-        "game": 5256824,
-        "name": "Angry Birds"
-      }
-    ]
+    "status": "reviewed",
+    "game": 2007,
+    "name": "Angry Birds Space",
+    "icon": "https://cdn2.steamgriddb.com/icon/38eccc0332510627fb3458b2a800f8dd.png",
+    "candidates": []
   },
   "abstarwars2_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 34986,
-        "name": "Angry Birds Star Wars"
-      },
-      {
-        "game": 5258600,
-        "name": "Angry Birds Star Wars II"
-      },
-      {
-        "game": 5258599,
-        "name": "Angry Birds 2"
-      },
-      {
-        "game": 5256825,
-        "name": "Angry Birds Seasons"
-      },
-      {
-        "game": 2007,
-        "name": "Angry Birds Space"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5258600,
+    "name": "Angry Birds Star Wars II",
+    "icon": "https://cdn2.steamgriddb.com/icon/852d2ac57963b14a847a5871b710f4c9.png",
+    "candidates": []
   },
   "abyssal_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 12556,
-        "name": "Deep Space Dash"
-      },
-      {
-        "game": 5545,
-        "name": "Deep Dungeons of Doom"
-      },
-      {
-        "game": 5609,
-        "name": "Deep Eclipse"
-      },
-      {
-        "game": 5178,
-        "name": "Deep Under the Sky"
-      },
-      {
-        "game": 12186,
-        "name": "Deep Blue"
-      }
-    ]
+    "candidates": []
   },
   "acgc-switch-port": {
     "status": "auto",
@@ -259,60 +112,18 @@
     "candidates": []
   },
   "angrybirdsas_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5277565,
-        "name": "Angry Birds Epic"
-      },
-      {
-        "game": 34986,
-        "name": "Angry Birds Star Wars"
-      },
-      {
-        "game": 5256825,
-        "name": "Angry Birds Seasons"
-      },
-      {
-        "game": 5258600,
-        "name": "Angry Birds Star Wars II"
-      },
-      {
-        "game": 5258598,
-        "name": "Angry Birds Rio"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5277565,
+    "name": "Angry Birds Epic",
+    "icon": "https://cdn2.steamgriddb.com/icon/305ec2f907e0fcbb74f06fef40c9a4ac.png",
+    "candidates": []
   },
   "angrybirdsclassic_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5256825,
-        "name": "Angry Birds Seasons"
-      },
-      {
-        "game": 5258598,
-        "name": "Angry Birds Rio"
-      },
-      {
-        "game": 5258599,
-        "name": "Angry Birds 2"
-      },
-      {
-        "game": 5256824,
-        "name": "Angry Birds"
-      },
-      {
-        "game": 2007,
-        "name": "Angry Birds Space"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5256824,
+    "name": "Angry Birds",
+    "icon": "https://cdn2.steamgriddb.com/icon/bbf94b34eb32268ada57a3be5062fe7d.png",
+    "candidates": []
   },
   "angrybirdsjourney_nx": {
     "status": "auto",
@@ -357,32 +168,11 @@
     "candidates": []
   },
   "avp-gold-nx-modern": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1235,
-        "name": "Aliens vs. Predator"
-      },
-      {
-        "game": 5419537,
-        "name": "Alien vs. Predator (Capcom)"
-      },
-      {
-        "game": 5340703,
-        "name": "Alien vs. Predator (Atari)"
-      },
-      {
-        "game": 36481,
-        "name": "Alien vs. Predator (Nintendo)"
-      },
-      {
-        "game": 5260323,
-        "name": "Aliens vs. Predator: Requiem"
-      }
-    ]
+    "status": "reviewed",
+    "game": 7807,
+    "name": "Aliens versus Predator Classic 2000",
+    "icon": "https://cdn2.steamgriddb.com/icon/cf13d0708d43d18fdba8f98bfc6ab42b.png",
+    "candidates": []
   },
   "babel-recomp": {
     "status": "auto",
@@ -399,60 +189,18 @@
     "candidates": []
   },
   "baldi_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5260315,
-        "name": "Baldi's Basics Plus"
-      },
-      {
-        "game": 5306050,
-        "name": "Baldi's Basics Classic Remastered"
-      },
-      {
-        "game": 5521533,
-        "name": "Baldi's Basics in Funkin'"
-      },
-      {
-        "game": 5344738,
-        "name": "Baldi's Basics in Nightmares"
-      },
-      {
-        "game": 5368051,
-        "name": "Baldi's Basics Birthday Bash"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5249149,
+    "name": "Baldi’s Basics in Education and Learning",
+    "icon": "https://cdn2.steamgriddb.com/icon/f43e2e06ea81d535c6fc2c65260df797.png",
+    "candidates": []
   },
   "bananakong_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 22223,
-        "name": "Banana Town"
-      },
-      {
-        "game": 5448876,
-        "name": "Banana"
-      },
-      {
-        "game": 5320096,
-        "name": "Banana Hunter"
-      },
-      {
-        "game": 5323302,
-        "name": "Banana Shooter"
-      },
-      {
-        "game": 5262656,
-        "name": "Banana Hell"
-      }
-    ]
+    "candidates": []
   },
   "bangaio-nx": {
     "status": "auto",
@@ -511,32 +259,11 @@
     "candidates": []
   },
   "bloons_pop_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5282796,
-        "name": "Bloons"
-      },
-      {
-        "game": 4847,
-        "name": "Bloons TD5"
-      },
-      {
-        "game": 32148,
-        "name": "Bloons TD 6"
-      },
-      {
-        "game": 5282791,
-        "name": "Bloons TD 4"
-      },
-      {
-        "game": 5282793,
-        "name": "Bloons TD 3"
-      }
-    ]
+    "candidates": []
   },
   "blur-nx": {
     "status": "auto",
@@ -546,32 +273,11 @@
     "candidates": []
   },
   "bm64switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1680,
-        "name": "Bomberman 64"
-      },
-      {
-        "game": 5449034,
-        "name": "Bomberman 64"
-      },
-      {
-        "game": 35098,
-        "name": "Bomberman"
-      },
-      {
-        "game": 5270534,
-        "name": "Bomberman"
-      },
-      {
-        "game": 5296469,
-        "name": "Bomberman"
-      }
-    ]
+    "status": "reviewed",
+    "game": 1680,
+    "name": "Bomberman 64",
+    "icon": "https://cdn2.steamgriddb.com/icon/5ed9236975b0287bb5caee9935a8d64c.png",
+    "candidates": []
   },
   "bo2-360-nx": {
     "status": "auto",
@@ -609,136 +315,39 @@
     "candidates": []
   },
   "bs_joyride_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5322886,
-        "name": "BombSquad"
-      },
-      {
-        "game": 16717,
-        "name": "Bomb Squad Academy"
-      },
-      {
-        "game": 5546134,
-        "name": "Royal Bomb Squad POP!"
-      },
-      {
-        "game": 5272050,
-        "name": "Ultimate Bomb Squad"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5322886,
+    "name": "BombSquad",
+    "icon": "https://cdn2.steamgriddb.com/icon/887d5ebd12e5986bba47c292fdbc4da3.png",
+    "candidates": []
   },
   "bse_rebombed_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 16717,
-        "name": "Bomb Squad Academy"
-      },
-      {
-        "game": 5322886,
-        "name": "BombSquad"
-      },
-      {
-        "game": 5546134,
-        "name": "Royal Bomb Squad POP!"
-      },
-      {
-        "game": 5272050,
-        "name": "Ultimate Bomb Squad"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5322886,
+    "name": "BombSquad",
+    "icon": "https://cdn2.steamgriddb.com/icon/887d5ebd12e5986bba47c292fdbc4da3.png",
+    "candidates": []
   },
   "btd5_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5452534,
-        "name": "Bloons TD5 Deluxe"
-      },
-      {
-        "game": 10764,
-        "name": "Bloons TD Battles"
-      },
-      {
-        "game": 4847,
-        "name": "Bloons TD5"
-      },
-      {
-        "game": 5285971,
-        "name": "Bloons TD Battles 2"
-      },
-      {
-        "game": 32148,
-        "name": "Bloons TD 6"
-      }
-    ]
+    "status": "reviewed",
+    "game": 4847,
+    "name": "Bloons TD5",
+    "icon": "https://cdn2.steamgriddb.com/icon/96c4e55b0a015b4d860c4af4c9f1eea7.png",
+    "candidates": []
   },
   "budokai3-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1701,
-        "name": "Dragon Ball Z: Budokai 3"
-      },
-      {
-        "game": 56,
-        "name": "Dragon Ball Z: Budokai 2"
-      },
-      {
-        "game": 33990,
-        "name": "Dragon Ball Z: Budokai"
-      },
-      {
-        "game": 5258718,
-        "name": "Dragon Ball Z: Shin Budokai"
-      },
-      {
-        "game": 33639,
-        "name": "Dragon Ball Z: Budokai Tenkaichi"
-      }
-    ]
+    "status": "reviewed",
+    "game": 1701,
+    "name": "Dragon Ball Z: Budokai 3",
+    "icon": "https://cdn2.steamgriddb.com/icon/4a11038add672bf5edd3c9e50057ad9e.png",
+    "candidates": []
   },
   "buffy-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 37822,
-        "name": "Buffy the Vampire Slayer"
-      },
-      {
-        "game": 5272752,
-        "name": "Buffy the Vampire Slayer"
-      },
-      {
-        "game": 5332479,
-        "name": "Buffy the Vampire Slayer: Sacrifice"
-      },
-      {
-        "game": 37571,
-        "name": "Buffy the Vampire Slayer: Chaos Bleeds"
-      },
-      {
-        "game": 35247,
-        "name": "Buffy the Vampire Slayer: Wrath of the Darkhul King"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5272752,
+    "name": "Buffy the Vampire Slayer",
+    "icon": "https://cdn2.steamgriddb.com/icon/31d754e8615621112f3956fae2707df8.png",
+    "candidates": []
   },
   "burgershop2_nx": {
     "status": "auto",
@@ -769,60 +378,18 @@
     "candidates": []
   },
   "cannonball-nx-modern": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 35252,
-        "name": "OutRun"
-      },
-      {
-        "game": 5464169,
-        "name": "OutRUN"
-      },
-      {
-        "game": 5257224,
-        "name": "OutRun 2"
-      },
-      {
-        "game": 5265844,
-        "name": "Outrun 3-D"
-      },
-      {
-        "game": 38547,
-        "name": "OutRun 2019"
-      }
-    ]
+    "status": "reviewed",
+    "game": 35252,
+    "name": "OutRun",
+    "icon": "https://cdn2.steamgriddb.com/icon/5898493fbdf4a44a24084021b2215f85.png",
+    "candidates": []
   },
   "cardwars_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5260479,
-        "name": "Adventure Time: Rock Bandits"
-      },
-      {
-        "game": 5466829,
-        "name": "Adventure Time"
-      },
-      {
-        "game": 9556,
-        "name": "Adventure Time: Magic Man's Head Games"
-      },
-      {
-        "game": 5260480,
-        "name": "Adventure Time: Time Tangle"
-      },
-      {
-        "game": 5260481,
-        "name": "Adventure Time: Treasure Fetch"
-      }
-    ]
+    "candidates": []
   },
   "castleminerz-nx": {
     "status": "auto",
@@ -839,32 +406,11 @@
     "candidates": []
   },
   "celosia-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 86,
-        "name": "Shadow of the Colossus"
-      },
-      {
-        "game": 5414306,
-        "name": "Shadow of the Colossus"
-      },
-      {
-        "game": 22267,
-        "name": "Shadow of the Mask"
-      },
-      {
-        "game": 35228,
-        "name": "Shadow of the Beast"
-      },
-      {
-        "game": 153,
-        "name": "Shadow Of the Groundhog"
-      }
-    ]
+    "status": "reviewed",
+    "game": 86,
+    "name": "Shadow of the Colossus",
+    "icon": "https://cdn2.steamgriddb.com/icon/c13ce2ce7cd12830d03b9d996bc05388.png",
+    "candidates": []
   },
   "circleshootapp": {
     "status": "auto",
@@ -874,32 +420,11 @@
     "candidates": []
   },
   "clayjamclassic_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5544757,
-        "name": "CLAY CLASH: Masterpiece"
-      },
-      {
-        "game": 5537005,
-        "name": "Clay Сlinic"
-      },
-      {
-        "game": 5262545,
-        "name": "Clay Game"
-      },
-      {
-        "game": 5481036,
-        "name": "Clay Beats"
-      },
-      {
-        "game": 5370093,
-        "name": "Clay Soldiers"
-      }
-    ]
+    "candidates": []
   },
   "cod-boz-arm64-nx": {
     "status": "auto",
@@ -916,32 +441,11 @@
     "candidates": []
   },
   "cod-strike-team-nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 1959,
-        "name": "Call of Duty: Ghosts"
-      },
-      {
-        "game": 3374,
-        "name": "Call of Duty"
-      },
-      {
-        "game": 5419565,
-        "name": "Call of Duty"
-      },
-      {
-        "game": 406,
-        "name": "Call of Duty: World at War"
-      },
-      {
-        "game": 1782,
-        "name": "Call of Duty: Black Ops II"
-      }
-    ]
+    "candidates": []
   },
   "codboz-nx": {
     "status": "auto",
@@ -965,60 +469,18 @@
     "candidates": []
   },
   "colorsheep_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5459587,
-        "name": "ColorSweeper"
-      },
-      {
-        "game": 7690,
-        "name": "Color Assembler"
-      },
-      {
-        "game": 939,
-        "name": "Color Jump"
-      },
-      {
-        "game": 5243,
-        "name": "Color Symphony"
-      },
-      {
-        "game": 9936,
-        "name": "Color Chaos"
-      }
-    ]
+    "candidates": []
   },
   "condemned2bsx360-port-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 32111,
-        "name": "John:Condemned"
-      },
-      {
-        "game": 5500532,
-        "name": "Condemned to Clean"
-      },
-      {
-        "game": 5265030,
-        "name": "Condemned 2: Bloodshot"
-      },
-      {
-        "game": 5489008,
-        "name": "CONDEMNED: Nightfall"
-      },
-      {
-        "game": 5482231,
-        "name": "CONDEMNED TO BE FREE"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5265030,
+    "name": "Condemned 2: Bloodshot",
+    "icon": "https://cdn2.steamgriddb.com/icon/52836c76fd8dedb1337663e14148fbf8.png",
+    "candidates": []
   },
   "condemnedcox360-port-switch": {
     "status": "auto",
@@ -1168,60 +630,18 @@
     "candidates": []
   },
   "daggerfall_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 38717,
-        "name": "The Elder Scrolls II: Daggerfall"
-      },
-      {
-        "game": 7385,
-        "name": "The Elder Scrolls: Legends"
-      },
-      {
-        "game": 4849,
-        "name": "The Elder Scrolls Online"
-      },
-      {
-        "game": 2328,
-        "name": "The Elder Scrolls III: Morrowind"
-      },
-      {
-        "game": 12404,
-        "name": "The Elder Scrolls V: Skyrim - Special Edition"
-      }
-    ]
+    "status": "reviewed",
+    "game": 38717,
+    "name": "The Elder Scrolls II: Daggerfall",
+    "icon": "https://cdn2.steamgriddb.com/icon/984fb474684bf98fab4acee3d2d0544f.png",
+    "candidates": []
   },
   "dantes-inferno-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 29894,
-        "name": "Dante's Inferno"
-      },
-      {
-        "game": 5463631,
-        "name": "Dante's Inferno"
-      },
-      {
-        "game": 5255603,
-        "name": "Dantes Bullet Inferno"
-      },
-      {
-        "game": 14510,
-        "name": "Dante's Forest"
-      },
-      {
-        "game": 5469469,
-        "name": "Dante's 9"
-      }
-    ]
+    "status": "reviewed",
+    "game": 29894,
+    "name": "Dante's Inferno",
+    "icon": "https://cdn2.steamgriddb.com/icon/14913ab14edfe19e53f3f4d73170bede.png",
+    "candidates": []
   },
   "dantheman_nx": {
     "status": "auto",
@@ -1259,32 +679,11 @@
     "candidates": []
   },
   "deadspace_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5271725,
-        "name": "Dead Space (Mobile)"
-      },
-      {
-        "game": 5260223,
-        "name": "Dead Space: Aftermath"
-      },
-      {
-        "game": 12088,
-        "name": "Dead Space 2"
-      },
-      {
-        "game": 38046,
-        "name": "Dead Space 3"
-      },
-      {
-        "game": 5248491,
-        "name": "Dead Space 3: Awakened"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5271725,
+    "name": "Dead Space (Mobile)",
+    "icon": "https://cdn2.steamgriddb.com/icon/01eb7e52b5ec845670f477a41d4c00a3.png",
+    "candidates": []
   },
   "defjam-sw": {
     "status": "auto",
@@ -1294,32 +693,11 @@
     "candidates": []
   },
   "descent1-nx-modern": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 3715,
-        "name": "Descent"
-      },
-      {
-        "game": 5440659,
-        "name": "DESCENT"
-      },
-      {
-        "game": 5474704,
-        "name": "Descent"
-      },
-      {
-        "game": 5492156,
-        "name": "Descent"
-      },
-      {
-        "game": 5552096,
-        "name": "Descent"
-      }
-    ]
+    "status": "reviewed",
+    "game": 3715,
+    "name": "Descent",
+    "icon": "https://cdn2.steamgriddb.com/icon/f625c0ef85e8e6d96ec0a1bc16c2741d.png",
+    "candidates": []
   },
   "descent2-nx-modern": {
     "status": "auto",
@@ -1371,88 +749,25 @@
     "candidates": []
   },
   "dkc2recomp-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5460185,
-        "name": "Donkey Kong Country Doom"
-      },
-      {
-        "game": 36288,
-        "name": "Donkey Kong Country Returns"
-      },
-      {
-        "game": 5464766,
-        "name": "Donkey Kong Country 2: Unveiled"
-      },
-      {
-        "game": 5253394,
-        "name": "Donkey Kong Country Returns 3D"
-      },
-      {
-        "game": 5455453,
-        "name": "Donkey Kong Country Returns HD"
-      }
-    ]
+    "status": "reviewed",
+    "game": 36688,
+    "name": "Donkey Kong Country 2: Diddy's Kong Quest",
+    "icon": "https://cdn2.steamgriddb.com/icon/cb2b01a7f6fb5da3ed42be4fcf80e4be.png",
+    "candidates": []
   },
   "dkc2recomp-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 36958,
-        "name": "Donkey Kong Country"
-      },
-      {
-        "game": 5460185,
-        "name": "Donkey Kong Country Doom"
-      },
-      {
-        "game": 36288,
-        "name": "Donkey Kong Country Returns"
-      },
-      {
-        "game": 5253394,
-        "name": "Donkey Kong Country Returns 3D"
-      },
-      {
-        "game": 5455453,
-        "name": "Donkey Kong Country Returns HD"
-      }
-    ]
+    "status": "reviewed",
+    "game": 22131,
+    "name": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+    "icon": "https://cdn2.steamgriddb.com/icon/418c7ad085b6351c0722fc254bd6fd93.png",
+    "candidates": []
   },
   "dkc3recomp-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 36958,
-        "name": "Donkey Kong Country"
-      },
-      {
-        "game": 5460185,
-        "name": "Donkey Kong Country Doom"
-      },
-      {
-        "game": 36288,
-        "name": "Donkey Kong Country Returns"
-      },
-      {
-        "game": 5253394,
-        "name": "Donkey Kong Country Returns 3D"
-      },
-      {
-        "game": 5455453,
-        "name": "Donkey Kong Country Returns HD"
-      }
-    ]
+    "status": "reviewed",
+    "game": 22131,
+    "name": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+    "icon": "https://cdn2.steamgriddb.com/icon/418c7ad085b6351c0722fc254bd6fd93.png",
+    "candidates": []
   },
   "doa2u-nx": {
     "status": "auto",
@@ -1462,32 +777,11 @@
     "candidates": []
   },
   "doa3-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5252193,
-        "name": "Dead or Alive 3"
-      },
-      {
-        "game": 5323087,
-        "name": "Dead or Alive 3++"
-      },
-      {
-        "game": 37548,
-        "name": "Dead or Alive"
-      },
-      {
-        "game": 5278821,
-        "name": "Dead or Alive Xtreme 3"
-      },
-      {
-        "game": 101,
-        "name": "Dead or Alive: Paradise"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5252193,
+    "name": "Dead or Alive 3",
+    "icon": "https://cdn2.steamgriddb.com/icon/8eb6146109901d8476f13b19f5706203.png",
+    "candidates": []
   },
   "docklight": {
     "status": "auto",
@@ -1525,32 +819,11 @@
     "candidates": []
   },
   "ds1-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 12088,
-        "name": "Dead Space 2"
-      },
-      {
-        "game": 38046,
-        "name": "Dead Space 3"
-      },
-      {
-        "game": 1559,
-        "name": "Dead Space"
-      },
-      {
-        "game": 5338378,
-        "name": "Dead Space"
-      },
-      {
-        "game": 5250185,
-        "name": "Dead Space: Downfall"
-      }
-    ]
+    "status": "reviewed",
+    "game": 1559,
+    "name": "Dead Space",
+    "icon": "https://cdn2.steamgriddb.com/icon/2de71582a218719fe12efcf81a4a3ddc.png",
+    "candidates": []
   },
   "ds2-nx": {
     "status": "auto",
@@ -1616,32 +889,11 @@
     "candidates": []
   },
   "earntodie2_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5323558,
-        "name": "Earn to Die"
-      },
-      {
-        "game": 10232,
-        "name": "Earn to Die 2"
-      },
-      {
-        "game": 5293216,
-        "name": "Earn to Die 2012"
-      },
-      {
-        "game": 5323560,
-        "name": "Earn to Die 2: Exodus"
-      },
-      {
-        "game": 5563553,
-        "name": "Earn Your Stripes"
-      }
-    ]
+    "status": "reviewed",
+    "game": 10232,
+    "name": "Earn to Die 2",
+    "icon": "https://cdn2.steamgriddb.com/icon/0398e75c1be48a8f66c9cb1c9e6b2052.png",
+    "candidates": []
   },
   "f-zero-nx-modern": {
     "status": "auto",
@@ -1651,60 +903,18 @@
     "candidates": []
   },
   "fallout-ce-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 2322,
-        "name": "Fallout 3"
-      },
-      {
-        "game": 7993,
-        "name": "Fallout 4"
-      },
-      {
-        "game": 17490,
-        "name": "Fallout 4 VR"
-      },
-      {
-        "game": 16612,
-        "name": "Fallout Shelter"
-      },
-      {
-        "game": 2352,
-        "name": "Fallout: New Vegas"
-      }
-    ]
+    "status": "reviewed",
+    "game": 8280,
+    "name": "Fallout: A Post Nuclear Role Playing Game",
+    "icon": "https://cdn2.steamgriddb.com/icon/abac2ac20d333c9c3c1a5bc0dbcd221a.png",
+    "candidates": []
   },
   "fallout2-ce-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 2322,
-        "name": "Fallout 3"
-      },
-      {
-        "game": 7993,
-        "name": "Fallout 4"
-      },
-      {
-        "game": 17490,
-        "name": "Fallout 4 VR"
-      },
-      {
-        "game": 16612,
-        "name": "Fallout Shelter"
-      },
-      {
-        "game": 5465080,
-        "name": "Fallout 2 Remake 3D"
-      }
-    ]
+    "status": "reviewed",
+    "game": 8287,
+    "name": "Fallout 2: A Post Nuclear Role Playing Game",
+    "icon": "https://cdn2.steamgriddb.com/icon/979d472a84804b9f647bc185a877a8b5.png",
+    "candidates": []
   },
   "fc4-nx": {
     "status": "auto",
@@ -1728,32 +938,11 @@
     "candidates": []
   },
   "feedingfrenzy2-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 6137,
-        "name": "Feeding Frenzy 2: Shipwreck Showdown Deluxe"
-      },
-      {
-        "game": 5263822,
-        "name": "Feeding Frenzy"
-      },
-      {
-        "game": 5502752,
-        "name": "Feeding My Ducks"
-      },
-      {
-        "game": 31846,
-        "name": "Zombie Deathrace Feeding Frenzy"
-      },
-      {
-        "game": 5558043,
-        "name": "Feeding the Foxes"
-      }
-    ]
+    "status": "reviewed",
+    "game": 6137,
+    "name": "Feeding Frenzy 2: Shipwreck Showdown Deluxe",
+    "icon": "https://cdn2.steamgriddb.com/icon/d882cdd325a9cea02b8a693daba786f8.png",
+    "candidates": []
   },
   "ff3_3d_nx": {
     "status": "auto",
@@ -1784,60 +973,18 @@
     "candidates": []
   },
   "ffd2_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 4268,
-        "name": "Final Fantasy XIII"
-      },
-      {
-        "game": 2505,
-        "name": "Final Fantasy XI"
-      },
-      {
-        "game": 4269,
-        "name": "Final Fantasy XIII-2"
-      },
-      {
-        "game": 33565,
-        "name": "Final Fantasy"
-      },
-      {
-        "game": 5054,
-        "name": "Final Fantasy IV (3D Remake)"
-      }
-    ]
+    "candidates": []
   },
   "ffd_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 4268,
-        "name": "Final Fantasy XIII"
-      },
-      {
-        "game": 2505,
-        "name": "Final Fantasy XI"
-      },
-      {
-        "game": 4269,
-        "name": "Final Fantasy XIII-2"
-      },
-      {
-        "game": 33565,
-        "name": "Final Fantasy"
-      },
-      {
-        "game": 5054,
-        "name": "Final Fantasy IV (3D Remake)"
-      }
-    ]
+    "candidates": []
   },
   "ffxiii-2-nx": {
     "status": "auto",
@@ -1896,32 +1043,11 @@
     "candidates": []
   },
   "fruitninjaclassic_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5311537,
-        "name": "Fruit Ninja"
-      },
-      {
-        "game": 12290,
-        "name": "Fruit Ninja VR"
-      },
-      {
-        "game": 5266865,
-        "name": "Fruit Ninja Kinect"
-      },
-      {
-        "game": 5288422,
-        "name": "Fruit Ninja VR 2"
-      },
-      {
-        "game": 9297,
-        "name": "Fruit Golf"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5311537,
+    "name": "Fruit Ninja",
+    "icon": "https://cdn2.steamgriddb.com/icon/dbb2f657507d0df59c4a0c2481f71134.png",
+    "candidates": []
   },
   "futari-nx": {
     "status": "auto",
@@ -1931,32 +1057,11 @@
     "candidates": []
   },
   "galaxian_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5490027,
-        "name": "Manticore Galaxy on Fire"
-      },
-      {
-        "game": 11497,
-        "name": "Galaxy Cannon Rider"
-      },
-      {
-        "game": 2052,
-        "name": "Galaxy on Fire 2™ Full HD"
-      },
-      {
-        "game": 7430,
-        "name": "Galaxy Union"
-      },
-      {
-        "game": 12345,
-        "name": "Galaxy in Turmoil"
-      }
-    ]
+    "candidates": []
   },
   "gdash_nx": {
     "status": "auto",
@@ -1973,60 +1078,18 @@
     "candidates": []
   },
   "gen1recomp": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5356567,
-        "name": "Pokémon XG: neXt Gen"
-      },
-      {
-        "game": 25634,
-        "name": "Pokémon Pinball"
-      },
-      {
-        "game": 34216,
-        "name": "Pokémon LeafGreen Version"
-      },
-      {
-        "game": 33831,
-        "name": "Pokémon Red Version"
-      },
-      {
-        "game": 34483,
-        "name": "Pokémon Black Version 2"
-      }
-    ]
+    "status": "reviewed",
+    "game": 33831,
+    "name": "Pokémon Red Version",
+    "icon": "https://cdn2.steamgriddb.com/icon/d47619b92cebc6ebfa07969ab5370ae6.png",
+    "candidates": []
   },
   "gen2recomped": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5356567,
-        "name": "Pokémon XG: neXt Gen"
-      },
-      {
-        "game": 34293,
-        "name": "Pokémon Stadium 2"
-      },
-      {
-        "game": 34483,
-        "name": "Pokémon Black Version 2"
-      },
-      {
-        "game": 25634,
-        "name": "Pokémon Pinball"
-      },
-      {
-        "game": 34216,
-        "name": "Pokémon LeafGreen Version"
-      }
-    ]
+    "status": "reviewed",
+    "game": 36203,
+    "name": "Pokémon Gold Version",
+    "icon": "https://cdn2.steamgriddb.com/icon/14bfa6bb14875e45bba028a21ed38046.png",
+    "candidates": []
   },
   "gh3-nx": {
     "status": "auto",
@@ -2043,7 +1106,7 @@
     "candidates": []
   },
   "gizmoduck-nx-modern": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
@@ -2057,32 +1120,11 @@
     "candidates": []
   },
   "goemon64recomp-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5355366,
-        "name": "Mystical Ninja 2 Starring Goemon"
-      },
-      {
-        "game": 5440952,
-        "name": "Mystical Ninja Starring Goemon (Game Boy)"
-      },
-      {
-        "game": 33703,
-        "name": "Mystical Ninja Starring Goemon (Nintendo 64)"
-      },
-      {
-        "game": 5512779,
-        "name": "Mystical Ninja Goemon Zero"
-      },
-      {
-        "game": 5268934,
-        "name": "Mystical Mayhem"
-      }
-    ]
+    "status": "reviewed",
+    "game": 33703,
+    "name": "Mystical Ninja Starring Goemon (Nintendo 64)",
+    "icon": "https://cdn2.steamgriddb.com/icon/5cbd31d6a0809f253c2679d508ecb6c2.png",
+    "candidates": []
   },
   "goldenballoon_nx": {
     "status": "auto",
@@ -2099,60 +1141,18 @@
     "candidates": []
   },
   "grand-theft-auto-iv-native-port-nintendo-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 3674,
-        "name": "Grand Theft Auto V"
-      },
-      {
-        "game": 1350,
-        "name": "Grand Theft Auto III"
-      },
-      {
-        "game": 1358,
-        "name": "Grand Theft Auto 2"
-      },
-      {
-        "game": 1357,
-        "name": "Grand Theft Auto"
-      },
-      {
-        "game": 1351,
-        "name": "Grand Theft Auto: Vice City"
-      }
-    ]
+    "status": "reviewed",
+    "game": 1361,
+    "name": "Grand Theft Auto IV: The Complete Edition",
+    "icon": "https://cdn2.steamgriddb.com/icon/354ae7ebf242e1e1a1207d7dd1316ecb.png",
+    "candidates": []
   },
   "granny2_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5253601,
-        "name": "Granny: Chapter Two"
-      },
-      {
-        "game": 5381216,
-        "name": "Granny Escape"
-      },
-      {
-        "game": 5447708,
-        "name": "Granny: Recaptured"
-      },
-      {
-        "game": 4485707,
-        "name": "Granny Simulator"
-      },
-      {
-        "game": 5408778,
-        "name": "Granny Remake"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5253601,
+    "name": "Granny: Chapter Two",
+    "icon": "https://cdn2.steamgriddb.com/icon/27669f3f141da48bfe5e6b7aa37c38f9.png",
+    "candidates": []
   },
   "granny3_nx": {
     "status": "auto",
@@ -2169,32 +1169,11 @@
     "candidates": []
   },
   "gta3-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1358,
-        "name": "Grand Theft Auto 2"
-      },
-      {
-        "game": 3674,
-        "name": "Grand Theft Auto V"
-      },
-      {
-        "game": 1357,
-        "name": "Grand Theft Auto"
-      },
-      {
-        "game": 1350,
-        "name": "Grand Theft Auto III"
-      },
-      {
-        "game": 1351,
-        "name": "Grand Theft Auto: Vice City"
-      }
-    ]
+    "status": "reviewed",
+    "game": 1350,
+    "name": "Grand Theft Auto III",
+    "icon": "https://cdn2.steamgriddb.com/icon/c21bf80ba48558d817fad0add55a284e.png",
+    "candidates": []
   },
   "gtactw_nx": {
     "status": "auto",
@@ -2232,60 +1211,18 @@
     "candidates": []
   },
   "gzdoom-nx-2026": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 2460,
-        "name": "Doom"
-      },
-      {
-        "game": 8103,
-        "name": "Doom"
-      },
-      {
-        "game": 2492,
-        "name": "DOOM II"
-      },
-      {
-        "game": 25626,
-        "name": "DOOM 64"
-      },
-      {
-        "game": 18776,
-        "name": "DOOM VFR"
-      }
-    ]
+    "status": "reviewed",
+    "game": 2460,
+    "name": "Doom",
+    "icon": "https://cdn2.steamgriddb.com/icon/c98399cf427813fcbe9bd5ad68d18f56.png",
+    "candidates": []
   },
   "gzdoom-nx-modern": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 2460,
-        "name": "Doom"
-      },
-      {
-        "game": 8103,
-        "name": "Doom"
-      },
-      {
-        "game": 2492,
-        "name": "DOOM II"
-      },
-      {
-        "game": 25626,
-        "name": "DOOM 64"
-      },
-      {
-        "game": 18776,
-        "name": "DOOM VFR"
-      }
-    ]
+    "status": "reviewed",
+    "game": 2460,
+    "name": "Doom",
+    "icon": "https://cdn2.steamgriddb.com/icon/c98399cf427813fcbe9bd5ad68d18f56.png",
+    "candidates": []
   },
   "halo-ce-universal": {
     "status": "auto",
@@ -2337,60 +1274,18 @@
     "candidates": []
   },
   "hexichd-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5319958,
-        "name": "Hexic 2"
-      },
-      {
-        "game": 5253270,
-        "name": "Hexic"
-      },
-      {
-        "game": 5272270,
-        "name": "Hexia"
-      },
-      {
-        "game": 5283525,
-        "name": "Hexio"
-      },
-      {
-        "game": 5441009,
-        "name": "Hexis"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5253270,
+    "name": "Hexic",
+    "icon": "https://cdn2.steamgriddb.com/icon/52b4d18da1e03d00a2563b3165e730f3.png",
+    "candidates": []
   },
   "hitmango_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 2663,
-        "name": "HITMAN"
-      },
-      {
-        "game": 2926,
-        "name": "Hitman: Contracts"
-      },
-      {
-        "game": 5253770,
-        "name": "Hitman GO: VR Edition"
-      },
-      {
-        "game": 1784,
-        "name": "Hitman: Absolution"
-      },
-      {
-        "game": 20490,
-        "name": "Hitman: Blood Money"
-      }
-    ]
+    "status": "reviewed",
+    "game": 10065,
+    "name": "Hitman GO: Definitive Edition",
+    "icon": "https://cdn2.steamgriddb.com/icon/c600cc3100a1eb9b1cea0187a2b7a710.png",
+    "candidates": []
   },
   "hl2_nx": {
     "status": "auto",
@@ -2407,32 +1302,11 @@
     "candidates": []
   },
   "hotpursuitnx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 35936,
-        "name": "Need for Speed III: Hot Pursuit"
-      },
-      {
-        "game": 12103,
-        "name": "Need for Speed: Hot Pursuit"
-      },
-      {
-        "game": 37208,
-        "name": "Need for Speed: Hot Pursuit 2"
-      },
-      {
-        "game": 5299981,
-        "name": "Need for Speed II: Special Edition"
-      },
-      {
-        "game": 2968,
-        "name": "Need for Speed: SHIFT"
-      }
-    ]
+    "status": "reviewed",
+    "game": 35936,
+    "name": "Need for Speed III: Hot Pursuit",
+    "icon": "https://cdn2.steamgriddb.com/icon/d39fd3fd5f8258a07c49d42684cbae63.png",
+    "candidates": []
   },
   "hp2_switch": {
     "status": "auto",
@@ -2456,16 +1330,11 @@
     "candidates": []
   },
   "insaniquarium_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5811,
-        "name": "Insaniquarium! Deluxe"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5811,
+    "name": "Insaniquarium! Deluxe",
+    "icon": "https://cdn2.steamgriddb.com/icon/b9d0cdbab65a298d077a7b9794f97cd5.png",
+    "candidates": []
   },
   "isaac-switch-native": {
     "status": "auto",
@@ -2475,60 +1344,18 @@
     "candidates": []
   },
   "jak-project-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5285926,
-        "name": "Jak and Daxter Collection"
-      },
-      {
-        "game": 37452,
-        "name": "Jak and Daxter: The Precursor Legacy"
-      },
-      {
-        "game": 35892,
-        "name": "Jak and Daxter: The Lost Frontier"
-      },
-      {
-        "game": 36801,
-        "name": "Jak II"
-      },
-      {
-        "game": 38498,
-        "name": "Jak X: Combat Racing"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5285926,
+    "name": "Jak and Daxter Collection",
+    "icon": "https://cdn2.steamgriddb.com/icon/7278d0d386dcc62e9c1bd86449fd41de.png",
+    "candidates": []
   },
   "jazz2": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5363149,
-        "name": "Jazz Jackrabbit 3"
-      },
-      {
-        "game": 5346906,
-        "name": "Jazz Jackrabbit"
-      },
-      {
-        "game": 34917,
-        "name": "Jazz Jackrabbit"
-      },
-      {
-        "game": 5247059,
-        "name": "Jazz Jackrabbit Collection"
-      },
-      {
-        "game": 5247060,
-        "name": "Jazz Jackrabbit 2: The Secret Files"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5247060,
+    "name": "Jazz Jackrabbit 2: The Secret Files",
+    "icon": "https://cdn2.steamgriddb.com/icon/8a0eb8d491d2ba09e7f6cf8b33eca257.png",
+    "candidates": []
   },
   "jet-set-radio-nx": {
     "status": "auto",
@@ -2580,20 +1407,11 @@
     "candidates": []
   },
   "ketsui-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5252881,
-        "name": "Ketsui: Kizuna Jigoku Tachi"
-      },
-      {
-        "game": 5332764,
-        "name": "Do-Konjou Shougakusei: Bon Bīta - Hadaka no Choujou Ketsu-sen!! Bīta vs. Dokuro Dei!"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5252881,
+    "name": "Ketsui: Kizuna Jigoku Tachi",
+    "icon": "https://cdn2.steamgriddb.com/icon/6d51a99b41cd166309b1f1be618e8bee.png",
+    "candidates": []
   },
   "khux_nx": {
     "status": "auto",
@@ -2610,60 +1428,18 @@
     "candidates": []
   },
   "killer-instinct-nx-modern": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 16187,
-        "name": "Killer Instinct"
-      },
-      {
-        "game": 5262290,
-        "name": "Killer Instinct"
-      },
-      {
-        "game": 35666,
-        "name": "Killer Instinct 2"
-      },
-      {
-        "game": 38849,
-        "name": "Killer Instinct Gold"
-      },
-      {
-        "game": 33904,
-        "name": "Killer Instinct - Arcade"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5262290,
+    "name": "Killer Instinct",
+    "icon": "https://cdn2.steamgriddb.com/icon/41e8693d38aa185bd08f08741a28c831.png",
+    "candidates": []
   },
   "killerbean_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5293871,
-        "name": "Killer Bean"
-      },
-      {
-        "game": 19435,
-        "name": "Killer Queen Black"
-      },
-      {
-        "game": 3351,
-        "name": "Killer is Dead"
-      },
-      {
-        "game": 33020,
-        "name": "Killer Clowns"
-      },
-      {
-        "game": 26931,
-        "name": "Killer Backflip 5"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5293871,
+    "name": "Killer Bean",
+    "icon": "https://cdn2.steamgriddb.com/icon/6411921ec5c0aa363b48d775298f5dc5.png",
+    "candidates": []
   },
   "kof2002um-nx": {
     "status": "auto",
@@ -2673,32 +1449,11 @@
     "candidates": []
   },
   "kohaku743-horizon-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 38365,
-        "name": "Minecraft"
-      },
-      {
-        "game": 5258201,
-        "name": "Minecraft Dungeons"
-      },
-      {
-        "game": 34356,
-        "name": "Minecraft Wii U Edition"
-      },
-      {
-        "game": 5248835,
-        "name": "Minecraft: Java Edition"
-      },
-      {
-        "game": 5268166,
-        "name": "Minecraft: Xbox One Edition"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5248835,
+    "name": "Minecraft: Java Edition",
+    "icon": "https://cdn2.steamgriddb.com/icon/4a5b76e7170df685ed8b75c7dacce268.png",
+    "candidates": []
   },
   "labyrinth2_nx": {
     "status": "auto",
@@ -2722,88 +1477,25 @@
     "candidates": []
   },
   "layton2_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 38328,
-        "name": "Professor Layton and the Diabolical Box"
-      },
-      {
-        "game": 5278188,
-        "name": "Professor Layton and the Diabolical Box HD for Mobile"
-      },
-      {
-        "game": 5245789,
-        "name": "Professor Layton and the Last Specter"
-      },
-      {
-        "game": 5246690,
-        "name": "Professor Layton and the Azran Legacy"
-      },
-      {
-        "game": 5246695,
-        "name": "Professor Layton and the Miracle Mask"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5278188,
+    "name": "Professor Layton and the Diabolical Box HD for Mobile",
+    "icon": "https://cdn2.steamgriddb.com/icon/6db291ac9963003618ca6aa15063c4d6.png",
+    "candidates": []
   },
   "layton3_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5245789,
-        "name": "Professor Layton and the Last Specter"
-      },
-      {
-        "game": 38016,
-        "name": "Professor Layton and the Unwound Future"
-      },
-      {
-        "game": 38328,
-        "name": "Professor Layton and the Diabolical Box"
-      },
-      {
-        "game": 5246690,
-        "name": "Professor Layton and the Azran Legacy"
-      },
-      {
-        "game": 5246695,
-        "name": "Professor Layton and the Miracle Mask"
-      }
-    ]
+    "status": "reviewed",
+    "game": 38016,
+    "name": "Professor Layton and the Unwound Future",
+    "icon": "https://cdn2.steamgriddb.com/icon/19649525679258a5920e4dd1f6339d47.png",
+    "candidates": []
   },
   "layton_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 38827,
-        "name": "Professor Layton and the Curious Village"
-      },
-      {
-        "game": 5278187,
-        "name": "Professor Layton and the Curious Village HD for Mobile"
-      },
-      {
-        "game": 5245789,
-        "name": "Professor Layton and the Last Specter"
-      },
-      {
-        "game": 38328,
-        "name": "Professor Layton and the Diabolical Box"
-      },
-      {
-        "game": 5252457,
-        "name": "Professor Layton vs. Phoenix Wright: Ace Attorney"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5278187,
+    "name": "Professor Layton and the Curious Village HD for Mobile",
+    "icon": "https://cdn2.steamgriddb.com/icon/ea6b2efbdd4255a9f1b3bbc6399b58f4.png",
+    "candidates": []
   },
   "laytonbmr_nx": {
     "status": "auto",
@@ -2820,32 +1512,11 @@
     "candidates": []
   },
   "lbbg_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5094,
-        "name": "LEGO Batman 3: Beyond Gotham"
-      },
-      {
-        "game": 1996,
-        "name": "LEGO Batman: The Videogame"
-      },
-      {
-        "game": 5499345,
-        "name": "LEGO Batman: Legacy of the Dark Knight"
-      },
-      {
-        "game": 2083,
-        "name": "LEGO Batman 2: DC Super Heroes"
-      },
-      {
-        "game": 1677,
-        "name": "LEGO Star Wars: The Video Game"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5094,
+    "name": "LEGO Batman 3: Beyond Gotham",
+    "icon": "https://cdn2.steamgriddb.com/icon/67a00e4d31786c71df7d83c4eba5b3cf.png",
+    "candidates": []
   },
   "legacyofdockness": {
     "status": "auto",
@@ -2925,32 +1596,11 @@
     "candidates": []
   },
   "magicalquesttrilogy-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 35186,
-        "name": "Disney's Magical Quest 3 starring Mickey and Donald"
-      },
-      {
-        "game": 38160,
-        "name": "Disney's Magical Mirror Starring Mickey Mouse"
-      },
-      {
-        "game": 5425,
-        "name": "Disney's Princess Enchanted Journey"
-      },
-      {
-        "game": 15465,
-        "name": "Disney's Aladdin"
-      },
-      {
-        "game": 5809,
-        "name": "Disney's Treasure Planet: Battle of Procyon"
-      }
-    ]
+    "status": "reviewed",
+    "game": 38168,
+    "name": "The Magical Quest Starring Mickey Mouse",
+    "icon": "https://cdn2.steamgriddb.com/icon/9a6c4c567b029936bfb4fb0493e7e728.png",
+    "candidates": []
   },
   "manhunt1_nx": {
     "status": "auto",
@@ -2960,32 +1610,11 @@
     "candidates": []
   },
   "marathonrecomp-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5249681,
-        "name": "Sonic the Hedgehog"
-      },
-      {
-        "game": 35571,
-        "name": "Sonic the Hedgehog"
-      },
-      {
-        "game": 35189,
-        "name": "Sonic the Hedgehog 2"
-      },
-      {
-        "game": 37581,
-        "name": "Sonic the Hedgehog 3"
-      },
-      {
-        "game": 5481653,
-        "name": "Sonic The Hedgehog 2D"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5249681,
+    "name": "Sonic the Hedgehog",
+    "icon": "https://cdn2.steamgriddb.com/icon/52c37a2c3343e9337574fa16e8405666.png",
+    "candidates": []
   },
   "mari0-switch": {
     "status": "auto",
@@ -2995,32 +1624,11 @@
     "candidates": []
   },
   "mari0_ae_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 10895,
-        "name": "Maria the Witch"
-      },
-      {
-        "game": 12862,
-        "name": "Mario Pinball Land"
-      },
-      {
-        "game": 1681,
-        "name": "Mario Golf: Advance Tour"
-      },
-      {
-        "game": 51,
-        "name": "Mario's Picross"
-      },
-      {
-        "game": 18724,
-        "name": "Marie's Room"
-      }
-    ]
+    "status": "reviewed",
+    "game": 35028,
+    "name": "Mari0",
+    "icon": "https://cdn2.steamgriddb.com/icon/4801441f041958afaca324c43c40787b.png",
+    "candidates": []
   },
   "masseffect-nx": {
     "status": "auto",
@@ -3037,32 +1645,11 @@
     "candidates": []
   },
   "mbhaxe-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5437356,
-        "name": "Marble Blast Platinum"
-      },
-      {
-        "game": 5437357,
-        "name": "Marble Blast Mobile"
-      },
-      {
-        "game": 21115,
-        "name": "Marble Blast Gold"
-      },
-      {
-        "game": 5254607,
-        "name": "Marble Blast Ultra"
-      },
-      {
-        "game": 6558,
-        "name": "Marble Age"
-      }
-    ]
+    "status": "reviewed",
+    "game": 21115,
+    "name": "Marble Blast Gold",
+    "icon": "https://cdn2.steamgriddb.com/icon/a8bd1df9197b78a2423b00a4e575f244.png",
+    "candidates": []
   },
   "mc3_nx": {
     "status": "auto",
@@ -3093,60 +1680,18 @@
     "candidates": []
   },
   "medabots-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 34443,
-        "name": "Medabots: Rokusho"
-      },
-      {
-        "game": 34204,
-        "name": "Medabots: Metabee"
-      },
-      {
-        "game": 36693,
-        "name": "Medabots AX: Rokusho Version"
-      },
-      {
-        "game": 34365,
-        "name": "Medabots AX: Metabee Version"
-      },
-      {
-        "game": 5295422,
-        "name": "Medabots Infinity"
-      }
-    ]
+    "status": "reviewed",
+    "game": 34204,
+    "name": "Medabots: Metabee",
+    "icon": "https://cdn2.steamgriddb.com/icon/b8c3567ca021e673164cc9f2c10634e2.png",
+    "candidates": []
   },
   "mega-man-w-switch-homebrew": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 36337,
-        "name": "Mega Man"
-      },
-      {
-        "game": 5405751,
-        "name": "Mega Man"
-      },
-      {
-        "game": 1639,
-        "name": "Mega Man X8"
-      },
-      {
-        "game": 117,
-        "name": "Mega Man & Bass"
-      },
-      {
-        "game": 36243,
-        "name": "Mega Man: The Wily Wars"
-      }
-    ]
+    "candidates": []
   },
   "megaman64recomp-nx": {
     "status": "auto",
@@ -3198,60 +1743,18 @@
     "candidates": []
   },
   "mickeyanddonaldcollection-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5430055,
-        "name": "Mickey & Donald (Game & Watch)"
-      },
-      {
-        "game": 29852,
-        "name": "Mickey's Ultimate Challenge"
-      },
-      {
-        "game": 36166,
-        "name": "Mickey's Dangerous Chase"
-      },
-      {
-        "game": 4598,
-        "name": "World of Illusion starring Mickey Mouse and Donald Duck"
-      },
-      {
-        "game": 35186,
-        "name": "Disney's Magical Quest 3 starring Mickey and Donald"
-      }
-    ]
+    "status": "reviewed",
+    "game": 4598,
+    "name": "World of Illusion starring Mickey Mouse and Donald Duck",
+    "icon": "https://cdn2.steamgriddb.com/icon/ac9768a5017d092a06f8b8b1fc28c20c.png",
+    "candidates": []
   },
   "minecraft-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5248835,
-        "name": "Minecraft: Java Edition"
-      },
-      {
-        "game": 38365,
-        "name": "Minecraft"
-      },
-      {
-        "game": 34356,
-        "name": "Minecraft Wii U Edition"
-      },
-      {
-        "game": 5268164,
-        "name": "Minecraft: PlayStation 3 Edition"
-      },
-      {
-        "game": 5258201,
-        "name": "Minecraft Dungeons"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5248835,
+    "name": "Minecraft: Java Edition",
+    "icon": "https://cdn2.steamgriddb.com/icon/4a5b76e7170df685ed8b75c7dacce268.png",
+    "candidates": []
   },
   "mini-ninjas-nx": {
     "status": "auto",
@@ -3282,60 +1785,18 @@
     "candidates": []
   },
   "mmim_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5285328,
-        "name": "Mario vs. Donkey Kong: Minis March Again!"
-      },
-      {
-        "game": 33784,
-        "name": "Mario vs. Donkey Kong: Mini-Land Mayhem"
-      },
-      {
-        "game": 5322861,
-        "name": "British Mario VS I.M. Meen"
-      },
-      {
-        "game": 34138,
-        "name": "Mario vs. Donkey Kong 2: March of the Minis"
-      },
-      {
-        "game": 5256090,
-        "name": "Mario vs. Donkey Kong: Tipping Stars"
-      }
-    ]
+    "candidates": []
   },
   "mmxregenesis_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5295637,
-        "name": "Mega Man X DiVE"
-      },
-      {
-        "game": 35466,
-        "name": "Mega Man X"
-      },
-      {
-        "game": 5419726,
-        "name": "Mega Man X DiVE Offline"
-      },
-      {
-        "game": 38735,
-        "name": "Mega Man X Collection"
-      },
-      {
-        "game": 23073,
-        "name": "Mega Man X Legacy Collection"
-      }
-    ]
+    "status": "reviewed",
+    "game": 35466,
+    "name": "Mega Man X",
+    "icon": "https://cdn2.steamgriddb.com/icon/3721e4fa10597f0aa6ab442e95508de1.png",
+    "candidates": []
   },
   "mp2-nx": {
     "status": "auto",
@@ -3387,39 +1848,18 @@
     "candidates": []
   },
   "mulmash_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
     "candidates": []
   },
   "mvp-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5295427,
-        "name": "MVP Baseball 2005"
-      },
-      {
-        "game": 5342371,
-        "name": "MVP Baseball"
-      },
-      {
-        "game": 5266717,
-        "name": "MVP Baseball 2004"
-      },
-      {
-        "game": 5271896,
-        "name": "MVP Baseball 2003"
-      },
-      {
-        "game": 5346619,
-        "name": "MVP 06: NCAA Baseball"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5295427,
+    "name": "MVP Baseball 2005",
+    "icon": "https://cdn2.steamgriddb.com/icon/6753aa5dd1f979351e5cb7f6db6c7b5b.png",
+    "candidates": []
   },
   "mw2nx": {
     "status": "auto",
@@ -3436,32 +1876,11 @@
     "candidates": []
   },
   "nbajam_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 38915,
-        "name": "NBA Jam"
-      },
-      {
-        "game": 5374657,
-        "name": "NBA Jam"
-      },
-      {
-        "game": 5460679,
-        "name": "NBA Jam"
-      },
-      {
-        "game": 37434,
-        "name": "NBA Jam 99"
-      },
-      {
-        "game": 33813,
-        "name": "NBA Jam 2000"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5374657,
+    "name": "NBA Jam",
+    "icon": "https://cdn2.steamgriddb.com/icon/2469b65df41de51708518ffe8dc9c08b.png",
+    "candidates": []
   },
   "nearchuckle_nx": {
     "status": "auto",
@@ -3492,60 +1911,18 @@
     "candidates": []
   },
   "nfsmostwanted2012-android-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 38250,
-        "name": "Need for Speed: Most Wanted"
-      },
-      {
-        "game": 5258915,
-        "name": "Need for Speed: Most Wanted"
-      },
-      {
-        "game": 5256025,
-        "name": "Need for Speed: Most Wanted U"
-      },
-      {
-        "game": 37762,
-        "name": "Need for Speed: Most Wanted 5-1-0"
-      },
-      {
-        "game": 5518056,
-        "name": "Need For Speed: Most Wanted Redux"
-      }
-    ]
+    "status": "reviewed",
+    "game": 38250,
+    "name": "Need for Speed: Most Wanted",
+    "icon": "https://cdn2.steamgriddb.com/icon/3b6fe2dc98ceed6e1608e7cfc662ab11.png",
+    "candidates": []
   },
   "nfsmw-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 38250,
-        "name": "Need for Speed: Most Wanted"
-      },
-      {
-        "game": 5258915,
-        "name": "Need for Speed: Most Wanted"
-      },
-      {
-        "game": 5256025,
-        "name": "Need for Speed: Most Wanted U"
-      },
-      {
-        "game": 37762,
-        "name": "Need for Speed: Most Wanted 5-1-0"
-      },
-      {
-        "game": 5518056,
-        "name": "Need For Speed: Most Wanted Redux"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5258915,
+    "name": "Need for Speed: Most Wanted",
+    "icon": "https://cdn2.steamgriddb.com/icon/85b991ae924d726b0a109024f364c06e.png",
+    "candidates": []
   },
   "nfsu1-sw": {
     "status": "auto",
@@ -3590,32 +1967,11 @@
     "candidates": []
   },
   "nova3-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 5440012,
+    "name": "N.O.V.A. 3",
     "icon": null,
-    "candidates": [
-      {
-        "game": 5454575,
-        "name": "N.O.V.A. 2: Near Orbit Vanguard Alliance"
-      },
-      {
-        "game": 5276451,
-        "name": "N.O.V.A. Near Orbit Vanguard Alliance"
-      },
-      {
-        "game": 5440012,
-        "name": "N.O.V.A. 3"
-      },
-      {
-        "game": 5280007,
-        "name": "O.V.N.I. Abduction"
-      },
-      {
-        "game": 5415053,
-        "name": "N.O.V.A"
-      }
-    ]
+    "candidates": []
   },
   "nsmbw-nx": {
     "status": "auto",
@@ -3660,32 +2016,11 @@
     "candidates": []
   },
   "nzportable": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5439843,
-        "name": "Nazi Zombies: Portable (NZ:P)"
-      },
-      {
-        "game": 5504975,
-        "name": "Nazi Zombies"
-      },
-      {
-        "game": 5441765,
-        "name": "Nazizombies Slayer"
-      },
-      {
-        "game": 2436,
-        "name": "Sniper Elite: Nazi Zombie Army"
-      },
-      {
-        "game": 2937,
-        "name": "Sniper Elite: Nazi Zombie Army 2"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5439843,
+    "name": "Nazi Zombies: Portable (NZ:P)",
+    "icon": "https://cdn2.steamgriddb.com/icon/b7aaa86c38d234cc610036399a71f08a.png",
+    "candidates": []
   },
   "openaok": {
     "status": "auto",
@@ -3716,32 +2051,11 @@
     "candidates": []
   },
   "openmohaa_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 35422,
-        "name": "Medal of Honor: Allied Assault War Chest"
-      },
-      {
-        "game": 5248982,
-        "name": "Medal of Honor: Allied Assault - Spearhead"
-      },
-      {
-        "game": 5248983,
-        "name": "Medal of Honor: Allied Assault - Breakthrough"
-      },
-      {
-        "game": 2952,
-        "name": "Medal of Honor: Airborne"
-      },
-      {
-        "game": 12101,
-        "name": "Medal of Honor Multiplayer"
-      }
-    ]
+    "status": "reviewed",
+    "game": 35422,
+    "name": "Medal of Honor: Allied Assault War Chest",
+    "icon": "https://cdn2.steamgriddb.com/icon/4ff13f308d4d08fd629e43249fcf45ef.png",
+    "candidates": []
   },
   "openmw": {
     "status": "auto",
@@ -3758,32 +2072,11 @@
     "candidates": []
   },
   "openomf-nx-modern": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5254675,
-        "name": "One Must Fall: 2097"
-      },
-      {
-        "game": 5555450,
-        "name": "One Must Fall 2097"
-      },
-      {
-        "game": 5553058,
-        "name": "One Must Rule"
-      },
-      {
-        "game": 5451436,
-        "name": "One Must Fall: Battlegrounds"
-      },
-      {
-        "game": 6087,
-        "name": "Nameless ~The one thing you must recall~"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5254675,
+    "name": "One Must Fall: 2097",
+    "icon": "https://cdn2.steamgriddb.com/icon/9a88fb44cf294c54ad19af25bce161ac.png",
+    "candidates": []
   },
   "openq4_s": {
     "status": "auto",
@@ -3793,32 +2086,11 @@
     "candidates": []
   },
   "openrct2-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 4614,
-        "name": "RollerCoaster Tycoon"
-      },
-      {
-        "game": 5333931,
-        "name": "RollerCoaster Tycoon 3D"
-      },
-      {
-        "game": 3938,
-        "name": "RollerCoaster Tycoon World"
-      },
-      {
-        "game": 4034,
-        "name": "RollerCoaster Tycoon: Deluxe"
-      },
-      {
-        "game": 20402,
-        "name": "RollerCoaster Tycoon Classic"
-      }
-    ]
+    "status": "reviewed",
+    "game": 4035,
+    "name": "RollerCoaster Tycoon 2: Triple Thrill Pack",
+    "icon": "https://cdn2.steamgriddb.com/icon/8399d4c401449d90d696f9be3cbdda2c.png",
+    "candidates": []
   },
   "opentrickynx": {
     "status": "auto",
@@ -3835,32 +2107,11 @@
     "candidates": []
   },
   "oracles-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 38450,
-        "name": "The Legend of Zelda: Oracle of Seasons"
-      },
-      {
-        "game": 35190,
-        "name": "The Legend of Zelda: Oracle of Ages"
-      },
-      {
-        "game": 21202,
-        "name": "The Legend of Zelda: Ocarina of Time"
-      },
-      {
-        "game": 34336,
-        "name": "The Legend of Zelda: Link's Awakening"
-      },
-      {
-        "game": 34302,
-        "name": "The Legend of Zelda: Majora's Mask"
-      }
-    ]
+    "status": "reviewed",
+    "game": 38450,
+    "name": "The Legend of Zelda: Oracle of Seasons",
+    "icon": "https://cdn2.steamgriddb.com/icon/49d4b2faeb4b7b9e745775793141e2b2.png",
+    "candidates": []
   },
   "osbm": {
     "status": "auto",
@@ -3898,144 +2149,39 @@
     "candidates": []
   },
   "papapear_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5294073,
-        "name": "Papa's Pastaria"
-      },
-      {
-        "game": 5283847,
-        "name": "Papa's Pizzeria"
-      },
-      {
-        "game": 5294072,
-        "name": "Papa's Scooperia"
-      },
-      {
-        "game": 5265210,
-        "name": "Papa's Burgeria"
-      },
-      {
-        "game": 5283845,
-        "name": "Papa's Freezeria"
-      }
-    ]
+    "candidates": []
   },
   "papapizzatg_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5283847,
-        "name": "Papa's Pizzeria"
-      },
-      {
-        "game": 5468398,
-        "name": "Papa's Pizzeria Deluxe"
-      },
-      {
-        "game": 5283845,
-        "name": "Papa's Freezeria"
-      },
-      {
-        "game": 5294072,
-        "name": "Papa's Scooperia"
-      },
-      {
-        "game": 5294074,
-        "name": "Papa's Cupcakeria"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5283847,
+    "name": "Papa's Pizzeria",
+    "icon": "https://cdn2.steamgriddb.com/icon/2a5a0ae9dc9f6e54fca5f0f61b0e9b5b.png",
+    "candidates": []
   },
   "papasburgeria_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5265210,
-        "name": "Papa's Burgeria"
-      },
-      {
-        "game": 5283845,
-        "name": "Papa's Freezeria"
-      },
-      {
-        "game": 5294074,
-        "name": "Papa's Cupcakeria"
-      },
-      {
-        "game": 5283847,
-        "name": "Papa's Pizzeria"
-      },
-      {
-        "game": 5283846,
-        "name": "Papa's Hot Doggeria"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5265210,
+    "name": "Papa's Burgeria",
+    "icon": "https://cdn2.steamgriddb.com/icon/ca529f0fe8b0c42a40d52288a30bd915.png",
+    "candidates": []
   },
   "papascluckeria_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5294074,
-        "name": "Papa's Cupcakeria"
-      },
-      {
-        "game": 5265210,
-        "name": "Papa's Burgeria"
-      },
-      {
-        "game": 5294072,
-        "name": "Papa's Scooperia"
-      },
-      {
-        "game": 5283847,
-        "name": "Papa's Pizzeria"
-      },
-      {
-        "game": 5283845,
-        "name": "Papa's Freezeria"
-      }
-    ]
+    "candidates": []
   },
   "papaspaleteria_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5565908,
-        "name": "Papa's Paleteria Deluxe"
-      },
-      {
-        "game": 5294073,
-        "name": "Papa's Pastaria"
-      },
-      {
-        "game": 5294074,
-        "name": "Papa's Cupcakeria"
-      },
-      {
-        "game": 5283847,
-        "name": "Papa's Pizzeria"
-      },
-      {
-        "game": 5283845,
-        "name": "Papa's Freezeria"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5565908,
+    "name": "Papa's Paleteria Deluxe",
+    "icon": "https://cdn2.steamgriddb.com/icon/7e58135c7cd8380325bb7ff36b164a03.png",
+    "candidates": []
   },
   "paperboat-nx": {
     "status": "auto",
@@ -4087,32 +2233,11 @@
     "candidates": []
   },
   "perfect_dark": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 37787,
-        "name": "Perfect Dark"
-      },
-      {
-        "game": 5454524,
-        "name": "Perfect Dark"
-      },
-      {
-        "game": 5262078,
-        "name": "Perfect Dark Zero"
-      },
-      {
-        "game": 5277965,
-        "name": "Perfect Dark: Source"
-      },
-      {
-        "game": 5441442,
-        "name": "Perfect Dark: GoldSrc"
-      }
-    ]
+    "status": "reviewed",
+    "game": 37787,
+    "name": "Perfect Dark",
+    "icon": "https://cdn2.steamgriddb.com/icon/e1053e26abd1df9918c6d29040fa6e60.png",
+    "candidates": []
   },
   "pewdiepie_nx": {
     "status": "auto",
@@ -4129,16 +2254,11 @@
     "candidates": []
   },
   "phigros_nx_cn": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 5468886,
+    "name": "Phigros",
     "icon": null,
-    "candidates": [
-      {
-        "game": 5468886,
-        "name": "Phigros"
-      }
-    ]
+    "candidates": []
   },
   "poinpy_nx": {
     "status": "auto",
@@ -4155,60 +2275,18 @@
     "candidates": []
   },
   "pokemon-fulldex": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 25634,
-        "name": "Pokémon Pinball"
-      },
-      {
-        "game": 34250,
-        "name": "Pokémon Puzzle League"
-      },
-      {
-        "game": 34084,
-        "name": "Pokémon Yellow Version"
-      },
-      {
-        "game": 33831,
-        "name": "Pokémon Red Version"
-      },
-      {
-        "game": 33987,
-        "name": "Pokémon FireRed Version"
-      }
-    ]
+    "candidates": []
   },
   "poorbunny_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5434260,
-        "name": "Poor Mouse"
-      },
-      {
-        "game": 548,
-        "name": "Poor Stickman"
-      },
-      {
-        "game": 5516578,
-        "name": "Poor Samantha"
-      },
-      {
-        "game": 5449262,
-        "name": "Poor Thief"
-      },
-      {
-        "game": 5479888,
-        "name": "Poor Piggy Pirate"
-      }
-    ]
+    "candidates": []
   },
   "port0r": {
     "status": "auto",
@@ -4260,32 +2338,11 @@
     "candidates": []
   },
   "pvs_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5249112,
-        "name": "Pizza Tower"
-      },
-      {
-        "game": 6373,
-        "name": "Pizza Frenzy"
-      },
-      {
-        "game": 7911,
-        "name": "Pizza Express"
-      },
-      {
-        "game": 26501,
-        "name": "Pizza Titan Ultra"
-      },
-      {
-        "game": 5247365,
-        "name": "Pizza Game"
-      }
-    ]
+    "candidates": []
   },
   "pvz-portable": {
     "status": "auto",
@@ -4316,88 +2373,25 @@
     "candidates": []
   },
   "pvz_touch_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5278252,
-        "name": "Plants vs. Zombies 2"
-      },
-      {
-        "game": 5298419,
-        "name": "Plants vs. Zombies 3"
-      },
-      {
-        "game": 5331605,
-        "name": "Plants vs. Zombies"
-      },
-      {
-        "game": 5285164,
-        "name": "Plants vs. Zombies: Heroes"
-      },
-      {
-        "game": 5283622,
-        "name": "Plants vs. Zombies 2 PAK"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5331605,
+    "name": "Plants vs. Zombies",
+    "icon": "https://cdn2.steamgriddb.com/icon/35c6d8b3f57f2dad9ba614297dccc99c.png",
+    "candidates": []
   },
   "pvzdlc_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5483971,
-        "name": "Plants Vs Zombies: DLC"
-      },
-      {
-        "game": 5285164,
-        "name": "Plants vs. Zombies: Heroes"
-      },
-      {
-        "game": 5278252,
-        "name": "Plants vs. Zombies 2"
-      },
-      {
-        "game": 5298419,
-        "name": "Plants vs. Zombies 3"
-      },
-      {
-        "game": 5331605,
-        "name": "Plants vs. Zombies"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5483971,
+    "name": "Plants Vs Zombies: DLC",
+    "icon": "https://cdn2.steamgriddb.com/icon/4c67a08b54b0baa20686bbb07fde68b2.png",
+    "candidates": []
   },
   "quake2-nx-modern": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 2534,
-        "name": "Quake II"
-      },
-      {
-        "game": 5413707,
-        "name": "Coffee Quake 2"
-      },
-      {
-        "game": 5102859,
-        "name": "Quake II RTX"
-      },
-      {
-        "game": 5342326,
-        "name": "Quake II Zaero"
-      },
-      {
-        "game": 5434931,
-        "name": "Quake Brutalist Jam 2"
-      }
-    ]
+    "status": "reviewed",
+    "game": 2534,
+    "name": "Quake II",
+    "icon": "https://cdn2.steamgriddb.com/icon/436db71e03605b5aea1e08078f29f7f2.png",
+    "candidates": []
   },
   "quakespasm-nx-modern": {
     "status": "auto",
@@ -4407,32 +2401,11 @@
     "candidates": []
   },
   "ra2-engine-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1560,
-        "name": "Command & Conquer: Red Alert 3"
-      },
-      {
-        "game": 2940,
-        "name": "Command & Conquer: Red Alert 3 - Uprising"
-      },
-      {
-        "game": 5446171,
-        "name": "Command & Conquer: Red Alert 2 and Yuri’s Revenge"
-      },
-      {
-        "game": 2936,
-        "name": "Command & Conquer 3: Tiberium Wars"
-      },
-      {
-        "game": 2941,
-        "name": "Command & Conquer 3: Kane's Wrath"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5255740,
+    "name": "Command & Conquer: Red Alert 2",
+    "icon": "https://cdn2.steamgriddb.com/icon/7e92c2d12cefa8a8fdded24e28f815c2.png",
+    "candidates": []
   },
   "racewave46-switch": {
     "status": "auto",
@@ -4463,32 +2436,11 @@
     "candidates": []
   },
   "realdrift_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 26417,
+    "name": "Real Drift",
     "icon": null,
-    "candidates": [
-      {
-        "game": 5456543,
-        "name": "REAL CAR DRIFT RACING"
-      },
-      {
-        "game": 3129,
-        "name": "Real World Racing"
-      },
-      {
-        "game": 26417,
-        "name": "Real Drift"
-      },
-      {
-        "game": 5427166,
-        "name": "Real Drift Multiplayer 2"
-      },
-      {
-        "game": 5409996,
-        "name": "Real Drift Multiplayer"
-      }
-    ]
+    "candidates": []
   },
   "reblue": {
     "status": "auto",
@@ -4540,32 +2492,11 @@
     "candidates": []
   },
   "revolt_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 9692,
-        "name": "Revolt"
-      },
-      {
-        "game": 16960,
-        "name": "REVOLT 1917"
-      },
-      {
-        "game": 22795,
-        "name": "The Revolt: Awakening"
-      },
-      {
-        "game": 5284131,
-        "name": "Royal Revolt II"
-      },
-      {
-        "game": 13281,
-        "name": "ROD: Revolt Of Defense"
-      }
-    ]
+    "status": "reviewed",
+    "game": 38285,
+    "name": "Re-Volt",
+    "icon": "https://cdn2.steamgriddb.com/icon/1896d0eb31d272d3d99a9a8c0d3582fa.png",
+    "candidates": []
   },
   "ristar_nx": {
     "status": "auto",
@@ -4596,179 +2527,53 @@
     "candidates": []
   },
   "rvgl-for-switch": {
-    "status": "review",
+    "status": "reviewed",
+    "game": 38285,
+    "name": "Re-Volt",
+    "icon": "https://cdn2.steamgriddb.com/icon/1896d0eb31d272d3d99a9a8c0d3582fa.png",
+    "candidates": []
+  },
+  "s4ep1-nx": {
+    "status": "reviewed",
+    "game": 1773,
+    "name": "Sonic the Hedgehog 4: Episode I",
+    "icon": "https://cdn2.steamgriddb.com/icon/b4fd1d2cb085390fbbadae65e07876a7.png",
+    "candidates": []
+  },
+  "s4ep2-nx": {
+    "status": "reviewed",
+    "game": 1793,
+    "name": "Sonic The Hedgehog 4: Episode II",
+    "icon": "https://cdn2.steamgriddb.com/icon/db0bf8f92d7297807338386a0ef3b3bf.png",
+    "candidates": []
+  },
+  "s4ep2-xbla-nx": {
+    "status": "reviewed",
+    "game": 1793,
+    "name": "Sonic The Hedgehog 4: Episode II",
+    "icon": "https://cdn2.steamgriddb.com/icon/db0bf8f92d7297807338386a0ef3b3bf.png",
+    "candidates": []
+  },
+  "safehouse": {
+    "status": "reviewed",
+    "game": 5248314,
+    "name": "Sly Cooper and the Thievius Raccoonus",
+    "icon": "https://cdn2.steamgriddb.com/icon/8eb695a10fe8e13fd08bfdd03e4e5f46.png",
+    "candidates": []
+  },
+  "samurai-ii-android-nx": {
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
     "candidates": []
   },
-  "s4ep1-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1773,
-        "name": "Sonic the Hedgehog 4: Episode I"
-      },
-      {
-        "game": 1793,
-        "name": "Sonic The Hedgehog 4: Episode II"
-      },
-      {
-        "game": 37127,
-        "name": "Sonic the Hedgehog Genesis"
-      },
-      {
-        "game": 5490388,
-        "name": "Sonic the Hedgehog 4 (Hack)"
-      },
-      {
-        "game": 35189,
-        "name": "Sonic the Hedgehog 2"
-      }
-    ]
-  },
-  "s4ep2-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1773,
-        "name": "Sonic the Hedgehog 4: Episode I"
-      },
-      {
-        "game": 1793,
-        "name": "Sonic The Hedgehog 4: Episode II"
-      },
-      {
-        "game": 1734,
-        "name": "Sonic CD"
-      },
-      {
-        "game": 5319597,
-        "name": "Sonic Advance 4: Advanced"
-      },
-      {
-        "game": 1668,
-        "name": "Sonic Advance"
-      }
-    ]
-  },
-  "s4ep2-xbla-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1773,
-        "name": "Sonic the Hedgehog 4: Episode I"
-      },
-      {
-        "game": 1793,
-        "name": "Sonic The Hedgehog 4: Episode II"
-      },
-      {
-        "game": 35189,
-        "name": "Sonic the Hedgehog 2"
-      },
-      {
-        "game": 37127,
-        "name": "Sonic the Hedgehog Genesis"
-      },
-      {
-        "game": 5490388,
-        "name": "Sonic the Hedgehog 4 (Hack)"
-      }
-    ]
-  },
-  "safehouse": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5520515,
-        "name": "Sly Apes"
-      },
-      {
-        "game": 5523067,
-        "name": "Sly Crow"
-      },
-      {
-        "game": 35240,
-        "name": "Sly Cooper: Thieves in Time"
-      },
-      {
-        "game": 33512,
-        "name": "Sly Pigs"
-      },
-      {
-        "game": 5265195,
-        "name": "Sly Slime"
-      }
-    ]
-  },
-  "samurai-ii-android-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5263036,
-        "name": "Samurai Aces III: Sengoku Cannon"
-      },
-      {
-        "game": 5545038,
-        "name": "Samurai Aces III: Sengoku Cannon"
-      },
-      {
-        "game": 5426,
-        "name": "Afro Samurai 2: Revenge of Kuma Volume One"
-      },
-      {
-        "game": 35355,
-        "name": "Samurai Shodown II"
-      },
-      {
-        "game": 36232,
-        "name": "Samurai Warriors 2"
-      }
-    ]
-  },
   "sasrt-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 2067,
-        "name": "Sonic & All-Stars Racing Transformed Collection"
-      },
-      {
-        "game": 6313,
-        "name": "Sonic and SEGA All Stars Racing"
-      },
-      {
-        "game": 5716,
-        "name": "Sonic Lost World"
-      },
-      {
-        "game": 5361927,
-        "name": "Five Nights at Sonic's: All-Stars"
-      },
-      {
-        "game": 1668,
-        "name": "Sonic Advance"
-      }
-    ]
+    "status": "reviewed",
+    "game": 2067,
+    "name": "Sonic & All-Stars Racing Transformed Collection",
+    "icon": "https://cdn2.steamgriddb.com/icon/c86a7ee3d8ef0b551ed58e354a836f2b.png",
+    "candidates": []
   },
   "sc5p2-nx": {
     "status": "auto",
@@ -4778,88 +2583,25 @@
     "candidates": []
   },
   "scct-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1436,
-        "name": "Tom Clancy's Splinter Cell: Chaos Theory"
-      },
-      {
-        "game": 35888,
-        "name": "Tom Clancy's Splinter Cell: Pandora Tomorrow"
-      },
-      {
-        "game": 5815,
-        "name": "Tom Clancy's Splinter Cell: Conviction"
-      },
-      {
-        "game": 2632,
-        "name": "Tom Clancy's Splinter Cell: Blacklist"
-      },
-      {
-        "game": 5276193,
-        "name": "Tom Clancy's Splinter Cell 3D"
-      }
-    ]
+    "status": "reviewed",
+    "game": 1436,
+    "name": "Tom Clancy's Splinter Cell: Chaos Theory",
+    "icon": "https://cdn2.steamgriddb.com/icon/58d0b25a4e5540780489a7cc79718ab3.png",
+    "candidates": []
   },
   "scda-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1437,
-        "name": "Tom Clancy's Splinter Cell: Double Agent"
-      },
-      {
-        "game": 2632,
-        "name": "Tom Clancy's Splinter Cell: Blacklist"
-      },
-      {
-        "game": 5319784,
-        "name": "Tom Clancy's Splinter Cell: Essentials"
-      },
-      {
-        "game": 5276193,
-        "name": "Tom Clancy's Splinter Cell 3D"
-      },
-      {
-        "game": 5815,
-        "name": "Tom Clancy's Splinter Cell: Conviction"
-      }
-    ]
+    "status": "reviewed",
+    "game": 1437,
+    "name": "Tom Clancy's Splinter Cell: Double Agent",
+    "icon": "https://cdn2.steamgriddb.com/icon/da13da195a59fa1aa4d038d3e859f7ec.png",
+    "candidates": []
   },
   "scpt-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 35888,
-        "name": "Tom Clancy's Splinter Cell: Pandora Tomorrow"
-      },
-      {
-        "game": 1437,
-        "name": "Tom Clancy's Splinter Cell: Double Agent"
-      },
-      {
-        "game": 5276193,
-        "name": "Tom Clancy's Splinter Cell 3D"
-      },
-      {
-        "game": 1436,
-        "name": "Tom Clancy's Splinter Cell: Chaos Theory"
-      },
-      {
-        "game": 2632,
-        "name": "Tom Clancy's Splinter Cell: Blacklist"
-      }
-    ]
+    "status": "reviewed",
+    "game": 35888,
+    "name": "Tom Clancy's Splinter Cell: Pandora Tomorrow",
+    "icon": "https://cdn2.steamgriddb.com/icon/ec9b954aefd15bc4fffe92f5683d1dd2.png",
+    "candidates": []
   },
   "scudrace-nx": {
     "status": "auto",
@@ -4897,32 +2639,11 @@
     "candidates": []
   },
   "sh2-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 36708,
-        "name": "Silent Hill 2"
-      },
-      {
-        "game": 5359291,
-        "name": "Silent Hill 2"
-      },
-      {
-        "game": 5436496,
-        "name": "Silent Hill: Mobile 2"
-      },
-      {
-        "game": 1605,
-        "name": "Silent Hill: Homecoming"
-      },
-      {
-        "game": 5471929,
-        "name": "Silent Hill 2: Inner Fears"
-      }
-    ]
+    "status": "reviewed",
+    "game": 36708,
+    "name": "Silent Hill 2",
+    "icon": "https://cdn2.steamgriddb.com/icon/35f4a8d465e6e1edc05f3d8ab658c551.png",
+    "candidates": []
   },
   "sh3-nx": {
     "status": "auto",
@@ -4967,32 +2688,11 @@
     "candidates": []
   },
   "sheepdogwolf-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5327628,
-        "name": "Sheep, Dog 'n' Wolf"
-      },
-      {
-        "game": 5476353,
-        "name": "Sheep Dog"
-      },
-      {
-        "game": 27334,
-        "name": "Sheep Game"
-      },
-      {
-        "game": 496100,
-        "name": "Sheep Collision"
-      },
-      {
-        "game": 5133117,
-        "name": "SHEEP.IO"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5327628,
+    "name": "Sheep, Dog 'n' Wolf",
+    "icon": "https://cdn2.steamgriddb.com/icon/c2d32d8333661a46d3259350b8471b65.png",
+    "candidates": []
   },
   "sheroes-nx": {
     "status": "auto",
@@ -5009,32 +2709,11 @@
     "candidates": []
   },
   "shipwright-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 21202,
-        "name": "The Legend of Zelda: Ocarina of Time"
-      },
-      {
-        "game": 5532594,
-        "name": "The Legend of Zelda: Ocarina of Time"
-      },
-      {
-        "game": 36271,
-        "name": "The Legend of Zelda: Ocarina of Time 3D"
-      },
-      {
-        "game": 5258646,
-        "name": "The Legend of Zelda: Ocarina of Time Online"
-      },
-      {
-        "game": 5365080,
-        "name": "The Legend of Zelda: Ocarina of Time Ura Quest"
-      }
-    ]
+    "status": "reviewed",
+    "game": 21202,
+    "name": "The Legend of Zelda: Ocarina of Time",
+    "icon": "https://cdn2.steamgriddb.com/icon/a896144046a1b5bd6e3e034d00b4f73a.png",
+    "candidates": []
   },
   "silent-hill-decomp-nx": {
     "status": "auto",
@@ -5058,60 +2737,18 @@
     "candidates": []
   },
   "simpsons-nx-modern": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 35540,
-        "name": "The Simpsons Game"
-      },
-      {
-        "game": 29918,
-        "name": "The Simpsons: Bart vs. the World"
-      },
-      {
-        "game": 34479,
-        "name": "The Simpsons: Hit & Run"
-      },
-      {
-        "game": 37705,
-        "name": "The Simpsons: Bart's Nightmare"
-      },
-      {
-        "game": 34842,
-        "name": "The Simpsons: Bart vs. the Juggernauts"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5247683,
+    "name": "The Simpsons Arcade Game",
+    "icon": "https://cdn2.steamgriddb.com/icon/a286be2b8cb6de66943d8025b3fa7e33.png",
+    "candidates": []
   },
   "simpsons-port": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 35540,
-        "name": "The Simpsons Game"
-      },
-      {
-        "game": 34479,
-        "name": "The Simpsons: Hit & Run"
-      },
-      {
-        "game": 37705,
-        "name": "The Simpsons: Bart's Nightmare"
-      },
-      {
-        "game": 1659,
-        "name": "The Simpsons: Bart vs. the Space Mutants"
-      },
-      {
-        "game": 33974,
-        "name": "The Simpsons: Bart & the Beanstalk"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5247683,
+    "name": "The Simpsons Arcade Game",
+    "icon": "https://cdn2.steamgriddb.com/icon/a286be2b8cb6de66943d8025b3fa7e33.png",
+    "candidates": []
   },
   "sims3-nx": {
     "status": "auto",
@@ -5121,60 +2758,18 @@
     "candidates": []
   },
   "singularity-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 10026,
-        "name": "Singularity"
-      },
-      {
-        "game": 5272822,
-        "name": "Singularity"
-      },
-      {
-        "game": 5361155,
-        "name": "SINGULARITY"
-      },
-      {
-        "game": 5502994,
-        "name": "Singularity"
-      },
-      {
-        "game": 5525433,
-        "name": "Singularity"
-      }
-    ]
+    "status": "reviewed",
+    "game": 10026,
+    "name": "Singularity",
+    "icon": "https://cdn2.steamgriddb.com/icon/ea415b5f7047769aac77f70df7226a85.png",
+    "candidates": []
   },
   "skate3rust": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5249006,
-        "name": "Skate 3"
-      },
-      {
-        "game": 37332,
-        "name": "Skate or Die"
-      },
-      {
-        "game": 5253546,
-        "name": "skate."
-      },
-      {
-        "game": 5479288,
-        "name": "skate."
-      },
-      {
-        "game": 37485,
-        "name": "Skate Or Die: Tour de Thrash"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5249006,
+    "name": "Skate 3",
+    "icon": "https://cdn2.steamgriddb.com/icon/f8dfa1bc1dfc7fe4bbd53f1aeb099deb.png",
+    "candidates": []
   },
   "slither_nx": {
     "status": "auto",
@@ -5198,60 +2793,18 @@
     "candidates": []
   },
   "smashhit_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5369029,
-        "name": "Smash Hit"
-      },
-      {
-        "game": 5561960,
-        "name": "Smash Hit"
-      },
-      {
-        "game": 5509394,
-        "name": "Smash Hit!"
-      },
-      {
-        "game": 734,
-        "name": "Smash team"
-      },
-      {
-        "game": 5338570,
-        "name": "Smash"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5369029,
+    "name": "Smash Hit",
+    "icon": "https://cdn2.steamgriddb.com/icon/877e78cf1d978ce22dbddfc3d34810a4.png",
+    "candidates": []
   },
   "smk2_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5450168,
-        "name": "Bloons Super Monkey 2"
-      },
-      {
-        "game": 5431521,
-        "name": "Bloons Super Monkey"
-      },
-      {
-        "game": 5255659,
-        "name": "Bloons Monkey City"
-      },
-      {
-        "game": 5258371,
-        "name": "Bloons Monkey City"
-      },
-      {
-        "game": 32822,
-        "name": "Bloons Adventure Time TD"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5450168,
+    "name": "Bloons Super Monkey 2",
+    "icon": "https://cdn2.steamgriddb.com/icon/3e6ac9543b125076b4e570520180fd36.png",
+    "candidates": []
   },
   "snowboardkids2-recomp-switch": {
     "status": "auto",
@@ -5345,60 +2898,18 @@
     "candidates": []
   },
   "sonicjump_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5265788,
-        "name": "Sonic Jump"
-      },
-      {
-        "game": 5482394,
-        "name": "Sonic Jump"
-      },
-      {
-        "game": 5282805,
-        "name": "Sonic Jump 2"
-      },
-      {
-        "game": 5278234,
-        "name": "Sonic the Broad Jump"
-      },
-      {
-        "game": 1734,
-        "name": "Sonic CD"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5482394,
+    "name": "Sonic Jump",
+    "icon": "https://cdn2.steamgriddb.com/icon/c4455b885b715e116b19468f598f6319.png",
+    "candidates": []
   },
   "sonicjumpfever_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5282805,
-        "name": "Sonic Jump 2"
-      },
-      {
-        "game": 5265788,
-        "name": "Sonic Jump"
-      },
-      {
-        "game": 5482394,
-        "name": "Sonic Jump"
-      },
-      {
-        "game": 5278234,
-        "name": "Sonic the Broad Jump"
-      },
-      {
-        "game": 2086,
-        "name": "Sonic Adventure 2"
-      }
-    ]
+    "candidates": []
   },
   "sorx_nx": {
     "status": "auto",
@@ -5422,60 +2933,18 @@
     "candidates": []
   },
   "spacecadetpinball-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5390679,
-        "name": "Space Wing Cadet"
-      },
-      {
-        "game": 17822,
-        "name": "3D Pinball: Space Cadet"
-      },
-      {
-        "game": 165,
-        "name": "Space Rift"
-      },
-      {
-        "game": 5335411,
-        "name": "\"Space\""
-      },
-      {
-        "game": 5345066,
-        "name": "Space"
-      }
-    ]
+    "status": "reviewed",
+    "game": 17822,
+    "name": "3D Pinball: Space Cadet",
+    "icon": "https://cdn2.steamgriddb.com/icon/f6f262c246bb5fd1b8fae6f6f3169aba.png",
+    "candidates": []
   },
   "spacehulk-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 2788,
-        "name": "Space Hulk"
-      },
-      {
-        "game": 5287182,
-        "name": "Space Hulk"
-      },
-      {
-        "game": 12498,
-        "name": "Space Hulk: Tactics"
-      },
-      {
-        "game": 4509,
-        "name": "Space Hulk: Deathwing"
-      },
-      {
-        "game": 5251,
-        "name": "Space Hulk Ascension"
-      }
-    ]
+    "status": "reviewed",
+    "game": 2788,
+    "name": "Space Hulk",
+    "icon": "https://cdn2.steamgriddb.com/icon/96bea0e5355eadb91d7fb6f11f60fb85.png",
+    "candidates": []
   },
   "spaghettikart": {
     "status": "auto",
@@ -5485,60 +2954,18 @@
     "candidates": []
   },
   "spiderman2-2004-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 38970,
-        "name": "Spider-Man 2"
-      },
-      {
-        "game": 5439866,
-        "name": "Spider-Man 2"
-      },
-      {
-        "game": 3546,
-        "name": "The Amazing Spider-Man 2"
-      },
-      {
-        "game": 5295908,
-        "name": "Marvel's Spider-Man 2"
-      },
-      {
-        "game": 5245357,
-        "name": "Spider-Man 2: Enter Electro"
-      }
-    ]
+    "status": "reviewed",
+    "game": 38970,
+    "name": "Spider-Man 2",
+    "icon": "https://cdn2.steamgriddb.com/icon/ed00f0fd1389a46a156dbc31a4e07327.png",
+    "candidates": []
   },
   "spiderman_total_mayhem_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 37214,
-        "name": "Ultimate Spider-Man"
-      },
-      {
-        "game": 24549,
-        "name": "Ultimate Spider Hero"
-      },
-      {
-        "game": 6314,
-        "name": "Ultimate Space Commando"
-      },
-      {
-        "game": 7211,
-        "name": "Ultimate Tic-Tac-Toe"
-      },
-      {
-        "game": 1625,
-        "name": "Ultimate Air Combat"
-      }
-    ]
+    "candidates": []
   },
   "spm-nx": {
     "status": "auto",
@@ -5555,32 +2982,11 @@
     "candidates": []
   },
   "starcraft64-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 36754,
+    "name": "StarCraft 64",
     "icon": null,
-    "candidates": [
-      {
-        "game": 36754,
-        "name": "StarCraft 64"
-      },
-      {
-        "game": 4609,
-        "name": "StarCraft"
-      },
-      {
-        "game": 34795,
-        "name": "StarCraft II"
-      },
-      {
-        "game": 39070,
-        "name": "StarCraft: Brood War"
-      },
-      {
-        "game": 5254016,
-        "name": "StarCraft Cartooned"
-      }
-    ]
+    "candidates": []
   },
   "starfox-enhanced": {
     "status": "auto",
@@ -5604,32 +3010,11 @@
     "candidates": []
   },
   "street-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5257940,
-        "name": "FIFA Street"
-      },
-      {
-        "game": 5259702,
-        "name": "FIFA Street"
-      },
-      {
-        "game": 19632,
-        "name": "FIFA Street 2"
-      },
-      {
-        "game": 5259703,
-        "name": "FIFA Street 3"
-      },
-      {
-        "game": 33566,
-        "name": "FIFA 99"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5259702,
+    "name": "FIFA Street",
+    "icon": "https://cdn2.steamgriddb.com/icon/df377690b48e84274927475ca824125a.png",
+    "candidates": []
   },
   "street2-nx": {
     "status": "auto",
@@ -5653,60 +3038,18 @@
     "candidates": []
   },
   "stt16bit_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5274910,
-        "name": "Sonic the Hedgehog: Triple Trouble (16-Bit)"
-      },
-      {
-        "game": 5252928,
-        "name": "Sonic the Hedgehog: Triple Trouble"
-      },
-      {
-        "game": 1773,
-        "name": "Sonic the Hedgehog 4: Episode I"
-      },
-      {
-        "game": 2086,
-        "name": "Sonic Adventure 2"
-      },
-      {
-        "game": 1793,
-        "name": "Sonic The Hedgehog 4: Episode II"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5274910,
+    "name": "Sonic the Hedgehog: Triple Trouble (16-Bit)",
+    "icon": "https://cdn2.steamgriddb.com/icon/a1231cf8c00e5608fc395813fe56afc3.png",
+    "candidates": []
   },
   "stupid-zombies-nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5269663,
-        "name": "Stupid Stories"
-      },
-      {
-        "game": 2578691,
-        "name": "Stupid Quest"
-      },
-      {
-        "game": 5261657,
-        "name": "Stupid Invaders"
-      },
-      {
-        "game": 5208918,
-        "name": "Stupid Bat"
-      },
-      {
-        "game": 5413527,
-        "name": "Stupid Camera"
-      }
-    ]
+    "candidates": []
   },
   "subwaysurfers_nx": {
     "status": "auto",
@@ -5744,88 +3087,25 @@
     "candidates": []
   },
   "swi-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5264671,
-        "name": "Stick With It"
-      },
-      {
-        "game": 5501306,
-        "name": "Stick With It"
-      },
-      {
-        "game": 3063,
-        "name": "Stick It To The Man!"
-      },
-      {
-        "game": 5448673,
-        "name": "I got STICKY with a FEMBOY"
-      },
-      {
-        "game": 5514424,
-        "name": "Stuck in a Well with a Frog"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5264671,
+    "name": "Stick With It",
+    "icon": "https://cdn2.steamgriddb.com/icon/477f17b0a7663c043ff67c8bec71963c.png",
+    "candidates": []
   },
   "switchwaker": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 37510,
-        "name": "The Legend of Zelda: The Wind Waker"
-      },
-      {
-        "game": 35048,
-        "name": "The Legend of Zelda: The Wind Waker HD"
-      },
-      {
-        "game": 5256582,
-        "name": "The Legend of Zelda: The Wind Waker HD (Trial)"
-      },
-      {
-        "game": 5358412,
-        "name": "The Legend of Zelda: The Wind Waker Randomizer"
-      },
-      {
-        "game": 5375154,
-        "name": "The Legend of Zelda: The Wind Waker Multiplayer"
-      }
-    ]
+    "status": "reviewed",
+    "game": 37510,
+    "name": "The Legend of Zelda: The Wind Waker",
+    "icon": "https://cdn2.steamgriddb.com/icon/186c9b923fc7eb4df8e7b4cfbeb234b7.png",
+    "candidates": []
   },
   "switchwakerhd": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 35048,
-        "name": "The Legend of Zelda: The Wind Waker HD"
-      },
-      {
-        "game": 37510,
-        "name": "The Legend of Zelda: The Wind Waker"
-      },
-      {
-        "game": 5256582,
-        "name": "The Legend of Zelda: The Wind Waker HD (Trial)"
-      },
-      {
-        "game": 5358412,
-        "name": "The Legend of Zelda: The Wind Waker Randomizer"
-      },
-      {
-        "game": 5375154,
-        "name": "The Legend of Zelda: The Wind Waker Multiplayer"
-      }
-    ]
+    "status": "reviewed",
+    "game": 35048,
+    "name": "The Legend of Zelda: The Wind Waker HD",
+    "icon": "https://cdn2.steamgriddb.com/icon/633d3e4465305c51928ead14a4c1ece9.png",
+    "candidates": []
   },
   "swordigo_nx": {
     "status": "auto",
@@ -5856,32 +3136,11 @@
     "candidates": []
   },
   "teenytitans_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 37741,
-        "name": "Teen Titans 2"
-      },
-      {
-        "game": 38312,
-        "name": "Teen Titans"
-      },
-      {
-        "game": 5253769,
-        "name": "Teen Titans GO! Figure"
-      },
-      {
-        "game": 23118,
-        "name": "TEEN DATE SIMULATOR"
-      },
-      {
-        "game": 5285138,
-        "name": "Teen Witches Academy"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5253765,
+    "name": "Teeny Titans",
+    "icon": "https://cdn2.steamgriddb.com/icon/00650747d878eecae4d468a880de38b2.png",
+    "candidates": []
   },
   "tekken3-nx": {
     "status": "auto",
@@ -5898,284 +3157,74 @@
     "candidates": []
   },
   "tf2_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1706,
-        "name": "Team Fortress Classic"
-      },
-      {
-        "game": 5262654,
-        "name": "Team Fortress 2 Classified"
-      },
-      {
-        "game": 13797,
-        "name": "Team Fortress 2 Beta"
-      },
-      {
-        "game": 5484461,
-        "name": "Team Fortress 2 Legacy"
-      },
-      {
-        "game": 5490237,
-        "name": "Team Fortress 2: Reborn"
-      }
-    ]
+    "status": "reviewed",
+    "game": 10602,
+    "name": "Team Fortress 2",
+    "icon": "https://cdn2.steamgriddb.com/icon/95a9c1ab8cfc34b99f4a66da707e504f.png",
+    "candidates": []
   },
   "th06-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 104,
-        "name": "Touhou Koumakyou: The Embodiment of Scarlet Devil (Touhou 6)"
-      },
-      {
-        "game": 27525,
-        "name": "Touhou: Scarlet Curiosity"
-      },
-      {
-        "game": 1066,
-        "name": "TouHou Makuka Sai ~ Fantastic Danmaku Festival Part II"
-      },
-      {
-        "game": 12916,
-        "name": "Touhou Yumejikuu: The Phantasmagoria of Dim.Dream (Touhou 3)"
-      },
-      {
-        "game": 31049,
-        "name": "Touhou Genso Wanderer: Reloaded"
-      }
-    ]
+    "status": "reviewed",
+    "game": 104,
+    "name": "Touhou Koumakyou: The Embodiment of Scarlet Devil (Touhou 6)",
+    "icon": "https://cdn2.steamgriddb.com/icon/c678aec6e828c899b32a099c14ee882c.png",
+    "candidates": []
   },
   "th07-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 38787,
-        "name": "Touhou Youyoumu: Perfect Cherry Blossom (Touhou 7)"
-      },
-      {
-        "game": 27525,
-        "name": "Touhou: Scarlet Curiosity"
-      },
-      {
-        "game": 27731,
-        "name": "Touhou Luna Nights"
-      },
-      {
-        "game": 104,
-        "name": "Touhou Koumakyou: The Embodiment of Scarlet Devil (Touhou 6)"
-      },
-      {
-        "game": 23168,
-        "name": "Touhou Tenkuushou: Hidden Star in Four Seasons (Touhou 16)"
-      }
-    ]
+    "status": "reviewed",
+    "game": 38787,
+    "name": "Touhou Youyoumu: Perfect Cherry Blossom (Touhou 7)",
+    "icon": "https://cdn2.steamgriddb.com/icon/4a931befa3e4c87d5299e9234272a085.png",
+    "candidates": []
   },
   "th075-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 36894,
-        "name": "Touhou Suimusou: Immaterial and Missing Power (Touhou 7.5)"
-      },
-      {
-        "game": 21971,
-        "name": "Touhou Hyouibana: Antinomy of Common Flowers (Touhou 15.5)"
-      },
-      {
-        "game": 1066,
-        "name": "TouHou Makuka Sai ~ Fantastic Danmaku Festival Part II"
-      },
-      {
-        "game": 27731,
-        "name": "Touhou Luna Nights"
-      },
-      {
-        "game": 27525,
-        "name": "Touhou: Scarlet Curiosity"
-      }
-    ]
+    "status": "reviewed",
+    "game": 36894,
+    "name": "Touhou Suimusou: Immaterial and Missing Power (Touhou 7.5)",
+    "icon": "https://cdn2.steamgriddb.com/icon/bfebf2c52000d2bac1a130520ace5dd7.png",
+    "candidates": []
   },
   "th08-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5248274,
-        "name": "Touhou Eiyashou: Imperishable Night (Touhou 8)"
-      },
-      {
-        "game": 27731,
-        "name": "Touhou Luna Nights"
-      },
-      {
-        "game": 27525,
-        "name": "Touhou: Scarlet Curiosity"
-      },
-      {
-        "game": 104,
-        "name": "Touhou Koumakyou: The Embodiment of Scarlet Devil (Touhou 6)"
-      },
-      {
-        "game": 21971,
-        "name": "Touhou Hyouibana: Antinomy of Common Flowers (Touhou 15.5)"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5248274,
+    "name": "Touhou Eiyashou: Imperishable Night (Touhou 8)",
+    "icon": "https://cdn2.steamgriddb.com/icon/52bac8e8fa521018afe73069bf516f86.png",
+    "candidates": []
   },
   "th09-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5248275,
-        "name": "Touhou Kaeizuka: Phantasmagoria of Flower View (Touhou 9)"
-      },
-      {
-        "game": 12916,
-        "name": "Touhou Yumejikuu: The Phantasmagoria of Dim.Dream (Touhou 3)"
-      },
-      {
-        "game": 21971,
-        "name": "Touhou Hyouibana: Antinomy of Common Flowers (Touhou 15.5)"
-      },
-      {
-        "game": 1066,
-        "name": "TouHou Makuka Sai ~ Fantastic Danmaku Festival Part II"
-      },
-      {
-        "game": 23168,
-        "name": "Touhou Tenkuushou: Hidden Star in Four Seasons (Touhou 16)"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5248275,
+    "name": "Touhou Kaeizuka: Phantasmagoria of Flower View (Touhou 9)",
+    "icon": "https://cdn2.steamgriddb.com/icon/e7fdeae58bfddf97dba9f1f67abf5921.png",
+    "candidates": []
   },
   "th10-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 5248276,
+    "name": "Touhou Fuujinroku: Mountain of Faith (Touhou 10)",
     "icon": null,
-    "candidates": [
-      {
-        "game": 5248276,
-        "name": "Touhou Fuujinroku: Mountain of Faith (Touhou 10)"
-      },
-      {
-        "game": 5512328,
-        "name": "TOUHOU ROCK MAIDEN X"
-      },
-      {
-        "game": 104,
-        "name": "Touhou Koumakyou: The Embodiment of Scarlet Devil (Touhou 6)"
-      },
-      {
-        "game": 12916,
-        "name": "Touhou Yumejikuu: The Phantasmagoria of Dim.Dream (Touhou 3)"
-      },
-      {
-        "game": 27525,
-        "name": "Touhou: Scarlet Curiosity"
-      }
-    ]
+    "candidates": []
   },
   "th11-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 5248277,
+    "name": "Touhou Chireiden: Subterranean Animism (Touhou 11)",
     "icon": null,
-    "candidates": [
-      {
-        "game": 5248277,
-        "name": "Touhou Chireiden: Subterranean Animism (Touhou 11)"
-      },
-      {
-        "game": 27731,
-        "name": "Touhou Luna Nights"
-      },
-      {
-        "game": 31049,
-        "name": "Touhou Genso Wanderer: Reloaded"
-      },
-      {
-        "game": 1066,
-        "name": "TouHou Makuka Sai ~ Fantastic Danmaku Festival Part II"
-      },
-      {
-        "game": 27525,
-        "name": "Touhou: Scarlet Curiosity"
-      }
-    ]
+    "candidates": []
   },
   "th12-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 5248287,
+    "name": "Touhou Seirensen: Undefined Fantastic Object (Touhou 12)",
     "icon": null,
-    "candidates": [
-      {
-        "game": 5248287,
-        "name": "Touhou Seirensen: Undefined Fantastic Object (Touhou 12)"
-      },
-      {
-        "game": 1066,
-        "name": "TouHou Makuka Sai ~ Fantastic Danmaku Festival Part II"
-      },
-      {
-        "game": 12916,
-        "name": "Touhou Yumejikuu: The Phantasmagoria of Dim.Dream (Touhou 3)"
-      },
-      {
-        "game": 27525,
-        "name": "Touhou: Scarlet Curiosity"
-      },
-      {
-        "game": 104,
-        "name": "Touhou Koumakyou: The Embodiment of Scarlet Devil (Touhou 6)"
-      }
-    ]
+    "candidates": []
   },
   "th15-switch": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 1150408,
+    "name": "Touhou Kanjuden: Legacy of Lunatic Kingdom (Touhou 15)",
     "icon": null,
-    "candidates": [
-      {
-        "game": 1150408,
-        "name": "Touhou Kanjuden: Legacy of Lunatic Kingdom (Touhou 15)"
-      },
-      {
-        "game": 27731,
-        "name": "Touhou Luna Nights"
-      },
-      {
-        "game": 1066,
-        "name": "TouHou Makuka Sai ~ Fantastic Danmaku Festival Part II"
-      },
-      {
-        "game": 27525,
-        "name": "Touhou: Scarlet Curiosity"
-      },
-      {
-        "game": 12916,
-        "name": "Touhou Yumejikuu: The Phantasmagoria of Dim.Dream (Touhou 3)"
-      }
-    ]
+    "candidates": []
   },
   "the-legend-of-zelda-a-link-to-the-past-alek-s-ultimate-nx-editi": {
     "status": "auto",
@@ -6206,32 +3255,11 @@
     "candidates": []
   },
   "the-oracles-project-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 38450,
-        "name": "The Legend of Zelda: Oracle of Seasons"
-      },
-      {
-        "game": 35190,
-        "name": "The Legend of Zelda: Oracle of Ages"
-      },
-      {
-        "game": 21202,
-        "name": "The Legend of Zelda: Ocarina of Time"
-      },
-      {
-        "game": 34336,
-        "name": "The Legend of Zelda: Link's Awakening"
-      },
-      {
-        "game": 34302,
-        "name": "The Legend of Zelda: Majora's Mask"
-      }
-    ]
+    "status": "reviewed",
+    "game": 38450,
+    "name": "The Legend of Zelda: Oracle of Seasons",
+    "icon": "https://cdn2.steamgriddb.com/icon/49d4b2faeb4b7b9e745775793141e2b2.png",
+    "candidates": []
   },
   "the-simpsons-game-nx": {
     "status": "auto",
@@ -6248,116 +3276,32 @@
     "candidates": []
   },
   "the_executive_nx": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 22906,
-        "name": "The Executioner"
-      },
-      {
-        "game": 5435360,
-        "name": "The Quiet Execution"
-      },
-      {
-        "game": 19971,
-        "name": "The Executioner: Prologue"
-      },
-      {
-        "game": 5452178,
-        "name": "The Executive - A Movie Industry Tycoon"
-      },
-      {
-        "game": 5442908,
-        "name": "Whispers of Prague: The Executioner's Last Cut"
-      }
-    ]
+    "candidates": []
   },
   "thorhax-starcraft64-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 36754,
+    "name": "StarCraft 64",
     "icon": null,
-    "candidates": [
-      {
-        "game": 36754,
-        "name": "StarCraft 64"
-      },
-      {
-        "game": 4609,
-        "name": "StarCraft"
-      },
-      {
-        "game": 34795,
-        "name": "StarCraft II"
-      },
-      {
-        "game": 34722,
-        "name": "StarCraft Anthology"
-      },
-      {
-        "game": 39070,
-        "name": "StarCraft: Brood War"
-      }
-    ]
+    "candidates": []
   },
   "thwww-switch": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 31445,
-        "name": "Touhou: Dreaming Butterfly | 东方蝶梦志"
-      },
-      {
-        "game": 31049,
-        "name": "Touhou Genso Wanderer: Reloaded"
-      },
-      {
-        "game": 27731,
-        "name": "Touhou Luna Nights"
-      },
-      {
-        "game": 27525,
-        "name": "Touhou: Scarlet Curiosity"
-      },
-      {
-        "game": 1632,
-        "name": "Touhou Hisoutensoku: Choudokyuu Guignol no Nazo wo Oe (Touhou 12.3)"
-      }
-    ]
+    "candidates": []
   },
   "timeshift-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 553,
-        "name": "TimeShift"
-      },
-      {
-        "game": 5398920,
-        "name": "Timeshift"
-      },
-      {
-        "game": 5286779,
-        "name": "TimeShifters"
-      },
-      {
-        "game": 5265856,
-        "name": "TinShift"
-      },
-      {
-        "game": 5436044,
-        "name": "Timeshift Detective"
-      }
-    ]
+    "status": "reviewed",
+    "game": 553,
+    "name": "TimeShift",
+    "icon": "https://cdn2.steamgriddb.com/icon/d9f05e200f453e0039e9854bb1cbd518.png",
+    "candidates": []
   },
   "titansouls-nx": {
     "status": "auto",
@@ -6374,52 +3318,18 @@
     "candidates": []
   },
   "tmnt-port": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5256611,
-        "name": "Teenage Mutant Ninja Turtles"
-      },
-      {
-        "game": 5270513,
-        "name": "Teenage Mutant Ninja Turtles"
-      },
-      {
-        "game": 5333877,
-        "name": "Teenage Mutant Ninja Turtles"
-      },
-      {
-        "game": 5333941,
-        "name": "Teenage Mutant Ninja Turtles"
-      },
-      {
-        "game": 21240,
-        "name": "Teenage Mutant Ninja Turtles: Portal Power"
-      }
-    ]
+    "status": "reviewed",
+    "game": 36380,
+    "name": "Teenage Mutant Ninja Turtles (Arcade)",
+    "icon": "https://cdn2.steamgriddb.com/icon/ec453a5daf4509c617d37c3c7ab4d990.png",
+    "candidates": []
   },
   "tmodloader": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5494422,
-        "name": "TSG DH ModLoader"
-      },
-      {
-        "game": 5258886,
-        "name": "tModloader (Program)"
-      },
-      {
-        "game": 5366153,
-        "name": "ModLoader64 (Emulator)"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5258886,
+    "name": "tModloader (Program)",
+    "icon": "https://cdn2.steamgriddb.com/icon/11ae7bbc40d97d9fdf8f375606198ebb.png",
+    "candidates": []
   },
   "torchlight-nx": {
     "status": "auto",
@@ -6450,32 +3360,11 @@
     "candidates": []
   },
   "tw2de_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 1953,
-        "name": "The Witcher: Enhanced Edition"
-      },
-      {
-        "game": 12833,
-        "name": "The Witcher 3: Wild Hunt - Game of the Year Edition"
-      },
-      {
-        "game": 1962,
-        "name": "The Witcher 2: Assassins of Kings Enhanced Edition"
-      },
-      {
-        "game": 5449317,
-        "name": "The Witcher 3 REDkit"
-      },
-      {
-        "game": 4776,
-        "name": "The Witcher Adventure Game"
-      }
-    ]
+    "status": "reviewed",
+    "game": 1962,
+    "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
+    "icon": "https://cdn2.steamgriddb.com/icon/0397758f8990c1b41b81b43ac389ab9f.png",
+    "candidates": []
   },
   "undertale-yellow-nx": {
     "status": "auto",
@@ -6527,32 +3416,11 @@
     "candidates": []
   },
   "virtual-on-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 36916,
-        "name": "Cyber Troopers Virtual-On Marz"
-      },
-      {
-        "game": 36015,
-        "name": "Cyber Troopers Virtual-On Oratorio Tangram"
-      },
-      {
-        "game": 11224,
-        "name": "Cyber City 2157: The Visual Novel"
-      },
-      {
-        "game": 38099,
-        "name": "Virtual-On: Cyber Troopers"
-      },
-      {
-        "game": 17061,
-        "name": "Cyber Complex"
-      }
-    ]
+    "status": "reviewed",
+    "game": 38099,
+    "name": "Virtual-On: Cyber Troopers",
+    "icon": "https://cdn2.steamgriddb.com/icon/3cef96dcc9b8035d23f69e30bb19218a.png",
+    "candidates": []
   },
   "vln_nx": {
     "status": "auto",
@@ -6562,7 +3430,7 @@
     "candidates": []
   },
   "vovochka": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
@@ -6576,88 +3444,25 @@
     "candidates": []
   },
   "war1gus-nx-modern": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5316576,
-        "name": "Warcraft III: Nirvana"
-      },
-      {
-        "game": 5252454,
-        "name": "Warcraft III: Reforged"
-      },
-      {
-        "game": 38783,
-        "name": "Warcraft: Orcs & Humans"
-      },
-      {
-        "game": 5265818,
-        "name": "Warcraft II: The Dark Saga"
-      },
-      {
-        "game": 38797,
-        "name": "Warcraft III: Reign of Chaos"
-      }
-    ]
+    "status": "reviewed",
+    "game": 38783,
+    "name": "Warcraft: Orcs & Humans",
+    "icon": "https://cdn2.steamgriddb.com/icon/64d3742f8a1795f31142a0f006484817.png",
+    "candidates": []
   },
   "wargus-nx-modern": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5316576,
-        "name": "Warcraft III: Nirvana"
-      },
-      {
-        "game": 5252454,
-        "name": "Warcraft III: Reforged"
-      },
-      {
-        "game": 5470611,
-        "name": "Warcraft II: Remastered"
-      },
-      {
-        "game": 5470612,
-        "name": "Warcraft I: Remastered"
-      },
-      {
-        "game": 5265818,
-        "name": "Warcraft II: The Dark Saga"
-      }
-    ]
+    "status": "reviewed",
+    "game": 37243,
+    "name": "Warcraft II: Tides of Darkness",
+    "icon": "https://cdn2.steamgriddb.com/icon/19eb5bae7646608e27d8ed32f02fad44.png",
+    "candidates": []
   },
   "wipeout-rewrite-nintendo-switch-homebrew": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 15166,
-        "name": "WipeOut"
-      },
-      {
-        "game": 5296247,
-        "name": "WipeOut"
-      },
-      {
-        "game": 12907,
-        "name": "Wipeout XL"
-      },
-      {
-        "game": 35614,
-        "name": "Wipeout 64"
-      },
-      {
-        "game": 5248384,
-        "name": "Wipeout 2097"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5296247,
+    "name": "WipeOut",
+    "icon": "https://cdn2.steamgriddb.com/icon/aec851e565646f6835e915293381e20a.png",
+    "candidates": []
   },
   "witcher2nx": {
     "status": "auto",
@@ -6709,88 +3514,25 @@
     "candidates": []
   },
   "xmow-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5247686,
-        "name": "X-Men Origins: Wolverine"
-      },
-      {
-        "game": 37112,
-        "name": "X-Men: Reign of Apocalypse"
-      },
-      {
-        "game": 34785,
-        "name": "X-Men (Genesis)"
-      },
-      {
-        "game": 33777,
-        "name": "X-Men: Mutant Academy 2"
-      },
-      {
-        "game": 35068,
-        "name": "X-Men (Arcade)"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5247686,
+    "name": "X-Men Origins: Wolverine",
+    "icon": "https://cdn2.steamgriddb.com/icon/f1d9309c3db996161088c6270466d4a1.png",
+    "candidates": []
   },
   "ys1x_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5511527,
-        "name": "Ys I & II Chronicles"
-      },
-      {
-        "game": 37381,
-        "name": "Ys I & II Chronicles+"
-      },
-      {
-        "game": 5041,
-        "name": "Ys VI: The Ark of Napishtim"
-      },
-      {
-        "game": 1909,
-        "name": "Ys Origin"
-      },
-      {
-        "game": 4596,
-        "name": "Ys Strategy"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5511527,
+    "name": "Ys I & II Chronicles",
+    "icon": "https://cdn2.steamgriddb.com/icon/c93f4b099646514b331343beecb76eec.png",
+    "candidates": []
   },
   "yttd-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5445316,
-        "name": "Your Turn to Disembark"
-      },
-      {
-        "game": 1049,
-        "name": "Your Future Self"
-      },
-      {
-        "game": 5249562,
-        "name": "Your Turn to Die: Death Game by Majority"
-      },
-      {
-        "game": 640,
-        "name": "Your Home"
-      },
-      {
-        "game": 13800,
-        "name": "Your Star"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5249562,
+    "name": "Your Turn to Die: Death Game by Majority",
+    "icon": "https://cdn2.steamgriddb.com/icon/6f6d7ea73f8b34354a3ecc69f872abfd.png",
+    "candidates": []
   },
   "zelda-la-dx-hd-updated": {
     "status": "auto",
@@ -6800,88 +3542,25 @@
     "candidates": []
   },
   "zelda3t": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 5464086,
-        "name": "The Legend of Zelda: Time Lost"
-      },
-      {
-        "game": 5258646,
-        "name": "The Legend of Zelda: Ocarina of Time Online"
-      },
-      {
-        "game": 5471613,
-        "name": "The Legend of Zelda: Sands of Time"
-      },
-      {
-        "game": 5264549,
-        "name": "The Legend of Zelda: Master of Time"
-      },
-      {
-        "game": 36271,
-        "name": "The Legend of Zelda: Ocarina of Time 3D"
-      }
-    ]
+    "candidates": []
   },
   "zeldaolb-new-engine": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 34336,
-        "name": "The Legend of Zelda: Link's Awakening"
-      },
-      {
-        "game": 34978,
-        "name": "The Legend of Zelda: Link's Awakening DX"
-      },
-      {
-        "game": 34645,
-        "name": "The Legend of Zelda: Twilight Princess"
-      },
-      {
-        "game": 21202,
-        "name": "The Legend of Zelda: Ocarina of Time"
-      },
-      {
-        "game": 38050,
-        "name": "The Legend of Zelda"
-      }
-    ]
+    "candidates": []
   },
   "zeldaroth-new-engine": {
-    "status": "review",
+    "status": "none",
     "game": null,
     "name": null,
     "icon": null,
-    "candidates": [
-      {
-        "game": 21202,
-        "name": "The Legend of Zelda: Ocarina of Time"
-      },
-      {
-        "game": 34539,
-        "name": "The Legend of Zelda: The Minish Cap"
-      },
-      {
-        "game": 33648,
-        "name": "The Legend of Zelda: Parallel Worlds"
-      },
-      {
-        "game": 34336,
-        "name": "The Legend of Zelda: Link's Awakening"
-      },
-      {
-        "game": 1673,
-        "name": "The Legend of Zelda: Four Swords Adventures"
-      }
-    ]
+    "candidates": []
   },
   "zomboid-switch": {
     "status": "auto",
@@ -6891,60 +3570,18 @@
     "candidates": []
   },
   "zookeeperdx_nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 1623532,
+    "name": "ZooKeeper",
     "icon": null,
-    "candidates": [
-      {
-        "game": 1623532,
-        "name": "ZooKeeper"
-      },
-      {
-        "game": 37457,
-        "name": "Zoo Keeper"
-      },
-      {
-        "game": 5252959,
-        "name": "ZooKeeper Simulator"
-      },
-      {
-        "game": 5333322,
-        "name": "Imagine: Zookeeper"
-      },
-      {
-        "game": 18977,
-        "name": "The Eldritch Zookeeper"
-      }
-    ]
+    "candidates": []
   },
   "zuma-nx": {
-    "status": "review",
-    "game": null,
-    "name": null,
-    "icon": null,
-    "candidates": [
-      {
-        "game": 5857,
-        "name": "Zuma Deluxe"
-      },
-      {
-        "game": 5506471,
-        "name": "ZUMANU Trip"
-      },
-      {
-        "game": 7268,
-        "name": "Zuma's Revenge!"
-      },
-      {
-        "game": 31233,
-        "name": "Zuma Legend VR"
-      },
-      {
-        "game": 7415,
-        "name": "Zuma's Revenge! - Adventure"
-      }
-    ]
+    "status": "reviewed",
+    "game": 5857,
+    "name": "Zuma Deluxe",
+    "icon": "https://cdn2.steamgriddb.com/icon/7ca99cfffb24341fd92c5739647210d8.png",
+    "candidates": []
   },
   "zumasrevenge-nx": {
     "status": "auto",
