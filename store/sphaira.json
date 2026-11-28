@@ -1,3 +1,56 @@
 {
-  "packages": []
+  "packages": [
+    {
+      "name": "dxview",
+      "title": "Deus Ex",
+      "author": "JohnUzoka",
+      "description": "Deus Ex on DX RUST, Grissyelda's ground-up rebuild of the game in Rust and Bevy, ported to Switch with bevy-horizon, with in-game updates. Needs your own Deus Ex: Game of the Year Edition for PC.",
+      "details": "Deus Ex on DX RUST, Grissyelda's ground-up rebuild of the game in Rust and Bevy, ported to Switch with bevy-horizon, with in-game updates. Needs your own Deus Ex: Game of the Year Edition for PC.\n\nInstall\n1. Copy your Deus Ex folder (the one holding System, Maps, Textures, Music and Sounds) to switch/dxview/DeusEx/.\n2. Start dxview.nro with full memory: hold R while starting a game, or use a forwarder.\n\nYour files, in switch/dxview/\n- Deus Ex: Game of the Year Edition for PC, version 1.112fm (required): DeusEx/ (The folder holding System, Maps, Textures, Music and Sounds)\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- The first launch compiles shaders as it meets them, so the first minutes stutter; later launches load them from the SD card.\n- Quitting returns to the HOME menu rather than the Homebrew Menu.\n- The game checks GitHub for a newer release a few seconds after it starts and offers it over the menu.",
+      "url": "https://github.com/JohnUzoka/dx-rust-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/",
+      "marker": "sdmc:/switch/dxview/dxview.nro",
+      "icon": "https://raw.githubusercontent.com/JohnUzoka/dx-rust-nx/HEAD/switch/icon.jpg"
+    },
+    {
+      "name": "horizon",
+      "title": "Minecraft: Java Edition (Horizon)",
+      "author": "JohnUzoka",
+      "description": "Horizon, Minecraft: Java Edition rewritten from scratch in Rust, ported to Switch, with splitscreen, Microsoft sign-in and in-game updates. Needs your own Minecraft: Java Edition, prepared on a PC.",
+      "details": "Horizon, Minecraft: Java Edition rewritten from scratch in Rust, ported to Switch, with splitscreen, Microsoft sign-in and in-game updates. Needs your own Minecraft: Java Edition, prepared on a PC.\n\nInstall\n1. On a PC, prepare your own Minecraft: Java Edition 26.3 with the latest horizon-prepare. Check that the export's horizon-prepare.json says \"output_version\": 5.\n2. Copy the export's contents into switch/horizon/resources/, so horizon-resources.json sits directly inside it.\n3. Start horizon.nro in application mode (a forwarder or title override), not from the Album.\n\nYour files, in switch/horizon/\n- Minecraft: Java Edition 26.3 files, prepared by horizon-prepare (its horizon-prepare.json must say \"output_version\": 5) (required): resources/ (The export's contents, with horizon-resources.json directly inside)\n\nOn a PC, with Horizon game Nightly (https://github.com/horizon-rust/horizon/releases/tag/nightly): horizon-prepare, in every Horizon game Nightly archive (horizon-prepare.exe on Windows), makes the game's files from your own Minecraft: Java Edition 26.3.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- Graphics, Performance, Switch clocks raises the CPU, GPU and memory clocks; all are off by default and defer to sys-clk.",
+      "url": "https://github.com/JohnUzoka/horizon-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/",
+      "marker": "sdmc:/switch/horizon/horizon.nro",
+      "icon": "https://raw.githubusercontent.com/JohnUzoka/horizon-nx/HEAD/docs/media/icon-256.png"
+    },
+    {
+      "name": "skate3rust",
+      "title": "Skate 3 Rust Engine",
+      "author": "JohnUzoka",
+      "description": "Skate 3 Rust Engine, a Rust and Bevy skating game built from years of Skate 3 reverse-engineering research, ported to Switch with bevy-horizon, with in-game updates. Needs your own Skate 3 Xbox 360 disc, set up by the PC version.",
+      "details": "Skate 3 Rust Engine, a Rust and Bevy skating game built from years of Skate 3 reverse-engineering research, ported to Switch with bevy-horizon, with in-game updates. Needs your own Skate 3 Xbox 360 disc, set up by the PC version.\n\nInstall\n1. On a PC, run skate3rust.exe from the Windows release, select your Skate 3 Xbox 360 ISO or default.xex, and let setup finish (it starts University). Then quit.\n2. Run switch_export.py from the Switch release zip: python switch_export.py \"<PC game folder>\" <SD card>. It copies the game's files to switch/skate3rust/.\n3. Start skate3rust.nro with full memory: hold R while starting a game.\n\nYour files, in switch/skate3rust/\n- Files the PC version (experimental build 49) set up from your Skate 3 Xbox 360 disc, about 4.6 GB (required): assets/ (The skater, animations and HUD), maps/ (The disc's maps), maps.json (The map list), settings/ (Settings, without graphics.json)\n\nOn a PC, with Switch guide (https://github.com/JohnUzoka/skate-3-rust-engine-nx/blob/horizon-port/docs/switch/README.md): The Windows version sets the game up from your disc image (.iso) or extracted disc; switch_export.py from the Switch release zip then copies its files to the SD card.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- The first launch compiles shaders and keeps them in .mesa at the root of the SD card; each map's first launch builds its textures into cache/ (about 250 MB for University).\n- Plus opens the menu (graphics, difficulty, maps, character); the pause menu's Updates row installs new versions.",
+      "url": "https://github.com/JohnUzoka/skate-3-rust-engine-nx",
+      "release": "latest",
+      "asset": "skate3rust.nro",
+      "target": "sdmc:/switch/skate3rust",
+      "marker": "sdmc:/switch/skate3rust/skate3rust.nro",
+      "icon": "https://github.com/JohnUzoka.png?size=256"
+    },
+    {
+      "name": "triaevum",
+      "title": "Ocarina of Time 3D Recompiled",
+      "author": "JohnUzoka",
+      "description": "TriAevum, the Ocarina of Time 3D recompilation, on Switch with gyro aiming, touch controls and in-game updates. Needs your own decrypted cartridge dump.",
+      "details": "TriAevum, the Ocarina of Time 3D recompilation, on Switch with gyro aiming, touch controls and in-game updates. Needs your own decrypted cartridge dump.\n\nInstall\n1. Have your own cartridge dump ready as a .3ds or .cci file (USA Rev 1, or European original or Rev 1). eShop copies (.cia) and other versions do not work.\n2. Copy the .3ds or .cci file to switch/oot3dre/.\n3. Start the game with full memory. The first start imports the dump.\n\nYour files, in switch/oot3dre/\n- Ocarina of Time 3D cartridge dump, decrypted: USA Rev 1, or European (original or Rev 1) (required), one of:\n  - Cartridge dump (.3ds): *.3ds (Your decrypted dump)\n  - Cartridge dump (.cci): *.cci (Your decrypted dump)\n  - Extracted dump: import/code.bin (Decompressed code), import/exheader.bin (ExHeader), import/romfs.bin (RomFS (IVFC))\n- Single Screen Experience HUD art, for consoles without internet (optional): singlescreen_322.zip (The game offers to download it itself when online)\n- HD texture pack (HenrikoMagnifico, 1080p) (optional): textures/ (Turn on in L3+R3, Video, HD textures)\n\nOn the Switch: The first start turns your dump into the game files (about a minute), then asks whether to keep the dump.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- A Sphaira forwarder works. Forwarders from the nsp-forwarder website have been reported to close the game.\n- Press both sticks in (L3+R3) for settings, the performance overlay and updates.",
+      "url": "https://github.com/JohnUzoka/TriAevum-Switch",
+      "release": "latest",
+      "asset": "-switch.zip",
+      "target": "sdmc:/",
+      "marker": "sdmc:/switch/oot3dre/oot3d_native_game.nro",
+      "icon": "https://raw.githubusercontent.com/JohnUzoka/TriAevum-Switch/HEAD/res/switch/icon.jpg"
+    }
+  ]
 }
