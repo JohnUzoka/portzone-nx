@@ -77,7 +77,10 @@ store/scripts/build_store.py       checks the store, writes the generated files 
   `https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/sphaira.json`. Only ports whose own repository
   has a `portzone.json` with a release are in it.
 - `.github/workflows/store.yml` rebuilds the generated files and `art.json` on store changes and once a day, so
-  porters' edits reach every list without a pull request; pull requests run `build_store.py --check`.
+  porters' edits reach every list without a pull request of theirs; pull requests run `build_store.py --check`. main
+  takes changes only by pull request (a ruleset, no approval required), so the workflow pushes its build to the
+  `store-bot` branch and merges its own pull request from there. This needs the repository setting "Allow GitHub
+  Actions to create and approve pull requests".
 - **Fallback icons**: for ports with no icon of their own, the build matches the title to a SteamGridDB game and puts
   its icon in `manifests.json`'s `"art"`; `art.json` records each match (`auto`, `review` when unsure, `reviewed` or
   `none` when a person settled it; see CONTRIBUTING.md). A match is `auto` when a result has the same name, the same

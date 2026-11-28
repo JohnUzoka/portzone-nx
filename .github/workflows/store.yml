@@ -2,8 +2,10 @@ name: store
 
 # Rebuilds the store's generated files (manifests.json, sphaira.json) from ports.json, the ports' own portzone.json
 # files and the drafts, and matches ports without an icon to SteamGridDB (art.json, manifests.json's "art"): on store
-# changes, and once a day so porters' edits reach PortZone and Sphaira without a pull request. The matches it is unsure
-# of are listed in one open issue, "Store icons to review". Pull requests only check (no SteamGridDB key there).
+# changes, and once a day so porters' edits reach PortZone and Sphaira without a pull request. main takes changes only
+# by pull request, so the bot opens one from the store-bot branch and merges it itself (no approval is required). The
+# matches it is unsure of are listed in one open issue, "Store icons to review". Pull requests only check (no
+# SteamGridDB key there).
 on:
   schedule:
     - cron: "41 5 * * *"
@@ -17,6 +19,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pull-requests: write
 
 concurrency:
   group: store
@@ -39,15 +42,22 @@ jobs:
         env:
           SGDB_API_KEY: ${{ secrets.SGDB_API_KEY }}
         run: python store/scripts/build_store.py --review-out "$RUNNER_TEMP/art-review.md"
-      - name: Commit generated files
+      - name: Merge generated files by pull request
         if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add store/manifests.json store/sphaira.json store/art.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update the store's generated files"
-          git push
+          title="Update the store's generated files"
+          git commit -m "$title"
+          git push --force origin HEAD:store-bot
+          gh pr view store-bot --json state --jq '.state' 2>/dev/null | grep -qx OPEN \
+            || gh pr create --base main --head store-bot --title "$title" \
+                 --body "Built by the store workflow ($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
+          gh pr merge store-bot --squash --delete-branch
       # The build writes the review list only when it looked icons up: no file, no change to the issue.
       - name: Update the icon review issue
         if: github.event_name != 'pull_request'
