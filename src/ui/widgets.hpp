@@ -99,7 +99,7 @@ using AliveFlag = std::shared_ptr<bool>;
 // on a background thread the first time the tile is drawn, so a long list only works on the icons that come on screen.
 brls::Box* remoteIcon(const std::string& url, const std::string& title, const std::string& id, float size, AliveFlag alive);
 
-// The image at `url`, `height` tall; hidden until it is ready, and for good if it cannot be had.
+// The image at `url`, `height` tall; a faint panel keeps its place while it loads, gone if there is none or it fails.
 brls::Box* remoteBanner(const std::string& url, float height, AliveFlag alive);
 
 // Runs `work` on a new thread, then `done` on the UI thread if `alive` is still true.

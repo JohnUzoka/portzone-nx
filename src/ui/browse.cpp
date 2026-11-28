@@ -69,8 +69,9 @@ namespace
 
     void openPort(const std::string& id)
     {
+        // No fade: the page's parts come in at different times, and fading them in over the list looked muddled.
         if (Catalog::get().find(id))
-            brls::Application::pushActivity(new PortActivity(id));
+            brls::Application::pushActivity(new PortActivity(id), brls::TransitionAnimation::NONE);
     }
 
     // Browse and Installed views on screen, told when the update check finishes.

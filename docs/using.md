@@ -53,8 +53,10 @@ When two ports want the same file, or two files fit one game (two `.3ds` dumps),
 - **PortZone itself**: at start (unless turned off in About) it checks for a new version; Browse shows a banner, and
   **See update** downloads it, checks it and offers to restart.
 - **Your games**: the same check looks at every game PortZone installed. One with a new release shows **Update: <tag>**
-  on its card, the sidebar reads **Installed (N)**, and the game's page has **Update to**. Games installed outside
-  PortZone aren't checked.
+  on its card, the sidebar reads **Installed (N)**, and the game's page has **Update to**. If GitHub didn't answer for
+  some games (no internet yet, or its limit of 60 requests an hour), coming back from a game's page tries again, at
+  most every two minutes; a game's page that finds an update also marks it. Games installed outside PortZone aren't
+  checked.
 - **Test builds**: a game whose repository has prereleases gets a **Test builds** switch on its page. On, Install,
   Update and the check use the newest release, prereleases included.
 

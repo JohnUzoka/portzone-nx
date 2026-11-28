@@ -26,9 +26,9 @@ std::string newerTag(const Port& port, const InstallRecord& record, const std::v
     return "";
 }
 
-std::map<std::string, std::string> check(const std::vector<Port>& ports, const std::set<std::string>& testBuilds)
+Checked check(const std::vector<Port>& ports, const std::set<std::string>& testBuilds)
 {
-    std::map<std::string, std::string> out;
+    Checked out;
     for (const Port& port : ports)
     {
         const auto record = loadRecord(port.info.id);
@@ -36,10 +36,13 @@ std::map<std::string, std::string> check(const std::vector<Port>& ports, const s
             continue;
         const github::Releases releases = github::fetchReleases(port.info.url);
         if (!releases.error.empty())
+        {
+            out.failed++;
             continue;
+        }
         const std::string tag = newerTag(port, *record, releases.releases, testBuilds.count(port.info.id) > 0);
         if (!tag.empty())
-            out[port.info.id] = tag;
+            out.found[port.info.id] = tag;
     }
     return out;
 }

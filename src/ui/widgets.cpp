@@ -401,14 +401,20 @@ brls::Box* remoteIcon(const std::string& url, const std::string& title, const st
 brls::Box* remoteBanner(const std::string& url, float height, AliveFlag alive)
 {
     auto* box = new TextureBox(12);
-    box->setVisibility(brls::Visibility::GONE);
     box->setHeight(height);
     if (url.empty())
+    {
+        box->setVisibility(brls::Visibility::GONE);
         return box;
+    }
+    // Its place is kept (a faint panel) while it loads, so the page doesn't jump down when it arrives.
+    const NVGcolor faint = textColor();
+    box->setBackgroundColor(nvgRGBAf(faint.r, faint.g, faint.b, 0.05f));
+    box->setCornerRadius(12);
     queued<images::Picture>(alive, [url, px = pixelsFor(1280, 1920)] { return images::get(url, 2 << 20, px); },
         [box](images::Picture picture) {
-            if (box->setPicture(picture))
-                box->setVisibility(brls::Visibility::VISIBLE);
+            if (!box->setPicture(picture))
+                box->setVisibility(brls::Visibility::GONE);
         });
     return box;
 }

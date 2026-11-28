@@ -287,7 +287,9 @@ void HomeActivity::onResume()
 {
     if (brls::View* content = getContentView())
         content->willAppear(false);
-    markInstalledTab(); // back from a game's page: it may have just been updated
+    markInstalledTab(); // back from a game's page: it may have just been updated, or found an update
+    if (!checkingPorts && std::chrono::steady_clock::now() >= retryPortCheck)
+        checkPortUpdates();
 }
 
 void HomeActivity::load()
@@ -383,13 +385,20 @@ void HomeActivity::showCatalog(int tab)
 
 void HomeActivity::checkPortUpdates()
 {
-    background<std::shared_ptr<std::map<std::string, std::string>>>(
+    checkingPorts  = true;
+    retryPortCheck = std::chrono::steady_clock::time_point::max();
+    background<std::shared_ptr<portupdates::Checked>>(
         alive,
         [ports = Catalog::get().ports, testBuilds = settings().testBuilds] {
-            return std::make_shared<std::map<std::string, std::string>>(portupdates::check(ports, testBuilds));
+            return std::make_shared<portupdates::Checked>(portupdates::check(ports, testBuilds));
         },
-        [this](std::shared_ptr<std::map<std::string, std::string>> found) {
-            portupdates::found() = std::move(*found);
+        [this](std::shared_ptr<portupdates::Checked> checked) {
+            checkingPorts = false;
+            // Added to what is known: a game GitHub didn't answer for keeps what its page found.
+            for (auto& [id, tag] : checked->found)
+                portupdates::found()[id] = std::move(tag);
+            if (checked->failed)
+                retryPortCheck = std::chrono::steady_clock::now() + std::chrono::minutes(2);
             markInstalledTab();
             BrowseView::portUpdatesFound();
         });

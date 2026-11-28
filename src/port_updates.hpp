@@ -18,11 +18,16 @@ namespace pz::portupdates
 std::string newerTag(const Port& port, const InstallRecord& record, const std::vector<github::Release>& releases,
     bool prerelease);
 
-// Blocking, any thread: one GitHub API call per port PortZone installed. Port id -> newer tag. `testBuilds`: ports
-// whose prereleases count.
-std::map<std::string, std::string> check(const std::vector<Port>& ports, const std::set<std::string>& testBuilds);
+struct Checked
+{
+    std::map<std::string, std::string> found; // port id -> newer tag
+    size_t failed = 0;                        // ports GitHub didn't answer for (offline, its hourly limit)
+};
 
-// UI thread: what the last check found.
+// Blocking, any thread: one GitHub API call per port PortZone installed. `testBuilds`: ports whose prereleases count.
+Checked check(const std::vector<Port>& ports, const std::set<std::string>& testBuilds);
+
+// UI thread: what the checks found, and what a game's page found since (port id -> newer tag).
 std::map<std::string, std::string>& found();
 
 // UI thread: the newer tag for `id`, or "" once the port is on it (or there was none).

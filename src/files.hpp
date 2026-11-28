@@ -22,7 +22,7 @@ bool globMatch(const std::string& pattern, const std::string& name);
 // Files up to this size are checked against portzone.json's sha256; bigger ones would take too long on the Switch.
 constexpr uint64_t HASH_LIMIT = 64ull << 20;
 
-// Lowercase hex.
+// Lowercase hex. Remembered for the session while the file's size and time stay the same. Any thread.
 std::string sha256Of(const fs::path& path);
 
 // Moves `from` to `to`, replacing a file there and making its folders; when a rename can't (another drive on a PC),

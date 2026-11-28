@@ -1,5 +1,6 @@
 #pragma once
 
+#include <chrono>
 #include <map>
 #include <memory>
 
@@ -27,13 +28,14 @@ class HomeActivity : public brls::Activity
 
     brls::View* createContentView() override;
     void onContentAvailable() override;
-    // Back from a port's page: ports re-read the SD card.
+    // Back from a port's page: ports re-read the SD card, and an update check that missed some games runs again.
     void onResume() override;
 
   private:
     void load();
     void showCatalog(int tab);
-    // New releases of the games PortZone installed, after the port list is shown.
+    // New releases of the games PortZone installed, after the port list is shown. When GitHub didn't answer for some
+    // (offline at start, its hourly limit), coming back to this screen tries again, at most every two minutes.
     void checkPortUpdates();
     // "Installed (2)" while games have updates.
     void markInstalledTab();
@@ -47,6 +49,8 @@ class HomeActivity : public brls::Activity
     brls::Box* root          = nullptr;
     brls::Box* parking       = nullptr; // holds focus while root is rebuilt
     bool loading             = false;
+    bool checkingPorts       = false;
+    std::chrono::steady_clock::time_point retryPortCheck = std::chrono::steady_clock::time_point::max();
     AliveFlag alive          = std::make_shared<bool>(true);
 };
 
