@@ -108,7 +108,7 @@
       }
     },
     "dxview": {
-      "source": "store draft",
+      "source": "repository",
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
@@ -304,7 +304,7 @@
       }
     },
     "horizon": {
-      "source": "store draft",
+      "source": "repository",
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
@@ -977,7 +977,7 @@
       }
     },
     "skate3rust": {
-      "source": "store draft",
+      "source": "repository",
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
@@ -1213,7 +1213,7 @@
       }
     },
     "triaevum": {
-      "source": "store draft",
+      "source": "repository",
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
