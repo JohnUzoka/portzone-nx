@@ -6,6 +6,7 @@
 #include "catalog.hpp"
 #include "config.hpp"
 #include "markdown.hpp"
+#include "port_updates.hpp"
 #include "settings.hpp"
 #include "state.hpp"
 #include "ui/sdsearch_page.hpp"
@@ -349,6 +350,7 @@ void PortActivity::refresh()
 
 void PortActivity::fillStatus(brls::Box* box)
 {
+    LayoutBatch batch;
     const Port& p          = port();
     const PortState state  = portState(p);
     const bool busy        = job && !job->finished;
@@ -406,10 +408,16 @@ void PortActivity::fillStatus(brls::Box* box)
             for (const auto& asset : picked->assets)
                 bytes += asset.size;
             const std::string size = formatSize(bytes);
-            if (state.record && state.record->tag == tag)
+            // The tag on the card: PortZone's record, or one the update check matched by the .nro's SHA-256.
+            const std::string have = portupdates::installedTag(id);
+            if (state.installed && have == tag)
                 actions->addView(button(brls::getStr("portzone/port/reinstall", tag), [this, plan] { install(plan); }));
             else if (state.installed)
+            {
+                if (!have.empty())
+                    portupdates::found()[id] = tag; // so Installed and the lists show it too
                 actions->addView(button(brls::getStr("portzone/common/update_to_size", tag, size), [this, plan] { install(plan); }, true));
+            }
             else
                 actions->addView(button(brls::getStr("portzone/port/install_size", tag, size), [this, plan] { install(plan); }, true));
         }
@@ -427,6 +435,7 @@ void PortActivity::fillStatus(brls::Box* box)
             for (const auto& asset : latest->assets)
                 if (asset.name == state.record->asset)
                 {
+                    portupdates::found()[id] = latest->tag; // so Installed and the lists show it too
                     actions->addView(button(brls::getStr("portzone/common/update_to", latest->tag),
                         [this, plan = manualPlan(id, *latest, asset, state.record->target)] { install(plan); }, true));
                 }
@@ -470,6 +479,7 @@ void PortActivity::fillStatus(brls::Box* box)
 
 void PortActivity::fillNeeds(brls::Box* box)
 {
+    LayoutBatch batch;
     const GameData& data = *port().manifest->gameData;
     const DataCheck check = checkGameData(data);
 
@@ -545,6 +555,7 @@ void PortActivity::fillNeeds(brls::Box* box)
 
 void PortActivity::fillLayout(brls::Box* box)
 {
+    LayoutBatch batch;
     const Port& p         = port();
     const GameData& data  = *p.manifest->gameData;
     const DataCheck check = checkGameData(data);
@@ -621,6 +632,7 @@ void PortActivity::fillLayout(brls::Box* box)
 
 void PortActivity::fillReleaseFiles(brls::Box* box)
 {
+    LayoutBatch batch;
     if (!releases)
     {
         box->addView(textRow("portzone/common/checking_releases"_i18n, 18, mutedColor()));
@@ -694,6 +706,9 @@ void PortActivity::fillReleaseFiles(brls::Box* box)
 
 void PortActivity::fillReadme(brls::Box* box)
 {
+    // A long README is a hundred rows: laid out once, and made without XML attributes (rows of text only).
+    LayoutBatch batch;
+    PlainViews plain;
     if (!readme)
     {
         box->addView(textRow("portzone/port/loading_readme"_i18n, 18, mutedColor()));

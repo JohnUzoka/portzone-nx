@@ -2,6 +2,8 @@
 
 #include <cstdio>
 #include <fstream>
+#include <map>
+#include <mutex>
 
 #include <borealis/core/i18n.hpp>
 #include <picosha2.h>
@@ -118,6 +120,27 @@ namespace
 
 std::string sha256Of(const fs::path& path)
 {
+    // A file is read once a session (a game's program can take seconds to hash on the SD card), then again only when
+    // its size or time changes: a game's page and the lists check the same files often.
+    struct Known
+    {
+        uint64_t size;
+        fs::file_time_type time;
+        std::string hash;
+    };
+    static std::mutex knownMutex;
+    static std::map<std::string, Known> known;
+    std::error_code sizeError, timeError;
+    const uint64_t size           = fs::file_size(path, sizeError);
+    const fs::file_time_type time = fs::last_write_time(path, timeError);
+    const bool stated             = !sizeError && !timeError;
+    {
+        std::lock_guard<std::mutex> lock(knownMutex);
+        const auto hit = known.find(path.string());
+        if (stated && hit != known.end() && hit->second.size == size && hit->second.time == time)
+            return hit->second.hash;
+    }
+
     std::ifstream file(path, std::ios::binary);
     picosha2::hash256_one_by_one hasher;
     std::vector<char> buffer(1 << 20);
@@ -127,7 +150,13 @@ std::string sha256Of(const fs::path& path)
         hasher.process(buffer.begin(), buffer.begin() + file.gcount());
     }
     hasher.finish();
-    return picosha2::get_hash_hex_string(hasher);
+    std::string hash = picosha2::get_hash_hex_string(hasher);
+    if (stated)
+    {
+        std::lock_guard<std::mutex> lock(knownMutex);
+        known[path.string()] = { size, time, hash };
+    }
+    return hash;
 }
 
 std::string moveFile(const fs::path& from, const fs::path& to)

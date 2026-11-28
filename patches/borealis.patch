@@ -13,6 +13,32 @@ index cfff62b..2936ea4 100644
      inline static Style getStyle()
      {
          return brls::getStyle();
+diff --git a/library/include/borealis/core/view.hpp b/library/include/borealis/core/view.hpp
+index 227cd78..aff39b5 100644
+--- a/library/include/borealis/core/view.hpp
++++ b/library/include/borealis/core/view.hpp
+@@ -412,6 +412,21 @@ class View
+     */
+     virtual void invalidate();
+ 
++    /**
++     * PortZone: while a batch is open, an invalidation that reaches a root view lays nothing out;
++     * the last endLayoutBatch lays every activity out once instead. For adding or changing many
++     * views at once, where each change would otherwise lay the whole tree out again.
++     */
++    static void beginLayoutBatch();
++    static void endLayoutBatch();
++
++    /**
++     * PortZone: views made while this is false register no XML attributes: about a hundred map
++     * entries each, most of what a plain Box or Label costs to make. Only for views that are never
++     * inflated from or given XML; createFromXMLElement turns it back on for the views it makes.
++     */
++    static bool registerXMLAttributes;
++
+     /**
+      * Called when a layout pass ends on that view.
+      */
 diff --git a/library/lib/core/application.cpp b/library/lib/core/application.cpp
 index 1283138..cd14bec 100644
 --- a/library/lib/core/application.cpp
@@ -87,10 +113,56 @@ index a9e85d0..ae031d5 100644
      // Update parent userdata
      for (size_t i = index; i < this->children.size(); i++)
 diff --git a/library/lib/core/view.cpp b/library/lib/core/view.cpp
-index 13fb352..79118a2 100644
+index 13fb352..31e2294 100644
 --- a/library/lib/core/view.cpp
 +++ b/library/lib/core/view.cpp
-@@ -1528,9 +1528,9 @@ View::~View()
+@@ -1209,6 +1209,26 @@ void View::setAlignSelf(AlignSelf alignSelf)
+     this->invalidate();
+ }
+ 
++// PortZone: the root views invalidated while a layout batch is open (a view leaves when deleted).
++static int layoutBatchDepth = 0;
++static std::set<View*> layoutBatchRoots;
++
++void View::beginLayoutBatch()
++{
++    layoutBatchDepth++;
++}
++
++void View::endLayoutBatch()
++{
++    if (--layoutBatchDepth > 0)
++        return;
++    const std::set<View*> roots = std::move(layoutBatchRoots);
++    layoutBatchRoots.clear();
++    for (View* root : roots)
++        if (!root->hasParent() || root->detached) // one attached meanwhile is laid out with its new root, also here
++            YGNodeCalculateLayout(root->ygNode, YGUndefined, YGUndefined, YGDirectionLTR);
++}
++
+ void View::invalidate()
+ {
+     if (YGNodeHasMeasureFunc(this->ygNode))
+@@ -1216,6 +1236,10 @@ void View::invalidate()
+ 
+     if (this->hasParent() && !this->detached)
+         this->getParent()->invalidate();
++    // A view not on screen yet (no parent, no activity) is laid out alone, as without a batch: Label decides
++    // whether it wraps there.
++    else if (layoutBatchDepth > 0 && (this->detached || this->getParentActivity()))
++        layoutBatchRoots.insert(this);
+     else
+         YGNodeCalculateLayout(this->ygNode, YGUndefined, YGUndefined, YGDirectionLTR);
+ }
+@@ -1512,6 +1536,7 @@ std::string View::getCustomNavigationRouteId(FocusDirection direction)
+ View::~View()
+ {
+     this->resetClickAnimation();
++    layoutBatchRoots.erase(this);
+ 
+     // Parent userdata
+     if (this->parentUserdata)
+@@ -1528,9 +1553,9 @@ View::~View()
          }
      }
  
@@ -103,6 +175,92 @@ index 13fb352..79118a2 100644
  
      Application::tryDeinitFirstResponder(this);
      for (GestureRecognizer* recognizer : this->gestureRecognizers)
+@@ -1894,6 +1919,14 @@ View* View::createFromXMLElement(tinyxml2::XMLElement* element)
+     if (!element)
+         return nullptr;
+ 
++    // PortZone: views made from XML get their attributes (see registerXMLAttributes).
++    struct RegisterXMLAttributes
++    {
++        bool before = View::registerXMLAttributes;
++        RegisterXMLAttributes() { View::registerXMLAttributes = true; }
++        ~RegisterXMLAttributes() { View::registerXMLAttributes = before; }
++    } registering;
++
+     std::string viewName = element->Name();
+ 
+     // Instantiate the view
+@@ -1963,6 +1996,9 @@ unsigned View::getMaximumAllowedXMLElements()
+ 
+ void View::registerCommonAttributes()
+ {
++    if (!View::registerXMLAttributes)
++        return;
++
+     // Width
+     this->registerAutoXMLAttribute("width", [this] {
+         this->setWidth(View::AUTO);
+@@ -2380,44 +2416,60 @@ void View::printXMLAttributeErrorMessage(tinyxml2::XMLElement* element, std::str
+         fatal("Unknown XML attribute \"" + name + "\" for tag \"" + std::string(element->Name()) + "\" (with value \"" + value + "\")");
+ }
+ 
++bool View::registerXMLAttributes = true;
++
+ void View::registerFloatXMLAttribute(std::string name, FloatAttributeHandler handler)
+ {
++    if (!View::registerXMLAttributes)
++        return;
+     this->floatAttributes[name] = handler;
+     this->knownAttributes.insert(name);
+ }
+ 
+ void View::registerPercentageXMLAttribute(std::string name, FloatAttributeHandler handler)
+ {
++    if (!View::registerXMLAttributes)
++        return;
+     this->percentageAttributes[name] = handler;
+     this->knownAttributes.insert(name);
+ }
+ 
+ void View::registerAutoXMLAttribute(std::string name, AutoAttributeHandler handler)
+ {
++    if (!View::registerXMLAttributes)
++        return;
+     this->autoAttributes[name] = handler;
+     this->knownAttributes.insert(name);
+ }
+ 
+ void View::registerStringXMLAttribute(std::string name, StringAttributeHandler handler)
+ {
++    if (!View::registerXMLAttributes)
++        return;
+     this->stringAttributes[name] = handler;
+     this->knownAttributes.insert(name);
+ }
+ 
+ void View::registerColorXMLAttribute(std::string name, ColorAttributeHandler handler)
+ {
++    if (!View::registerXMLAttributes)
++        return;
+     this->colorAttributes[name] = handler;
+     this->knownAttributes.insert(name);
+ }
+ 
+ void View::registerBoolXMLAttribute(std::string name, BoolAttributeHandler handler)
+ {
++    if (!View::registerXMLAttributes)
++        return;
+     this->boolAttributes[name] = handler;
+     this->knownAttributes.insert(name);
+ }
+ 
+ void View::registerFilePathXMLAttribute(std::string name, FilePathAttributeHandler handler)
+ {
++    if (!View::registerXMLAttributes)
++        return;
+     this->filePathAttributes[name] = handler;
+     this->knownAttributes.insert(name);
+ }
 diff --git a/library/lib/platforms/switch/switch_font.cpp b/library/lib/platforms/switch/switch_font.cpp
 index 586b243..50e9ee9 100644
 --- a/library/lib/platforms/switch/switch_font.cpp

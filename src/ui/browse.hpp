@@ -26,6 +26,23 @@ class PortCard
     virtual void showState(const Port& port, const PortState& state) = 0;
 
     const std::string id;
+
+  protected:
+    // Whether the status differs from the one shown, remembering it. Each change lays the whole list out again, so
+    // a list refreshed after a game's page closes touches only the cards whose status changed.
+    bool changes(const std::string& text, NVGcolor color)
+    {
+        if (text == shownText && color.r == shownColor.r && color.g == shownColor.g && color.b == shownColor.b &&
+            color.a == shownColor.a)
+            return false;
+        shownText  = text;
+        shownColor = color;
+        return true;
+    }
+
+  private:
+    std::string shownText;
+    NVGcolor shownColor{};
 };
 
 // The port list. Filters (kind, system the game came from) and the card/grid view live in one menu, opened with

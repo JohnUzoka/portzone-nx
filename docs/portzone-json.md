@@ -112,12 +112,12 @@ Start from this and delete what doesn't apply:
 
 ## Examples
 
-Real files in this repository's store, each a different kind of port:
+Real files, each a different kind of port (most are the store's drafts; TriAevum's is in its own repository):
 
 | Port | Shows |
 |---|---|
 | [`haloce-nx`](../store/drafts/haloce-nx/portzone.json) | A disc image (`.iso` or `.xiso` as options), an optional folder of maps (`match`), extraction on first start (`prepare.where: "switch"`), many `generated` folders |
-| [`triaevum`](../store/drafts/triaevum/portzone.json) | A cartridge dump or its extracted files, an optional texture pack found by a marker, a file the game can also download itself |
+| [`triaevum`](https://github.com/JohnUzoka/TriAevum-Switch/blob/english/portzone.json) | A cartridge dump or its extracted files, an optional texture pack found by a marker, a file the game can also download itself |
 | [`sa2-nx`](../store/drafts/sa2-nx/portzone.json) | A web installer on a PC (`prepare.where: "pc"` with `tool`), a single `.nro` copied into place |
 | [`nfsmw-nx`](../store/drafts/nfsmw-nx/portzone.json) | A PC installer that builds everything, including the `.nro` (no `install.steps`), a disc folder found by `markers` |
 | [`terraria`](../store/drafts/terraria/portzone.json) | A PC build whose output spans `switch/` and `mono/`: `game_data.dir` is the card's root (`"sdmc:/"`), no `install.steps` |
