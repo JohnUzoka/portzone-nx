@@ -80,8 +80,11 @@ store/scripts/build_store.py       checks the store, writes the generated files 
   porters' edits reach every list without a pull request; pull requests run `build_store.py --check`.
 - **Fallback icons**: for ports with no icon of their own, the build matches the title to a SteamGridDB game and puts
   its icon in `manifests.json`'s `"art"`; `art.json` records each match (`auto`, `review` when unsure, `reviewed` or
-  `none` when a person settled it; see CONTRIBUTING.md). The API key is the repository secret `SGDB_API_KEY`, given
-  only to the workflow's Build step; never print or commit it. Locally:
+  `none` when a person settled it; see CONTRIBUTING.md). A match is `auto` when a result has the same name, the same
+  name give or take edition words (HD, Classic, Deluxe, To Go!, Mobile...) or a maker's name in front ("Tom Clancy's"),
+  or a near-identical name with the same numbers. Same-named games are told apart by a year in the title's
+  parentheses, the port's original platform's years, then the most icons. The API key is the repository secret
+  `SGDB_API_KEY`, given only to the workflow's Build step; never print or commit it. Locally:
   `SGDB_API_KEY="$(cat ~/.config/portzone-local/sgdb_key)" python3 store/scripts/build_store.py --review-out /tmp/art-review.md`.
   Without the key the build skips the lookups and uses `art.json` as it is. Unsure matches are kept in one open issue,
   "Store icons to review" (label `store-icons`), which the workflow closes when none are left.

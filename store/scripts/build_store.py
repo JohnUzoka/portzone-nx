@@ -260,14 +260,33 @@ class SteamGridDB:
         return int(length) if length.isdigit() else None
 
 
+NUMBER_WORDS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7",
+                "eight": "8", "nine": "9", "ten": "10"}
+
+
 def normalize_title(name):
-    """Lowercase; & as "and"; no diacritics, punctuation or leading "the"; single spaces."""
+    """Lowercase; & as "and", + as "plus"; no diacritics, punctuation or leading "the"; letters and digits apart
+    ("TD5" as "td 5"); number words as digits, and "Episode I" (or Part, Chapter...) as "episode 1"; single spaces."""
     text = "".join(c for c in unicodedata.normalize("NFKD", name) if not unicodedata.combining(c))
-    text = text.lower().replace("&", " and ")
+    text = text.lower().replace("&", " and ").replace("+", " plus ")
     text = re.sub(r"['’]", "", text)
     text = re.sub(r"[^\w\s]|_", " ", text)
-    text = " ".join(text.split())
-    return text.removeprefix("the ")
+    text = re.sub(r"(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])", " ", text)
+    text = re.sub(r"\b(episode|part|chapter|volume|vol|book) i\b", r"\1 1", text)
+    words = [NUMBER_WORDS.get(word, word) for word in text.split()]
+    return " ".join(words).removeprefix("the ")
+
+
+# Words that name an edition of a game rather than the game: "Asphalt 5 HD" is SteamGridDB's "Asphalt 5", and
+# "Zuma" its "Zuma Deluxe".
+EDITION_WORDS = re.compile(r"\b(hd|classic|deluxe|plus|mobile|for mobile|to go|"
+                           r"(definitive|enhanced|special|complete) edition)\b")
+
+
+def core_title(name):
+    """normalize_title without a trailing parenthetical ("Dead Space (Mobile)") or edition words."""
+    bare = re.sub(r"\s*\([^()]*\)\s*$", "", name) or name
+    return " ".join(EDITION_WORDS.sub(" ", normalize_title(bare)).split())
 
 
 ROMAN = {"ii": "2", "iii": "3", "iv": "4", "vi": "6", "vii": "7", "viii": "8", "ix": "9"}
@@ -285,20 +304,91 @@ def ranked(term, results):
     return sorted(scored, key=lambda s: -s[0])
 
 
-def confident_match(term, results):
-    """The one result that is clearly the term's game, else None: the only one with the same normalized name, or
-    one at least 0.93 similar, 0.08 ahead of the next, and with the same numbers."""
-    wanted = normalize_title(term)
-    exact = [r for r in results if normalize_title(r["name"]) == wanted]
-    if exact:
-        return exact[0] if len(exact) == 1 else None
-    scored = ranked(term, results)
+# The years each original platform's games came out in, to tell apart SteamGridDB games with the same name: the
+# Arcade "Killer Instinct" is the 1994 one, the Mobile "NBA Jam" not the 2003 one.
+PLATFORM_YEARS = {
+    "Mobile": (2008, 9999), "Arcade": (1970, 2012), "PC Engine": (1987, 1999), "Genesis": (1988, 1998),
+    "Game Boy": (1989, 2003), "SNES": (1990, 2000), "PlayStation": (1994, 2006), "N64": (1996, 2002),
+    "Game Boy Color": (1998, 2003), "Dreamcast": (1998, 2003), "PlayStation 2": (2000, 2013),
+    "Game Boy Advance": (2001, 2009), "Xbox": (2001, 2009), "GameCube": (2001, 2008), "DS": (2004, 2015),
+    "PSP": (2004, 2015), "Xbox 360": (2005, 2017), "Wii": (2006, 2014), "3DS": (2011, 2020),
+    "PS Vita": (2011, 2020), "Wii U": (2012, 2018), "PlayStation 4": (2013, 2025),
+}
+
+
+def release_year(result):
+    released = result.get("release_date")
+    return time.gmtime(released).tm_year if isinstance(released, int) else None
+
+
+def pick_among(sgdb, port, results):
+    """The one of several equally named results that is the port's game, else None: the year in the title's
+    parentheses ("Sonic the Hedgehog (2006)"), else releases from the port's platform's years; then the one with the
+    most icons, when it has more than the others."""
+    if len(results) == 1:
+        return results[0]
+    year = re.search(r"\((\d{4})\)\s*$", port["title"])
+    if year:
+        same_year = [r for r in results if release_year(r) == int(year[1])]
+        if len(same_year) == 1:
+            return same_year[0]
+    platform = (port.get("platform") or {}).get("original")
+    if platform in PLATFORM_YEARS:
+        first, last = PLATFORM_YEARS[platform]
+        in_years = [r for r in results if release_year(r) and first <= release_year(r) <= last]
+        if len(in_years) == 1:
+            return in_years[0]
+        results = in_years or results
+    counted = sorted(((len(sgdb.icons(r["id"], "image/jpeg")), r) for r in results), key=lambda c: -c[0])
+    if counted[0][0] > counted[1][0]:
+        return counted[0][1]
+    return None
+
+
+# A maker's name in front of a game's: "Tom Clancy's", "Disney's", "Sid Meier's".
+OWNER_PREFIX = re.compile(r"^[A-Z][\w.]*(?: [A-Z][\w.]*)?['’]s ")
+
+
+def fuzzy_match(term, results):
+    """The results named like the one result at least 0.93 similar to the term, 0.08 ahead of the next other name,
+    and with the same numbers; else []."""
+    best_by_name = {}
+    for score, result in ranked(term, results):
+        best_by_name.setdefault(normalize_title(result["name"]), score)
+    scored = sorted(best_by_name.items(), key=lambda s: -s[1])
     if not scored:
-        return None
-    (best, result), runner_up = scored[0], scored[1][0] if len(scored) > 1 else 0.0
-    if best >= 0.93 and best - runner_up >= 0.08 \
-            and sequel_numbers(normalize_title(result["name"])) == sequel_numbers(wanted):
-        return result
+        return []
+    (name, best), runner_up = scored[0], scored[1][1] if len(scored) > 1 else 0.0
+    if best >= 0.93 and best - runner_up >= 0.08 and sequel_numbers(name) == sequel_numbers(normalize_title(term)):
+        return [r for r in results if normalize_title(r["name"]) == name]
+    return []
+
+
+def confident_match(sgdb, port, searches):
+    """The result that is clearly the game of the searched terms ([(term, results)], best term first), else None.
+    Each rule is tried on every term before the next: the same normalized name; the term without edition words
+    ("Asphalt 5 HD") is the result's name, then both without them ("Zuma", "Zuma Deluxe"); the result's name without a
+    maker's name in front ("Tom Clancy's Splinter Cell: Chaos Theory"); fuzzy_match. Equally good results are told
+    apart by pick_among."""
+    def tier(same):
+        def hits(term, results):
+            wanted, wanted_core = normalize_title(term), core_title(term)
+            return [r for r in results if same(wanted, wanted_core, normalize_title(r["name"]), core_title(r["name"]),
+                                               normalize_title(OWNER_PREFIX.sub("", r["name"])))]
+        return hits
+
+    tiers = (
+        tier(lambda wanted, wanted_core, name, core, owned: name == wanted),
+        tier(lambda wanted, wanted_core, name, core, owned: wanted_core and name == wanted_core),
+        tier(lambda wanted, wanted_core, name, core, owned: wanted_core and core == wanted_core),
+        tier(lambda wanted, wanted_core, name, core, owned: owned != name and owned == wanted),
+        fuzzy_match,
+    )
+    for hits in tiers:
+        for term, results in searches:
+            found = hits(term, results)
+            if found:
+                return pick_among(sgdb, port, found)
     return None
 
 
@@ -315,13 +405,13 @@ def search_terms(port):
 def match_game(sgdb, port):
     """A fresh art.json entry from searching SteamGridDB (no icon yet)."""
     title_terms, id_term = search_terms(port)
-    candidates = {}  # game id -> (similarity, result)
     for terms in (title_terms, [id_term]):
-        for term in terms:
-            results = sgdb.search(term)
-            hit = confident_match(term, results)
-            if hit:
-                return {"status": "auto", "game": hit["id"], "name": hit["name"], "icon": None, "candidates": []}
+        searches = [(term, sgdb.search(term)) for term in terms]
+        hit = confident_match(sgdb, port, searches)
+        if hit:
+            return {"status": "auto", "game": hit["id"], "name": hit["name"], "icon": None, "candidates": []}
+        candidates = {}  # game id -> (similarity, result)
+        for term, results in searches:
             for score, result in ranked(term, results):
                 if score > candidates.get(result["id"], (-1.0, None))[0]:
                     candidates[result["id"]] = (score, result)
