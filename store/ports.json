@@ -252,6 +252,13 @@
       }
     },
     {
+      "id": "aw-nx",
+      "url": "https://github.com/yassinsolim/aw-nx",
+      "title": "Call of Duty: Advanced Warfare",
+      "author": "yassinsolim",
+      "description": "The Xbox 360 version of Call of Duty: Advanced Warfare (2014), statically recompiled with XenonRecomp and drawn with Vulkan through Mesa's NVK: the campaign, multiplayer with bots and Exo Survival, online play through a relay shared with the Android and PC ports, and, with your title update and map packs, their maps and Exo Zombies. Needs your own Game Disc and Install Disc (USA/Europe) as .iso images; the game is built from them on a PC or online."
+    },
+    {
       "id": "babel-recomp",
       "url": "https://github.com/mrOt4/babel-recomp",
       "title": "Illusion of Gaia",
