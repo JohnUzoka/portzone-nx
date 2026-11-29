@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Doom and other id Tech 1 games on GZDoom, fgsfds's Switch port rebuilt with a current toolchain, with a launcher to pick the game. Needs your own IWAD, such as DOOM.WAD or DOOM2.WAD.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/gzdoom_launcher.nro",
+    "steps": [
+      {
+        "asset": "gzdoom_latest_libnx_Aug28.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/gzdoom",
+    "inputs": [
+      {
+        "id": "iwad",
+        "label": "An IWAD from your copy of Doom, Doom II, Heretic or Hexen",
+        "options": [
+          {
+            "label": "DOOM.WAD",
+            "files": [
+              {
+                "path": "DOOM.WAD"
+              }
+            ]
+          },
+          {
+            "label": "DOOM2.WAD",
+            "files": [
+              {
+                "path": "DOOM2.WAD"
+              }
+            ]
+          },
+          {
+            "label": "HERETIC.WAD",
+            "files": [
+              {
+                "path": "HERETIC.WAD"
+              }
+            ]
+          },
+          {
+            "label": "HEXEN.WAD",
+            "files": [
+              {
+                "path": "HEXEN.WAD"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Copy your IWAD files (DOOM.WAD, DOOM2.WAD, HERETIC.WAD, HEXEN.WAD...) to switch/gzdoom/.",
+    "Start GZDoom Launcher from the Homebrew Menu."
+  ]
+}

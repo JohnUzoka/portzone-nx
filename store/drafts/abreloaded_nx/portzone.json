@@ -1,0 +1,75 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Angry Birds Reloaded, its ARM64 Android (Unity) build run natively through a wrapper, with a controller cursor. Needs your own Angry Birds Reloaded 2.2.16218 APK, extracted.",
+  "icon": "reloaded.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/abreloaded/abreloaded_nx.nro",
+    "steps": [
+      {
+        "asset": "abreloaded.zip",
+        "unzip": "sdmc:/switch/abreloaded"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Only game version 2.2.16218 is supported."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/abreloaded",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Angry Birds Reloaded 2.2.16218 APK (ARM64)",
+        "options": [
+          {
+            "label": "Extracted from the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "From lib/arm64-v8a/"
+              },
+              {
+                "path": "libunity.so",
+                "note": "From lib/arm64-v8a/"
+              },
+              {
+                "path": "libil2cpp.so",
+                "note": "From lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's complete assets folder"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "pointer.cfg",
+        "note": "Cursor settings"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Extract abreloaded.zip to switch/abreloaded/.",
+    "From your own Angry Birds Reloaded 2.2.16218 APK, copy libmain.so, libunity.so and libil2cpp.so (in lib/arm64-v8a/) to switch/abreloaded/.",
+    "Copy the APK's complete assets/ folder to switch/abreloaded/ without changing its layout.",
+    "Hold R while opening an installed game, then start abreloaded_nx from the Homebrew Menu."
+  ]
+}

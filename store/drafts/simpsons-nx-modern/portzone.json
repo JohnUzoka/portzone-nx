@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Simpsons (Konami, 1991 arcade) on a standalone build of MAME 0.289 that boots straight into it, with four players. Needs your own MAME simpsons.zip.",
+  "platform": {
+    "original": "Arcade",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/simpsons-arcade/simpsons.nro",
+    "steps": [
+      {
+        "asset": "Simpsons-NX-Modern-v1.2.0.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Minus picks a character the first time, then inserts a coin; Plus starts.",
+      "Plus + Minus saves high scores and quits."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/simpsons-arcade",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "MAME 0.289 simpsons set: The Simpsons (4 Players World, set 1)",
+        "options": [
+          {
+            "label": "ROM set",
+            "files": [
+              {
+                "path": "roms/simpsons.zip"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "cfg/",
+        "note": "Settings and controls"
+      },
+      {
+        "path": "nvram/",
+        "note": "High scores"
+      },
+      {
+        "path": "simpsons.log",
+        "note": "Log of the last session; the four before are kept"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own MAME simpsons.zip to switch/simpsons-arcade/roms/.",
+    "Start simpsons.nro with full memory: hold R while starting a game."
+  ]
+}

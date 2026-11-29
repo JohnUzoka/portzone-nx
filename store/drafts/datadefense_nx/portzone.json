@@ -1,0 +1,86 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Android version of Data Defense (Unity 6), run natively by a loader that recreates the Android layer around the game's own libraries. Needs your own Android copy: the three arm64 libraries and the assets folder from its APK.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/datadefense_nx/datadefense_nx.nro",
+    "steps": [
+      {
+        "asset": "datadefense_nx.nro",
+        "copy": "sdmc:/switch/datadefense_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/datadefense_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Data Defense 1.3.11 APK (com.IIBlocks.DataDefense)",
+        "options": [
+          {
+            "label": "Unzipped from the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "libunity.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "libil2cpp.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's whole assets/ folder"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cursor",
+        "label": "Your own on-screen cursor",
+        "required": false,
+        "options": [
+          {
+            "label": "cursor.png, up to 64x64, transparency supported",
+            "files": [
+              {
+                "path": "cursor.png",
+                "note": "Replaces the on-screen cursor"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings: handheld and docked resolution"
+      },
+      {
+        "path": "pointer.cfg",
+        "note": "Stick, mouse and gyro sensitivities"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK (it is a zip) and copy libmain.so, libunity.so and libil2cpp.so from lib/arm64-v8a/ and the whole assets/ folder to switch/datadefense_nx/.",
+    "Start it with a title override: hold R while starting an installed game, and open datadefense_nx.nro."
+  ]
+}

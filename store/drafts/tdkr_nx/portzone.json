@@ -1,0 +1,102 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Dark Knight Rises (Gameloft), the Android version (1.1.6) run on Switch through an android32 wrapper. Needs your own Android APK and its data files.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/tdkr_nx/tdkr_nx.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/switch",
+        "from": "tdkr_nx-release/switch/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Install the forwarder from Sphaira (Homebrew > The Dark Knight Rises > Install Forwarder) and start its icon.",
+      "The menu streams about 200 MB from the SD card at stock clocks and takes minutes: let it finish.",
+      "Handheld is the better way to play: some context actions are touch buttons, pressed with ZR through the crosshair when docked."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/tdkr_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "The Dark Knight Rises for Android 1.1.6 (com.gameloft.android.AMAZ.GloftKRAS, versionCode 116): the APK and its data (about 1.9 GB)",
+        "options": [
+          {
+            "label": "APK and extracted data",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "Your APK, any name"
+              },
+              {
+                "path": "data/files/",
+                "markers": [
+                  "data/",
+                  "textures/",
+                  "welcome/"
+                ],
+                "note": "The extracted data files"
+              }
+            ]
+          },
+          {
+            "label": "APK and OBB",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "Your APK, any name"
+              },
+              {
+                "path": "obb/datakrhm.obb",
+                "note": "The data OBB (patchkrhm.obb is optional)"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the engine (libKRAS.so) from your APK.",
+      "done": [
+        "libKRAS.so"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings, including the controls"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log, for bug reports"
+      },
+      {
+        "path": "libKRAS.so",
+        "note": "The engine, unpacked from your APK"
+      },
+      {
+        "path": "classes.txt",
+        "note": "Written at the first start"
+      }
+    ]
+  },
+  "steps": [
+    "Extract the release zip and copy its switch folder to the root of the SD card. It makes switch/tdkr_nx/.",
+    "Copy your The Dark Knight Rises 1.1.6 APK to switch/tdkr_nx/.",
+    "Copy the extracted data (data/, textures/, welcome/...) to switch/tdkr_nx/data/files/, or your OBBs to switch/tdkr_nx/obb/.",
+    "Install the forwarder from Sphaira (Homebrew > The Dark Knight Rises > Install Forwarder) and start it."
+  ]
+}

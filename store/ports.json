@@ -589,6 +589,16 @@
       }
     },
     {
+      "id": "chaotixrecompiled",
+      "url": "https://github.com/Thorhax/ChaotixRecompiled",
+      "title": "Knuckles' Chaotix",
+      "author": "Thorhax",
+      "description": "Knuckles' Chaotix, the 32X game statically recompiled into native code, with true widescreen in levels. Needs your own ROM of Knuckles' Chaotix (Japan, USA).",
+      "platform": {
+        "original": "32X"
+      }
+    },
+    {
       "id": "circleshootapp",
       "url": "https://github.com/1timewire1/CircleShootApp",
       "title": "Zuma Deluxe",
@@ -1086,7 +1096,10 @@
       "author": "souldbminerr",
       "description": "Donkey Kong Country 2, the SNES version, ported to Switch. Needs your own copy of the SNES game; its README says which files.",
       "platform": {
-        "original": "SNES"
+        "original": "SNES",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {
@@ -1106,7 +1119,10 @@
       "author": "souldbminerr",
       "description": "Donkey Kong Country 3 (souldbminerr), the SNES version, ported to Switch. Needs your own copy of the SNES game; its README says which files.",
       "platform": {
-        "original": "SNES"
+        "original": "SNES",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {
@@ -1547,6 +1563,16 @@
       }
     },
     {
+      "id": "gears-nx",
+      "url": "https://github.com/StevensND/Gears-NX",
+      "title": "Gears of War",
+      "author": "StevensND",
+      "description": "Gears of War, the Xbox 360 game statically recompiled and drawn with deko3d. Needs your own copy of the Xbox 360 game (a disc image or the extracted disc) and its title update 5, made into a package by the web installer.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "gears2-nx",
       "url": "https://github.com/VasilkovND/gears2-nx",
       "title": "Gears of War 2",
@@ -1918,6 +1944,16 @@
       }
     },
     {
+      "id": "ilomilo-nx",
+      "url": "https://github.com/ChanseyIsTheBest/ilomilo-nx",
+      "title": "ilomilo",
+      "author": "ChanseyIsTheBest",
+      "description": "ilomilo, the Xbox Live Arcade game statically recompiled with ReXGlue and drawn with deko3d. Needs your own copy of the game and its Title Update #1.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "infinityblade_nx",
       "url": "https://github.com/aks796/infinityblade_nx",
       "title": "Infinity Blade",
@@ -2255,6 +2291,19 @@
       }
     },
     {
+      "id": "lostodysseyrecomp-switch2",
+      "url": "https://github.com/Jorsall1/LostOdysseyRecomp",
+      "title": "Lost Odyssey (Switch 2)",
+      "author": "Jorsall1",
+      "description": "Lost Odyssey, the Xbox 360 game statically recompiled for the Switch 2, running under kaiHEN with Vulkan graphics through OunceVK. Needs your own Lost Odyssey discs.",
+      "platform": {
+        "original": "Xbox 360",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
       "id": "lswtcs_nx",
       "url": "https://github.com/NaGaa95/lswtcs_nx",
       "title": "LEGO Star Wars The Complete Saga",
@@ -2481,7 +2530,11 @@
       "author": "JJTapiaXX",
       "description": "Metroid: Zero Mission, the Game Boy Advance version, ported to Switch. Needs your own copy of the Game Boy Advance game; its README says which files.",
       "platform": {
-        "original": "Game Boy Advance"
+        "original": "Game Boy Advance",
+        "runs_on": [
+          "switch",
+          "switch2"
+        ]
       }
     },
     {
@@ -3276,6 +3329,16 @@
       }
     },
     {
+      "id": "pokersmash-nx",
+      "url": "https://github.com/ChanseyIsTheBest/pokersmash-nx",
+      "title": "Poker Smash",
+      "author": "ChanseyIsTheBest",
+      "description": "Poker Smash, the Xbox Live Arcade game statically recompiled with ReXGlue and drawn with deko3d. Needs your own copy of the game and its Title Update #1.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "poorbunny_nx",
       "url": "https://github.com/ChanseyIsTheBest/poorbunny_nx",
       "title": "Poor Bunny!",
@@ -3679,7 +3742,11 @@
       "author": "FridiNaTor1",
       "description": "Sly Cooper, the PlayStation 2 version, ported to Switch. Needs your own copy of the PlayStation 2 game; its README says which files.",
       "platform": {
-        "original": "PlayStation 2"
+        "original": "PlayStation 2",
+        "runs_on": [
+          "switch",
+          "switch2"
+        ]
       }
     },
     {
@@ -4066,7 +4133,11 @@
       "author": "teclilla18",
       "description": "Sonic Riders, the GameCube version, ported to Switch. Needs your own copy of the GameCube game; its README says which files.",
       "platform": {
-        "original": "GameCube"
+        "original": "GameCube",
+        "runs_on": [
+          "switch",
+          "switch2"
+        ]
       }
     },
     {
@@ -4277,6 +4348,16 @@
       "description": "The SpongeBob SquarePants Movie, the GameCube version, ported to Switch. Needs your own copy of the GameCube game; its README says which files.",
       "platform": {
         "original": "GameCube"
+      }
+    },
+    {
+      "id": "ssasr-nx",
+      "url": "https://github.com/ChanseyIsTheBest/ssasr-nx",
+      "title": "Sonic & SEGA All-Stars Racing",
+      "author": "ChanseyIsTheBest",
+      "description": "Sonic & SEGA All-Stars Racing, the Xbox 360 game statically recompiled with ReXGlue and drawn with the Renut renderer on deko3d. Needs your own copy of the game and its Title Update #2, made into the game's folder by the web installer.",
+      "platform": {
+        "original": "Xbox 360"
       }
     },
     {
@@ -4791,7 +4872,11 @@
       "author": "GreenSwampDweller",
       "description": "Torchlight (GreenSwampDweller), the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
       "platform": {
-        "original": "Xbox 360"
+        "original": "Xbox 360",
+        "runs_on": [
+          "switch",
+          "switch2"
+        ]
       }
     },
     {
@@ -5116,6 +5201,16 @@
       "description": "Project Zomboid, the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.",
       "platform": {
         "original": "PC"
+      }
+    },
+    {
+      "id": "zombotron_nx",
+      "url": "https://github.com/StevensND/zombotron_nx",
+      "title": "Zombotron Re-Boot",
+      "author": "StevensND",
+      "description": "Zombotron Re-Boot, the Android version, running on Switch through a wrapper that loads the game's own libraries. Needs your own copy of the Android game (its APK and data).",
+      "platform": {
+        "original": "Mobile"
       }
     },
     {

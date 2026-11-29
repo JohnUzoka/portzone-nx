@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Simpsons: Hit & Run, ZenoArrows' port of the game's source code kept building with current devkitPro, with faster rendering. Needs the game folder of your own PC copy.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/simpsons/SimpsonsNTSC.nro",
+    "steps": [
+      {
+        "asset": "SimpsonsNTSC.nro",
+        "copy": "sdmc:/switch/simpsons"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "SimpsonsPAL.nro, from the same release, has English, French, German and Spanish, from a PC release localized in that language."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/simpsons",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "The game folder of the official PC release (not the source code leak's assets), with the original .rmv movies",
+        "options": [
+          {
+            "label": "Your PC install folder",
+            "files": [
+              {
+                "path": "art/"
+              },
+              {
+                "path": "movies/",
+                "match": "*.rmv"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Copy the contents of your PC install folder of The Simpsons: Hit & Run to switch/simpsons/. Use the original .rmv movies; rename .bik backups left by Bink 2 mods back to .rmv.",
+    "Start SimpsonsNTSC.nro with full memory: hold R while starting a game."
+  ]
+}

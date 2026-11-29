@@ -1,0 +1,78 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Android version of Burger Shop (SexyAppFramework), run natively by a loader that recreates the Android layer around the game's own libraries. Needs your own Android copy: libSexyAndroid.so, libbass.so and pakfiletable.wmv.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/burgershop/burgershop_nx.nro",
+    "steps": [
+      {
+        "asset": "burgershop_nx.nro",
+        "copy": "sdmc:/switch/burgershop"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/burgershop",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Android copy of Burger Shop",
+        "options": [
+          {
+            "label": "Extracted from the APK or the installed app",
+            "files": [
+              {
+                "path": "libSexyAndroid.so",
+                "note": "From lib/arm64-v8a/ (split_config.arm64_v8a)"
+              },
+              {
+                "path": "libbass.so",
+                "note": "From lib/arm64-v8a/ (split_config.arm64_v8a)"
+              },
+              {
+                "path": "pakfiletable.wmv",
+                "note": "The game's data file"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cursor",
+        "label": "Your own on-screen cursor",
+        "required": false,
+        "options": [
+          {
+            "label": "cursor.png, up to 64x64, transparency supported",
+            "files": [
+              {
+                "path": "cursor.png",
+                "note": "Replaces the on-screen cursor"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "pointer.cfg",
+        "note": "Stick, mouse and gyro sensitivities"
+      }
+    ]
+  },
+  "steps": [
+    "From your Android copy (the APK and/or the installed app), copy libSexyAndroid.so and libbass.so from lib/arm64-v8a/ and pakfiletable.wmv to switch/burgershop/.",
+    "Start it with a title override: hold R while starting an installed game, and open burgershop_nx.nro."
+  ]
+}

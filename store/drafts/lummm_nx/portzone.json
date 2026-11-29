@@ -1,0 +1,103 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Level UP: Mario's Minigames Mayhem, its ARM64 Android (Unity) build run natively through a wrapper. Needs the Android version from the game's itch.io page.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/lummm/lummm_nx.nro",
+    "steps": [
+      {
+        "asset": "lummm_nx.zip",
+        "unzip": "sdmc:/switch/lummm",
+        "from": "lummm_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Hold R while opening an installed game, then start it from the Homebrew Menu; from the Album it does not have enough memory."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/lummm",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Level UP: Mario's Minigames Mayhem Android v1.2.1 APK",
+        "options": [
+          {
+            "label": "The APK, named LUMMM_Android.apk",
+            "url": "https://bookwormkevin.itch.io/lummm",
+            "files": [
+              {
+                "path": "LUMMM_Android.apk",
+                "note": "The Android version from itch.io"
+              }
+            ]
+          },
+          {
+            "label": "APK extracted on a computer",
+            "files": [
+              {
+                "path": "libmain.so"
+              },
+              {
+                "path": "libunity.so"
+              },
+              {
+                "path": "libil2cpp.so"
+              },
+              {
+                "path": "lib_burst_generated.so"
+              },
+              {
+                "path": "assets/",
+                "note": "The whole assets folder"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the engine libraries and game data from the APK, checks them and deletes the APK.",
+      "done": [
+        "libmain.so",
+        "libunity.so",
+        "libil2cpp.so",
+        "lib_burst_generated.so",
+        "assets/"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "prefs.kv",
+        "note": "Game preferences"
+      },
+      {
+        "path": "Saves/",
+        "note": "Saves"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Put lummm_nx.nro in switch/lummm/.",
+    "Download the Android version from bookwormkevin.itch.io/lummm, name it LUMMM_Android.apk and copy it to switch/lummm/.",
+    "Hold R while opening an installed game, then start the port from the Homebrew Menu. The first start unpacks the game from the APK (about a minute) and deletes it."
+  ]
+}

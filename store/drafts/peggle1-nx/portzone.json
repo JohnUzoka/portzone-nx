@@ -1,0 +1,98 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Peggle (Xbox Live Arcade), statically recompiled with ReXGlue and drawn on deko3d. Needs your own Xbox 360 package and its Title Update #3, converted on a PC; Peggle Nights is optional.",
+  "icon": "app/icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/peggle1-nx/peggle1.nro",
+    "steps": [
+      {
+        "asset": "peggle1.nro",
+        "copy": "sdmc:/switch/peggle1-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space.",
+      "Album applet mode does not give the game enough memory.",
+      "The first start after installing or updating can stutter for a moment while shaders compile.",
+      "Hold A+B+X+Y+L+R for the game menu."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/peggle1-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox Live Arcade package (58410889) and Title Update #3",
+        "options": [
+          {
+            "label": "peggle1-nx.zip from the installer, extracted",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root.nxpack",
+                "note": "The game's files, packed"
+              },
+              {
+                "path": "game_root.nxidx",
+                "note": "Index of the pack"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peggle-nights",
+        "label": "Peggle Nights, made into dlc/ by the installer",
+        "required": false,
+        "options": [
+          {
+            "label": "dlc/ from the installer",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "The Peggle Nights package, read in place"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page makes the shaders, packs the game files and re-encodes the sounds to Opus and the logo movie to H.265, in the browser.",
+      "tool": {
+        "name": "peggle1-nx web installer",
+        "url": "https://chanseyisthebest.github.io/peggle1-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "peggle1.toml",
+        "note": "Settings; delete it for the defaults"
+      },
+      {
+        "path": "logs/",
+        "note": "Crash log only"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/peggle1-nx-installer/",
+    "Give it your packages (or a folder that holds them all) and press Create peggle1-nx.zip.",
+    "Extract peggle1-nx.zip into switch/ on the SD card.",
+    "Start it with full memory (hold R while starting an installed game) or a forwarder."
+  ]
+}

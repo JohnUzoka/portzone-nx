@@ -1,0 +1,86 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Plants vs. Zombies: DLC Edition v2.7.2, the fan expansion, statically recompiled from its x86 exe and drawn with deko3d, in widescreen with controller play and versus. Needs your own Plants vs. Zombies GOTY exe and the DLC team's DLC Edition v2.7.2 patch.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pvzdlc/pvzdlc.nro",
+    "steps": [
+      {
+        "asset": "_Switch_Beta2.5.3.zip",
+        "unzip": "sdmc:/switch",
+        "from": "switch/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "The album / applet mode doesn't have enough memory.",
+      "Empty files named 4x3 (original 4:3) or verbose (detailed debug.log) in switch/pvzdlc/ are options."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/pvzdlc",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Plants vs. Zombies GOTY 1.0.0.1051 and the DLC Edition v2.7.2 patch",
+        "options": [
+          {
+            "label": "Your exe and the DLC's patch",
+            "files": [
+              {
+                "path": "PlantsVsZombies.exe",
+                "note": "From your Plants vs. Zombies folder"
+              },
+              {
+                "path": "*.xdelta",
+                "note": "Steam Patch.xdelta, EA Patch.xdelta or OG Patch.xdelta; the port finds the one that fits"
+              }
+            ]
+          },
+          {
+            "label": "A DLC Edition exe you patched with DeltaPatcher",
+            "files": [
+              {
+                "path": "*.exe",
+                "note": "About 213 MB, any file name"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first launch makes the DLC Edition exe from your exe and the patch, checks it is v2.7.2 and unpacks the game from it. The patches and exes can then be deleted.",
+      "done": [
+        "main.pak",
+        "dlc_game.exe",
+        "bass.dll",
+        "properties/"
+      ]
+    },
+    "generated": [
+      {
+        "path": "userdata/",
+        "note": "Saves (user1.dlc ...); PC saves can be copied here"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Copy the switch folder from PvZ_DLC_Edition_Switch_Beta2.5.3.zip to the root of the SD card. It makes switch/pvzdlc/pvzdlc.nro.",
+    "Put your PlantsVsZombies.exe (Game of the Year 1.0.0.1051, Steam, EA app or original) and the DLC's patch for it (Steam Patch.xdelta, EA Patch.xdelta or OG Patch.xdelta, or all three) in switch/pvzdlc/. An exe you already patched with DeltaPatcher works instead.",
+    "Hold R while launching any game, then open Plants vs. Zombies: DLC Edition. The first launch patches and unpacks the game (about a minute; about 650 MB free needed)."
+  ]
+}

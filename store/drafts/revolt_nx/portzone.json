@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "RVGL (Re-Volt), the original ARM64 Android build run by a native loader that recreates the Android layer it needs. Needs your own RVGL 23.1030a1 APK.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/revoltnx/revoltnx.nro",
+    "steps": [
+      {
+        "asset": "revoltnx.nro",
+        "copy": "sdmc:/switch/revoltnx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "ZL + ZR toggles the on-screen cursor."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/revoltnx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from the RVGL 23.1030a1 APK",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "From your APK"
+              },
+              {
+                "path": "libopenal.so",
+                "note": "From your APK"
+              },
+              {
+                "path": "libmpg123.so",
+                "note": "From your APK"
+              },
+              {
+                "path": "libsndfile.so",
+                "note": "From your APK"
+              },
+              {
+                "path": "libunistring.so",
+                "note": "From your APK"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's assets/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/revoltnx/ on the SD card, next to revoltnx.nro.",
+    "Start revoltnx.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Infinity Blade, its ARM64 Android (Unreal Engine 3) build run natively through a wrapper. Needs files from your own Infinity Blade 1.0.10 for Android.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/infinityblade_nx/infinityblade_nx.nro",
+    "steps": [
+      {
+        "asset": "infinityblade_nx.zip",
+        "unzip": "sdmc:/switch/infinityblade_nx",
+        "from": "infinityblade_nx 2/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Only Android v1.0.10 is expected to work."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/infinityblade_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Infinity Blade Android v1.0.10 (ARM64)",
+        "options": [
+          {
+            "label": "Extracted from your copy",
+            "files": [
+              {
+                "path": "libIB1.so",
+                "note": "The game's library"
+              },
+              {
+                "path": "libopenal.so",
+                "note": "Audio library"
+              },
+              {
+                "path": "assets/",
+                "note": "The complete assets folder"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "SaveData/",
+        "note": "Saves"
+      }
+    ]
+  },
+  "steps": [
+    "Extract infinityblade_nx.zip; put its files (infinityblade_nx.nro, cursor.png, SaveData/) in switch/infinityblade_nx/.",
+    "From your own Infinity Blade 1.0.10 for Android, copy libIB1.so, libopenal.so and the complete assets/ folder, without changing its layout, to switch/infinityblade_nx/.",
+    "Hold R while opening an installed game, then start Infinity Blade from the Homebrew Menu."
+  ]
+}

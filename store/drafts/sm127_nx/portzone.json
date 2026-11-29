@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Super Mario 127 v0.9.1, the Godot 3.6 Android build from the game's public source run natively through a wrapper. The release includes the APK; nothing else needed.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sm127/sm127_nx.nro",
+    "steps": [
+      {
+        "asset": "sm127_nx.zip",
+        "unzip": "sdmc:/switch/sm127",
+        "from": "sm127_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "The Album gives the game far less memory."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sm127",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Super Mario 127 v0.9.1 Android APK (ARM64), included in the release",
+        "options": [
+          {
+            "label": "The release's APK",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "SuperMario127-0.9.1-android-arm64.apk, from the release"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the engine libraries, packs the game data into one file, checks it and deletes the APK.",
+      "done": [
+        "libgodot_android.so",
+        "assets/sm127.pck"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "save/",
+        "note": "Settings, saves and downloaded levels"
+      },
+      {
+        "path": "boot_stats.txt",
+        "note": "Startup timings"
+      },
+      {
+        "path": "sm127_debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Extract sm127_nx.zip; put sm127_nx.nro and SuperMario127-0.9.1-android-arm64.apk in switch/sm127/.",
+    "Hold R while opening an installed game, then start Super Mario 127 from the Homebrew Menu. The first start unpacks the game from the APK and deletes it."
+  ]
+}

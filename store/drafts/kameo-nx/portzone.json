@@ -1,0 +1,91 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Kameo: Elements of Power (Xbox 360) with title update 2, statically recompiled with ReXGlue and drawn with deko3d. Needs your own Xbox 360 disc (NTSC-U or PAL) and its title update 2, converted on a PC.",
+  "icon": "tools/switch/icon/kameo_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/kameo-nx/kameo-nx.nro",
+    "steps": [
+      {
+        "asset": "kameo-nx.nro",
+        "copy": "sdmc:/switch/kameo-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Start it from a forwarder set to a 39-bit address space: from the second start it runs on four CPU cores."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/kameo-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox 360 disc (NTSC-U or PAL) and its title update 2",
+        "options": [
+          {
+            "label": "kameo-nx.zip, extracted to the SD root",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "update/",
+                "note": "Title update 2's language folders"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "DLC packs (Add-On, Design-A-Skin, Power, Winter Warrior)",
+        "required": false,
+        "options": [
+          {
+            "label": "Added by the web installer",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "DLC packages"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer makes the game's shaders and the Switch package from your copy, in the browser; nothing is uploaded.",
+      "tool": {
+        "name": "kameo-nx web installer",
+        "url": "https://chanseyisthebest.github.io/kameo-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "kameo.toml",
+        "note": "Settings"
+      },
+      {
+        "path": "logs/",
+        "note": "Crash logs"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/kameo-nx-installer/",
+    "Choose your game (the disc image or an extracted folder), then title update 2's package and any DLC packs, and press Create kameo-nx.zip.",
+    "Extract kameo-nx.zip to the root of the SD card. It makes switch/kameo-nx/.",
+    "In Sphaira, find the game, press X, choose Install Forwarder, set Address Space to 39-bit, choose Create Forwarder, and start it from the Home Screen."
+  ]
+}

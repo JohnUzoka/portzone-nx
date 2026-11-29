@@ -1,0 +1,84 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Mega Man X Regenesis, the free Godot fan game's Android version (1.01.0) run on Switch through a wrapper that loads the game's own engine. Needs the game's Android APK, version 1.01.0.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/mmxregenesis_nx/mmxregenesis_nx.nro",
+    "steps": [
+      {
+        "asset": "mmxregenesis_nx.nro",
+        "copy": "sdmc:/switch/mmxregenesis_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Use a forwarder or title takeover; the Album lacks the memory and code-memory permissions.",
+      "The .so files can also go in a lib/ subfolder.",
+      "The first start builds an asset pack and a shader cache, so it takes longer."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/mmxregenesis_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Mega Man X Regenesis for Android, version 1.01.0: two libraries and the assets folder from the APK",
+        "options": [
+          {
+            "label": "Copied out of the APK",
+            "files": [
+              {
+                "path": "libgodot_android.so",
+                "note": "The Godot engine, from the APK's lib/arm64-v8a/"
+              },
+              {
+                "path": "libc++_shared.so",
+                "note": "The C++ runtime, from the APK's lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's whole assets folder"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings: resolution, dead zone, asset pack, renderer"
+      },
+      {
+        "path": "override.cfg",
+        "note": "Written at the first start"
+      },
+      {
+        "path": "assets.nxpack",
+        "note": "Asset pack built at the first start"
+      },
+      {
+        "path": "assets.nxidx",
+        "note": "Index of the asset pack"
+      },
+      {
+        "path": "save/",
+        "note": "Saves, touch settings and language"
+      }
+    ]
+  },
+  "steps": [
+    "Copy mmxregenesis_nx.nro to switch/mmxregenesis_nx/.",
+    "Open the APK with a zip tool and copy the .so files from lib/arm64-v8a/ to switch/mmxregenesis_nx/.",
+    "Copy the APK's whole assets folder to switch/mmxregenesis_nx/.",
+    "Start mmxregenesis_nx.nro with full memory: hold R while starting a game, or use a forwarder."
+  ]
+}

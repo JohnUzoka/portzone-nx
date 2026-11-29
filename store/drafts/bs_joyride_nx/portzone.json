@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "BombSquad: Joyride Modpack 2.7 by TheMikirog, its ARM64 Android build run natively through a wrapper. Needs your own Joyride Modpack 2.7 APK for Android.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/bs_joyride_nx/bs_joyride_nx.nro",
+    "steps": [
+      {
+        "asset": "bs_joyride_nx.zip",
+        "unzip": "sdmc:/switch/bs_joyride_nx",
+        "from": "bs_joyride_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Hold R while opening an installed game, then start it from the Homebrew Menu; from the Album it does not have enough memory."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/bs_joyride_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "BombSquad: Joyride Modpack 2.7 APK for Android (engine 1.4.134, build 14323)",
+        "options": [
+          {
+            "label": "APK, any file name ending in .apk",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "Joyride_2.7.apk in the README"
+              }
+            ]
+          },
+          {
+            "label": "APK extracted on a computer",
+            "files": [
+              {
+                "path": "lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the library and game data from the APK, checks every file against the archive's checksums, then deletes the APK.",
+      "done": [
+        "libmain.so",
+        "libc++_shared.so"
+      ]
+    },
+    "generated": [
+      {
+        "path": "bs_joyride_nx.cfg",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "trace.txt",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Put bs_joyride_nx.nro in switch/bs_joyride_nx/.",
+    "Copy your APK (Joyride_2.7.apk, any name ending in .apk) to switch/bs_joyride_nx/.",
+    "Hold R while opening an installed game, then start BombSquad: Joyride Modpack from the Homebrew Menu.",
+    "The first start unpacks the game from the APK, checks it and deletes the APK (keep_apk = 1 in bs_joyride_nx.cfg keeps it)."
+  ]
+}

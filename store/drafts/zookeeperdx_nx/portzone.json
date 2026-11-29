@@ -1,0 +1,80 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Zookeeper DX, the original ARM64 Android build run by a native loader that recreates the Android layer Unity needs. Needs your own Zookeeper DX APK (jp.kiteretsu.zookeeper_dx, versionCode 10007).",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/zookeeper/zookeeper_nx.nro",
+    "steps": [
+      {
+        "asset": "zookeeper_nx.nro",
+        "copy": "sdmc:/switch/zookeeper"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Exit through the Home menu: closing the game in-game crashes it."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/zookeeper",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Zookeeper DX APK (versionCode 10007) and its asset archives",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libil2cpp.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libunity.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libmain.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's whole assets/ folder",
+                "markers": [
+                  "bin/Data/"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings: portrait rotation"
+      },
+      {
+        "path": "prefs.kv",
+        "note": "Settings, progress and high scores"
+      },
+      {
+        "path": "pointer.cfg",
+        "note": "Stick, mouse and gyro sensitivities"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/zookeeper/ on the SD card, next to zookeeper_nx.nro.",
+    "Start zookeeper_nx.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

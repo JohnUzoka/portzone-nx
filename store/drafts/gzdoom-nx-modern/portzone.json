@@ -1,0 +1,122 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Doom and other id Tech 1 games on GZDoom 4.14.2 with a Vulkan renderer, ZScript mod support and a launcher to pick the IWAD and mods. Needs your own IWAD, such as doom.wad or doom2.wad.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/gzdoom_launcher.nro",
+    "steps": [
+      {
+        "asset": "GZDoomNX-Modern-Update2-Vulkan.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Choose a soundfont in Options > Sound Options > Soundfont, with MIDI Device set to FluidSynth or Timidity++."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/gzdoom",
+    "inputs": [
+      {
+        "id": "iwad",
+        "label": "An IWAD from your copy of Doom, Doom II, Final Doom, Heretic or Hexen",
+        "options": [
+          {
+            "label": "doom.wad",
+            "files": [
+              {
+                "path": "iwads/doom.wad"
+              }
+            ]
+          },
+          {
+            "label": "doom2.wad",
+            "files": [
+              {
+                "path": "iwads/doom2.wad"
+              }
+            ]
+          },
+          {
+            "label": "tnt.wad",
+            "files": [
+              {
+                "path": "iwads/tnt.wad"
+              }
+            ]
+          },
+          {
+            "label": "plutonia.wad",
+            "files": [
+              {
+                "path": "iwads/plutonia.wad"
+              }
+            ]
+          },
+          {
+            "label": "heretic.wad",
+            "files": [
+              {
+                "path": "iwads/heretic.wad"
+              }
+            ]
+          },
+          {
+            "label": "hexen.wad",
+            "files": [
+              {
+                "path": "iwads/hexen.wad"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pwads",
+        "label": "Mods and PWADs",
+        "options": [
+          {
+            "label": "Mod files",
+            "files": [
+              {
+                "path": "pwads/",
+                "match": "*.pk3"
+              }
+            ]
+          }
+        ],
+        "required": false
+      },
+      {
+        "id": "soundfonts",
+        "label": "Soundfonts for FluidSynth or Timidity++",
+        "options": [
+          {
+            "label": "Soundfont files",
+            "files": [
+              {
+                "path": "soundfonts/",
+                "match": "*.sf2"
+              }
+            ]
+          }
+        ],
+        "required": false
+      }
+    ]
+  },
+  "steps": [
+    "Copy your IWAD files (doom.wad, doom2.wad, tnt.wad, plutonia.wad, heretic.wad, hexen.wad) to switch/gzdoom/iwads/.",
+    "Optional: put mods and PWADs in switch/gzdoom/pwads/ and .sf2 soundfonts in switch/gzdoom/soundfonts/.",
+    "Start GZDoom Launcher from the Homebrew Menu."
+  ]
+}

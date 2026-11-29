@@ -1,0 +1,90 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Disney Crossy Road, the 32-bit Android build of the Southeast Asia edition run natively through a wrapper, with local multiplayer for up to 4 and the DuckTales theme. Needs your own Disney Crossy Road SEA 1.5.4 APK.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/dcr_sea_nx/dcr_sea_nx.nro",
+    "steps": [
+      {
+        "asset": "dcr_sea_nx.zip",
+        "unzip": "sdmc:/switch/dcr_sea_nx",
+        "from": "dcr_sea_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Make a forwarder in sphaira (Homebrew, the port, Install Forwarder) and start the game from that HOME menu icon only. The first start installs the 32-bit game program for that icon (an ExeFS override in atmosphere/contents/) and restarts.",
+      "To remove it, delete the exefs.nsp the launcher wrote (title_id.txt in the folder says which icon) and uninstall the forwarder."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/dcr_sea_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Disney Crossy Road SEA 1.5.4 APK for Android (net.gogame.disney.crossyroad, armeabi-v7a)",
+        "options": [
+          {
+            "label": "APK, any file name ending in .apk",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "Disney+Crossy+Road+SEA_1.5.4.apk in the README; rewritten as game.apk"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start rewrites the APK uncompressed as game.apk and unpacks the game's libraries.",
+      "done": [
+        "game.apk",
+        "libmain.so",
+        "libunity.so",
+        "libmono.so"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "leaderboard.txt",
+        "note": "This console's high scores"
+      },
+      {
+        "path": "data/",
+        "note": "Saves"
+      },
+      {
+        "path": "external/",
+        "note": "Game files the port writes"
+      },
+      {
+        "path": "profiles/",
+        "note": "Switch profiles"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Put dcr_sea_nx.nro in switch/dcr_sea_nx/.",
+    "Copy your APK (Disney+Crossy+Road+SEA_1.5.4.apk, any file name) to switch/dcr_sea_nx/.",
+    "In sphaira: Homebrew > Disney Crossy Road > Install Forwarder.",
+    "Start the new Disney Crossy Road icon on the HOME menu. The launcher installs the 32-bit program for that icon and restarts; the first start sets the game up from the APK (about a minute)."
+  ]
+}

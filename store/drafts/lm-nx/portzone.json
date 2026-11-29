@@ -1,0 +1,102 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Luigi's Mansion (GameCube), statically recompiled from main.dol and drawn with deko3d: 30 FPS at stock clocks. Needs your own GameCube disc (USA, PAL or both), made into a package on a PC.",
+  "platform": {
+    "original": "GameCube",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/LM-NX/LM-NX.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Press both sticks (L3 + R3) while playing for the settings menu.",
+      "Without the cache/ folder the first start compiles the shaders on the console, about 13 minutes."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/LM-NX",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the lm-nx installer from your GameCube disc: USA (GLME01), PAL (GLMP01, revision 0) or both",
+        "options": [
+          {
+            "label": "lm-nx.zip with the USA disc",
+            "files": [
+              {
+                "path": "LM-NX.nro",
+                "note": "The game"
+              },
+              {
+                "path": "pipelines.bin",
+                "note": "The graphics states the game prepares at start"
+              },
+              {
+                "path": "orig/GLME01.iso",
+                "note": "Your USA disc, made smaller by the page"
+              },
+              {
+                "path": "cache/",
+                "note": "The shaders, compiled in your browser"
+              }
+            ]
+          },
+          {
+            "label": "lm-nx.zip with the PAL disc",
+            "files": [
+              {
+                "path": "LM-NX.nro",
+                "note": "The game"
+              },
+              {
+                "path": "pipelines.bin",
+                "note": "The graphics states the game prepares at start"
+              },
+              {
+                "path": "orig/GLMP01.iso",
+                "note": "Your PAL disc, made smaller by the page"
+              },
+              {
+                "path": "cache/",
+                "note": "The shaders, compiled in your browser"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page checks your disc images (.iso, .rvz, .wia, .gcz or .ciso) in the browser, downloads the game, compiles the shaders and, with both discs, builds the PAL Hidden Mansion.",
+      "tool": {
+        "name": "lm-nx installer",
+        "url": "https://stevensnd.github.io/lm-nx/"
+      }
+    },
+    "generated": [
+      {
+        "path": "settings.ini",
+        "note": "Settings, saved when the settings menu closes"
+      },
+      {
+        "path": "logs/",
+        "note": "Logs, for bug reports"
+      },
+      {
+        "path": "guardados/",
+        "note": "Your saves (and the Hidden Mansion, with both discs)"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://stevensnd.github.io/lm-nx/ in a browser.",
+    "Choose your disc images and press Create lm-nx.zip.",
+    "Extract lm-nx.zip and copy its LM-NX folder into switch/ on the SD card.",
+    "Start LM-NX.nro with full memory: hold R while starting a game, or use a forwarder."
+  ]
+}

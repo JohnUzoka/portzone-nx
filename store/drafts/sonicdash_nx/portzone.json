@@ -1,0 +1,94 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic Dash, the original ARM64 Android build run by a native loader that recreates the Android layer Unity needs. Needs your own Sonic Dash 10.3.1 (its three APKs).",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sonicdash_nx/sonicdash_nx.nro",
+    "steps": [
+      {
+        "asset": "sonicdash_nx.nro",
+        "copy": "sdmc:/switch/sonicdash_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Not from the Album: Unity needs more memory than the Album gets."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sonicdash_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Sonic Dash 10.3.1 (base APK, config.arm64_v8a.apk, UnityDataAssetPack.apk)",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "From config.arm64_v8a.apk: lib/arm64-v8a/"
+              },
+              {
+                "path": "libunity.so",
+                "note": "From config.arm64_v8a.apk: lib/arm64-v8a/"
+              },
+              {
+                "path": "libil2cpp.so",
+                "note": "From config.arm64_v8a.apk: lib/arm64-v8a/"
+              },
+              {
+                "path": "lib_burst_generated.so",
+                "note": "From config.arm64_v8a.apk: lib/arm64-v8a/"
+              },
+              {
+                "path": "libgraphics-core.so",
+                "note": "From config.arm64_v8a.apk: lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/bin/Data/",
+                "note": "From the base APK and the asset pack, merged"
+              },
+              {
+                "path": "assets/aa/Android/",
+                "note": "From UnityDataAssetPack.apk: 292 bundles"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings, documented inline"
+      },
+      {
+        "path": "save_edit.txt",
+        "note": "Save edits, all commented out"
+      },
+      {
+        "path": "save.txt.orig",
+        "note": "Your save before the first edit"
+      },
+      {
+        "path": "pointer.cfg",
+        "note": "Stick, mouse and gyro sensitivities"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip the three APKs on a PC. Copy libmain.so, libunity.so, libil2cpp.so, lib_burst_generated.so and libgraphics-core.so from config.arm64_v8a.apk's lib/arm64-v8a/ into switch/sonicdash_nx/ on the SD card.",
+    "Merge the assets/bin/Data/ of the base APK and the asset pack, and copy UnityDataAssetPack.apk's assets/aa/Android/ (292 bundles), into the same folder's assets/.",
+    "Start sonicdash_nx.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

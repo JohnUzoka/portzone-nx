@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Pizza Vs. Skeletons, the original ARM64 Android build run by a native loader that recreates the Android layer it needs. Needs your own Pizza Vs. Skeletons 2.2.0 APKs.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pvs_nx/pvs_nx.nro",
+    "steps": [
+      {
+        "asset": "pvs_nx.nro",
+        "copy": "sdmc:/switch/pvs_nx"
+      }
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/pvs_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Pizza Vs. Skeletons 2.2.0 (base and config.arm64_v8a APKs)",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libpvs_android.so",
+                "note": "From the config.arm64_v8a APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libc++_shared.so",
+                "note": "From the config.arm64_v8a APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/",
+                "note": "From the base APK: assets/, whole"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "files/",
+        "note": "Saves"
+      },
+      {
+        "path": "config.txt",
+        "note": "Settings, documented inline"
+      }
+    ]
+  },
+  "steps": [
+    "Copy libpvs_android.so and libc++_shared.so (lib/arm64-v8a/ of the config.arm64_v8a APK) and the base APK's assets/ into switch/pvs_nx/ on the SD card (the repository's tools/prepare_game.sh does this from your APKs).",
+    "Start pvs_nx.nro."
+  ]
+}

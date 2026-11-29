@@ -1,0 +1,74 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Android version of Fruit Ninja Classic+ (Unity), run natively by a loader that recreates the Android layer around the game's own libraries. Needs your own Android copy: the three arm64 libraries and the assets folder from its APK.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/fruitninja/fruitninja_nx.nro",
+    "steps": [
+      {
+        "asset": "fruitninja_nx.nro",
+        "copy": "sdmc:/switch/fruitninja"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Two cursors: blue on the left stick, red on the right; ZL / ZR slice.",
+      "A CPU and RAM overclock makes softlocks in menu transitions much less likely."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/fruitninja",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Fruit Ninja Classic+ 1.0.2 APK",
+        "options": [
+          {
+            "label": "Unzipped from the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "libunity.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "libil2cpp.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's whole assets/ folder"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings: handheld and docked resolution"
+      },
+      {
+        "path": "pointer.cfg",
+        "note": "Stick, mouse and gyro sensitivities"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK (it is a zip) and copy libmain.so, libunity.so and libil2cpp.so from lib/arm64-v8a/ and the assets/ folder to switch/fruitninja/.",
+    "Start it with a title override: hold R while starting an installed game, and open fruitninja_nx.nro."
+  ]
+}

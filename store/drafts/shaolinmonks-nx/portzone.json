@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Mortal Kombat: Shaolin Monks (Xbox) from OpenShao, OAleex's static recompilation, compiled for the Switch and drawn with Vulkan through NVK. Needs your own USA/Europe Xbox disc image or its extracted files.",
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/shaolinmonks/shaolinmonks.nro",
+    "steps": [
+      {
+        "asset": "shaolinmonks.nro",
+        "copy": "sdmc:/switch/shaolinmonks"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Hold Minus and press Plus for the quick menu: cheats, FPS counter, button icons.",
+      "Save at the shrines: stand at one and press R to kneel."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/shaolinmonks",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Mortal Kombat: Shaolin Monks (USA, Europe) (En,Fr,De,Es,It) for the original Xbox",
+        "options": [
+          {
+            "label": "Disc image (.iso, Xbox format)",
+            "files": [
+              {
+                "path": "*.iso"
+              }
+            ]
+          },
+          {
+            "label": "Extracted files",
+            "files": [
+              {
+                "path": "game/default.xbe",
+                "sha256": [
+                  "48240902bf4a04eb89376217c529531032d3370749bcce91a194878cc49db74a"
+                ],
+                "note": "The port checks its SHA-256"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "settings.toml",
+        "note": "Settings"
+      },
+      {
+        "path": "hdd/",
+        "note": "The Xbox hard disk: saves and their backups"
+      },
+      {
+        "path": "cache/",
+        "note": "Compiled shaders and pipelines"
+      },
+      {
+        "path": "mods/",
+        "note": "Mods and language packs from a PC install of OpenShao"
+      },
+      {
+        "path": "logs/",
+        "note": "Logs of the last four runs"
+      },
+      {
+        "path": "photos/",
+        "note": "Photo Mode pictures"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your disc image (.iso) of Mortal Kombat: Shaolin Monks (USA, Europe) to switch/shaolinmonks/, or its extracted files to switch/shaolinmonks/game/.",
+    "Start shaolinmonks.nro with full memory: hold R while starting a game, or use a forwarder."
+  ]
+}

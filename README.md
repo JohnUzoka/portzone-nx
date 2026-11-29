@@ -13,7 +13,8 @@ them, sent from a phone or PC or found on the SD card.
   `switch/` on your SD card. How it works: [docs/using.md](docs/using.md).
 - **Porters**: your port is probably already listed. Add a `portzone.json` to your repository for one-button installs,
   a checklist of the player's files and automatic file placement: [docs/portzone-json.md](docs/portzone-json.md).
-- **Adding a port to the store**: [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Adding a port to the store**: [open an issue](https://github.com/JohnUzoka/portzone-nx/issues/new?template=add-port.yml)
+  with the "Add a port" form; the store lists it. Format reference: [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Building and code**: [docs/development.md](docs/development.md).
 
 ## Legal

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Final Fantasy XIII (Xbox 360), statically recompiled with ReXGlue and drawn with deko3d, with a settings menu for resolution, anti-aliasing and FSR. Needs your own Xbox 360 discs (all three).",
+  "icon": "app/icon/icon.png",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/fnxf_xiii/fnxf_xiii_o3_lto.nro",
+    "steps": [
+      {
+        "asset": "fnxf_xiii.zip",
+        "unzip": "sdmc:/switch",
+        "from": "switch/"
+      }
+    ]
+  },
+  "launch": {
+    "notes": [
+      "The first start compiles the game's shaders on the console: 30-40 minutes. Then reach gameplay, close the game and start it again to precompile about 400 more.",
+      "Press A repeatedly right after starting to show the settings menu again."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/fnxf_xiii/assets",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Final Fantasy XIII for Xbox 360 (Title ID 535107E4, Media ID 602A3E5A): the contents of Discs 1, 2 and 3",
+        "options": [
+          {
+            "label": "The three discs' files, merged",
+            "files": [
+              {
+                "path": "default.xex",
+                "note": "From Disc 1, with the rest of Disc 1, then Disc 2 and Disc 3 copied over it without replacing files"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Extract fnxf_xiii.zip to the root of the SD card. It makes switch/fnxf_xiii/.",
+    "Copy the contents of Disc 1 to switch/fnxf_xiii/assets/.",
+    "Copy the contents of Disc 2, then Disc 3, into the same folder, skipping every file that is already there.",
+    "Start fnxf_xiii_o3_lto.nro and let the first start compile the shaders (30-40 minutes)."
+  ]
+}

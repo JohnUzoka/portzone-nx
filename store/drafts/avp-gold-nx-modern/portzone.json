@@ -1,0 +1,100 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Aliens versus Predator Gold Edition, from the icculus.org source port of the PC game, with twin-stick controls and in-game video messages. Needs the game data from your own PC copy (Steam, GOG or CD).",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/avpgold/AvP_Gold.nro",
+    "steps": [
+      {
+        "asset": "AvP_Gold_Switch_v2026.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "All game data file and folder names must be lowercase."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/avpgold",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Aliens versus Predator Gold Edition game data from your PC install, with lowercase names",
+        "options": [
+          {
+            "label": "Copied from your PC install",
+            "files": [
+              {
+                "path": "avp_huds/",
+                "match": "*.rif",
+                "note": "HUD models"
+              },
+              {
+                "path": "avp_rifs/",
+                "match": "*.rif",
+                "note": "Levels"
+              },
+              {
+                "path": "fastfile/",
+                "markers": [
+                  "common.ffl",
+                  "ffinfo.txt"
+                ],
+                "note": "Textures and sounds; names must be lowercase"
+              },
+              {
+                "path": "language.txt",
+                "note": "Listed in the README's Gold edition file list"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fmvs",
+        "label": "Intro and outro cutscenes",
+        "options": [
+          {
+            "label": "FMVs folder from your install",
+            "files": [
+              {
+                "path": "FMVs/"
+              }
+            ]
+          }
+        ],
+        "required": false
+      },
+      {
+        "id": "music",
+        "label": "CD audio tracks Track02.ogg to Track17.ogg",
+        "options": [
+          {
+            "label": "Music folder",
+            "files": [
+              {
+                "path": "music/",
+                "match": "*.ogg"
+              }
+            ]
+          }
+        ],
+        "required": false
+      }
+    ]
+  },
+  "steps": [
+    "Copy avp_huds/, avp_rifs/ and fastfile/ from your PC install of Aliens versus Predator Gold to switch/avpgold/. All file and folder names must be lowercase.",
+    "Optional: copy FMVs/ for the cutscenes and music/ (Track02.ogg to Track17.ogg) for the CD music.",
+    "Start AvP_Gold.nro with full memory: hold R while starting a game."
+  ]
+}

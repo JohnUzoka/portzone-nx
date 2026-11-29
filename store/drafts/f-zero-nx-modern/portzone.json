@@ -1,0 +1,95 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "F-Zero (SNES) statically recompiled to C and run natively at 60 FPS, with widescreen Mode 7. Needs your own F-Zero (USA) ROM.",
+  "platform": {
+    "original": "SNES",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/fzero/fzero_recomp.nro",
+    "steps": [
+      {
+        "asset": "fzero_recomp.nro",
+        "copy": "sdmc:/switch/fzero"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": false,
+    "notes": [
+      "Overclock the CPU to 1785 MHz (for example with sys-clk) for a steady 60 FPS."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/fzero",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "F-Zero (USA) SNES ROM, headerless or headered (headerless SHA-256 bf16c3c867c58e2ab061c70de9295b6930d63f29f81cc986f5ecae03e0ad18d2)",
+        "options": [
+          {
+            "label": "ROM named fzero.sfc",
+            "files": [
+              {
+                "path": "fzero.sfc"
+              }
+            ]
+          },
+          {
+            "label": "ROM named fzero.smc",
+            "files": [
+              {
+                "path": "fzero.smc"
+              }
+            ]
+          },
+          {
+            "label": "ROM named F-Zero (USA).sfc",
+            "files": [
+              {
+                "path": "F-Zero (USA).sfc"
+              }
+            ]
+          },
+          {
+            "label": "ROM named F-Zero (USA).smc",
+            "files": [
+              {
+                "path": "F-Zero (USA).smc"
+              }
+            ]
+          },
+          {
+            "label": "ROM named F-Zero.sfc",
+            "files": [
+              {
+                "path": "F-Zero.sfc"
+              }
+            ]
+          },
+          {
+            "label": "ROM named F-Zero.smc",
+            "files": [
+              {
+                "path": "F-Zero.smc"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "fzero.srm",
+        "note": "High scores, lap times and progress"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own F-Zero (USA) SNES ROM to switch/fzero/ as fzero.sfc (fzero.smc, F-Zero (USA).sfc and F-Zero.sfc also work).",
+    "Start fzero_recomp.nro from the Homebrew Menu. A CPU overclock to 1785 MHz is strongly recommended for a steady 60 FPS."
+  ]
+}

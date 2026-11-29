@@ -1,0 +1,115 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Legend of Zelda: Twilight Princess from Twilit Realm's Dusklight, drawn with deko3d, with gyro aiming, a mod browser and a randomizer: 30 FPS at stock clocks. Needs your own GameCube or Wii disc image.",
+  "platform": {
+    "original": "GameCube",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/dusklight-aleks/dusklight.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/switch",
+        "from": "switch/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Back up switch/dusklight/ before updating: it holds your saves, settings and mods."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/dusklight",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Twilight Princess, a dump of your GameCube or Wii disc",
+        "options": [
+          {
+            "label": "Disc image (.iso)",
+            "files": [
+              {
+                "path": "*.iso",
+                "note": "Your disc; also accepted in discs/"
+              }
+            ]
+          },
+          {
+            "label": "Disc image (.gcm)",
+            "files": [
+              {
+                "path": "*.gcm",
+                "note": "Your disc; also accepted in discs/"
+              }
+            ]
+          },
+          {
+            "label": "Disc image (.rvz)",
+            "files": [
+              {
+                "path": "*.rvz",
+                "note": "Your disc; also accepted in discs/"
+              }
+            ]
+          },
+          {
+            "label": "Disc image (.wia)",
+            "files": [
+              {
+                "path": "*.wia",
+                "note": "Your disc; also accepted in discs/"
+              }
+            ]
+          },
+          {
+            "label": "Disc image (.gcz)",
+            "files": [
+              {
+                "path": "*.gcz",
+                "note": "Your disc; also accepted in discs/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.json",
+        "note": "Settings"
+      },
+      {
+        "path": "USA/",
+        "note": "Saves, by your disc's region (or EUR/, JAP/)"
+      },
+      {
+        "path": "mods/",
+        "note": "Mods"
+      },
+      {
+        "path": "mod_data/",
+        "note": "Mod data"
+      },
+      {
+        "path": "texture_replacements/",
+        "note": "Texture packs"
+      },
+      {
+        "path": "cache/",
+        "note": "Shader caches and logs"
+      }
+    ]
+  },
+  "steps": [
+    "Extract the release zip and copy its switch folder to the root of the SD card, merging it.",
+    "Copy your disc image (.iso, .gcm, .rvz, .wia or .gcz) to switch/dusklight/.",
+    "Start it with full memory: hold R while starting a game, then pick the port.",
+    "Pick your disc in the list."
+  ]
+}

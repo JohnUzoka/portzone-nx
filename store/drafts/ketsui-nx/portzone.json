@@ -1,0 +1,76 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Ketsui: Kizuna Jigoku Tachi Extra (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d. Needs your own Japanese Xbox 360 disc, converted on a PC.",
+  "icon": "app/ketsui_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ketsui-nx/ketsui.nro",
+    "steps": [
+      {
+        "asset": "ketsui.nro",
+        "copy": "sdmc:/switch/ketsui-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space; the Album does not give the game enough memory.",
+      "The first time you play, it can stutter for a moment in new places while shaders compile."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/ketsui-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Japanese Xbox 360 disc Ketsui Kizuna Jigoku Tachi Extra (465607D1)",
+        "options": [
+          {
+            "label": "ketsui-nx.zip, extracted into switch/",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer makes the game's shaders and the Switch package from your copy, in the browser; nothing is uploaded.",
+      "tool": {
+        "name": "ketsui-nx web installer",
+        "url": "https://chanseyisthebest.github.io/ketsui-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "ketsui.toml",
+        "note": "Settings and each player's buttons"
+      },
+      {
+        "path": "ketsui/",
+        "note": "Saves"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/ketsui-nx-installer/",
+    "Give it your disc image (.iso) or extracted folder and press Create ketsui-nx.zip.",
+    "Extract ketsui-nx.zip into switch/ on the SD card. It makes switch/ketsui-nx/.",
+    "Start it with a title override (hold R while starting an installed game) or a forwarder set to a 39-bit address space."
+  ]
+}

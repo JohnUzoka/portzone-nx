@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "BombSquad Explodinary (Rebombed) by the Square Hair Team, its ARM64 Android build run natively through a wrapper. Needs the Android build from the team's Game Jolt page.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/bse_rebombed_nx/bse_rebombed_nx.nro",
+    "steps": [
+      {
+        "asset": "bse_rebombed_nx.zip",
+        "unzip": "sdmc:/switch/bse_rebombed_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Hold R while opening an installed game, then start it from the Homebrew Menu; from the Album it does not have enough memory."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/bse_rebombed_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "BombSquad Explodinary Android APK (engine build 22824)",
+        "options": [
+          {
+            "label": "APK, any file name ending in .apk",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "BSE_Rebombed.apk in the README"
+              }
+            ],
+            "url": "https://gamejolt.com/games/bse-rebombed/1001581"
+          },
+          {
+            "label": "APK extracted on a computer",
+            "files": [
+              {
+                "path": "lib/arm64-v8a/libmain.so"
+              },
+              {
+                "path": "assets/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the library and game data from the APK, checks every file against the archive's checksums, then deletes the APK.",
+      "done": [
+        "libmain.so",
+        "no_backup/ballistica_files/"
+      ]
+    },
+    "generated": [
+      {
+        "path": "bse_rebombed_nx.cfg",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "trace.txt",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Put bse_rebombed_nx.nro in switch/bse_rebombed_nx/.",
+    "Copy your APK (BSE_Rebombed.apk, any name ending in .apk) to switch/bse_rebombed_nx/.",
+    "Hold R while opening an installed game, then start BombSquad: Explodinary Rebombed from the Homebrew Menu.",
+    "The first start unpacks the game from the APK, checks it and deletes the APK (keep_apk = 1 in bse_rebombed_nx.cfg keeps it)."
+  ]
+}

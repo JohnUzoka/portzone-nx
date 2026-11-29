@@ -1,0 +1,74 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Diablo and its Hellfire expansion on DevilutionX, the source port with engine improvements and bug fixes. Needs DIABDAT.MPQ from your own CD or GOG copy; Hellfire needs its four MPQ files too.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/devilutionx/devilutionx.nro",
+    "steps": [
+      {
+        "asset": "devilutionx_switch_build.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Switch between Diablo and Hellfire in Settings > Game Mode."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/devilutionx",
+    "inputs": [
+      {
+        "id": "diablo",
+        "label": "DIABDAT.MPQ from your Diablo CD or install (GOG or Battle.net)",
+        "options": [
+          {
+            "label": "Copied from your copy",
+            "files": [
+              {
+                "path": "DIABDAT.MPQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hellfire",
+        "label": "Diablo: Hellfire expansion",
+        "options": [
+          {
+            "label": "Hellfire MPQ files",
+            "files": [
+              {
+                "path": "hellfire.mpq"
+              },
+              {
+                "path": "hfmonk.mpq"
+              },
+              {
+                "path": "hfmusic.mpq"
+              },
+              {
+                "path": "hfvoice.mpq"
+              }
+            ]
+          }
+        ],
+        "required": false
+      }
+    ]
+  },
+  "steps": [
+    "Copy DIABDAT.MPQ from your Diablo CD or install folder to switch/devilutionx/.",
+    "For Hellfire, also copy hellfire.mpq, hfmonk.mpq, hfmusic.mpq and hfvoice.mpq there.",
+    "Start devilutionx.nro with full memory: hold R while starting a game."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Pocket Crystal League, the original ARM64 Android build run by a native loader that recreates the Android layer GameMaker needs. Needs your own Pocket Crystal League 3.0.2 APK.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pcl_nx/pcl_nx.nro",
+    "steps": [
+      {
+        "asset": "pcl_nx.nro",
+        "copy": "sdmc:/switch/pcl_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/pcl_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Pocket Crystal League 3.0.2 APK",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libyoyo.so",
+                "note": "From your APK (lib/arm64-v8a/)"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's assets/"
+              },
+              {
+                "path": "*.apk",
+                "note": "Your APK itself (any name ending in .apk)"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings, documented inline"
+      },
+      {
+        "path": "debug.log",
+        "note": "Only with debug_log 1"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/pcl_nx/ on the SD card, next to pcl_nx.nro.",
+    "Start pcl_nx.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

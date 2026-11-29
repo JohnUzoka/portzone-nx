@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Zombotron Re-Boot, the Android version run on Switch through a wrapper that loads the game's own libraries. Needs your own copy of the Android game (its APK).",
+  "icon": "icon.jpg",
+  "banner": "extras/banner.png",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/zombotron_nx/zombotron_nx.nro",
+    "steps": [
+      {
+        "asset": "zombotron_nx.nro",
+        "copy": "sdmc:/switch/zombotron_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space.",
+      "The .so files can also go in a lib/ subfolder."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/zombotron_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Zombotron Re-Boot for Android (the Google Play version is suggested): four libraries and the assets folder from the APK",
+        "options": [
+          {
+            "label": "Copied out of the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "From the APK's lib/arm64-v8a/"
+              },
+              {
+                "path": "libunity.so",
+                "note": "From the APK's lib/arm64-v8a/"
+              },
+              {
+                "path": "libil2cpp.so",
+                "note": "From the APK's lib/arm64-v8a/"
+              },
+              {
+                "path": "lib_burst_generated.so",
+                "note": "From the APK's lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's whole assets folder"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Copy zombotron_nx.nro to switch/zombotron_nx/.",
+    "Open the APK with a zip tool and copy the .so files from lib/arm64-v8a/ to switch/zombotron_nx/.",
+    "Copy the APK's whole assets folder to switch/zombotron_nx/.",
+    "Start zombotron_nx.nro with full memory: hold R while starting a game, or use a forwarder."
+  ]
+}

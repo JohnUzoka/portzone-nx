@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Bangai-O HD: Missile Fury (Xbox Live Arcade), statically recompiled with ReXGlue and drawn with deko3d. Needs your own Xbox 360 copy, converted on a PC.",
+  "icon": "tools/switch/icon/bangaio_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/bangaio-nx/bangaio-nx.nro",
+    "steps": [
+      {
+        "asset": "bangaio-nx.nro",
+        "copy": "sdmc:/switch/bangaio-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Settings (docked resolution, SMAA, language) are in renut.toml; making the package again writes a fresh one."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/bangaio-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox Live Arcade package (title 58410AF2)",
+        "options": [
+          {
+            "label": "bangaio-nx.zip, extracted to the SD root",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "deko3d_shaders.bin",
+                "note": "The shaders compiled for the Switch"
+              },
+              {
+                "path": "pipeline_list.bin",
+                "note": "Pipelines built at start"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer makes the game's shaders and the Switch package from your copy, in the browser; nothing is uploaded.",
+      "tool": {
+        "name": "bangaio-nx web installer",
+        "url": "https://chanseyisthebest.github.io/bangaio-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "renut.toml",
+        "note": "Settings, written by the installer"
+      },
+      {
+        "path": "logs/rex/rex_stderr.log",
+        "note": "Kept for crash reports"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/bangaio-nx-installer/",
+    "Give it your package (Content/0000000000000000/58410AF2/000D0000/) or the folder you extracted it to, and press Create bangaio-nx.zip.",
+    "Extract bangaio-nx.zip to the root of the SD card. It makes switch/bangaio-nx/.",
+    "Start switch/bangaio-nx/bangaio-nx.nro from the Homebrew Menu with a title takeover: hold R while starting a game."
+  ]
+}

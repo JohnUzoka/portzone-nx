@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic the Hedgehog (2006, Xbox 360) from Marathon Recompiled, a static recompilation, built for the Switch. Needs your own Xbox 360 copy.",
+  "icon": "MarathonRecomp/res/switch_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/MarathonRecomp/MarathonRecomp.nro",
+    "steps": [
+      {
+        "asset": "MarathonRecomp.nro",
+        "copy": "sdmc:/switch/MarathonRecomp"
+      }
+    ]
+  },
+  "launch": {
+    "notes": [
+      "Recommended overclock: 1428 MHz CPU.",
+      "Resolution can be changed in resolutions.txt."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/MarathonRecomp",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Your Xbox 360 game files",
+        "options": [
+          {
+            "label": "Game folder",
+            "files": [
+              {
+                "path": "game/",
+                "note": "The game's files",
+                "markers": [
+                  "default.xex",
+                  "win32/",
+                  "xenon/"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "resolutions.txt",
+        "note": "Resolution settings"
+      }
+    ]
+  },
+  "steps": [
+    "Put your game's files in switch/MarathonRecomp/game/ on the SD card (default.xex, win32/ and xenon/).",
+    "Start MarathonRecomp.nro."
+  ]
+}

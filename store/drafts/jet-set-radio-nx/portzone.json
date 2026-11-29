@@ -1,0 +1,68 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Jet Set Radio, the Android version (1.0.7) run natively on Switch through an android32 wrapper, at 60 FPS. Needs your own Android APK and OBB of version 1.0.7.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/jsr_nx/jsr_nx.nro",
+    "steps": [
+      {
+        "asset": "JSR_NX.zip",
+        "unzip": "sdmc:/switch",
+        "from": "JSR_NX_Release_GitHub/switch/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Needs a dedicated forwarder made for switch/jsr_nx/jsr_nx.nro (in Sphaira: Homebrew > Jet Set Radio > Install Forwarder); start its own HOME menu icon and follow the launcher to install the 32-bit payload. Title takeover from hbmenu does not work.",
+      "Settings are in config.ini, written at the first start."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/jsr_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Jet Set Radio for Android 1.0.7 (versionCode 7, com.sega.jetsetradio): its APK and OBB",
+        "options": [
+          {
+            "label": "APK and OBB",
+            "files": [
+              {
+                "path": "jsr.apk",
+                "note": "Your APK"
+              },
+              {
+                "path": "obb/main.7.com.sega.jetsetradio.obb",
+                "note": "Your expansion file"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start extracts the game's resources from your APK and OBB; don't interrupt it."
+    },
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings, written at the first start"
+      }
+    ]
+  },
+  "steps": [
+    "Extract the release zip and copy its switch folder to the root of the SD card. It makes switch/jsr_nx/.",
+    "Copy your Jet Set Radio 1.0.7 APK to switch/jsr_nx/ as jsr.apk.",
+    "Copy main.7.com.sega.jetsetradio.obb to switch/jsr_nx/obb/.",
+    "Make a forwarder for switch/jsr_nx/jsr_nx.nro (Sphaira: Homebrew > Jet Set Radio > Install Forwarder), start it from its HOME menu icon and follow the launcher to install the 32-bit payload."
+  ]
+}

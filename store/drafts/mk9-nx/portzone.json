@@ -1,0 +1,80 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Mortal Kombat Komplete Edition (Xbox 360) statically recompiled with the ReXGlue SDK and drawn with deko3d. Needs your own Xbox 360 disc as a plain .iso, converted on a PC by the web installer.",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/mk9-nx/mk9-nx.nro",
+    "steps": [
+      {
+        "asset": "mk9.nro",
+        "copy": "sdmc:/switch/mk9-nx",
+        "name": "mk9-nx.nro"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Hold ZR, then press +, then Up (performance), Right (settings), Down (log), Left (achievements) or ZL (controllers).",
+      "A forwarder or Sphaira must start mk9-nx.nro."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/mk9-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Game files made by the web installer from your Xbox 360 disc",
+        "options": [
+          {
+            "label": "mk9-nx.zip, extracted into switch/",
+            "files": [
+              {
+                "path": "game_root/",
+                "note": "The game files from your disc"
+              },
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your disc"
+              },
+              {
+                "path": "deko3d_shaders.bin",
+                "note": "The shaders compiled for the Switch"
+              },
+              {
+                "path": "pipeline_list.bin",
+                "note": "The pipelines the game builds at start"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page checks your disc in the browser, downloads the Switch build and makes the shaders and the game folder from your files.",
+      "tool": {
+        "name": "mk9-nx web installer",
+        "url": "https://thorhax.github.io/mk9-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "mk9.toml",
+        "note": "Settings, written at the first start (user_language sets the language)"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://thorhax.github.io/mk9-nx-installer/",
+    "Choose a plain .iso of your Xbox 360 disc (not CCI, GOD or ZAR) or a folder you extracted it into, and press Create mk9-nx.zip. Making the shaders takes about 12 minutes on an 8-core PC.",
+    "Extract mk9-nx.zip (about 7 GB) into switch/ on the SD card. It makes switch/mk9-nx/.",
+    "Start mk9-nx.nro with full memory: hold R while starting a game, or use a forwarder with full memory."
+  ]
+}

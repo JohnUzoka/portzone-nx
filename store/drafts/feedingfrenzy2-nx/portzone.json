@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Feeding Frenzy 2: Shipwreck Showdown (Xbox Live Arcade), statically recompiled with ReXGlue and drawn with deko3d. Needs your own Xbox 360 copy, converted on a PC.",
+  "icon": "docs/icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/feedingfrenzy2-nx/feedingfrenzy2.nro",
+    "steps": [
+      {
+        "asset": "feedingfrenzy2.nro",
+        "copy": "sdmc:/switch/feedingfrenzy2-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space; the Album does not give the game enough memory.",
+      "Hold A+B+X+Y+L+R for the game menu (+ closes it).",
+      "The first time you play, it can stutter for a moment at the start while shaders compile."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/feedingfrenzy2-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox Live Arcade content package (5841088C)",
+        "options": [
+          {
+            "label": "feedingfrenzy2-nx.zip, extracted into switch/",
+            "files": [
+              {
+                "path": "game_root.nxpack",
+                "note": "The game's files, packed"
+              },
+              {
+                "path": "game_root.nxidx",
+                "note": "Index of the pack"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer makes the game's shaders and the Switch package from your copy, in the browser; nothing is uploaded.",
+      "tool": {
+        "name": "feedingfrenzy2-nx web installer",
+        "url": "https://chanseyisthebest.github.io/feedingfrenzy2-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "feedingfrenzy2.toml",
+        "note": "Settings; delete it to get the defaults back"
+      },
+      {
+        "path": "logs/rex/rex_crash.log",
+        "note": "Written only after a crash"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/feedingfrenzy2-nx-installer/",
+    "Give it the content package (Content/0000000000000000/5841088C/000D0000/D4F5B380AAE1D2A5DDF4359A318CE7F4DDE35C9958) or a folder that holds it, and press Create feedingfrenzy2-nx.zip.",
+    "Extract feedingfrenzy2-nx.zip into switch/ on the SD card. It makes switch/feedingfrenzy2-nx/.",
+    "Start it with a title override (hold R while starting an installed game) or a forwarder set to a 39-bit address space."
+  ]
+}

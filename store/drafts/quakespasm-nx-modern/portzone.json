@@ -1,0 +1,98 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Quake on QuakespasmNX, the Switch port of the Quakespasm source port, with OGG and MP3 music, mods and gyro aiming. Needs pak0.pak and pak1.pak from your own copy, or the shareware pak0.pak.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/quakespasm/quakespasmnx.nro",
+    "steps": [
+      {
+        "asset": "quakespasmnx_build.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "With more game folders than id1, a mod select menu opens at start.",
+      "If it crashes, look for error.log in switch/quakespasm/."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/quakespasm",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Quake pak files, lowercase names",
+        "options": [
+          {
+            "label": "Full version",
+            "files": [
+              {
+                "path": "id1/pak0.pak"
+              },
+              {
+                "path": "id1/pak1.pak"
+              }
+            ]
+          },
+          {
+            "label": "Shareware",
+            "files": [
+              {
+                "path": "id1/pak0.pak"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hipnotic",
+        "label": "Mission Pack 1: Scourge of Armagon",
+        "options": [
+          {
+            "label": "From your install's hipnotic folder",
+            "files": [
+              {
+                "path": "hipnotic/pak0.pak"
+              }
+            ]
+          }
+        ],
+        "required": false
+      },
+      {
+        "id": "rogue",
+        "label": "Mission Pack 2: Dissolution of Eternity",
+        "options": [
+          {
+            "label": "From your install's rogue folder",
+            "files": [
+              {
+                "path": "rogue/pak0.pak"
+              }
+            ]
+          }
+        ],
+        "required": false
+      }
+    ],
+    "generated": [
+      {
+        "path": "id1/config.cfg",
+        "note": "Settings, in the release zip"
+      }
+    ]
+  },
+  "steps": [
+    "Copy pak0.pak and pak1.pak from your Quake install (pak0.pak alone for the shareware version) to switch/quakespasm/id1/. Keep the names lowercase.",
+    "Optional: copy hipnotic/pak0.pak and rogue/pak0.pak for the mission packs, and music into a music folder inside each game folder (id1/music/).",
+    "Start quakespasmnx.nro with full memory: hold R while starting a game."
+  ]
+}

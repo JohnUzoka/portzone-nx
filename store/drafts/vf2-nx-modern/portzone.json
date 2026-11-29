@@ -1,0 +1,49 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Virtua Fighter 2 (Sega Model 2A) statically recompiled to native code, with 16:9 widescreen. Needs your own MAME vf2.zip.",
+  "platform": {
+    "original": "Arcade",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/vf2/vf2.nro",
+    "steps": [
+      {
+        "asset": "vf2.nro",
+        "copy": "sdmc:/switch/vf2"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Plus and Minus together open the menu (SCREEN: 16:9 or 4:3)."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/vf2",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "MAME vf2 ROM set (Virtua Fighter 2)",
+        "options": [
+          {
+            "label": "MAME vf2.zip",
+            "files": [
+              {
+                "path": "vf2.zip"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own MAME vf2.zip (set vf2) to switch/vf2/.",
+    "Start vf2.nro with full memory: hold R while starting a game."
+  ]
+}

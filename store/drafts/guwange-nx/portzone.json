@@ -1,0 +1,72 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Guwange (Xbox Live Arcade) with its Title Update #1, statically recompiled with ReXGlue and drawn with deko3d. Needs your own Xbox 360 copy and title update, converted on a PC.",
+  "icon": "app/guwange_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/guwange-nx/guwange.nro",
+    "steps": [
+      {
+        "asset": "guwange.nro",
+        "copy": "sdmc:/switch/guwange-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space; the Album does not give the game enough memory.",
+      "The first time you play, it can stutter for a moment in new places while shaders compile."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/guwange-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox Live Arcade package (58410A78) and Title Update #1",
+        "options": [
+          {
+            "label": "guwange-nx.zip, extracted into switch/",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files with the title update's"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer makes the game's shaders and the Switch package from your copy, in the browser; nothing is uploaded.",
+      "tool": {
+        "name": "guwange-nx web installer",
+        "url": "https://chanseyisthebest.github.io/guwange-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "guwange.toml",
+        "note": "Settings and each player's buttons"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/guwange-nx-installer/",
+    "Give it the game and its Title Update #1 (the two package files or their folders) and press Create guwange-nx.zip.",
+    "Extract guwange-nx.zip into switch/ on the SD card. It makes switch/guwange-nx/.",
+    "Start it with a title override (hold R while starting an installed game) or a forwarder set to a 39-bit address space."
+  ]
+}

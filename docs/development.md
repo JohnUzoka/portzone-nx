@@ -60,7 +60,7 @@ Copies of PortZone already out there offer it as an update. Mark test builds as 
 No server: the store is static files in `store/`, and every build is downloaded from the port's own GitHub release.
 
 ```text
-store/ports.json                   every listed port (added by pull request, see CONTRIBUTING.md)
+store/ports.json                   every listed port (added from "Add a port" issues, see CONTRIBUTING.md)
 store/schema/ports.schema.json     one ports.json entry
 store/schema/portzone.schema.json  a port's own portzone.json (guide: docs/portzone-json.md)
 store/drafts/<id>/portzone.json    portzone.json files waiting for their porter

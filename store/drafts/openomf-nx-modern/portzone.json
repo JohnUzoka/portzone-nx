@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "One Must Fall: 2097 on OpenOMF, the open-source remake of the engine, with the game's freeware resource files included in the release.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/openomf/openomf.nro",
+    "steps": [
+      {
+        "asset": "openomf-switch-v0.8.7.zip",
+        "unzip": "sdmc:/switch"
+      }
+    ]
+  },
+  "steps": [
+    "Start openomf.nro from the Homebrew Menu, preferably with full memory (hold R while starting a game)."
+  ]
+}

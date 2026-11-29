@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Papa Pear Saga, the original ARM64 Android build run by a native loader that recreates the Android layer the King engine needs. Needs your own Papa Pear Saga 1.121.6 APK.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/papapearsaga/papapear_nx.nro",
+    "steps": [
+      {
+        "asset": "papapear_nx.nro",
+        "copy": "sdmc:/switch/papapearsaga"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/papapearsaga",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Papa Pear Saga 1.121.6 APK",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libpapapearsaga.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's assets/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "pointer.cfg",
+        "note": "Stick, mouse and gyro sensitivities"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/papapearsaga/ on the SD card, next to papapear_nx.nro.",
+    "Start papapear_nx.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

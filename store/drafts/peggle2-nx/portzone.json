@@ -1,0 +1,81 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Peggle 2 (Xbox Live Arcade) with the PS4 Magical Masters Edition content, statically recompiled with ReXGlue and drawn on deko3d. Needs your own Xbox 360 package and the PS4 Magical Masters Edition base package, converted on a PC.",
+  "icon": "app/icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/peggle2-nx/peggle2.nro",
+    "steps": [
+      {
+        "asset": "peggle2.nro",
+        "copy": "sdmc:/switch/peggle2-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space.",
+      "Album applet mode does not give the game enough memory.",
+      "The first start after installing or updating can stutter for a moment while shaders compile."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/peggle2-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox 360 package (58411436) and PS4 base package (CUSA00743)",
+        "options": [
+          {
+            "label": "peggle2-nx.zip from the installer, extracted",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root.nxpack",
+                "note": "The game's files, packed"
+              },
+              {
+                "path": "game_root.nxidx",
+                "note": "Index of the pack"
+              },
+              {
+                "path": "peggle2_hd.pack",
+                "note": "The PS4 content"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page converts the PS4 content, makes the shaders and packs the game files, in the browser.",
+      "tool": {
+        "name": "peggle2-nx web installer",
+        "url": "https://chanseyisthebest.github.io/peggle2-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "peggle2.toml",
+        "note": "Settings; delete it for the defaults"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/peggle2-nx-installer/",
+    "Give it your Xbox 360 package (2452FB99DD4F3E052C919B780FEAE8F8E8281CF058, or the whole 58411436 folder) and your PS4 base package (CUSA00743), then press Create peggle2-nx.zip.",
+    "Extract peggle2-nx.zip into switch/ on the SD card.",
+    "Start it with full memory (hold R while starting an installed game) or a forwarder."
+  ]
+}

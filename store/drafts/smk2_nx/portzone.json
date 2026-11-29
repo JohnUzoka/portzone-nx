@@ -1,0 +1,67 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Bloons Supermonkey 2, the original ARM64 Android build run by a native loader. Needs your own Bloons Supermonkey 2 1.10 APK (com.ninjakiwi.supermonkey).",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/smk_nx/smk_nx.nro",
+    "steps": [
+      {
+        "asset": "smk_nx.nro",
+        "copy": "sdmc:/switch/smk_nx"
+      }
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/smk_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Bloons Supermonkey 2 1.10 APK",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libnative.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "Assets/",
+                "note": "The APK's whole assets/ folder"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings: portrait rotation, language"
+      },
+      {
+        "path": "saves.txt",
+        "note": "Save edits, all commented out"
+      },
+      {
+        "path": "pointer.cfg",
+        "note": "Stick, mouse and gyro sensitivities"
+      },
+      {
+        "path": "Profile.save",
+        "note": "Your save"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/smk_nx/ on the SD card, next to smk_nx.nro.",
+    "Start smk_nx.nro."
+  ]
+}

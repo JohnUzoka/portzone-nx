@@ -1,0 +1,74 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Ultra Street Fighter IV (Xbox 360) statically recompiled with the ReXGlue SDK and drawn with deko3d. Needs your own Xbox 360 disc as a plain .iso, converted on a PC by the web installer.",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/usf4-nx/usf4.nro",
+    "steps": [
+      {
+        "asset": "usf4.nro",
+        "copy": "sdmc:/switch/usf4-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Fights hold 60 FPS with the CPU at 1785 MHz and the GPU at 768 MHz."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/usf4-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Game files made by the web installer from your Xbox 360 disc",
+        "options": [
+          {
+            "label": "usf4-nx.zip, extracted into switch/",
+            "files": [
+              {
+                "path": "game_root/",
+                "note": "The game files from your disc"
+              },
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your disc"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page checks your disc in the browser, downloads the Switch build and makes the shaders and the game folder from your files.",
+      "tool": {
+        "name": "usf4-nx web installer",
+        "url": "https://thorhax.github.io/usf4-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "usf4.toml",
+        "note": "Settings, written at the first start"
+      },
+      {
+        "path": "deko3d_shaders.bin",
+        "note": "Shaders compiled while you play"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://thorhax.github.io/usf4-nx-installer/",
+    "Choose a plain .iso of your Xbox 360 disc (about 8.7 GB; not CCI, GOD or ZAR) or a folder you extracted it into, and press Create usf4-nx.zip.",
+    "Extract usf4-nx.zip (about 8 GB) into switch/ on the SD card. It makes switch/usf4-nx/.",
+    "Start usf4.nro with full memory: hold R while starting a game, or use a forwarder with full memory."
+  ]
+}

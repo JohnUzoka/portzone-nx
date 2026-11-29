@@ -1,0 +1,97 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Ridge Racer 6 (Xbox 360), statically recompiled with ReXGlue and drawn by reNut's renderer on deko3d. Needs your own Xbox 360 disc, converted on a PC; the DLC packs are optional.",
+  "icon": "tools/switch/icon/rr6_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/rr6-nx/rr6-nx.nro",
+    "steps": [
+      {
+        "asset": "rr6-nx.nro",
+        "copy": "sdmc:/switch/rr6-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space.",
+      "Keep switch/rr6-nx/renut/B13EBABEBABEBABE: it holds your save.",
+      "Hold A+B+X+Y+L+R for the game menu."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/rr6-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox 360 disc (image or extracted folder)",
+        "options": [
+          {
+            "label": "rr6-nx.zip from the installer, extracted",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files, packed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "DLC packs, made into dlc/ by the installer",
+        "required": false,
+        "options": [
+          {
+            "label": "dlc/ from the installer",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "The DLC"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page makes and compiles the shaders, packs the game files and re-encodes music to Opus and movies to H.265, in the browser.",
+      "tool": {
+        "name": "rr6-nx web installer",
+        "url": "https://chanseyisthebest.github.io/rr6-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "config.toml",
+        "note": "Settings from the game menu"
+      },
+      {
+        "path": "renut/",
+        "note": "Saves"
+      },
+      {
+        "path": "logs/",
+        "note": "Crash logs"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/rr6-nx-installer/",
+    "Choose your disc image or extracted folder, then any DLC packages, and press Create rr6-nx.zip.",
+    "Extract rr6-nx.zip to the root of the SD card. It makes switch/rr6-nx/.",
+    "In Sphaira, find Ridge Racer 6, press X, choose Install Forwarder, set Address Space to 39-bit, choose Create Forwarder, and start the game from the Home Screen."
+  ]
+}

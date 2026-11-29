@@ -1,0 +1,79 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Warcraft II on Wargus and the Stratagus engine 3.3.2, with controller and touch controls. Needs the data extracted on a PC by Wargus 3.3.2 from your own CD or GOG copy of Warcraft II.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/wargus/wargus.nro",
+    "steps": [
+      {
+        "asset": "wargus.nro",
+        "copy": "sdmc:/switch/wargus"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/wargus",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Warcraft II data extracted by Wargus 3.3.2 on a PC",
+        "options": [
+          {
+            "label": "Extracted folders",
+            "files": [
+              {
+                "path": "campaigns/"
+              },
+              {
+                "path": "graphics/"
+              },
+              {
+                "path": "maps/"
+              },
+              {
+                "path": "music/"
+              },
+              {
+                "path": "sounds/"
+              },
+              {
+                "path": "videos/"
+              },
+              {
+                "path": "scripts/wc2-config.lua"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The Wargus 3.3.2 setup on a PC extracts and converts the game's graphics, sounds, music and videos.",
+      "tool": {
+        "name": "Wargus 3.3.2",
+        "url": "https://github.com/Wargus/wargus/releases"
+      }
+    },
+    "generated": [
+      {
+        "path": "wc2/",
+        "note": "preferences.lua (cursor speed, filtering) and saves"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, install Wargus 3.3.2 and point its setup at your Warcraft II CD or GOG folder to extract the data.",
+    "Copy campaigns/, graphics/, maps/, music/, sounds/, videos/ and scripts/wc2-config.lua to switch/wargus/.",
+    "Start wargus.nro with full memory: hold R while starting a game."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Legend of Zelda: The Minish Cap from the decompilation's native port, with widescreen, a second-screen companion, a randomizer and RetroAchievements. Needs your own USA Game Boy Advance ROM.",
+  "banner": "docs/screenshots/hero/01_hero_dual.jpg",
+  "platform": {
+    "original": "Game Boy Advance",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/tmc/tmc_aleks_ultimate_nx.nro",
+    "steps": [
+      {
+        "asset": "tmc_aleks_ultimate_nx.nro",
+        "copy": "sdmc:/switch/tmc"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Keep the .nro's name: the in-app updater replaces that file."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/tmc",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "The Minish Cap, USA Game Boy Advance ROM (header BZME)",
+        "options": [
+          {
+            "label": "ROM (.gba)",
+            "files": [
+              {
+                "path": "*.gba",
+                "note": "Any name; found by its header"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "tmc.sav",
+        "note": "The game's save, in emulator byte order"
+      },
+      {
+        "path": "tmc.sav.bak",
+        "note": "A copy of the save, taken at each start"
+      }
+    ]
+  },
+  "steps": [
+    "Copy tmc_aleks_ultimate_nx.nro to switch/tmc/, keeping its name.",
+    "Copy your USA ROM (.gba) to the same folder.",
+    "Start it from the Homebrew Menu, preferably over a game (hold R)."
+  ]
+}

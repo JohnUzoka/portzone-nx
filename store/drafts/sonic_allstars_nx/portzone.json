@@ -1,0 +1,79 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic & SEGA All-Stars Racing, its 32-bit Android build run natively through a wrapper, with console-style buttons, 60 FPS and two-player split screen. Needs your own Android 1.0.1 APK and its expansion file.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sonic_allstars_nx/sonic_allstars_nx.nro",
+    "steps": [
+      {
+        "asset": "sonic_allstars_nx.zip",
+        "unzip": "sdmc:/switch/sonic_allstars_nx",
+        "from": "sonic_allstars_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Make a forwarder in sphaira (Homebrew, the port, Install Forwarder) and start the game from that HOME menu icon only. The first start installs the 32-bit game program for that icon (an ExeFS override in atmosphere/contents/) and restarts.",
+      "To remove it, delete the exefs.nsp the launcher wrote (title_id.txt in the folder says which icon) and uninstall the forwarder."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sonic_allstars_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Sonic & SEGA All-Stars Racing 1.0.1 for Android (com.sega.ssasr, versionCode 20): APK and expansion file",
+        "options": [
+          {
+            "label": "APK and OBB",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "com.sega.ssasr-1.0.1.apk in the README"
+              },
+              {
+                "path": "main.20.com.sega.ssasr.obb",
+                "note": "The expansion file; read where it is"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks libssasr.so from the APK; the game's data is read where it is.",
+      "done": [
+        "libssasr.so"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "data/",
+        "note": "Saves in data/files/, player 2's in data/p2/files/"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Put sonic_allstars_nx.nro in switch/sonic_allstars_nx/.",
+    "Copy your APK (com.sega.ssasr-1.0.1.apk) and expansion file (main.20.com.sega.ssasr.obb, or the .zip it came in) to switch/sonic_allstars_nx/. Names do not matter; nothing needs unpacking.",
+    "In sphaira: Homebrew > Sonic & SEGA All-Stars Racing > Install Forwarder.",
+    "Start the new icon on the HOME menu. The first start installs the 32-bit program, restarts and unpacks libssasr.so from the APK."
+  ]
+}

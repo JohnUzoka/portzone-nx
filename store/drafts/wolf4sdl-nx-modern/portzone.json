@@ -1,0 +1,68 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Wolfenstein 3D on Wolf4SDL with SDL2, dual-analog controls and the shareware episode built in. The full game needs the .wl6 files from your own copy.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/wolf4sdl/Wolf4SDL.nro",
+    "steps": [
+      {
+        "asset": "wolf4sdl_switch_release.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": false
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/wolf4sdl",
+    "inputs": [
+      {
+        "id": "full",
+        "label": "Full version data files from your Wolfenstein 3D",
+        "options": [
+          {
+            "label": "Copied from your install",
+            "files": [
+              {
+                "path": "audiohed.wl6"
+              },
+              {
+                "path": "audiot.wl6"
+              },
+              {
+                "path": "gamemaps.wl6"
+              },
+              {
+                "path": "maphead.wl6"
+              },
+              {
+                "path": "vgadict.wl6"
+              },
+              {
+                "path": "vgagraph.wl6"
+              },
+              {
+                "path": "vgahead.wl6"
+              },
+              {
+                "path": "vswap.wl6"
+              }
+            ]
+          }
+        ],
+        "required": false
+      }
+    ]
+  },
+  "steps": [
+    "Optional: copy the .wl6 files of your full Wolfenstein 3D to switch/wolf4sdl/. Without them the built-in shareware episode plays.",
+    "Start Wolfenstein 3D from the Homebrew Menu."
+  ]
+}

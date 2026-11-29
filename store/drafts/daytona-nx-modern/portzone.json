@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Daytona USA (Sega Model 2) statically recompiled to native code, with 16:9 widescreen. Needs your own MAME daytona.zip, Revision A.",
+  "platform": {
+    "original": "Arcade",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/daytona/daytona.nro",
+    "steps": [
+      {
+        "asset": "daytona.nro",
+        "copy": "sdmc:/switch/daytona"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Plus and Minus together open the menu (steering curve, 16:9 or 4:3)."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/daytona",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "MAME daytona ROM set (Daytona USA, Revision A, 1994)",
+        "options": [
+          {
+            "label": "MAME daytona.zip",
+            "files": [
+              {
+                "path": "daytona.zip"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "steering.bin",
+        "note": "The steering setting"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own MAME daytona.zip (Revision A) to switch/daytona/.",
+    "Start daytona.nro with full memory: hold R while starting a game."
+  ]
+}

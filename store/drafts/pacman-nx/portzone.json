@@ -1,0 +1,98 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "PAC-MAN Championship Edition DX+ (Xbox 360), statically recompiled with ReXGlue and drawn on deko3d. Needs your own Xbox 360 copy and its Title Update 3, converted on a PC; the All-in-One Pack DLC is optional.",
+  "icon": "tools/switch/icon/pacman_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pacman-nx/pacman-nx.nro",
+    "steps": [
+      {
+        "asset": "pacman-nx.nro",
+        "copy": "sdmc:/switch/pacman-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space.",
+      "Album applet mode does not give the game enough memory.",
+      "The first start after installing or updating can stutter for a moment while shaders compile.",
+      "Hold A+B+X+Y+L+R for the game menu."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/pacman-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox 360 package (58410A8C) and Title Update 3",
+        "options": [
+          {
+            "label": "pacman-nx.zip from the installer, extracted",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files with Title Update 3's default.xexp"
+              },
+              {
+                "path": "update/",
+                "note": "Title Update 3's other files"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "All-in-One Pack DLC, made into dlc/ by the installer",
+        "required": false,
+        "options": [
+          {
+            "label": "dlc/ from the installer",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "The DLC, read in place"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page makes the shaders from your copy, packs the game files (LZ4) and re-encodes the music to Opus, in the browser.",
+      "tool": {
+        "name": "pacman-nx web installer",
+        "url": "https://chanseyisthebest.github.io/pacman-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "pacman.toml",
+        "note": "Settings"
+      },
+      {
+        "path": "renut/",
+        "note": "Saves"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/pacman-nx-installer/",
+    "Add your game, Title Update 3 and the DLC if you have it (package files or extracted folders) and press Create pacman-nx.zip.",
+    "Extract pacman-nx.zip into switch/ on the SD card.",
+    "Start it with full memory (hold R while starting an installed title) or a forwarder."
+  ]
+}

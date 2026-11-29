@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Quake II on Yamagi Quake II (NXQuake2), with all renderers, the official mission packs' game code and gyro aiming. Needs the pak files from your own PC copy.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/nxquake2/nxquake2.nro",
+    "steps": [
+      {
+        "asset": "nxquake2_build.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/nxquake2",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Quake II pak files from your PC copy",
+        "options": [
+          {
+            "label": "Copied from your install",
+            "files": [
+              {
+                "path": "baseq2/pak0.pak"
+              },
+              {
+                "path": "baseq2/pak1.pak"
+              },
+              {
+                "path": "baseq2/pak2.pak"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "baseq2/config.cfg",
+        "note": "Settings, in the release zip"
+      }
+    ]
+  },
+  "steps": [
+    "Copy pak0.pak, pak1.pak and pak2.pak from your Quake II install's baseq2 folder to switch/nxquake2/baseq2/.",
+    "For the mission packs, copy their files into the matching folders (xatrix/, rogue/, zaero/).",
+    "Start nxquake2.nro from the Homebrew Menu."
+  ]
+}

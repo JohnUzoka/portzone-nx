@@ -1,0 +1,72 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Poker Smash (Xbox Live Arcade), statically recompiled with ReXGlue and drawn on deko3d. Needs your own copy of the game and its Title Update #1, converted on a PC; the DLC is optional.",
+  "icon": "tools/switch/icon/pokersmash_icon_game.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pokersmash-nx/pokersmash-nx.nro",
+    "steps": [
+      {
+        "asset": "pokersmash-nx.nro",
+        "copy": "sdmc:/switch/pokersmash-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/pokersmash-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox Live Arcade package or extracted folder and Title Update #1",
+        "options": [
+          {
+            "label": "pokersmash-nx.zip from the installer, extracted",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page makes the shaders, packs the game files and re-encodes the sounds to Opus, in the browser.",
+      "tool": {
+        "name": "pokersmash-nx web installer",
+        "url": "https://chanseyisthebest.github.io/pokersmash-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "pokersmash.toml",
+        "note": "Settings"
+      },
+      {
+        "path": "logs/",
+        "note": "Crash reports"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/pokersmash-nx-installer/",
+    "Give it your game package or extracted game folder, Title Update #1, and the DLC packs if you have them.",
+    "Extract the pokersmash-nx.zip it downloads to the root of the SD card and follow the page's steps.",
+    "Start pokersmash-nx.nro with full memory."
+  ]
+}

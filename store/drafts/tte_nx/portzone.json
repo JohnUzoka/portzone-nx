@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Ticket to Earth, the original ARM64 Android build run by a native loader that recreates the Android layer Unity needs. Needs your own Ticket to Earth 1.6.31 APK and its expansion file.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ticket_to_earth/tte.nro",
+    "steps": [
+      {
+        "asset": "tte.nro",
+        "copy": "sdmc:/switch/ticket_to_earth"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/ticket_to_earth",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Ticket to Earth 1.6.31 (versionCode 213) APK and its expansion file",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libunity.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libil2cpp.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "main.213.com.robot_circus.TTE.obb",
+                "note": "The expansion file"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's assets/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings; reclaim_obb 1 truncates the .obb once merged"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/ticket_to_earth/ on the SD card, next to tte.nro.",
+    "Start tte.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

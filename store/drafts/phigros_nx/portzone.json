@@ -1,0 +1,69 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Phigros, the original ARM64 Android build run by a native loader that recreates the Android layer Unity needs. Needs your own Phigros 3.19.5 APK and its asset packs.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/phigros/phigros_nx.nro",
+    "steps": [
+      {
+        "asset": "phigros_nx.nro",
+        "copy": "sdmc:/switch/phigros"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/phigros",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Phigros 3.19.5 APK",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libunity.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libil2cpp.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libnativeaudioe7.so",
+                "note": "From your APK"
+              },
+              {
+                "path": "assets/",
+                "note": "The assets/ folders of base.apk, split_UnityDataAssetPack.apk and split_UnityStreamingAssetsPack.apk combined, about 2.5 GB",
+                "markers": [
+                  "bin/Data/",
+                  "aa/"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Unzip base.apk, split_UnityDataAssetPack.apk and split_UnityStreamingAssetsPack.apk on a PC and combine their assets/ folders (about 2.5 GB).",
+    "Copy libmain.so, libunity.so and libil2cpp.so (from lib/arm64-v8a/), libnativeaudioe7.so and the combined assets/ into switch/phigros/ on the SD card.",
+    "Start phigros_nx.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}
