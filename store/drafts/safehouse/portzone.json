@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Native ports of Sly Cooper and the Thievius Raccoonus and Sly 2: Band of Thieves, with Sly 3 early in development, in the SafeHouse launcher, which installs each game from its disc image. Needs your own PlayStation 2 disc images.",
+  "icon": "launcher/assets/safehouse-icon.png",
+  "platform": { "original": "PlayStation 2", "runs_on": ["switch"] },
+  "install": {
+    "binary": "sdmc:/switch/SafeHouse/SafeHouse.nro",
+    "steps": [{ "asset": "SafeHouse.nro", "copy": "sdmc:/switch/SafeHouse" }]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/SafeHouse",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "A PlayStation 2 disc image of Sly Cooper and the Thievius Raccoonus (USA, Europe, Japan, Korea), Sly 2: Band of Thieves (USA, Europe v1.00 or v2.01, Japan, Korea) or Sly 3 (USA)",
+        "options": [
+          { "label": "Disc image (.iso)", "files": [{ "path": "*.iso", "note": "An uncompressed image of your whole disc" }] },
+          { "label": "Disc image (.chd)", "files": [{ "path": "*.chd", "note": "Your disc, compressed" }] }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The launcher checks the image (the game, the region, completeness and free space) and installs the game from it."
+    }
+  },
+  "steps": [
+    "Copy the disc image (.iso or .chd) of your own Sly Cooper game to switch/SafeHouse/ on the SD card.",
+    "Start SafeHouse.nro, pick the game, choose Install and select the image.",
+    "Choose Play."
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Heroes of Might and Magic II on fheroes2, an open-source engine written from scratch with many improvements. Needs the DATA folder (and ANIM, MAPS and MUSIC when your version has them) from your own copy of the game.",
+  "icon": "files/images/platform/switch/icon.jpg",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/fheroes2/fheroes2.nro",
+    "steps": [
+      {
+        "asset": "fheroes2_switch.zip",
+        "unzip": "sdmc:/switch/fheroes2"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "The first start finds the game data you have and offers its languages; English is always available.",
+      "Touch works as the mouse; A is left click, B right click.",
+      "Tested on a FAT32 card; exFAT is not recommended."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/fheroes2",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "The DATA folder from your Heroes of Might and Magic II install",
+        "options": [
+          {
+            "label": "Copied from your install",
+            "files": [
+              {
+                "path": "DATA/",
+                "note": "HoMM2 game data"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "extras",
+        "label": "ANIM, MAPS and MUSIC folders, when your version of the game has them",
+        "required": false,
+        "options": [
+          {
+            "label": "Copied from your install",
+            "files": [
+              {
+                "path": "ANIM/",
+                "note": "Rename a Buka Anim2 folder to ANIM"
+              },
+              {
+                "path": "MAPS/"
+              },
+              {
+                "path": "MUSIC/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Copy the ANIM, DATA, MAPS and MUSIC folders from your Heroes of Might and Magic II install to switch/fheroes2/ (some may be missing, depending on your version).",
+    "With the Russian Buka version, rename its Anim2 folder to ANIM.",
+    "Start fheroes2.nro from the Homebrew Menu."
+  ]
+}

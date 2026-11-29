@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Need for Speed: Underground 2 (Xbox), statically recompiled to C with xboxrecomp and drawn with Vulkan on NVK, in 16:9 with two-player split screen. Needs your own USA Xbox disc, extracted.",
+  "platform": { "original": "Xbox", "runs_on": ["switch"] },
+  "install": {
+    "binary": "sdmc:/switch/nfsu2x/nfsu2x.nro",
+    "steps": [{ "asset": "nfsu2x.zip", "unzip": "sdmc:/switch/nfsu2x" }]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": ["Settings go in nfsu2x_env.txt, one KEY=VALUE per line; the log is written to the same folder."]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/nfsu2x",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Need for Speed: Underground 2 for the original Xbox (USA), the extracted disc, not the ISO",
+        "options": [
+          {
+            "label": "The disc's files",
+            "files": [{ "path": "game/", "markers": ["default.xbe", "NFSUNDER/"], "note": "Everything on your disc" }]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      { "path": "game/UDATA/", "note": "Your saves" },
+      { "path": "nfsu2x_options.txt", "note": "The port's own options and the Audio volumes" }
+    ]
+  },
+  "steps": [
+    "Extract the files of your own Need for Speed: Underground 2 Xbox disc (USA) from its image.",
+    "Copy them to switch/nfsu2x/game/ on the SD card, so default.xbe is in that folder.",
+    "Start nfsu2x.nro with full memory: hold R while starting a game."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Konami's 1989 Teenage Mutant Ninja Turtles arcade game, decompiled to C: TMNT, the console version with Splinter Way's modes, and TMNT Arcade as it was, for up to four players. Needs your own MAME ROM set, tmnt.zip (World 4 Players).",
+  "icon": "ports/switch/icon.jpg",
+  "platform": { "original": "Arcade", "runs_on": ["switch"] },
+  "install": {
+    "binary": "sdmc:/switch/tmnt/TMNT.nro",
+    "steps": [{ "asset": "tmnt-switch.zip", "unzip": "sdmc:/", "from": "tmnt-switch/sd/" }]
+  },
+  "launch": {
+    "notes": ["TMNT Arcade.nro, in the same folder, is the arcade game: minus puts a coin in."]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/tmnt",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "MAME's ROM set of Teenage Mutant Ninja Turtles, World 4 Players, version X",
+        "options": [{ "label": "tmnt.zip, as MAME has it", "files": [{ "path": "tmnt.zip" }] }]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start takes the graphics and sounds out of tmnt.zip (some seconds, the screen black); both games use them after that."
+    }
+  },
+  "steps": [
+    "Copy your own tmnt.zip (MAME's Teenage Mutant Ninja Turtles, World 4 Players) to switch/tmnt/ on the SD card.",
+    "Start TMNT.nro or TMNT Arcade.nro from the Homebrew Menu."
+  ]
+}

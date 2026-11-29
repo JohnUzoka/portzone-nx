@@ -22,6 +22,19 @@
       }
     },
     {
+      "id": "2ship2harkinian-switch2",
+      "url": "https://github.com/mysterypaintwo/2ship2harkinian-Switch2",
+      "title": "The Legend of Zelda: Majora's Mask (Switch 2)",
+      "author": "mysterypaintwo",
+      "description": "The Legend of Zelda: Majora's Mask, 2 Ship 2 Harkinian (a port of the N64 decompilation), as an unofficial Switch 2 homebrew port. Needs your own US Majora's Mask ROM, turned into mm.o2r on a PC with the PC build from its releases.",
+      "platform": {
+        "original": "N64",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
       "id": "a5_nx",
       "url": "https://github.com/7UNC46/a5_nx",
       "title": "Asphalt 5 HD",
@@ -89,6 +102,19 @@
       "description": "Angry Birds Reloaded, the Android version, ported to Switch. Needs your own copy of the Android game (its APK and data); its README says which files.",
       "platform": {
         "original": "Mobile"
+      }
+    },
+    {
+      "id": "abreloaded_nx-switch2",
+      "url": "https://github.com/githubuser77777/abreloaded_nx2",
+      "title": "Angry Birds Reloaded (Switch 2)",
+      "author": "githubuser77777",
+      "description": "Angry Birds Reloaded, a wrapper that runs the game's ARM64 Android build natively, built for the Switch 2 with ounce-devkit. Needs your own copy of the Android game (its APK, libraries and assets).",
+      "platform": {
+        "original": "Mobile",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {
@@ -1060,6 +1086,19 @@
       }
     },
     {
+      "id": "devilutionx-switch2",
+      "url": "https://github.com/Cerebral-Context/DevilutionX",
+      "title": "DevilutionX (Switch 2)",
+      "author": "Cerebral-Context",
+      "description": "Diablo and Hellfire on DevilutionX, as an unofficial experimental Switch 2 build made with libounce for kaiHEN. Needs your own DIABDAT.MPQ from Diablo, plus the Hellfire MPQ files for Hellfire.",
+      "platform": {
+        "original": "PC",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
       "id": "dishonored-nx",
       "url": "https://github.com/cznn999/dishonored-nx",
       "title": "Dishonored (cznn999)",
@@ -1286,6 +1325,19 @@
       }
     },
     {
+      "id": "dusklight-switch2",
+      "url": "https://github.com/wowilookgood/dusklight",
+      "title": "The Legend of Zelda: Twilight Princess (Switch 2)",
+      "author": "wowilookgood",
+      "description": "The Legend of Zelda: Twilight Princess, Dusklight's reimplementation of the GameCube game, as an unofficial Switch 2 port for kaiHEN. Needs your own GameCube disc image as a plain .iso.",
+      "platform": {
+        "original": "GameCube",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
       "id": "dw3-switch",
       "url": "https://github.com/Larbaco/dw3-switch",
       "title": "Digimon World 3",
@@ -1503,6 +1555,19 @@
       }
     },
     {
+      "id": "fnvounce",
+      "url": "https://github.com/Bugel/fnvOunce",
+      "title": "Fallout: New Vegas (Switch 2)",
+      "author": "Bugel",
+      "description": "Fallout: New Vegas, a port of the PC game to the Switch 2. Needs your own PC copy of the game: its Data folder and the files the README names.",
+      "platform": {
+        "original": "PC",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
       "id": "fnxf_xiii",
       "url": "https://github.com/recomp-nx/fnxf_xiii",
       "title": "Final Fantasy XIII",
@@ -1560,6 +1625,19 @@
       "description": "Geometry Dash, the Android version, ported to Switch. Needs your own copy of the Android game (its APK and data); its README says which files.",
       "platform": {
         "original": "Mobile"
+      }
+    },
+    {
+      "id": "gdash_nx-switch2",
+      "url": "https://github.com/bigbigrat18/gdash_ounce",
+      "title": "Geometry Dash (Switch 2)",
+      "author": "bigbigrat18",
+      "description": "Geometry Dash, a wrapper that runs the Android release's arm64 game libraries natively, built for the Switch 2 under kaiHEN with ounce-devkit. Needs your own copy of the Android game (its libraries and assets folder); Meltdown, SubZero, World and Lite work too.",
+      "platform": {
+        "original": "Mobile",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {
@@ -1760,6 +1838,19 @@
       "description": "Guardian Heroes, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
       "platform": {
         "original": "Xbox 360"
+      }
+    },
+    {
+      "id": "guardian-heroes-recomp-switch2",
+      "url": "https://github.com/hlebushekhub/guardian-heroes-recomp-switch2",
+      "title": "Guardian Heroes (Switch 2)",
+      "author": "hlebushekhub",
+      "description": "Guardian Heroes, the 2011 Xbox Live Arcade game statically recompiled with ReXGlue, as a native Switch 2 test build made with AI help. Needs your own Xbox Live Arcade package of the game, extracted on a PC.",
+      "platform": {
+        "original": "Xbox 360",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {
@@ -1994,6 +2085,19 @@
       }
     },
     {
+      "id": "jak-project-switch2",
+      "url": "https://github.com/CL0SSIFY/jak-S2",
+      "title": "Jak and Daxter Trilogy (Switch 2)",
+      "author": "CL0SSIFY",
+      "description": "Jak and Daxter, Jak II and Jak 3 on OpenGOAL (a decompilation of the PlayStation 2 games) in one launcher, an unofficial Switch 2 beta based on fildicio's Switch port. Needs your own PlayStation 2 discs as ISO files, prepared on a PC with its SD Tool.",
+      "platform": {
+        "original": "PlayStation 2",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
       "id": "jazz2",
       "url": "https://github.com/deathkiller/jazz2",
       "title": "Jazz Jackrabbit 2",
@@ -2021,6 +2125,19 @@
       "description": "Jetpack Joyride, the Android version, ported to Switch. Needs your own copy of the Android game (its APK and data); its README says which files.",
       "platform": {
         "original": "Mobile"
+      }
+    },
+    {
+      "id": "jetpackjoyride_nx-switch2",
+      "url": "https://github.com/githubuser77777/jetpackjoyride_nx2",
+      "title": "Jetpack Joyride (Switch 2)",
+      "author": "githubuser77777",
+      "description": "Jetpack Joyride, a wrapper that loads the Android release's native ARM64 library, built for the Switch 2 and launched through kaiHEN. Needs your own copy of the Android game in the version its README names: its ARM64 library and its InstallPack assets.",
+      "platform": {
+        "original": "Mobile",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {
@@ -2314,6 +2431,19 @@
       }
     },
     {
+      "id": "lswtcs_nx-switch2",
+      "url": "https://github.com/AlvaroEPena/lswtcs_sx2",
+      "title": "LEGO Star Wars The Complete Saga (Switch 2)",
+      "author": "AlvaroEPena",
+      "description": "LEGO Star Wars: The Complete Saga, a native Switch 2 adaptation of NaGaa95's port of the Android version, for kaiHEN. Needs your own copy of the Android game in the version its README names: its ARM64 library and four data packs.",
+      "platform": {
+        "original": "Mobile",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
       "id": "lswtfa_nx",
       "url": "https://github.com/NaGaa95/lswtfa_nx",
       "title": "LEGO Star Wars The Force Awakens",
@@ -2521,6 +2651,19 @@
       "description": "Super Smash Bros. Melee, the GameCube version, ported to Switch. Needs your own copy of the GameCube game; its README says which files.",
       "platform": {
         "original": "GameCube"
+      }
+    },
+    {
+      "id": "melee-switch2-port",
+      "url": "https://github.com/Prlxd/melee-switch2-port",
+      "title": "Super Smash Bros. Melee (Switch 2)",
+      "author": "Prlxd",
+      "description": "Super Smash Bros. Melee, based on melee-unlocked, running natively on the Switch 2 under kaiHEN, with 20XX Tournament Edition built in and online play through Slippi. Needs your own NTSC-U Melee disc image (.iso), version 1.02.",
+      "platform": {
+        "original": "GameCube",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {
@@ -2822,6 +2965,19 @@
       "description": "Need for Speed: Most Wanted (2005, Xbox 360) recompiled to run natively at 30 FPS. Needs your own Xbox 360 disc, converted on a PC."
     },
     {
+      "id": "nfsmw-nx-switch2",
+      "url": "https://github.com/githubuser77777/nfsmw-nx2",
+      "title": "Need for Speed: Most Wanted (Switch 2)",
+      "author": "githubuser77777",
+      "description": "Need for Speed: Most Wanted (2005, Xbox 360) statically recompiled with ReXGlue, as an experimental native Switch 2 build made with ounce-devkit. Needs your own USA Xbox 360 disc image or extracted disc, converted on a PC with its browser installer.",
+      "platform": {
+        "original": "Xbox 360",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
       "id": "nfsu1-sw",
       "url": "https://github.com/antoxa2584x/nfsu1-sw",
       "title": "Need for Speed: Underground",
@@ -2912,16 +3068,6 @@
       }
     },
     {
-      "id": "nv-rs-nx",
-      "url": "https://github.com/DerilDX/nv-rs-nx",
-      "title": "Fallout: New Vegas",
-      "author": "DerilDX",
-      "description": "Fallout: New Vegas, the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.",
-      "platform": {
-        "original": "PC"
-      }
-    },
-    {
       "id": "nx-diffuser",
       "url": "https://github.com/PalindromicBreadLoaf/NX-Diffuser",
       "title": "F-Zero X",
@@ -2956,9 +3102,9 @@
       "url": "https://github.com/nzp-team/nzportable",
       "title": "Nazi Zombies: Portable",
       "author": "nzp-team",
-      "description": "Nazi Zombies: Portable, the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.",
+      "description": "Nazi Zombies: Portable, a free fan-made Call of Duty: Zombies demake built on Quake source ports. Everything it needs comes with it.",
       "platform": {
-        "original": "PC"
+        "original": "Source"
       }
     },
     {
@@ -3106,6 +3252,45 @@
       "description": "Osmos, the Android version, ported to Switch. Needs your own copy of the Android game (its APK and data); its README says which files.",
       "platform": {
         "original": "Mobile"
+      }
+    },
+    {
+      "id": "ounce-dash",
+      "url": "https://github.com/Organisation2-0/ounce-dash",
+      "title": "Geometry Dash (Organisation2-0, Switch 2)",
+      "author": "Organisation2-0",
+      "description": "Ounce Dash, a fan-made Geometry Dash engine written from scratch for Switch 2 homebrew (libounce, kaiHEN) that plays the game's levels. Needs your own Steam copy of Geometry Dash, whose files it reads, copied to the card on a Windows PC.",
+      "platform": {
+        "original": "PC",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
+      "id": "ounce-the-spire-2",
+      "url": "https://github.com/asuasu/ounce-the-spire-2",
+      "title": "Slay the Spire 2 (Switch 2)",
+      "author": "asuasu",
+      "description": "Slay the Spire 2, its original game code and resources run natively on the Switch 2 under kaiHEN, built with Godot, .NET CoreCLR and ounce-devkit. Needs your own Steam copy of the game, in the macOS version its README names.",
+      "platform": {
+        "original": "PC",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
+      "id": "ouncedash",
+      "url": "https://github.com/Malev0/OunceDash",
+      "title": "Geometry Dash (Malev0, Switch 2)",
+      "author": "Malev0",
+      "description": "OunceDash, a Switch 2 homebrew loader for kaiHEN that runs Geometry Dash natively from its Android APK, at up to 120 fps. Needs your own Geometry Dash APK for Android (arm64); the PC version's Resources folder is optional, for sharper textures.",
+      "platform": {
+        "original": "Mobile",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {
@@ -3266,6 +3451,19 @@
       "description": "Perfect Dark, the N64 version, ported to Switch. Needs your own copy of the N64 game; its README says which files.",
       "platform": {
         "original": "N64"
+      }
+    },
+    {
+      "id": "perfect_dark-switch2",
+      "url": "https://github.com/OverkillLabs3/perfectdark-switch2",
+      "title": "Perfect Dark (Switch 2)",
+      "author": "OverkillLabs3",
+      "description": "Perfect Dark, the PC port of the N64 decompilation, built as native Switch 2 homebrew for kaiHEN at up to 120 Hz. Needs your own USA Perfect Dark ROM (.z64).",
+      "platform": {
+        "original": "N64",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {
@@ -3576,6 +3774,19 @@
       "description": "Blue Dragon, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
       "platform": {
         "original": "Xbox 360"
+      }
+    },
+    {
+      "id": "reblue-switch2",
+      "url": "https://github.com/Jorsall1/reblue",
+      "title": "Blue Dragon (Switch 2)",
+      "author": "Jorsall1",
+      "description": "Blue Dragon, the Xbox 360 game statically recompiled to run natively on the Switch 2 under kaiHEN, with Vulkan graphics through OunceVK. Needs your own Blue Dragon discs (all three), prepared on a PC with the PC version of re:Blue.",
+      "platform": {
+        "original": "Xbox 360",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {
@@ -4074,6 +4285,19 @@
       "description": "Super Mario 63 Redux, the Android version, ported to Switch. Needs your own copy of the Android game (its APK and data); its README says which files.",
       "platform": {
         "original": "Mobile"
+      }
+    },
+    {
+      "id": "sm64ex-alo-s2",
+      "url": "https://github.com/NerdsMcGee/sm64ex-alo-s2",
+      "title": "Super Mario 64 (Switch 2)",
+      "author": "NerdsMcGee",
+      "description": "Super Mario 64 on sm64ex-alo, a PC port of the N64 decompilation, built for the Switch 2 with libounce. Needs your own US Super Mario 64 ROM, made into base.zip as the README in its download explains.",
+      "platform": {
+        "original": "N64",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {
@@ -4778,6 +5002,19 @@
       }
     },
     {
+      "id": "the-simpsons-hit-and-run-switch2",
+      "url": "https://github.com/githubuser77777/Hit-and-Run-nx2",
+      "title": "The Simpsons: Hit and Run (Switch 2)",
+      "author": "githubuser77777",
+      "description": "The Simpsons: Hit & Run, ported to the Switch 2 from the game's source code. Needs your own PC version of the game, for its files.",
+      "platform": {
+        "original": "PC",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
       "id": "the_executive_nx",
       "url": "https://github.com/ChanseyIsTheBest/the_executive_nx",
       "title": "The Executive",
@@ -4937,6 +5174,19 @@
       }
     },
     {
+      "id": "unleashedrecomp-nx2",
+      "url": "https://github.com/Lightmaxifrvr/UnleashedRecomp-NX2",
+      "title": "Sonic Unleashed (Switch 2)",
+      "author": "Lightmaxifrvr",
+      "description": "Sonic Unleashed, the Xbox 360 game statically recompiled as Unleashed Recompiled, ported to the Switch 2 as homebrew with the help of AI. Needs your own Xbox 360 copy of the game with its title update, installed with the PC version of Unleashed Recompiled.",
+      "platform": {
+        "original": "Xbox 360",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
       "id": "usf4-nx",
       "url": "https://github.com/Thorhax/usf4-nx",
       "title": "Ultra Street Fighter IV",
@@ -4952,6 +5202,19 @@
       "title": "Ultimate Spider-Man",
       "author": "the-deshpande",
       "description": "Ultimate Spider-Man (2005), the PC version statically recompiled to run natively on Switch, with an overlay for graphics, controls and performance. Needs your own PC copy: USM.exe and its Data folder."
+    },
+    {
+      "id": "uzdoom-nx2",
+      "url": "https://github.com/DidierSardine/UZDoom-NX2",
+      "title": "Doom (Switch 2)",
+      "author": "DidierSardine",
+      "description": "Doom and its mods on UZDoom, an unofficial Switch 2 port for kaiHEN with Vulkan through OunceVK, with a launcher and the free Freedoom games included. Needs your own IWADs for the commercial games.",
+      "platform": {
+        "original": "PC",
+        "runs_on": [
+          "switch2"
+        ]
+      }
     },
     {
       "id": "vcmi_nx",
@@ -5054,16 +5317,6 @@
       }
     },
     {
-      "id": "witcher2nx",
-      "url": "https://github.com/v1ab1/witcher2nx",
-      "title": "The Witcher 2: Assassins of Kings",
-      "author": "v1ab1",
-      "description": "The Witcher 2: Assassins of Kings, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
-      "platform": {
-        "original": "Xbox 360"
-      }
-    },
-    {
       "id": "wmw2_nx",
       "url": "https://github.com/ChanseyIsTheBest/wmw2_nx",
       "title": "Where's My Water 2",
@@ -5124,6 +5377,19 @@
       }
     },
     {
+      "id": "xash3d-fwgs-switch2",
+      "url": "https://github.com/OverkillLabs3/halflife-switch2",
+      "title": "Half-Life (Switch 2)",
+      "author": "OverkillLabs3",
+      "description": "Half-Life on Xash3D FWGS and hlsdk-portable, built as native Switch 2 homebrew for kaiHEN at up to 120 Hz. Needs your own Steam copy of Half-Life: its valve folder from before the 25th Anniversary update (Steam beta steam_legacy).",
+      "platform": {
+        "original": "PC",
+        "runs_on": [
+          "switch2"
+        ]
+      }
+    },
+    {
       "id": "xmow-nx",
       "url": "https://github.com/ramonDias07/XMOW-nx",
       "title": "X-Men Origins: Wolverine - Uncaged Edition",
@@ -5131,6 +5397,19 @@
       "description": "X-Men Origins: Wolverine - Uncaged Edition, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
       "platform": {
         "original": "Xbox 360"
+      }
+    },
+    {
+      "id": "xstarbound-switch2",
+      "url": "https://github.com/Sergaliciousnes/xStarbound-Switch2",
+      "title": "Starbound (Switch 2)",
+      "author": "Sergaliciousnes",
+      "description": "Starbound on xStarbound, a fork of the game's source code, as an unofficial native Switch 2 port using libounce and OunceVK. Needs your own Steam copy of Starbound, for its packed.pak.",
+      "platform": {
+        "original": "PC",
+        "runs_on": [
+          "switch2"
+        ]
       }
     },
     {

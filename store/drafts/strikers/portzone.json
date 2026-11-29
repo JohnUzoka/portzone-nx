@@ -1,0 +1,91 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Super Mario Strikers rebuilt natively from the community decompilation, drawn with Vulkan through NVK, with online play and texture packs. Needs a disc image of your own GameCube copy (USA, Europe or Japan).",
+  "icon": "smstrikers-port/assets/switch/icon.jpg",
+  "platform": {
+    "original": "GameCube",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/strikers/strikers.nro",
+    "steps": [
+      {
+        "asset": "strikers-switch.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "From the Album (Applet Mode) it runs out of memory.",
+      "The first start spends up to two minutes compiling shaders.",
+      "Settings: rename switch/strikers/strikers.ini.example to strikers.ini and uncomment what you need."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/strikers",
+    "inputs": [
+      {
+        "id": "disc",
+        "label": "Disc image of Super Mario Strikers (USA, G4QE01), Mario Smash Football (Europe, G4QP01) or Super Mario Strikers (Japan, G4QJ01)",
+        "options": [
+          {
+            "label": "Disc image (.iso)",
+            "files": [
+              {
+                "path": "*.iso"
+              }
+            ]
+          },
+          {
+            "label": "Disc image (.gcm)",
+            "files": [
+              {
+                "path": "*.gcm"
+              }
+            ]
+          },
+          {
+            "label": "Disc image (.ciso)",
+            "files": [
+              {
+                "path": "*.ciso"
+              }
+            ]
+          },
+          {
+            "label": "Disc image (.gcz)",
+            "files": [
+              {
+                "path": "*.gcz"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "user/",
+        "note": "Saves; texture packs go in user/mods/textures/"
+      },
+      {
+        "path": "cache/",
+        "note": "Shader cache"
+      },
+      {
+        "path": "strikers-log.txt",
+        "note": "Written with log = 1 in strikers.ini"
+      }
+    ]
+  },
+  "steps": [
+    "Make a disc image of your own Super Mario Strikers disc (ISO/GCM, CISO or GCZ; convert RVZ or WIA to ISO in Dolphin first).",
+    "Copy it to switch/strikers/. With several images, the first by name is used.",
+    "Start strikers.nro with full memory: hold R while starting a game."
+  ]
+}

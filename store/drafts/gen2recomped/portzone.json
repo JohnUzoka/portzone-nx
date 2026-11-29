@@ -1,0 +1,76 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Pokemon Gold, Silver and Crystal recreated natively in LÖVE2D on Gen1Recomp's engine, which also plays Red, Blue and Yellow; game data is decoded from your ROM on import. Needs your own cartridge dump (.gb or .gbc).",
+  "icon": "ports/switch/assets/icon.jpg",
+  "platform": {
+    "original": "Game Boy",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/gen2recomp/gen2recomp.nro",
+    "steps": [
+      {
+        "asset": "-switch.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "gen2recomp.nro is the launcher: it can fetch new releases on the console, then starts Gen2Recomped-game.nro.",
+      "Keep switch/gen2recomp/Gen2Recomp/ when updating: it holds your saves, imported ROMs, mods and options."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/gen2recomp",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "A supported cartridge dump: Gold, Silver, Crystal (.gbc), Red, Blue or Yellow; matched by SHA-1, any file name",
+        "options": [
+          {
+            "label": "Game Boy Color dump (.gbc)",
+            "files": [
+              {
+                "path": "Gen2Recomp/imports/*.gbc",
+                "note": "Gold, Silver or Crystal (Rev 0 or 1)"
+              }
+            ]
+          },
+          {
+            "label": "Game Boy dump (.gb)",
+            "files": [
+              {
+                "path": "Gen2Recomp/imports/*.gb",
+                "note": "Red, Blue or Yellow"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "Choose ROM in the launcher checks the dump's SHA-1 and builds the game's data from it."
+    },
+    "generated": [
+      {
+        "path": "Gen2Recomp/",
+        "note": "Saves, imported games, mods and options"
+      },
+      {
+        "path": "Gen2Recomp/exports/",
+        "note": "Saves pulled out with Export save"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own cartridge dump (.gb or .gbc) to switch/gen2recomp/Gen2Recomp/imports/.",
+    "Start gen2recomp.nro with full memory: hold R while starting a game.",
+    "Press Choose ROM in the launcher; it scans that folder."
+  ]
+}

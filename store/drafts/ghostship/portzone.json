@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Super Mario 64 on Ghostship, a native port built on the decompilation and libultraship. Needs your own US or JP N64 ROM (.z64), turned into sm64.o2r by the PC version.",
+  "icon": "nx-logo.jpg",
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/Ghostship/Ghostship.nro",
+    "steps": [
+      {
+        "asset": "-Switch.zip",
+        "unzip": "sdmc:/switch/Ghostship"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Forwarders are not supported: start it from the Homebrew Menu (issue #213)."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/Ghostship",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "sm64.o2r, made by the PC version from your US or JP Super Mario 64 ROM",
+        "options": [
+          {
+            "label": "Made on a PC",
+            "files": [
+              {
+                "path": "sm64.o2r",
+                "note": "Written next to Ghostship.exe or Ghostship.appimage"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "Run Ghostship for Windows, Linux or macOS on a PC and pick your US or JP ROM (.z64); it makes sm64.o2r.",
+      "tool": {
+        "name": "Ghostship README: Nintendo Switch",
+        "url": "https://github.com/HarbourMasters/Ghostship#nintendo-switch"
+      }
+    }
+  },
+  "steps": [
+    "On a PC, start the Windows, Linux or macOS Ghostship release and select your US or JP Super Mario 64 ROM in .z64 format.",
+    "Copy the sm64.o2r it writes next to Ghostship.exe or Ghostship.appimage to switch/Ghostship/.",
+    "Start Ghostship.nro from the Homebrew Menu."
+  ]
+}

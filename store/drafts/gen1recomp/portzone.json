@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Pokemon Red, Blue and Yellow (and Gold and Silver) recreated natively in LÖVE2D from the pret disassemblies, with game data decoded from your ROM on import. Needs your own US cartridge dump (.gb or .gbc).",
+  "icon": "ports/switch/assets/icon.jpg",
+  "platform": {
+    "original": "Game Boy",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/gen1recomp/gen1recomp.nro",
+    "steps": [
+      {
+        "asset": "-switch.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Applet Mode (the Album) is not supported: not enough memory.",
+      "gen1recomp.nro is the launcher: it checks for a newer release, then starts gen1recomp-game.nro.",
+      "Keep switch/gen1recomp/pokemon-love2d/ when updating: it holds your saves, imported ROMs, mods and options."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/gen1recomp",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "A US cartridge dump: Red, Blue (.gb), Yellow, Gold or Silver (.gbc); matched by SHA-1, any file name",
+        "options": [
+          {
+            "label": "Game Boy dump (.gb)",
+            "files": [
+              {
+                "path": "pokemon-love2d/imports/*.gb",
+                "note": "Red or Blue"
+              }
+            ]
+          },
+          {
+            "label": "Game Boy Color dump (.gbc)",
+            "files": [
+              {
+                "path": "pokemon-love2d/imports/*.gbc",
+                "note": "Yellow, Gold or Silver"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "Scan again in the launcher checks the dump's SHA-1 and builds the game's data from it."
+    },
+    "generated": [
+      {
+        "path": "pokemon-love2d/",
+        "note": "Saves, imported games, mods and options"
+      },
+      {
+        "path": "pokemon-love2d/exports/",
+        "note": "Saves pulled out with Export save"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own Pokemon Red, Blue, Yellow, Gold or Silver dump to switch/gen1recomp/pokemon-love2d/imports/.",
+    "Start gen1recomp.nro with full memory: hold R while starting a game.",
+    "Open the game's tab in the launcher and press Scan again."
+  ]
+}
