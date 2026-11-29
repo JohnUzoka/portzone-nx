@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Jazz Jackrabbit 2 on Jazz² Resurrection, an open-source reimplementation that converts the original data on first start. Needs the files of your own Jazz Jackrabbit 2 installation (shareware demo, Holiday Hare '98, The Secret Files or Christmas Chronicles).",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/Jazz2.nro",
+    "steps": [
+      {
+        "asset": "_Switch.zip",
+        "unzip": "sdmc:/switch"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "The first start converts your files during the intro, which can't be skipped; a white screen may show longer than expected, and the intro's sound effects are missing that first time."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/Games/Jazz2",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "The contents of your Jazz Jackrabbit 2 installation folder",
+        "options": [
+          {
+            "label": "Copied from your install",
+            "files": [
+              {
+                "path": "Source/",
+                "markers": [
+                  "Anims.j2a"
+                ],
+                "note": "Everything from the game's folder"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start converts the original files into the game's cache."
+    },
+    "generated": [
+      {
+        "path": "Cache/",
+        "note": "The converted game data, recreated when missing"
+      }
+    ]
+  },
+  "steps": [
+    "Copy the contents of your Jazz Jackrabbit 2 folder to Games/Jazz2/Source/ on the SD card.",
+    "Start Jazz2.nro with full memory: hold R while starting a game."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sega Rally Championship (1995 arcade), built from MAME's sources, in full 16:9 with mods, replays, a best-lap ghost and a Discord leaderboard. Needs your own arcade files made for MAME 0.289.",
+  "platform": { "original": "Arcade", "runs_on": ["switch"] },
+  "install": {
+    "binary": "sdmc:/switch/segarally/gpt61sol/segarally.nro",
+    "steps": [{ "asset": ".nro", "copy": "sdmc:/switch/segarally/gpt61sol", "name": "segarally.nro" }]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "+ and - together pause the game and open the Workshop: driving, mods, picture, replays and settings.",
+      "Hold ZL + ZR + R for 2 seconds to quit cleanly."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/segarally/gpt61sol",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Sega Rally Championship arcade files made for MAME 0.289",
+        "options": [
+          { "label": "srallyc.zip, not unzipped", "files": [{ "path": "roms/srallyc.zip" }] }
+        ]
+      },
+      {
+        "id": "billboard",
+        "label": "Sega Billboard, only when your srallyc.zip lacks epr-18022.ic2",
+        "required": false,
+        "options": [
+          { "label": "segabill.zip, not unzipped", "files": [{ "path": "roms/segabill.zip" }] }
+        ]
+      },
+      {
+        "id": "hd-textures",
+        "label": "Jean-seb's HD texture pack",
+        "required": false,
+        "options": [
+          {
+            "label": "The pack, extracted",
+            "files": [{ "path": "texpack/srallyc/", "markers": ["srallyc.pat"], "note": "srallyc.pat and the images directly in the folder" }]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      { "path": "replays/", "note": "Saved replays (.srr) and exports" },
+      { "path": ".updates/", "note": "Releases downloaded by GitHub updates" },
+      { "path": "update.ini", "note": "Which downloaded release starts" }
+    ]
+  },
+  "steps": [
+    "Copy your own srallyc.zip and segabill.zip, not unzipped and made for MAME 0.289, to switch/segarally/gpt61sol/roms/. A merged set that holds epr-18022.ic2 needs no segabill.zip.",
+    "Optional: extract Jean-seb's HD texture pack to switch/segarally/gpt61sol/texpack/srallyc/, with srallyc.pat directly in it.",
+    "Start segarally.nro with full memory: hold R while starting a game."
+  ]
+}

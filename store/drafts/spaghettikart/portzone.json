@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Mario Kart 64 on SpaghettiKart, a native port built on the decompilation and libultraship. Needs your own US N64 ROM (.z64), turned into mk64.o2r by the PC version.",
+  "icon": "icon.png",
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/Spaghettify-Switch/Spaghettify.nro",
+    "steps": [
+      {
+        "asset": "-Switch.zip",
+        "unzip": "sdmc:/switch"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "The only Switch release, 0.9.9.1, was built before a libnx update and doesn't start on newer firmware (issue #690)."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/Spaghettify-Switch",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "mk64.o2r, made by the PC version from your US Mario Kart 64 ROM",
+        "options": [
+          {
+            "label": "Made on a PC",
+            "files": [
+              {
+                "path": "mk64.o2r",
+                "note": "Written next to Spaghettify.exe or spaghetti.appimage"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "Run the Windows or Linux SpaghettiKart on a PC and pick your US ROM (.z64); it makes mk64.o2r.",
+      "tool": {
+        "name": "SpaghettiKart README: Nintendo Switch",
+        "url": "https://github.com/HarbourMasters/SpaghettiKart#nintendo-switch"
+      }
+    }
+  },
+  "steps": [
+    "On a PC, start the Windows or Linux SpaghettiKart release and select your US Mario Kart 64 ROM in .z64 format (SHA-1 579C48E211AE952530FFC8738709F078D5DD215E).",
+    "Copy the mk64.o2r it writes next to Spaghettify.exe or spaghetti.appimage to switch/Spaghettify-Switch/.",
+    "Start Spaghettify.nro from the Homebrew Menu."
+  ]
+}

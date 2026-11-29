@@ -1,0 +1,87 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Diablo and its Hellfire expansion on DevilutionX, a source port with engine improvements, bug fixes and optional quality-of-life features. Needs DIABDAT.MPQ from your own CD or GOG copy (or the free shareware spawn.mpq); Hellfire needs its four MPQ files too.",
+  "icon": "Packaging/switch/icon.jpg",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/devilutionx/devilutionx.nro",
+    "steps": [
+      {
+        "asset": "devilutionx-switch.nro",
+        "copy": "sdmc:/switch/devilutionx",
+        "name": "devilutionx.nro"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Started from the Album, it has little memory and the touch keyboard doesn't work."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/devilutionx",
+    "inputs": [
+      {
+        "id": "diablo",
+        "label": "Diablo: DIABDAT.MPQ from your CD or GOG install, or the shareware spawn.mpq",
+        "options": [
+          {
+            "label": "Full game",
+            "files": [
+              {
+                "path": "DIABDAT.MPQ",
+                "note": "From your Diablo CD or install folder"
+              }
+            ]
+          },
+          {
+            "label": "Shareware",
+            "url": "https://github.com/diasurgical/devilutionx-assets/releases/latest/download/spawn.mpq",
+            "files": [
+              {
+                "path": "spawn.mpq",
+                "note": "The shareware portion of the game only"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hellfire",
+        "label": "Diablo: Hellfire expansion",
+        "required": false,
+        "options": [
+          {
+            "label": "Hellfire MPQ files",
+            "files": [
+              {
+                "path": "hellfire.mpq"
+              },
+              {
+                "path": "hfmonk.mpq"
+              },
+              {
+                "path": "hfmusic.mpq"
+              },
+              {
+                "path": "hfvoice.mpq"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Copy DIABDAT.MPQ from your Diablo CD or GOG install folder to switch/devilutionx/.",
+    "For Hellfire, also copy hellfire.mpq, hfmonk.mpq, hfmusic.mpq and hfvoice.mpq there.",
+    "Start devilutionx.nro with full memory: hold R while starting a game, not from the Album."
+  ]
+}

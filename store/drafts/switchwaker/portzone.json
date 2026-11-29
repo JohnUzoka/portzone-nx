@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Legend of Zelda: The Wind Waker (GameCube), compiled from its decompilation and drawn with Aurora on deko3d. Needs your own USA GameCube disc (GZLE01, revision 0) as an uncompressed .iso.",
+  "icon": "switch/native/icon/icon.jpg",
+  "platform": { "original": "GameCube", "runs_on": ["switch"] },
+  "install": {
+    "binary": "sdmc:/switch/switchwaker/switchwaker.nro",
+    "steps": [{ "asset": "-switch.zip", "unzip": "sdmc:/" }]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Minus opens the options menu.",
+      "The game offers new releases at start and installs them itself (options menu > Sistema)."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/switchwaker",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "The Wind Waker GameCube disc, USA (GZLE01) revision 0, as an uncompressed .iso (not RVZ, GCZ, CISO or NKit)",
+        "options": [
+          { "label": "Disc image", "files": [{ "path": "GZLE01.iso", "note": "Your disc, renamed to GZLE01.iso" }] }
+        ]
+      }
+    ],
+    "generated": [
+      { "path": "native/", "note": "Saves (native/user/USA/Card A), settings, logs and shader caches" }
+    ]
+  },
+  "steps": [
+    "Make an uncompressed .iso of your own The Wind Waker disc, USA (GZLE01) revision 0, and name it GZLE01.iso.",
+    "Copy it to switch/switchwaker/ on the SD card.",
+    "Start switchwaker.nro with full memory: hold R while starting a game."
+  ]
+}

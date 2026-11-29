@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Starbound on OpenStarbound Mobile, the OpenStarbound engine with its own launcher, controller support and inventory and action wheels; multiplayer and small mods work. Needs packed.pak from your own Starbound PC install.",
+  "platform": { "original": "PC", "runs_on": ["switch"] },
+  "install": {
+    "binary": "sdmc:/switch/oSBM.nro",
+    "steps": [{ "asset": "-switch.nro", "copy": "sdmc:/switch", "name": "oSBM.nro" }]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/oSBM",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "packed.pak from the assets folder of your Starbound install",
+        "options": [{ "label": "Copied from your PC install", "files": [{ "path": "assets/packed.pak", "note": "The game's assets" }] }]
+      }
+    ]
+  },
+  "steps": [
+    "Copy packed.pak from the assets folder of your Starbound install to switch/oSBM/assets/ on the SD card.",
+    "Start oSBM from the Homebrew Menu and press Launch."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Legend of Zelda: The Wind Waker HD (Wii U), statically recompiled to C and drawn with deko3d, built on your computer from your own copy. Needs your own Wii U dump, USA or Europe, version 0 without the update.",
+  "platform": { "original": "Wii U", "runs_on": ["switch"] },
+  "install": {
+    "binary": "sdmc:/switch/wwhd/wwhd.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Hold Minus for half a second for the options menu: save states, picture, controls, mods, warp and language.",
+      "Without the prepared graphics, the first start asks how to prepare them: A, Prepare graphics, or B, Play now."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/wwhd",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files the SwitchWakerHD installer (or make_sd.py) builds from your Wii U dump, USA (00050000-10143500) or Europe (00050000-10143600), version 0",
+        "options": [
+          {
+            "label": "The installer's output, copied to the SD root",
+            "files": [
+              { "path": "wwhd.nro", "note": "The game, recompiled from your dump" },
+              { "path": "game/", "markers": ["code/cking.rpx", "content/", "meta/"], "note": "Your extracted game" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shaders",
+        "label": "Graphics prepared on your computer",
+        "required": false,
+        "options": [
+          {
+            "label": "Made by the installer's Prepare the graphics now",
+            "files": [{ "path": "shadercache_dksh.bin", "note": "Compiled shaders, made from the release's template and your dump" }]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer checks your dump, recompiles the game's code and builds wwhd.nro on your computer (10 to 30 minutes), and compiles the graphics from the release's sealed template.",
+      "tool": { "name": "SwitchWakerHD installer", "url": "https://github.com/centollOS/SwitchWakerHD/blob/main/INSTALL.md" }
+    },
+    "generated": [
+      { "path": "save/", "note": "Your saves" },
+      { "path": "states/", "note": "Save states" },
+      { "path": "settings.ini", "note": "Settings from the options menu" },
+      { "path": "shadercache_dksh_local.bin", "note": "Shaders compiled on the console" },
+      { "path": "logs/", "note": "One log per session, the 10 most recent" }
+    ]
+  },
+  "steps": [
+    "On a computer, download the SwitchWakerHD installer for Windows, macOS or Linux from the latest release and start it.",
+    "Pick your own dump of The Wind Waker HD, USA or Europe, version 0 without the update (a Cemu .wua, a .wux/.wud disc image or the extracted game folder), and press Install.",
+    "Copy what it makes to the root of the SD card. It makes switch/wwhd/.",
+    "Start wwhd.nro with full memory: hold R while starting a game."
+  ]
+}

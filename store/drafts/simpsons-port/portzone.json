@@ -1,0 +1,37 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Konami's 1991 The Simpsons arcade game, decompiled to C: Mr. Plow Edition, made for playing at home, and the Arcade Game as it was, for up to four players. Needs your own MAME ROM set, simpsons.zip (4 Players World, set 1).",
+  "platform": { "original": "Arcade", "runs_on": ["switch"] },
+  "install": {
+    "binary": "sdmc:/switch/simpsons-arcade/simpsons.nro",
+    "steps": [{ "asset": "simpsons-switch.zip", "unzip": "sdmc:/", "from": "simpsons-switch/sd/" }]
+  },
+  "launch": {
+    "notes": ["simpsons-arcade.nro, in the same folder, is The Simpsons Arcade Game: minus puts a coin in, and a coin and the attack bring a player in."]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/simpsons-arcade",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "MAME's ROM set of The Simpsons, 4 Players World, set 1",
+        "options": [{ "label": "simpsons.zip, as MAME has it", "files": [{ "path": "simpsons.zip" }] }]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start takes the graphics and sounds out of simpsons.zip into one file (some seconds, the screen black); both games start from it after that.",
+      "done": ["simpsons.assets"]
+    },
+    "generated": [
+      { "path": "controls.ini", "note": "Each player's buttons" },
+      { "path": "simpsons.log", "note": "Mr. Plow Edition's log" },
+      { "path": "simpsons-arcade.log", "note": "The Arcade Game's log" }
+    ]
+  },
+  "steps": [
+    "Copy your own simpsons.zip (MAME's The Simpsons, 4 Players World, set 1) to switch/simpsons-arcade/ on the SD card.",
+    "Start simpsons.nro (Mr. Plow Edition) or simpsons-arcade.nro (Arcade Game) from the Homebrew Menu."
+  ]
+}

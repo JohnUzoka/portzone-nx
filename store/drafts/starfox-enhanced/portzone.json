@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Star Fox (SNES) as a native C++/SDL3 port of UltraStarFox, with the original game and Star Fox EX, high frame rates, widescreen and optional visual effects. Needs your own Star Fox or Starwing ROM, converted on a PC.",
+  "platform": { "original": "SNES", "runs_on": ["switch"] },
+  "install": {
+    "binary": "sdmc:/switch/StarFoxEnhanced/StarFoxEnhanced.nro",
+    "steps": [
+      { "asset": "-switch-homebrew.zip", "unzip": "sdmc:/switch", "from": "dist/StarFoxEnhanced-switch/switch/" }
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/StarFoxEnhanced",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Starfox-Assets.BIN, made by the asset builder from your unmodified ROM: Star Fox Japan 1.0/1.1, USA 1.0/1.1/1.2, Starwing Europe 1.0/1.1 or Germany 1.0",
+        "options": [
+          { "label": "Made by the asset builder", "files": [{ "path": "Starfox-Assets.BIN", "note": "The game's assets, rebuilt from your ROM" }] }
+        ]
+      },
+      {
+        "id": "msu1",
+        "label": "Original MSU-1 music",
+        "required": false,
+        "options": [
+          { "label": "The optional music file", "files": [{ "path": "Starfox-MSU1.PAK", "note": "Without it the native SPC music plays" }] }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The Windows asset builder checks your .sfc or .smc ROM (a 512-byte copier header is accepted) and makes Starfox-Assets.BIN from it.",
+      "tool": {
+        "name": "Star Fox Enhanced asset builder",
+        "url": "https://github.com/kandowontu2/starfox-enhanced/blob/main/platform/mobile/ASSET_BUILDER.md"
+      }
+    }
+  },
+  "steps": [
+    "On a Windows PC, download StarFoxAssetBuilder from the release and drag your own unmodified Star Fox or Starwing ROM (.sfc or .smc) onto starfox_asset_builder.exe.",
+    "Copy the Starfox-Assets.BIN it makes to switch/StarFoxEnhanced/ on the SD card.",
+    "Start StarFoxEnhanced.nro from the Homebrew Menu."
+  ]
+}

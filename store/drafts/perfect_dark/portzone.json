@@ -1,0 +1,67 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Perfect Dark from the decompilation, ported natively with mouselook, dual-analog controls, widescreen and 60 FPS. Needs your own N64 ROM, NTSC final (US v1.1) recommended.",
+  "icon": "dist/nswitch/icon.jpg",
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/perfectdark/pd.arm64.nro",
+    "steps": [
+      {
+        "asset": "pd-arm64-nswitch.zip",
+        "unzip": "sdmc:/switch/perfectdark",
+        "from": "pd-arm64-nswitch/perfectdark/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "This installs the NTSC build. PAL and JPN ROMs need the perfectdark_pal or perfectdark_jpn folder from the same zip instead."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/perfectdark",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "Perfect Dark N64 ROM, NTSC final (US v1.1, md5 e03b088b6ac9e0080440efed07c1e40f) recommended; NTSC 1.0 works too",
+        "options": [
+          {
+            "label": "Your ROM, renamed",
+            "files": [
+              {
+                "path": "data/pd.ntsc-final.z64"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gbc",
+        "label": "Perfect Dark for Game Boy Color ROM, to emulate the Transfer Pak and unlock some cheats",
+        "required": false,
+        "options": [
+          {
+            "label": "Your ROM, renamed",
+            "files": [
+              {
+                "path": "data/pd.gbc"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Rename your Perfect Dark NTSC ROM to pd.ntsc-final.z64 and copy it to switch/perfectdark/data/.",
+    "Optionally, copy your Perfect Dark Game Boy Color ROM there as pd.gbc.",
+    "Start pd.arm64.nro from the Homebrew Menu."
+  ]
+}
