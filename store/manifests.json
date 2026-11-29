@@ -3071,6 +3071,96 @@
         ]
       }
     },
+    "devilutionx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Diablo and its Hellfire expansion on DevilutionX, a source port with engine improvements, bug fixes and optional quality-of-life features. Needs DIABDAT.MPQ from your own CD or GOG copy (or the free shareware spawn.mpq); Hellfire needs its four MPQ files too.",
+        "icon": "Packaging/switch/icon.jpg",
+        "platform": {
+          "original": "PC",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/devilutionx/devilutionx.nro",
+          "steps": [
+            {
+              "asset": "devilutionx-switch.nro",
+              "copy": "sdmc:/switch/devilutionx",
+              "name": "devilutionx.nro"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Started from the Album, it has little memory and the touch keyboard doesn't work."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/devilutionx",
+          "inputs": [
+            {
+              "id": "diablo",
+              "label": "Diablo: DIABDAT.MPQ from your CD or GOG install, or the shareware spawn.mpq",
+              "options": [
+                {
+                  "label": "Full game",
+                  "files": [
+                    {
+                      "path": "DIABDAT.MPQ",
+                      "note": "From your Diablo CD or install folder"
+                    }
+                  ]
+                },
+                {
+                  "label": "Shareware",
+                  "url": "https://github.com/diasurgical/devilutionx-assets/releases/latest/download/spawn.mpq",
+                  "files": [
+                    {
+                      "path": "spawn.mpq",
+                      "note": "The shareware portion of the game only"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hellfire",
+              "label": "Diablo: Hellfire expansion",
+              "required": false,
+              "options": [
+                {
+                  "label": "Hellfire MPQ files",
+                  "files": [
+                    {
+                      "path": "hellfire.mpq"
+                    },
+                    {
+                      "path": "hfmonk.mpq"
+                    },
+                    {
+                      "path": "hfmusic.mpq"
+                    },
+                    {
+                      "path": "hfvoice.mpq"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "steps": [
+          "Copy DIABDAT.MPQ from your Diablo CD or GOG install folder to switch/devilutionx/.",
+          "For Hellfire, also copy hellfire.mpq, hfmonk.mpq, hfmusic.mpq and hfvoice.mpq there.",
+          "Start devilutionx.nro with full memory: hold R while starting a game, not from the Album."
+        ]
+      }
+    },
     "devilutionx-nx-modern": {
       "source": "store draft",
       "portzone": {
@@ -3657,6 +3747,85 @@
         ]
       }
     },
+    "fheroes2": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Heroes of Might and Magic II on fheroes2, an open-source engine written from scratch with many improvements. Needs the DATA folder (and ANIM, MAPS and MUSIC when your version has them) from your own copy of the game.",
+        "icon": "files/images/platform/switch/icon.jpg",
+        "platform": {
+          "original": "PC",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/fheroes2/fheroes2.nro",
+          "steps": [
+            {
+              "asset": "fheroes2_switch.zip",
+              "unzip": "sdmc:/switch/fheroes2"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "The first start finds the game data you have and offers its languages; English is always available.",
+            "Touch works as the mouse; A is left click, B right click.",
+            "Tested on a FAT32 card; exFAT is not recommended."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/fheroes2",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "The DATA folder from your Heroes of Might and Magic II install",
+              "options": [
+                {
+                  "label": "Copied from your install",
+                  "files": [
+                    {
+                      "path": "DATA/",
+                      "note": "HoMM2 game data"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "extras",
+              "label": "ANIM, MAPS and MUSIC folders, when your version of the game has them",
+              "required": false,
+              "options": [
+                {
+                  "label": "Copied from your install",
+                  "files": [
+                    {
+                      "path": "ANIM/",
+                      "note": "Rename a Buka Anim2 folder to ANIM"
+                    },
+                    {
+                      "path": "MAPS/"
+                    },
+                    {
+                      "path": "MUSIC/"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "steps": [
+          "Copy the ANIM, DATA, MAPS and MUSIC folders from your Heroes of Might and Magic II install to switch/fheroes2/ (some may be missing, depending on your version).",
+          "With the Russian Buka version, rename its Anim2 folder to ANIM.",
+          "Start fheroes2.nro from the Homebrew Menu."
+        ]
+      }
+    },
     "flappy_bird_nx": {
       "source": "store draft",
       "portzone": {
@@ -4071,6 +4240,228 @@
           "Choose your disc (a disc image .iso or the extracted folder with default.xex and WarGame) and title update 5 (the TU_ package), and make the package.",
           "Extract the downloaded zip to the root of the SD card. It makes switch/gears-nx/.",
           "Start gears-nx.nro with full memory, from a forwarder set to a 39-bit address space."
+        ]
+      }
+    },
+    "gen1recomp": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Pokemon Red, Blue and Yellow (and Gold and Silver) recreated natively in LÖVE2D from the pret disassemblies, with game data decoded from your ROM on import. Needs your own US cartridge dump (.gb or .gbc).",
+        "icon": "ports/switch/assets/icon.jpg",
+        "platform": {
+          "original": "Game Boy",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/gen1recomp/gen1recomp.nro",
+          "steps": [
+            {
+              "asset": "-switch.zip",
+              "unzip": "sdmc:/"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Applet Mode (the Album) is not supported: not enough memory.",
+            "gen1recomp.nro is the launcher: it checks for a newer release, then starts gen1recomp-game.nro.",
+            "Keep switch/gen1recomp/pokemon-love2d/ when updating: it holds your saves, imported ROMs, mods and options."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/gen1recomp",
+          "inputs": [
+            {
+              "id": "rom",
+              "label": "A US cartridge dump: Red, Blue (.gb), Yellow, Gold or Silver (.gbc); matched by SHA-1, any file name",
+              "options": [
+                {
+                  "label": "Game Boy dump (.gb)",
+                  "files": [
+                    {
+                      "path": "pokemon-love2d/imports/*.gb",
+                      "note": "Red or Blue"
+                    }
+                  ]
+                },
+                {
+                  "label": "Game Boy Color dump (.gbc)",
+                  "files": [
+                    {
+                      "path": "pokemon-love2d/imports/*.gbc",
+                      "note": "Yellow, Gold or Silver"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "switch",
+            "summary": "Scan again in the launcher checks the dump's SHA-1 and builds the game's data from it."
+          },
+          "generated": [
+            {
+              "path": "pokemon-love2d/",
+              "note": "Saves, imported games, mods and options"
+            },
+            {
+              "path": "pokemon-love2d/exports/",
+              "note": "Saves pulled out with Export save"
+            }
+          ]
+        },
+        "steps": [
+          "Copy your own Pokemon Red, Blue, Yellow, Gold or Silver dump to switch/gen1recomp/pokemon-love2d/imports/.",
+          "Start gen1recomp.nro with full memory: hold R while starting a game.",
+          "Open the game's tab in the launcher and press Scan again."
+        ]
+      }
+    },
+    "gen2recomped": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Pokemon Gold, Silver and Crystal recreated natively in LÖVE2D on Gen1Recomp's engine, which also plays Red, Blue and Yellow; game data is decoded from your ROM on import. Needs your own cartridge dump (.gb or .gbc).",
+        "icon": "ports/switch/assets/icon.jpg",
+        "platform": {
+          "original": "Game Boy",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/gen2recomp/gen2recomp.nro",
+          "steps": [
+            {
+              "asset": "-switch.zip",
+              "unzip": "sdmc:/"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "gen2recomp.nro is the launcher: it can fetch new releases on the console, then starts Gen2Recomped-game.nro.",
+            "Keep switch/gen2recomp/Gen2Recomp/ when updating: it holds your saves, imported ROMs, mods and options."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/gen2recomp",
+          "inputs": [
+            {
+              "id": "rom",
+              "label": "A supported cartridge dump: Gold, Silver, Crystal (.gbc), Red, Blue or Yellow; matched by SHA-1, any file name",
+              "options": [
+                {
+                  "label": "Game Boy Color dump (.gbc)",
+                  "files": [
+                    {
+                      "path": "Gen2Recomp/imports/*.gbc",
+                      "note": "Gold, Silver or Crystal (Rev 0 or 1)"
+                    }
+                  ]
+                },
+                {
+                  "label": "Game Boy dump (.gb)",
+                  "files": [
+                    {
+                      "path": "Gen2Recomp/imports/*.gb",
+                      "note": "Red, Blue or Yellow"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "switch",
+            "summary": "Choose ROM in the launcher checks the dump's SHA-1 and builds the game's data from it."
+          },
+          "generated": [
+            {
+              "path": "Gen2Recomp/",
+              "note": "Saves, imported games, mods and options"
+            },
+            {
+              "path": "Gen2Recomp/exports/",
+              "note": "Saves pulled out with Export save"
+            }
+          ]
+        },
+        "steps": [
+          "Copy your own cartridge dump (.gb or .gbc) to switch/gen2recomp/Gen2Recomp/imports/.",
+          "Start gen2recomp.nro with full memory: hold R while starting a game.",
+          "Press Choose ROM in the launcher; it scans that folder."
+        ]
+      }
+    },
+    "ghostship": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Super Mario 64 on Ghostship, a native port built on the decompilation and libultraship. Needs your own US or JP N64 ROM (.z64), turned into sm64.o2r by the PC version.",
+        "icon": "nx-logo.jpg",
+        "platform": {
+          "original": "N64",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/Ghostship/Ghostship.nro",
+          "steps": [
+            {
+              "asset": "-Switch.zip",
+              "unzip": "sdmc:/switch/Ghostship"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Forwarders are not supported: start it from the Homebrew Menu (issue #213)."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/Ghostship",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "sm64.o2r, made by the PC version from your US or JP Super Mario 64 ROM",
+              "options": [
+                {
+                  "label": "Made on a PC",
+                  "files": [
+                    {
+                      "path": "sm64.o2r",
+                      "note": "Written next to Ghostship.exe or Ghostship.appimage"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "Run Ghostship for Windows, Linux or macOS on a PC and pick your US or JP ROM (.z64); it makes sm64.o2r.",
+            "tool": {
+              "name": "Ghostship README: Nintendo Switch",
+              "url": "https://github.com/HarbourMasters/Ghostship#nintendo-switch"
+            }
+          }
+        },
+        "steps": [
+          "On a PC, start the Windows, Linux or macOS Ghostship release and select your US or JP Super Mario 64 ROM in .z64 format.",
+          "Copy the sm64.o2r it writes next to Ghostship.exe or Ghostship.appimage to switch/Ghostship/.",
+          "Start Ghostship.nro from the Homebrew Menu."
         ]
       }
     },
@@ -5368,6 +5759,72 @@
         "steps": [
           "Copy properties/, data/, images/, music/, sounds/ and fishsongs/ from your PC install to switch/insaniquarium/.",
           "Start it from the Homebrew Menu (or with a title override for the full heap), and open insaniquarium_nx.nro."
+        ]
+      }
+    },
+    "jazz2": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Jazz Jackrabbit 2 on Jazz² Resurrection, an open-source reimplementation that converts the original data on first start. Needs the files of your own Jazz Jackrabbit 2 installation (shareware demo, Holiday Hare '98, The Secret Files or Christmas Chronicles).",
+        "platform": {
+          "original": "PC",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/Jazz2.nro",
+          "steps": [
+            {
+              "asset": "_Switch.zip",
+              "unzip": "sdmc:/switch"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "The first start converts your files during the intro, which can't be skipped; a white screen may show longer than expected, and the intro's sound effects are missing that first time."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/Games/Jazz2",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "The contents of your Jazz Jackrabbit 2 installation folder",
+              "options": [
+                {
+                  "label": "Copied from your install",
+                  "files": [
+                    {
+                      "path": "Source/",
+                      "markers": [
+                        "Anims.j2a"
+                      ],
+                      "note": "Everything from the game's folder"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "switch",
+            "summary": "The first start converts the original files into the game's cache."
+          },
+          "generated": [
+            {
+              "path": "Cache/",
+              "note": "The converted game data, recreated when missing"
+            }
+          ]
+        },
+        "steps": [
+          "Copy the contents of your Jazz Jackrabbit 2 folder to Games/Jazz2/Source/ on the SD card.",
+          "Start Jazz2.nro with full memory: hold R while starting a game."
         ]
       }
     },
@@ -7174,6 +7631,74 @@
         ]
       }
     },
+    "nfsu2-sw": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Need for Speed: Underground 2 (Xbox), statically recompiled to C with xboxrecomp and drawn with Vulkan on NVK, in 16:9 with two-player split screen. Needs your own USA Xbox disc, extracted.",
+        "platform": {
+          "original": "Xbox",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/nfsu2x/nfsu2x.nro",
+          "steps": [
+            {
+              "asset": "nfsu2x.zip",
+              "unzip": "sdmc:/switch/nfsu2x"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Settings go in nfsu2x_env.txt, one KEY=VALUE per line; the log is written to the same folder."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/nfsu2x",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "Need for Speed: Underground 2 for the original Xbox (USA), the extracted disc, not the ISO",
+              "options": [
+                {
+                  "label": "The disc's files",
+                  "files": [
+                    {
+                      "path": "game/",
+                      "markers": [
+                        "default.xbe",
+                        "NFSUNDER/"
+                      ],
+                      "note": "Everything on your disc"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generated": [
+            {
+              "path": "game/UDATA/",
+              "note": "Your saves"
+            },
+            {
+              "path": "nfsu2x_options.txt",
+              "note": "The port's own options and the Audio volumes"
+            }
+          ]
+        },
+        "steps": [
+          "Extract the files of your own Need for Speed: Underground 2 Xbox disc (USA) from its image.",
+          "Copy them to switch/nfsu2x/game/ on the SD card, so default.xbe is in that folder.",
+          "Start nfsu2x.nro with full memory: hold R while starting a game."
+        ]
+      }
+    },
     "nights-nx": {
       "source": "store draft",
       "portzone": {
@@ -7245,6 +7770,38 @@
           "Give it the game's package and its title update; it makes the shaders in your browser.",
           "Extract the zip to the root of the SD card. It makes switch/nights-nx/.",
           "Start nights-nx.nro with full memory (hold R while starting a game)."
+        ]
+      }
+    },
+    "nzportable": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Nazi Zombies: Portable, a Call of Duty: World at War zombies de-make on its own enhanced Quake engine. A free game: everything it needs is in the download.",
+        "platform": {
+          "original": "Source",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/nzportable/nzportable.nro",
+          "steps": [
+            {
+              "asset": "nzportable-switch.zip",
+              "unzip": "sdmc:/switch"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "It needs extra memory: hold R while starting a game to open the Homebrew Menu."
+          ]
+        },
+        "steps": [
+          "Start nzportable.nro with full memory: hold R while starting a game."
         ]
       }
     },
@@ -7439,6 +7996,54 @@
         },
         "steps": [
           "Start openomf.nro from the Homebrew Menu, preferably with full memory (hold R while starting a game)."
+        ]
+      }
+    },
+    "osbm": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Starbound on OpenStarbound Mobile, the OpenStarbound engine with its own launcher, controller support and inventory and action wheels; multiplayer and small mods work. Needs packed.pak from your own Starbound PC install.",
+        "platform": {
+          "original": "PC",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/oSBM.nro",
+          "steps": [
+            {
+              "asset": "-switch.nro",
+              "copy": "sdmc:/switch",
+              "name": "oSBM.nro"
+            }
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/oSBM",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "packed.pak from the assets folder of your Starbound install",
+              "options": [
+                {
+                  "label": "Copied from your PC install",
+                  "files": [
+                    {
+                      "path": "assets/packed.pak",
+                      "note": "The game's assets"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "steps": [
+          "Copy packed.pak from the assets folder of your Starbound install to switch/oSBM/assets/ on the SD card.",
+          "Start oSBM from the Homebrew Menu and press Launch."
         ]
       }
     },
@@ -8066,6 +8671,76 @@
         ]
       }
     },
+    "perfect_dark": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Perfect Dark from the decompilation, ported natively with mouselook, dual-analog controls, widescreen and 60 FPS. Needs your own N64 ROM, NTSC final (US v1.1) recommended.",
+        "icon": "dist/nswitch/icon.jpg",
+        "platform": {
+          "original": "N64",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/perfectdark/pd.arm64.nro",
+          "steps": [
+            {
+              "asset": "pd-arm64-nswitch.zip",
+              "unzip": "sdmc:/switch/perfectdark",
+              "from": "pd-arm64-nswitch/perfectdark/"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "This installs the NTSC build. PAL and JPN ROMs need the perfectdark_pal or perfectdark_jpn folder from the same zip instead."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/perfectdark",
+          "inputs": [
+            {
+              "id": "rom",
+              "label": "Perfect Dark N64 ROM, NTSC final (US v1.1, md5 e03b088b6ac9e0080440efed07c1e40f) recommended; NTSC 1.0 works too",
+              "options": [
+                {
+                  "label": "Your ROM, renamed",
+                  "files": [
+                    {
+                      "path": "data/pd.ntsc-final.z64"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "gbc",
+              "label": "Perfect Dark for Game Boy Color ROM, to emulate the Transfer Pak and unlock some cheats",
+              "required": false,
+              "options": [
+                {
+                  "label": "Your ROM, renamed",
+                  "files": [
+                    {
+                      "path": "data/pd.gbc"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "steps": [
+          "Rename your Perfect Dark NTSC ROM to pd.ntsc-final.z64 and copy it to switch/perfectdark/data/.",
+          "Optionally, copy your Perfect Dark Game Boy Color ROM there as pd.gbc.",
+          "Start pd.arm64.nro from the Homebrew Menu."
+        ]
+      }
+    },
     "phigros_nx": {
       "source": "store draft",
       "portzone": {
@@ -8400,6 +9075,109 @@
         "steps": [
           "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/poorbunny/ on the SD card, next to poorbunny.nro.",
           "Start poorbunny.nro with full memory (hold R while starting an installed game, or a forwarder)."
+        ]
+      }
+    },
+    "port0r": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Sega Rally Championship (1995 arcade), built from MAME's sources, in full 16:9 with mods, replays, a best-lap ghost and a Discord leaderboard. Needs your own arcade files made for MAME 0.289.",
+        "platform": {
+          "original": "Arcade",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/segarally/gpt61sol/segarally.nro",
+          "steps": [
+            {
+              "asset": ".nro",
+              "copy": "sdmc:/switch/segarally/gpt61sol",
+              "name": "segarally.nro"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "+ and - together pause the game and open the Workshop: driving, mods, picture, replays and settings.",
+            "Hold ZL + ZR + R for 2 seconds to quit cleanly."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/segarally/gpt61sol",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "Sega Rally Championship arcade files made for MAME 0.289",
+              "options": [
+                {
+                  "label": "srallyc.zip, not unzipped",
+                  "files": [
+                    {
+                      "path": "roms/srallyc.zip"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "billboard",
+              "label": "Sega Billboard, only when your srallyc.zip lacks epr-18022.ic2",
+              "required": false,
+              "options": [
+                {
+                  "label": "segabill.zip, not unzipped",
+                  "files": [
+                    {
+                      "path": "roms/segabill.zip"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hd-textures",
+              "label": "Jean-seb's HD texture pack",
+              "required": false,
+              "options": [
+                {
+                  "label": "The pack, extracted",
+                  "files": [
+                    {
+                      "path": "texpack/srallyc/",
+                      "markers": [
+                        "srallyc.pat"
+                      ],
+                      "note": "srallyc.pat and the images directly in the folder"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generated": [
+            {
+              "path": "replays/",
+              "note": "Saved replays (.srr) and exports"
+            },
+            {
+              "path": ".updates/",
+              "note": "Releases downloaded by GitHub updates"
+            },
+            {
+              "path": "update.ini",
+              "note": "Which downloaded release starts"
+            }
+          ]
+        },
+        "steps": [
+          "Copy your own srallyc.zip and segabill.zip, not unzipped and made for MAME 0.289, to switch/segarally/gpt61sol/roms/. A merged set that holds epr-18022.ic2 needs no segabill.zip.",
+          "Optional: extract Jean-seb's HD texture pack to switch/segarally/gpt61sol/texpack/srallyc/, with srallyc.pat directly in it.",
+          "Start segarally.nro with full memory: hold R while starting a game."
         ]
       }
     },
@@ -9392,6 +10170,68 @@
         ]
       }
     },
+    "safehouse": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Native ports of Sly Cooper and the Thievius Raccoonus and Sly 2: Band of Thieves, with Sly 3 early in development, in the SafeHouse launcher, which installs each game from its disc image. Needs your own PlayStation 2 disc images.",
+        "icon": "launcher/assets/safehouse-icon.png",
+        "platform": {
+          "original": "PlayStation 2",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/SafeHouse/SafeHouse.nro",
+          "steps": [
+            {
+              "asset": "SafeHouse.nro",
+              "copy": "sdmc:/switch/SafeHouse"
+            }
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/SafeHouse",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "A PlayStation 2 disc image of Sly Cooper and the Thievius Raccoonus (USA, Europe, Japan, Korea), Sly 2: Band of Thieves (USA, Europe v1.00 or v2.01, Japan, Korea) or Sly 3 (USA)",
+              "options": [
+                {
+                  "label": "Disc image (.iso)",
+                  "files": [
+                    {
+                      "path": "*.iso",
+                      "note": "An uncompressed image of your whole disc"
+                    }
+                  ]
+                },
+                {
+                  "label": "Disc image (.chd)",
+                  "files": [
+                    {
+                      "path": "*.chd",
+                      "note": "Your disc, compressed"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "switch",
+            "summary": "The launcher checks the image (the game, the region, completeness and free space) and installs the game from it."
+          }
+        },
+        "steps": [
+          "Copy the disc image (.iso or .chd) of your own Sly Cooper game to switch/SafeHouse/ on the SD card.",
+          "Start SafeHouse.nro, pick the game, choose Install and select the image.",
+          "Choose Play."
+        ]
+      }
+    },
     "sasrt-nx": {
       "source": "store draft",
       "portzone": {
@@ -9892,6 +10732,79 @@
         "steps": [
           "Copy your own MAME simpsons.zip to switch/simpsons-arcade/roms/.",
           "Start simpsons.nro with full memory: hold R while starting a game."
+        ]
+      }
+    },
+    "simpsons-port": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Konami's 1991 The Simpsons arcade game, decompiled to C: Mr. Plow Edition, made for playing at home, and the Arcade Game as it was, for up to four players. Needs your own MAME ROM set, simpsons.zip (4 Players World, set 1).",
+        "platform": {
+          "original": "Arcade",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/simpsons-arcade/simpsons.nro",
+          "steps": [
+            {
+              "asset": "simpsons-switch.zip",
+              "unzip": "sdmc:/",
+              "from": "simpsons-switch/sd/"
+            }
+          ]
+        },
+        "launch": {
+          "notes": [
+            "simpsons-arcade.nro, in the same folder, is The Simpsons Arcade Game: minus puts a coin in, and a coin and the attack bring a player in."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/simpsons-arcade",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "MAME's ROM set of The Simpsons, 4 Players World, set 1",
+              "options": [
+                {
+                  "label": "simpsons.zip, as MAME has it",
+                  "files": [
+                    {
+                      "path": "simpsons.zip"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "switch",
+            "summary": "The first start takes the graphics and sounds out of simpsons.zip into one file (some seconds, the screen black); both games start from it after that.",
+            "done": [
+              "simpsons.assets"
+            ]
+          },
+          "generated": [
+            {
+              "path": "controls.ini",
+              "note": "Each player's buttons"
+            },
+            {
+              "path": "simpsons.log",
+              "note": "Mr. Plow Edition's log"
+            },
+            {
+              "path": "simpsons-arcade.log",
+              "note": "The Arcade Game's log"
+            }
+          ]
+        },
+        "steps": [
+          "Copy your own simpsons.zip (MAME's The Simpsons, 4 Players World, set 1) to switch/simpsons-arcade/ on the SD card.",
+          "Start simpsons.nro (Mr. Plow Edition) or simpsons-arcade.nro (Arcade Game) from the Homebrew Menu."
         ]
       }
     },
@@ -10799,6 +11712,72 @@
         ]
       }
     },
+    "spaghettikart": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Mario Kart 64 on SpaghettiKart, a native port built on the decompilation and libultraship. Needs your own US N64 ROM (.z64), turned into mk64.o2r by the PC version.",
+        "icon": "icon.png",
+        "platform": {
+          "original": "N64",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "release": {
+          "prerelease": true
+        },
+        "install": {
+          "binary": "sdmc:/switch/Spaghettify-Switch/Spaghettify.nro",
+          "steps": [
+            {
+              "asset": "-Switch.zip",
+              "unzip": "sdmc:/switch"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "The only Switch release, 0.9.9.1, was built before a libnx update and doesn't start on newer firmware (issue #690)."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/Spaghettify-Switch",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "mk64.o2r, made by the PC version from your US Mario Kart 64 ROM",
+              "options": [
+                {
+                  "label": "Made on a PC",
+                  "files": [
+                    {
+                      "path": "mk64.o2r",
+                      "note": "Written next to Spaghettify.exe or spaghetti.appimage"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "Run the Windows or Linux SpaghettiKart on a PC and pick your US ROM (.z64); it makes mk64.o2r.",
+            "tool": {
+              "name": "SpaghettiKart README: Nintendo Switch",
+              "url": "https://github.com/HarbourMasters/SpaghettiKart#nintendo-switch"
+            }
+          }
+        },
+        "steps": [
+          "On a PC, start the Windows or Linux SpaghettiKart release and select your US Mario Kart 64 ROM in .z64 format (SHA-1 579C48E211AE952530FFC8738709F078D5DD215E).",
+          "Copy the mk64.o2r it writes next to Spaghettify.exe or spaghetti.appimage to switch/Spaghettify-Switch/.",
+          "Start Spaghettify.nro from the Homebrew Menu."
+        ]
+      }
+    },
     "ssasr-nx": {
       "source": "store draft",
       "portzone": {
@@ -10887,6 +11866,173 @@
         ]
       }
     },
+    "starfox-enhanced": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Star Fox (SNES) as a native C++/SDL3 port of UltraStarFox, with the original game and Star Fox EX, high frame rates, widescreen and optional visual effects. Needs your own Star Fox or Starwing ROM, converted on a PC.",
+        "platform": {
+          "original": "SNES",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/StarFoxEnhanced/StarFoxEnhanced.nro",
+          "steps": [
+            {
+              "asset": "-switch-homebrew.zip",
+              "unzip": "sdmc:/switch",
+              "from": "dist/StarFoxEnhanced-switch/switch/"
+            }
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/StarFoxEnhanced",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "Starfox-Assets.BIN, made by the asset builder from your unmodified ROM: Star Fox Japan 1.0/1.1, USA 1.0/1.1/1.2, Starwing Europe 1.0/1.1 or Germany 1.0",
+              "options": [
+                {
+                  "label": "Made by the asset builder",
+                  "files": [
+                    {
+                      "path": "Starfox-Assets.BIN",
+                      "note": "The game's assets, rebuilt from your ROM"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "msu1",
+              "label": "Original MSU-1 music",
+              "required": false,
+              "options": [
+                {
+                  "label": "The optional music file",
+                  "files": [
+                    {
+                      "path": "Starfox-MSU1.PAK",
+                      "note": "Without it the native SPC music plays"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "The Windows asset builder checks your .sfc or .smc ROM (a 512-byte copier header is accepted) and makes Starfox-Assets.BIN from it.",
+            "tool": {
+              "name": "Star Fox Enhanced asset builder",
+              "url": "https://github.com/kandowontu2/starfox-enhanced/blob/main/platform/mobile/ASSET_BUILDER.md"
+            }
+          }
+        },
+        "steps": [
+          "On a Windows PC, download StarFoxAssetBuilder from the release and drag your own unmodified Star Fox or Starwing ROM (.sfc or .smc) onto starfox_asset_builder.exe.",
+          "Copy the Starfox-Assets.BIN it makes to switch/StarFoxEnhanced/ on the SD card.",
+          "Start StarFoxEnhanced.nro from the Homebrew Menu."
+        ]
+      }
+    },
+    "strikers": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Super Mario Strikers rebuilt natively from the community decompilation, drawn with Vulkan through NVK, with online play and texture packs. Needs a disc image of your own GameCube copy (USA, Europe or Japan).",
+        "icon": "smstrikers-port/assets/switch/icon.jpg",
+        "platform": {
+          "original": "GameCube",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/strikers/strikers.nro",
+          "steps": [
+            {
+              "asset": "strikers-switch.zip",
+              "unzip": "sdmc:/"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "From the Album (Applet Mode) it runs out of memory.",
+            "The first start spends up to two minutes compiling shaders.",
+            "Settings: rename switch/strikers/strikers.ini.example to strikers.ini and uncomment what you need."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/strikers",
+          "inputs": [
+            {
+              "id": "disc",
+              "label": "Disc image of Super Mario Strikers (USA, G4QE01), Mario Smash Football (Europe, G4QP01) or Super Mario Strikers (Japan, G4QJ01)",
+              "options": [
+                {
+                  "label": "Disc image (.iso)",
+                  "files": [
+                    {
+                      "path": "*.iso"
+                    }
+                  ]
+                },
+                {
+                  "label": "Disc image (.gcm)",
+                  "files": [
+                    {
+                      "path": "*.gcm"
+                    }
+                  ]
+                },
+                {
+                  "label": "Disc image (.ciso)",
+                  "files": [
+                    {
+                      "path": "*.ciso"
+                    }
+                  ]
+                },
+                {
+                  "label": "Disc image (.gcz)",
+                  "files": [
+                    {
+                      "path": "*.gcz"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generated": [
+            {
+              "path": "user/",
+              "note": "Saves; texture packs go in user/mods/textures/"
+            },
+            {
+              "path": "cache/",
+              "note": "Shader cache"
+            },
+            {
+              "path": "strikers-log.txt",
+              "note": "Written with log = 1 in strikers.ini"
+            }
+          ]
+        },
+        "steps": [
+          "Make a disc image of your own Super Mario Strikers disc (ISO/GCM, CISO or GCZ; convert RVZ or WIA to ISO in Dolphin first).",
+          "Copy it to switch/strikers/. With several images, the first by name is used.",
+          "Start strikers.nro with full memory: hold R while starting a game."
+        ]
+      }
+    },
     "sts2_nx": {
       "source": "store draft",
       "portzone": {
@@ -10971,6 +12117,173 @@
           "Build libsts2.so on a PC as the README's Building section says.",
           "Copy sts2.pck from your Steam install, the four libraries from the APK's lib/arm64-v8a/, the APK's assets/ and libsts2.so into switch/sls2_nx/ on the SD card.",
           "Start sts2.nro."
+        ]
+      }
+    },
+    "switchwaker": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "The Legend of Zelda: The Wind Waker (GameCube), compiled from its decompilation and drawn with Aurora on deko3d. Needs your own USA GameCube disc (GZLE01, revision 0) as an uncompressed .iso.",
+        "icon": "switch/native/icon/icon.jpg",
+        "platform": {
+          "original": "GameCube",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/switchwaker/switchwaker.nro",
+          "steps": [
+            {
+              "asset": "-switch.zip",
+              "unzip": "sdmc:/"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Minus opens the options menu.",
+            "The game offers new releases at start and installs them itself (options menu > Sistema)."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/switchwaker",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "The Wind Waker GameCube disc, USA (GZLE01) revision 0, as an uncompressed .iso (not RVZ, GCZ, CISO or NKit)",
+              "options": [
+                {
+                  "label": "Disc image",
+                  "files": [
+                    {
+                      "path": "GZLE01.iso",
+                      "note": "Your disc, renamed to GZLE01.iso"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generated": [
+            {
+              "path": "native/",
+              "note": "Saves (native/user/USA/Card A), settings, logs and shader caches"
+            }
+          ]
+        },
+        "steps": [
+          "Make an uncompressed .iso of your own The Wind Waker disc, USA (GZLE01) revision 0, and name it GZLE01.iso.",
+          "Copy it to switch/switchwaker/ on the SD card.",
+          "Start switchwaker.nro with full memory: hold R while starting a game."
+        ]
+      }
+    },
+    "switchwakerhd": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "The Legend of Zelda: The Wind Waker HD (Wii U), statically recompiled to C and drawn with deko3d, built on your computer from your own copy. Needs your own Wii U dump, USA or Europe, version 0 without the update.",
+        "platform": {
+          "original": "Wii U",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/wwhd/wwhd.nro"
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Hold Minus for half a second for the options menu: save states, picture, controls, mods, warp and language.",
+            "Without the prepared graphics, the first start asks how to prepare them: A, Prepare graphics, or B, Play now."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/wwhd",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "Files the SwitchWakerHD installer (or make_sd.py) builds from your Wii U dump, USA (00050000-10143500) or Europe (00050000-10143600), version 0",
+              "options": [
+                {
+                  "label": "The installer's output, copied to the SD root",
+                  "files": [
+                    {
+                      "path": "wwhd.nro",
+                      "note": "The game, recompiled from your dump"
+                    },
+                    {
+                      "path": "game/",
+                      "markers": [
+                        "code/cking.rpx",
+                        "content/",
+                        "meta/"
+                      ],
+                      "note": "Your extracted game"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "shaders",
+              "label": "Graphics prepared on your computer",
+              "required": false,
+              "options": [
+                {
+                  "label": "Made by the installer's Prepare the graphics now",
+                  "files": [
+                    {
+                      "path": "shadercache_dksh.bin",
+                      "note": "Compiled shaders, made from the release's template and your dump"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "The installer checks your dump, recompiles the game's code and builds wwhd.nro on your computer (10 to 30 minutes), and compiles the graphics from the release's sealed template.",
+            "tool": {
+              "name": "SwitchWakerHD installer",
+              "url": "https://github.com/centollOS/SwitchWakerHD/blob/main/INSTALL.md"
+            }
+          },
+          "generated": [
+            {
+              "path": "save/",
+              "note": "Your saves"
+            },
+            {
+              "path": "states/",
+              "note": "Save states"
+            },
+            {
+              "path": "settings.ini",
+              "note": "Settings from the options menu"
+            },
+            {
+              "path": "shadercache_dksh_local.bin",
+              "note": "Shaders compiled on the console"
+            },
+            {
+              "path": "logs/",
+              "note": "One log per session, the 10 most recent"
+            }
+          ]
+        },
+        "steps": [
+          "On a computer, download the SwitchWakerHD installer for Windows, macOS or Linux from the latest release and start it.",
+          "Pick your own dump of The Wind Waker HD, USA or Europe, version 0 without the update (a Cemu .wua, a .wux/.wud disc image or the extracted game folder), and press Install.",
+          "Copy what it makes to the root of the SD card. It makes switch/wwhd/.",
+          "Start wwhd.nro with full memory: hold R while starting a game."
         ]
       }
     },
@@ -11622,6 +12935,63 @@
         "steps": [
           "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/executive/ on the SD card, next to executive_nx.nro.",
           "Start executive_nx.nro with full memory (hold R while starting an installed game, or a forwarder)."
+        ]
+      }
+    },
+    "tmnt-port": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Konami's 1989 Teenage Mutant Ninja Turtles arcade game, decompiled to C: TMNT, the console version with Splinter Way's modes, and TMNT Arcade as it was, for up to four players. Needs your own MAME ROM set, tmnt.zip (World 4 Players).",
+        "icon": "ports/switch/icon.jpg",
+        "platform": {
+          "original": "Arcade",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/tmnt/TMNT.nro",
+          "steps": [
+            {
+              "asset": "tmnt-switch.zip",
+              "unzip": "sdmc:/",
+              "from": "tmnt-switch/sd/"
+            }
+          ]
+        },
+        "launch": {
+          "notes": [
+            "TMNT Arcade.nro, in the same folder, is the arcade game: minus puts a coin in."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/tmnt",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "MAME's ROM set of Teenage Mutant Ninja Turtles, World 4 Players, version X",
+              "options": [
+                {
+                  "label": "tmnt.zip, as MAME has it",
+                  "files": [
+                    {
+                      "path": "tmnt.zip"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "switch",
+            "summary": "The first start takes the graphics and sounds out of tmnt.zip (some seconds, the screen black); both games use them after that."
+          }
+        },
+        "steps": [
+          "Copy your own tmnt.zip (MAME's Teenage Mutant Ninja Turtles, World 4 Players) to switch/tmnt/ on the SD card.",
+          "Start TMNT.nro or TMNT Arcade.nro from the Homebrew Menu."
         ]
       }
     },
@@ -13073,9 +14443,11 @@
   "art": {
     "0ad-switch": "https://cdn2.steamgriddb.com/icon/bf15fc6473a38b79c0a233e9c6581775.png",
     "2ship2harkinian-switch": "https://cdn2.steamgriddb.com/icon/4e0928de075538c593fbdabb0c5ef2c3.png",
+    "2ship2harkinian-switch2": "https://cdn2.steamgriddb.com/icon/4e0928de075538c593fbdabb0c5ef2c3.png",
     "a6_nx": "https://cdn2.steamgriddb.com/icon/66abd1e4544beed37b65e72639d88850.png",
     "a7_nx": "https://cdn2.steamgriddb.com/icon/4bf2689c42aae35e6924a432e435e0b1.png",
     "abc_nx": "https://cdn2.steamgriddb.com/icon/99744e96bcea04110a996d685f6c64db.png",
+    "abreloaded_nx-switch2": "https://cdn2.steamgriddb.com/icon/f449d27f42a9b2a25b247ac15989090f.png",
     "abstarwars2_nx": "https://cdn2.steamgriddb.com/icon/852d2ac57963b14a847a5871b710f4c9.png",
     "acgc-switch-port": "https://cdn2.steamgriddb.com/icon/63d9e8a72c3a2f029c635f9b194839d2.png",
     "acpc_nx": "https://cdn2.steamgriddb.com/icon/cb6e99dc32f0a791b9cf73b03a739277.png",
@@ -13167,6 +14539,7 @@
     "dunwall": "https://cdn2.steamgriddb.com/icon/bd633866f8a4b9bc454788b71effead2.png",
     "dusklight": "https://cdn2.steamgriddb.com/icon/d5f047af6f250b7b437567f9c03e0137.png",
     "dusklight-nx": "https://cdn2.steamgriddb.com/icon/d5f047af6f250b7b437567f9c03e0137.png",
+    "dusklight-switch2": "https://cdn2.steamgriddb.com/icon/d5f047af6f250b7b437567f9c03e0137.png",
     "dw3-switch": "https://cdn2.steamgriddb.com/icon/cb2b3d6542b6df97c27b5977f3dd471b.png",
     "earntodie2_nx": "https://cdn2.steamgriddb.com/icon/0398e75c1be48a8f66c9cb1c9e6b2052.png",
     "f-zero-nx-modern": "https://cdn2.steamgriddb.com/icon/c2e0571e50a35b2719088134251d0aa7.png",
@@ -13183,14 +14556,13 @@
     "flappy_bird_nx": "https://cdn2.steamgriddb.com/icon/a6101db109c4529f60805430ce177318.png",
     "flappybirdsfamily_nx": "https://cdn2.steamgriddb.com/icon/43cf10a7ba626e330e4bacef823450a9.png",
     "flatout2-sw": "https://cdn2.steamgriddb.com/icon/0633b7bb0014d1e17f52b06010aff548.png",
+    "fnvounce": "https://cdn2.steamgriddb.com/icon/82cec96096d4281b7c95cd7e74623496.png",
     "freespace2_nx": "https://cdn2.steamgriddb.com/icon/3505514e9f9ba3724fc51cb3278e0e67.png",
     "gdash_nx": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
+    "gdash_nx-switch2": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
     "gears-nx": "https://cdn2.steamgriddb.com/icon/4b328b4c003fbc5e8db26382f1b39354.png",
     "gears2-nx": "https://cdn2.steamgriddb.com/icon/7fead16006fb29a5d5b15c842fe1757f.png",
-    "gen1recomp": "https://cdn2.steamgriddb.com/icon/d47619b92cebc6ebfa07969ab5370ae6.png",
-    "gen2recomped": "https://cdn2.steamgriddb.com/icon/14bfa6bb14875e45bba028a21ed38046.png",
     "gh3-nx": "https://cdn2.steamgriddb.com/icon/37624b36da4d07cf5177e2b6fed5f7a5.png",
-    "ghostship": "https://cdn2.steamgriddb.com/icon/f2201f5191c4e92cc5af043eebfd0946.png",
     "godfather-nx": "https://cdn2.steamgriddb.com/icon/10002631234370cc43d1ef36d9fd2f5b.png",
     "goemon64recomp-nx": "https://cdn2.steamgriddb.com/icon/5cbd31d6a0809f253c2679d508ecb6c2.png",
     "goldenballoon_nx": "https://cdn2.steamgriddb.com/icon/a607946dc79f1013740366224ff2b175.png",
@@ -13204,6 +14576,7 @@
     "gtalcs_nx": "https://cdn2.steamgriddb.com/icon/47570c0e20eec98528284fe7c80c5f13.png",
     "gtasa_nx": "https://cdn2.steamgriddb.com/icon/b7d0858d41a6c29b873e4aba411e6d04.png",
     "guardian-heroes-recomp-public": "https://cdn2.steamgriddb.com/icon/e8c3ffce73ea28b5d4874789c5828145.png",
+    "guardian-heroes-recomp-switch2": "https://cdn2.steamgriddb.com/icon/e8c3ffce73ea28b5d4874789c5828145.png",
     "gzdoom-nx-2026": "https://cdn2.steamgriddb.com/icon/c98399cf427813fcbe9bd5ad68d18f56.png",
     "gzdoom-nx-modern": "https://cdn2.steamgriddb.com/icon/c98399cf427813fcbe9bd5ad68d18f56.png",
     "halo-ce-universal": "https://cdn2.steamgriddb.com/icon/045cf83ab0722e782cf72d14e44adf98.png",
@@ -13221,6 +14594,7 @@
     "jazz2": "https://cdn2.steamgriddb.com/icon/8a0eb8d491d2ba09e7f6cf8b33eca257.png",
     "jet-set-radio-nx": "https://cdn2.steamgriddb.com/icon/ed277964a8959e72a0d987e598dfbe72.png",
     "jetpackjoyride_nx": "https://cdn2.steamgriddb.com/icon/05d8cccb5f47e5072f0a05b5f514941a.png",
+    "jetpackjoyride_nx-switch2": "https://cdn2.steamgriddb.com/icon/05d8cccb5f47e5072f0a05b5f514941a.png",
     "jetsetradiofuture-unleashed-nx": "https://cdn2.steamgriddb.com/icon/8164d892d7aea8f1875df07f4d82ffd0.png",
     "kartpadnx": "https://cdn2.steamgriddb.com/icon/e0501dd4a84df989ef1664ea7eb22adb.png",
     "khux_nx": "https://cdn2.steamgriddb.com/icon/21ffa8e349730e33009ddf85ce35c2a5.png",
@@ -13242,6 +14616,7 @@
     "lostodysseyrecomp": "https://cdn2.steamgriddb.com/icon/26a018f2968dbe32e887d311e62ec83e.png",
     "lostodysseyrecomp-switch2": "https://cdn2.steamgriddb.com/icon/26a018f2968dbe32e887d311e62ec83e.png",
     "lswtcs_nx": "https://cdn2.steamgriddb.com/icon/ce7715383bc3db796cdd375c1c4d2a13.png",
+    "lswtcs_nx-switch2": "https://cdn2.steamgriddb.com/icon/ce7715383bc3db796cdd375c1c4d2a13.png",
     "lswtfa_nx": "https://cdn2.steamgriddb.com/icon/e317f8e550a112aa3947547bc7c83fa9.png",
     "luanti-nx": "https://cdn2.steamgriddb.com/icon/fbff3e430b33ac364ed26e294730583f.png",
     "lummm_nx": "https://cdn2.steamgriddb.com/icon/500043abdba70838b1082b45444ca3d2.png",
@@ -13260,6 +14635,7 @@
     "megaman64recomp-nx": "https://cdn2.steamgriddb.com/icon/850618e22f83f152773d2a3e51168812.png",
     "megamanx-nx": "https://cdn2.steamgriddb.com/icon/3721e4fa10597f0aa6ab442e95508de1.png",
     "melee-nx": "https://cdn2.steamgriddb.com/icon/e0688d13958a19e087e123148555e4b4.png",
+    "melee-switch2-port": "https://cdn2.steamgriddb.com/icon/e0688d13958a19e087e123148555e4b4.png",
     "metroid-zero-mission-nx": "https://cdn2.steamgriddb.com/icon/2c9eda504b57b32348f3437ac07c1fab.png",
     "mgr-nx-deko": "https://cdn2.steamgriddb.com/icon/ab3dfe49a68e59f742ce0ac8dc72cf63.png",
     "mgstts-nx": "https://cdn2.steamgriddb.com/icon/4b34cc1bf1623b6d6532ed63ff6ae276.png",
@@ -13288,6 +14664,7 @@
     "nfshp2_switch_port": "https://cdn2.steamgriddb.com/icon/5dd8afda4d4871c47ef248747fa1f71d.png",
     "nfsmostwanted2012-android-switch": "https://cdn2.steamgriddb.com/icon/3b6fe2dc98ceed6e1608e7cfc662ab11.png",
     "nfsmw-nx": "https://cdn2.steamgriddb.com/icon/85b991ae924d726b0a109024f364c06e.png",
+    "nfsmw-nx-switch2": "https://cdn2.steamgriddb.com/icon/85b991ae924d726b0a109024f364c06e.png",
     "nfsu1-sw": "https://cdn2.steamgriddb.com/icon/82748072a2779538dfc56b11f67cc4bd.png",
     "nfsu2-sw": "https://cdn2.steamgriddb.com/icon/6cc781cf2633337384a0a72f8c2b6359.png",
     "nfsuc-sw": "https://cdn2.steamgriddb.com/icon/00755a54ea07fa69087afa4ffe9955e7.png",
@@ -13295,7 +14672,6 @@
     "night100": "https://cdn2.steamgriddb.com/icon/d54b7c38526426b0db6345a3f0e9aee0.png",
     "nsmbw-nx": "https://cdn2.steamgriddb.com/icon/1a0a283bfe7c549dee6c638a05200e32.png",
     "nsmbw-switch": "https://cdn2.steamgriddb.com/icon/1a0a283bfe7c549dee6c638a05200e32.png",
-    "nv-rs-nx": "https://cdn2.steamgriddb.com/icon/82cec96096d4281b7c95cd7e74623496.png",
     "nx-diffuser": "https://cdn2.steamgriddb.com/icon/9288e7d7c367bdea1f049b71ddc3a4b5.png",
     "nx-vvvvvv--recomp": "https://cdn2.steamgriddb.com/icon/a792113bb3e7dbb10067989ea36f38cf.png",
     "nx-yumenikki": "https://cdn2.steamgriddb.com/icon/b3579acde25b2dab713999fa7f42c914.png",
@@ -13313,6 +14689,9 @@
     "operation-darkness-nx": "https://cdn2.steamgriddb.com/icon/34164328c04dabc126f4fe82bbb2d5e6.png",
     "oracles-nx": "https://cdn2.steamgriddb.com/icon/49d4b2faeb4b7b9e745775793141e2b2.png",
     "osmos_nx": "https://cdn2.steamgriddb.com/icon/bab04bacca859af6549e224654b1363d.png",
+    "ounce-dash": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
+    "ounce-the-spire-2": "https://cdn2.steamgriddb.com/icon/c5a817fec1885ae3782069d1987bc375.png",
+    "ouncedash": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
     "outrun2-decomp": "https://cdn2.steamgriddb.com/icon/da9f9e78bb2664610e28d7210404f965.png",
     "outrunners-port": "https://cdn2.steamgriddb.com/icon/c47a3ba2c793b5b9e21260f903c37d4d.png",
     "papapizzatg_nx": "https://cdn2.steamgriddb.com/icon/2a5a0ae9dc9f6e54fca5f0f61b0e9b5b.png",
@@ -13321,7 +14700,7 @@
     "paperboat-nx": "https://cdn2.steamgriddb.com/icon/6e6d5361da6fb4a2d24b4ef90f224f46.png",
     "paperboat-nx-modern": "https://cdn2.steamgriddb.com/icon/6e6d5361da6fb4a2d24b4ef90f224f46.png",
     "partyboard-nx": "https://cdn2.steamgriddb.com/icon/3e60e09c222f206c725385f53d7e567c.png",
-    "perfect_dark": "https://cdn2.steamgriddb.com/icon/e1053e26abd1df9918c6d29040fa6e60.png",
+    "perfect_dark-switch2": "https://cdn2.steamgriddb.com/icon/e1053e26abd1df9918c6d29040fa6e60.png",
     "pewdiepie_nx": "https://cdn2.steamgriddb.com/icon/57fb60bd7737412b1e8f63c3447dfc54.png",
     "pokemmo-nx": "https://cdn2.steamgriddb.com/icon/ffc58105bf6f8a91aba0fa2d99e6f106.png",
     "pou_nx": "https://cdn2.steamgriddb.com/icon/56138186020206c2b1d99be41c8dc9b8.png",
@@ -13343,6 +14722,7 @@
     "rampagere": "https://cdn2.steamgriddb.com/icon/ad59725c2849487f72545fa97298bcad.png",
     "rayman_nx": "https://cdn2.steamgriddb.com/icon/6b4017c4c626882acb363d25dbb6f3c0.png",
     "reblue": "https://cdn2.steamgriddb.com/icon/0373773367d222af429a7e5ab573a42d.png",
+    "reblue-switch2": "https://cdn2.steamgriddb.com/icon/0373773367d222af429a7e5ab573a42d.png",
     "rechan-switch": "https://cdn2.steamgriddb.com/icon/2533522657a530845c07f2496211d415.png",
     "redriver2-switch": "https://cdn2.steamgriddb.com/icon/68e5aed89d5b0902a3b88078268bc9b8.png",
     "reflex909-2ship2harkinian-switch": "https://cdn2.steamgriddb.com/icon/4e0928de075538c593fbdabb0c5ef2c3.png",
@@ -13355,7 +14735,6 @@
     "s4ep1-nx": "https://cdn2.steamgriddb.com/icon/b4fd1d2cb085390fbbadae65e07876a7.png",
     "s4ep2-nx": "https://cdn2.steamgriddb.com/icon/db0bf8f92d7297807338386a0ef3b3bf.png",
     "s4ep2-xbla-nx": "https://cdn2.steamgriddb.com/icon/db0bf8f92d7297807338386a0ef3b3bf.png",
-    "safehouse": "https://cdn2.steamgriddb.com/icon/8eb695a10fe8e13fd08bfdd03e4e5f46.png",
     "sc5p2-nx": "https://cdn2.steamgriddb.com/icon/b412347c78ebfd6f45811c790b096b63.png",
     "scct-nx": "https://cdn2.steamgriddb.com/icon/58d0b25a4e5540780489a7cc79718ab3.png",
     "scda-nx": "https://cdn2.steamgriddb.com/icon/da13da195a59fa1aa4d038d3e859f7ec.png",
@@ -13387,6 +14766,7 @@
     "slither_nx": "https://cdn2.steamgriddb.com/icon/6106c564e568969d698ddd9c43632195.png",
     "sm127_nx": "https://cdn2.steamgriddb.com/icon/0f132d56f03842186821ce5d5fd63cb7.png",
     "sm63redux_nx": "https://cdn2.steamgriddb.com/icon/ba2cec26293a1db3489823447cd00914.png",
+    "sm64ex-alo-s2": "https://cdn2.steamgriddb.com/icon/f2201f5191c4e92cc5af043eebfd0946.png",
     "smashhit_nx": "https://cdn2.steamgriddb.com/icon/877e78cf1d978ce22dbddfc3d34810a4.png",
     "snowboardkids2-recomp-switch": "https://cdn2.steamgriddb.com/icon/25780194564b89eb52c5689daa6f3ee9.png",
     "sonadvance-nx": "https://cdn2.steamgriddb.com/icon/016d35fbe2f0f8985bdbc8e5c7175b68.png",
@@ -13404,7 +14784,6 @@
     "soulcalibur2-nx": "https://cdn2.steamgriddb.com/icon/26dd0dbc6e3f4c8043749885523d6a25.png",
     "spacecadetpinball-nx": "https://cdn2.steamgriddb.com/icon/f6f262c246bb5fd1b8fae6f6f3169aba.png",
     "spacehulk-nx": "https://cdn2.steamgriddb.com/icon/96bea0e5355eadb91d7fb6f11f60fb85.png",
-    "spaghettikart": "https://cdn2.steamgriddb.com/icon/f57e9defd1303332611ab2ca1994500d.png",
     "spiderman2-2004-nx": "https://cdn2.steamgriddb.com/icon/ed00f0fd1389a46a156dbc31a4e07327.png",
     "spm-nx": "https://cdn2.steamgriddb.com/icon/84e2d85ac232c681a641da1ec663888c.png",
     "spongebob_movie-switch": "https://cdn2.steamgriddb.com/icon/531a377c94fa56202dbb7fd47ae217f5.png",
@@ -13413,7 +14792,6 @@
     "stonestory_nx": "https://cdn2.steamgriddb.com/icon/9a685331c941016861f528b434a33461.png",
     "street-nx": "https://cdn2.steamgriddb.com/icon/df377690b48e84274927475ca824125a.png",
     "street2-nx": "https://cdn2.steamgriddb.com/icon/c8c8a8553190135d484c12e7af6e3594.png",
-    "strikers": "https://cdn2.steamgriddb.com/icon/729d1221683eaf66616b5a8b301522d1.png",
     "stt16bit_nx": "https://cdn2.steamgriddb.com/icon/a1231cf8c00e5608fc395813fe56afc3.png",
     "subwaysurfers_nx": "https://cdn2.steamgriddb.com/icon/45b4f8abe6c172cab391e43e1e0e6611.png",
     "super-mario-bros.-remastered-switch": "https://cdn2.steamgriddb.com/icon/a621efaaba2ded5a8727db161094fe88.png",
@@ -13421,7 +14799,6 @@
     "supermarioallstars-nx": "https://cdn2.steamgriddb.com/icon/51c9d0385c088de752dfb41cfa835a37.png",
     "supermariowar-nx": "https://cdn2.steamgriddb.com/icon/4f3fcf17644bb65a1732f02d6f10034a.png",
     "swi-nx": "https://cdn2.steamgriddb.com/icon/477f17b0a7663c043ff67c8bec71963c.png",
-    "switchwaker": "https://cdn2.steamgriddb.com/icon/186c9b923fc7eb4df8e7b4cfbeb234b7.png",
     "switchwakerhd": "https://cdn2.steamgriddb.com/icon/633d3e4465305c51928ead14a4c1ece9.png",
     "tasm2_nx": "https://cdn2.steamgriddb.com/icon/00eaecedf2482f81ff5877de3d923dea.png",
     "teenyfigure_nx": "https://cdn2.steamgriddb.com/icon/35675fd71a153bf3baab29b904e525c8.png",
@@ -13441,17 +14818,19 @@
     "the-oracles-project-nx": "https://cdn2.steamgriddb.com/icon/49d4b2faeb4b7b9e745775793141e2b2.png",
     "the-simpsons-game-nx": "https://cdn2.steamgriddb.com/icon/38862237f701dd26bc89bb7906950b3a.png",
     "the-simpsons-hit-and-run": "https://cdn2.steamgriddb.com/icon/701d804549a4a23d3cae801dac6c2c75.png",
+    "the-simpsons-hit-and-run-switch2": "https://cdn2.steamgriddb.com/icon/701d804549a4a23d3cae801dac6c2c75.png",
     "timeshift-nx": "https://cdn2.steamgriddb.com/icon/d9f05e200f453e0039e9854bb1cbd518.png",
     "titansouls-nx": "https://cdn2.steamgriddb.com/icon/68cc422a92a25b49f1374a2b4820da29.png",
     "tmc": "https://cdn2.steamgriddb.com/icon/004e34995df78f6f34f7a819fb426343.png",
-    "tmnt-port": "https://cdn2.steamgriddb.com/icon/ec453a5daf4509c617d37c3c7ab4d990.png",
     "tmodloader": "https://cdn2.steamgriddb.com/icon/11ae7bbc40d97d9fdf8f375606198ebb.png",
     "torchlight-nx": "https://cdn2.steamgriddb.com/icon/5919cc509bc0234c73ddec244c930964.png",
     "torchlight-rekindled": "https://cdn2.steamgriddb.com/icon/5919cc509bc0234c73ddec244c930964.png",
     "tw2de_nx": "https://cdn2.steamgriddb.com/icon/0397758f8990c1b41b81b43ac389ab9f.png",
     "undertale-yellow-nx": "https://cdn2.steamgriddb.com/icon/ad51c2da96522b43ff838bca1f6cdc57.png",
+    "unleashedrecomp-nx2": "https://cdn2.steamgriddb.com/icon/c2e8b74defb073cd8cf4e942136ea164.png",
     "usf4-nx": "https://cdn2.steamgriddb.com/icon/0937fb5864ed06ffb59ae5f9b5ed67a9.png",
     "usm_switch": "https://cdn2.steamgriddb.com/icon/d239e36e539c4056681d799900449474.png",
+    "uzdoom-nx2": "https://cdn2.steamgriddb.com/icon/c98399cf427813fcbe9bd5ad68d18f56.png",
     "vcsnx": "https://cdn2.steamgriddb.com/icon/1a68e5f4ade56ed1d4bf273e55510750.png",
     "vf2-nx-modern": "https://cdn2.steamgriddb.com/icon/2e4590d7bec6569eda30778eebb69bad.png",
     "virtual-on-nx": "https://cdn2.steamgriddb.com/icon/3cef96dcc9b8035d23f69e30bb19218a.png",
@@ -13459,12 +14838,12 @@
     "war1gus-nx-modern": "https://cdn2.steamgriddb.com/icon/64d3742f8a1795f31142a0f006484817.png",
     "wargus-nx-modern": "https://cdn2.steamgriddb.com/icon/19eb5bae7646608e27d8ed32f02fad44.png",
     "wipeout-rewrite-nintendo-switch-homebrew": "https://cdn2.steamgriddb.com/icon/aec851e565646f6835e915293381e20a.png",
-    "witcher2nx": "https://cdn2.steamgriddb.com/icon/7ea51fd2f0dd47dff6eb12321e54e9b0.png",
     "wmw_nx": "https://cdn2.steamgriddb.com/icon/dac0df83b3e7d04bf4d3f51de0f83ccd.png",
     "wolf4sdl-nx-modern": "https://cdn2.steamgriddb.com/icon/ff890f0676c8a7da4fe5f9c3f4df7c0b.png",
     "woodyre": "https://cdn2.steamgriddb.com/icon/a190da2acb20db0c3b17cf65d576ecb2.png",
     "wotw-nx": "https://cdn2.steamgriddb.com/icon/e6691ec6ea3844262e0470e827774ff0.png",
     "xash3d-fwgs": "https://cdn2.steamgriddb.com/icon/2b31595206d7115ea2bcdc2a0fcd6757.png",
+    "xash3d-fwgs-switch2": "https://cdn2.steamgriddb.com/icon/2b31595206d7115ea2bcdc2a0fcd6757.png",
     "xmow-nx": "https://cdn2.steamgriddb.com/icon/f1d9309c3db996161088c6270466d4a1.png",
     "ys1x_nx": "https://cdn2.steamgriddb.com/icon/c93f4b099646514b331343beecb76eec.png",
     "yttd-nx": "https://cdn2.steamgriddb.com/icon/6f6d7ea73f8b34354a3ecc69f872abfd.png",

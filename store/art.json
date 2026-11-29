@@ -13,6 +13,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/4e0928de075538c593fbdabb0c5ef2c3.png",
     "candidates": []
   },
+  "2ship2harkinian-switch2": {
+    "status": "auto",
+    "game": 34302,
+    "name": "The Legend of Zelda: Majora's Mask",
+    "icon": "https://cdn2.steamgriddb.com/icon/4e0928de075538c593fbdabb0c5ef2c3.png",
+    "candidates": []
+  },
   "a5_nx": {
     "status": "reviewed",
     "game": 5314380,
@@ -56,6 +63,13 @@
     "candidates": []
   },
   "abreloaded_nx": {
+    "status": "auto",
+    "game": 5292025,
+    "name": "Angry Birds Reloaded",
+    "icon": "https://cdn2.steamgriddb.com/icon/f449d27f42a9b2a25b247ac15989090f.png",
+    "candidates": []
+  },
+  "abreloaded_nx-switch2": {
     "status": "auto",
     "game": 5292025,
     "name": "Angry Birds Reloaded",
@@ -734,6 +748,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/2e3907cbad887e6a1bea84d450b756db.png",
     "candidates": []
   },
+  "devilutionx-switch2": {
+    "status": "auto",
+    "game": 5444545,
+    "name": "DevilutionX",
+    "icon": null,
+    "candidates": []
+  },
   "dishonored-nx": {
     "status": "auto",
     "game": 1839,
@@ -888,6 +909,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/d5f047af6f250b7b437567f9c03e0137.png",
     "candidates": []
   },
+  "dusklight-switch2": {
+    "status": "auto",
+    "game": 34645,
+    "name": "The Legend of Zelda: Twilight Princess",
+    "icon": "https://cdn2.steamgriddb.com/icon/d5f047af6f250b7b437567f9c03e0137.png",
+    "candidates": []
+  },
   "dw3-switch": {
     "status": "auto",
     "game": 35434,
@@ -1035,6 +1063,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/0633b7bb0014d1e17f52b06010aff548.png",
     "candidates": []
   },
+  "fnvounce": {
+    "status": "auto",
+    "game": 2352,
+    "name": "Fallout: New Vegas",
+    "icon": "https://cdn2.steamgriddb.com/icon/82cec96096d4281b7c95cd7e74623496.png",
+    "candidates": []
+  },
   "fnxf_xiii": {
     "status": "auto",
     "game": 4268,
@@ -1071,6 +1106,13 @@
     "candidates": []
   },
   "gdash_nx": {
+    "status": "auto",
+    "game": 5427,
+    "name": "Geometry Dash",
+    "icon": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
+    "candidates": []
+  },
+  "gdash_nx-switch2": {
     "status": "auto",
     "game": 5427,
     "name": "Geometry Dash",
@@ -1211,6 +1253,13 @@
     "candidates": []
   },
   "guardian-heroes-recomp-public": {
+    "status": "auto",
+    "game": 37759,
+    "name": "Guardian Heroes",
+    "icon": "https://cdn2.steamgriddb.com/icon/e8c3ffce73ea28b5d4874789c5828145.png",
+    "candidates": []
+  },
+  "guardian-heroes-recomp-switch2": {
     "status": "auto",
     "game": 37759,
     "name": "Guardian Heroes",
@@ -1364,6 +1413,34 @@
     "icon": "https://cdn2.steamgriddb.com/icon/7278d0d386dcc62e9c1bd86449fd41de.png",
     "candidates": []
   },
+  "jak-project-switch2": {
+    "status": "review",
+    "game": null,
+    "name": null,
+    "icon": null,
+    "candidates": [
+      {
+        "game": 5285926,
+        "name": "Jak and Daxter Collection"
+      },
+      {
+        "game": 37452,
+        "name": "Jak and Daxter: The Precursor Legacy"
+      },
+      {
+        "game": 35892,
+        "name": "Jak and Daxter: The Lost Frontier"
+      },
+      {
+        "game": 36801,
+        "name": "Jak II"
+      },
+      {
+        "game": 38498,
+        "name": "Jak X: Combat Racing"
+      }
+    ]
+  },
   "jazz2": {
     "status": "reviewed",
     "game": 5247060,
@@ -1379,6 +1456,13 @@
     "candidates": []
   },
   "jetpackjoyride_nx": {
+    "status": "auto",
+    "game": 5270695,
+    "name": "Jetpack Joyride",
+    "icon": "https://cdn2.steamgriddb.com/icon/05d8cccb5f47e5072f0a05b5f514941a.png",
+    "candidates": []
+  },
+  "jetpackjoyride_nx-switch2": {
     "status": "auto",
     "game": 5270695,
     "name": "Jetpack Joyride",
@@ -1588,6 +1672,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/ce7715383bc3db796cdd375c1c4d2a13.png",
     "candidates": []
   },
+  "lswtcs_nx-switch2": {
+    "status": "auto",
+    "game": 5517,
+    "name": "LEGO Star Wars: The Complete Saga",
+    "icon": "https://cdn2.steamgriddb.com/icon/ce7715383bc3db796cdd375c1c4d2a13.png",
+    "candidates": []
+  },
   "lswtfa_nx": {
     "status": "auto",
     "game": 10560,
@@ -1729,6 +1820,13 @@
     "candidates": []
   },
   "melee-nx": {
+    "status": "auto",
+    "game": 37285,
+    "name": "Super Smash Bros. Melee",
+    "icon": "https://cdn2.steamgriddb.com/icon/e0688d13958a19e087e123148555e4b4.png",
+    "candidates": []
+  },
+  "melee-switch2-port": {
     "status": "auto",
     "game": 37285,
     "name": "Super Smash Bros. Melee",
@@ -1945,6 +2043,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/85b991ae924d726b0a109024f364c06e.png",
     "candidates": []
   },
+  "nfsmw-nx-switch2": {
+    "status": "auto",
+    "game": 5258915,
+    "name": "Need for Speed: Most Wanted",
+    "icon": "https://cdn2.steamgriddb.com/icon/85b991ae924d726b0a109024f364c06e.png",
+    "candidates": []
+  },
   "nfsu1-sw": {
     "status": "auto",
     "game": 34529,
@@ -2006,13 +2111,6 @@
     "game": 37961,
     "name": "New Super Mario Bros. Wii",
     "icon": "https://cdn2.steamgriddb.com/icon/1a0a283bfe7c549dee6c638a05200e32.png",
-    "candidates": []
-  },
-  "nv-rs-nx": {
-    "status": "auto",
-    "game": 2352,
-    "name": "Fallout: New Vegas",
-    "icon": "https://cdn2.steamgriddb.com/icon/82cec96096d4281b7c95cd7e74623496.png",
     "candidates": []
   },
   "nx-diffuser": {
@@ -2148,6 +2246,27 @@
     "icon": "https://cdn2.steamgriddb.com/icon/bab04bacca859af6549e224654b1363d.png",
     "candidates": []
   },
+  "ounce-dash": {
+    "status": "auto",
+    "game": 5427,
+    "name": "Geometry Dash",
+    "icon": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
+    "candidates": []
+  },
+  "ounce-the-spire-2": {
+    "status": "auto",
+    "game": 5448946,
+    "name": "Slay the Spire 2",
+    "icon": "https://cdn2.steamgriddb.com/icon/c5a817fec1885ae3782069d1987bc375.png",
+    "candidates": []
+  },
+  "ouncedash": {
+    "status": "auto",
+    "game": 5427,
+    "name": "Geometry Dash",
+    "icon": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
+    "candidates": []
+  },
   "outrun2-decomp": {
     "status": "auto",
     "game": 11968,
@@ -2255,6 +2374,13 @@
   },
   "perfect_dark": {
     "status": "reviewed",
+    "game": 37787,
+    "name": "Perfect Dark",
+    "icon": "https://cdn2.steamgriddb.com/icon/e1053e26abd1df9918c6d29040fa6e60.png",
+    "candidates": []
+  },
+  "perfect_dark-switch2": {
+    "status": "auto",
     "game": 37787,
     "name": "Perfect Dark",
     "icon": "https://cdn2.steamgriddb.com/icon/e1053e26abd1df9918c6d29040fa6e60.png",
@@ -2464,6 +2590,13 @@
     "candidates": []
   },
   "reblue": {
+    "status": "auto",
+    "game": 5254283,
+    "name": "Blue Dragon",
+    "icon": "https://cdn2.steamgriddb.com/icon/0373773367d222af429a7e5ab573a42d.png",
+    "candidates": []
+  },
+  "reblue-switch2": {
     "status": "auto",
     "game": 5254283,
     "name": "Blue Dragon",
@@ -2811,6 +2944,13 @@
     "game": 5430732,
     "name": "Super Mario 63 Redux",
     "icon": "https://cdn2.steamgriddb.com/icon/ba2cec26293a1db3489823447cd00914.png",
+    "candidates": []
+  },
+  "sm64ex-alo-s2": {
+    "status": "auto",
+    "game": 37177,
+    "name": "Super Mario 64",
+    "icon": "https://cdn2.steamgriddb.com/icon/f2201f5191c4e92cc5af043eebfd0946.png",
     "candidates": []
   },
   "smashhit_nx": {
@@ -3296,6 +3436,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/701d804549a4a23d3cae801dac6c2c75.png",
     "candidates": []
   },
+  "the-simpsons-hit-and-run-switch2": {
+    "status": "auto",
+    "game": 34479,
+    "name": "The Simpsons: Hit & Run",
+    "icon": "https://cdn2.steamgriddb.com/icon/701d804549a4a23d3cae801dac6c2c75.png",
+    "candidates": []
+  },
   "the_executive_nx": {
     "status": "none",
     "game": null,
@@ -3401,6 +3548,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/c2e8b74defb073cd8cf4e942136ea164.png",
     "candidates": []
   },
+  "unleashedrecomp-nx2": {
+    "status": "auto",
+    "game": 34584,
+    "name": "Sonic Unleashed",
+    "icon": "https://cdn2.steamgriddb.com/icon/c2e8b74defb073cd8cf4e942136ea164.png",
+    "candidates": []
+  },
   "usf4-nx": {
     "status": "auto",
     "game": 11332,
@@ -3413,6 +3567,13 @@
     "game": 37214,
     "name": "Ultimate Spider-Man",
     "icon": "https://cdn2.steamgriddb.com/icon/d239e36e539c4056681d799900449474.png",
+    "candidates": []
+  },
+  "uzdoom-nx2": {
+    "status": "auto",
+    "game": 2460,
+    "name": "Doom",
+    "icon": "https://cdn2.steamgriddb.com/icon/c98399cf427813fcbe9bd5ad68d18f56.png",
     "candidates": []
   },
   "vcmi_nx": {
@@ -3485,13 +3646,6 @@
     "icon": "https://cdn2.steamgriddb.com/icon/aec851e565646f6835e915293381e20a.png",
     "candidates": []
   },
-  "witcher2nx": {
-    "status": "auto",
-    "game": 38500,
-    "name": "The Witcher 2: Assassins of Kings",
-    "icon": "https://cdn2.steamgriddb.com/icon/7ea51fd2f0dd47dff6eb12321e54e9b0.png",
-    "candidates": []
-  },
   "wmw2_nx": {
     "status": "auto",
     "game": 5350947,
@@ -3534,11 +3688,25 @@
     "icon": "https://cdn2.steamgriddb.com/icon/2b31595206d7115ea2bcdc2a0fcd6757.png",
     "candidates": []
   },
+  "xash3d-fwgs-switch2": {
+    "status": "auto",
+    "game": 21207,
+    "name": "Half-Life",
+    "icon": "https://cdn2.steamgriddb.com/icon/2b31595206d7115ea2bcdc2a0fcd6757.png",
+    "candidates": []
+  },
   "xmow-nx": {
     "status": "reviewed",
     "game": 5247686,
     "name": "X-Men Origins: Wolverine",
     "icon": "https://cdn2.steamgriddb.com/icon/f1d9309c3db996161088c6270466d4a1.png",
+    "candidates": []
+  },
+  "xstarbound-switch2": {
+    "status": "auto",
+    "game": 2048,
+    "name": "Starbound",
+    "icon": null,
     "candidates": []
   },
   "ys1x_nx": {
