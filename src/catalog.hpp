@@ -24,9 +24,8 @@ struct Port
 {
     IndexEntry info;
     std::optional<Manifest> manifest;
-    nlohmann::json manifestJson; // as read, to tell when the repository's own copy has changed
-    std::string manifestSource;  // where portzone.json came from
-    std::string manifestError;   // a portzone.json that exists but cannot be used
+    nlohmann::json manifestJson; // the install file as read, to tell when the store's copy has changed
+    std::string manifestError;   // an install file that exists but cannot be used
     std::string storeIcon;       // a SteamGridDB icon the store matched to a port without one (manifests.json "art")
 
     Section section() const;
@@ -61,14 +60,13 @@ class Catalog
     };
 
     static Catalog& get();
-
-    // Blocking, any thread: ports.json and manifests.json (every port's portzone.json, built by the store), from the
+    // Blocking, any thread: ports.json and manifests.json (every port's install file, built by the store), from the
     // same place: the store on GitHub, else the copies saved last time, else the ones built into PortZone.
     static Loaded fetch();
 
-    // Blocking, any thread: the portzone.json at the top of the port's repository now, when it differs from the one
-    // `port` has (the store's index is rebuilt daily). Nothing when it is the same, can't be read, or the port uses
-    // a --drafts file; a Port without a manifest when the repository's copy is gone.
+    // Blocking, any thread: the port's install file in the store now (store/ports/<id>.json), when it differs from
+    // the one `port` has (manifests.json is rebuilt daily). Nothing when it is the same, can't be read, or the port
+    // uses a --drafts file; a Port without a manifest when the store's file is gone.
     static std::optional<Port> fresher(const Port& port);
 
     // UI thread: makes a fetched list the current one.

@@ -6,8 +6,10 @@ body:
   - type: markdown
     attributes:
       value: |
-        The store adds the port to its list and, when it can, writes a draft `portzone.json` for it (one-button install,
-        a checklist of the player's files). Facts only from the port's own docs: no links to game data.
+        The store adds the port to its list and, when it can, writes its install file in this repository,
+        `store/ports/<id>.json` (one-button install, a checklist of the player's files). Nothing goes in the port's own
+        repository; to change an install file later, reply here or open a pull request to it. Facts only from the
+        port's own docs: no links to game data.
   - type: input
     id: repository
     attributes:

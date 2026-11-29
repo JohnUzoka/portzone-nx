@@ -35,15 +35,16 @@ WSLg; when WSLg's compositor crashes, the app crashes with it):
 scripts/run-desktop.sh
 ```
 
-Both read `store/ports.json` and `store/manifests.json` (run `store/scripts/build_store.py` after changing a draft),
-with `./sdmc` standing in for the SD card. Keyboard: arrows move, Enter is A, Escape is B, X and Y are themselves.
+Both read `store/ports.json` and `store/manifests.json` (run `store/scripts/build_store.py` after changing an install
+file), with `./sdmc` standing in for the SD card. Keyboard: arrows move, Enter is A, Escape is B, X and Y are
+themselves.
 Options:
 
 | | |
 |---|---|
 | `--index URL\|FILE` | `ports.json` to read (default: the store on GitHub) |
 | `--sd FOLDER` | the SD card (default `./sdmc`; `sdmc:/` on a Switch) |
-| `--drafts FOLDER` | `<id>/portzone.json` files used instead of the store's, to try one before committing it |
+| `--drafts FOLDER` | `<id>.json` install files read before the store's, to try one before its pull request |
 | `--console switch\|switch2` | the console to act as, for testing `runs_on` (PC builds only) |
 | `--update-repo OWNER/REPO`, `--self FILE.nro` | where PortZone's own updates come from, and the file they replace |
 
@@ -62,28 +63,30 @@ No server: the store is static files in `store/`, and every build is downloaded 
 ```text
 store/ports.json                   every listed port (added from "Add a port" issues, see CONTRIBUTING.md)
 store/schema/ports.schema.json     one ports.json entry
-store/schema/portzone.schema.json  a port's own portzone.json (guide: docs/portzone-json.md)
-store/drafts/<id>/portzone.json    portzone.json files waiting for their porter
-store/manifests.json               generated: every port's portzone.json and the SteamGridDB fallback icons; do not edit
+store/schema/portzone.schema.json  one install file (guide: docs/portzone-json.md)
+store/ports/<id>.json              each port's install file, in the portzone.json format
+store/manifests.json               generated: every install file and the SteamGridDB fallback icons; do not edit
 store/sphaira.json                 generated for Sphaira; do not edit
 store/art.json                     which SteamGridDB game each port is (written by the build; reviewable by hand)
 store/scripts/build_store.py       checks the store, writes the generated files and art.json
 ```
 
 - **PortZone** reads `store/ports.json` and `store/manifests.json` at start: two requests, whatever the number of
-  ports. `manifests.json` holds each port's `portzone.json` from the top of its repository, else the store's draft.
-  Opening a game's page re-reads that port's own `portzone.json`
-  (`raw.githubusercontent.com/<owner>/<repo>/HEAD/portzone.json`) and rebuilds the page if it changed. A port with
-  none is installed by hand from its release files, with its README beside it. Release lists come from the GitHub API
+  ports. `manifests.json` holds every install file from `store/ports/`. Opening a game's page re-reads that port's
+  `store/ports/<id>.json` from the store (raw GitHub, beside `ports.json`) and rebuilds the page if it changed, so a
+  merged fix reaches players within minutes. A port's own repository is never read for it. A port with no install
+  file is installed by hand from its release files, with its README beside it. Release lists come from the GitHub API
   when a port's page opens, and at start for the ports PortZone installed.
 - **Sphaira** reads `store/sphaira.json` as a store source:
-  `https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/sphaira.json`. Only ports whose own repository
-  has a `portzone.json` with a release are in it.
-- `.github/workflows/store.yml` rebuilds the generated files and `art.json` on store changes and once a day, so
-  porters' edits reach every list without a pull request of theirs; pull requests run `build_store.py --check`. main
-  takes changes only by pull request (a ruleset, no approval required), so the workflow pushes its build to the
-  `store-bot` branch and merges its own pull request from there. This needs the repository setting "Allow GitHub
-  Actions to create and approve pull requests".
+  `https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/sphaira.json`. It has every port whose
+  install Sphaira can do.
+- `.github/workflows/store.yml` rebuilds the generated files and `art.json` on store changes and once a day;
+  pull requests run `build_store.py --check`. Its daily run also checks each install file against its port's newest
+  release (`--installs-out`, with `GITHUB_TOKEN`) and keeps the ones that no longer match in one open issue, "Store
+  installs to fix" (label `store-installs`), beside "Store icons to review" (below). main takes changes only by pull
+  request (a ruleset, no approval required), so the workflow pushes its build to the `store-bot` branch and merges its
+  own pull request from there. This needs the repository setting "Allow GitHub Actions to create and approve pull
+  requests".
 - **Fallback icons**: for ports with no icon of their own, the build matches the title to a SteamGridDB game and puts
   its icon in `manifests.json`'s `"art"`; `art.json` records each match (`auto`, `review` when unsure, `reviewed` or
   `none` when a person settled it; see CONTRIBUTING.md). A match is `auto` when a result has the same name, the same
@@ -108,7 +111,7 @@ ports install into, and, when the player sends or moves game files, to the ports
 ```text
 src/config.*       arguments, SD paths
 src/http.*         libcurl
-src/catalog.*      ports.json + each portzone.json (draft, repository, offline cache)
+src/catalog.*      ports.json + each install file (--drafts folder, store, offline cache)
 src/model.*        portzone.json parsing
 src/files.*        finding the player's files (case-insensitive, *, folders), moving files
 src/github.*       releases and README

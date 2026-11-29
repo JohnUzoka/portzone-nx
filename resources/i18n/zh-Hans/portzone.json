@@ -110,10 +110,7 @@
     "drafts": "portzone.json草稿：{0}",
     "ports": "移植版",
     "ports_summary": "{1}个中有{0}个带有portzone.json；其余为手动安装",
-    "manifest_from": "来自{0}的portzone.json",
-    "port_line": "{0}：{1}",
-    "from_repository": "仓库（商店的副本）",
-    "from_draft": "商店的草稿"
+    "port_line": "{0}：{1}"
   },
   "port": {
     "by_url": "作者：{0}  ·  {1}",

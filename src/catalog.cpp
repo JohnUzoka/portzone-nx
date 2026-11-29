@@ -45,22 +45,20 @@ namespace
 
     bool isUrl(const std::string& s) { return s.rfind("http://", 0) == 0 || s.rfind("https://", 0) == 0; }
 
-    // Where a port's portzone.json came from, as the About tab shows it. Translations are loaded once at start, so
-    // the text stays the same for comparing.
-    std::string fromRepository() { return "portzone/home/from_repository"_i18n; }
-    std::string fromDraft() { return "portzone/home/from_draft"_i18n; }
-
-    std::string ownManifestUrl(const Port& port)
+    // A file of the store's, by its path beside ports.json (config().indexUrl): a URL, or a local path when the
+    // index is a local file.
+    std::string storeLocation(const std::string& relative)
     {
-        return "https://raw.githubusercontent.com/" + repoPath(port.info.url) + "/HEAD/" + port.info.manifest;
+        const std::string& index = config().indexUrl;
+        return isUrl(index) ? index.substr(0, index.rfind('/') + 1) + relative :
+                              (fs::absolute(index).parent_path() / relative).string();
     }
 
-    // `json` (a portzone.json) into the port, or the reason it can't be used. On a Switch 2, its "switch2" keys
+    // `json` (a port's install file) into the port, or the reason it can't be used. On a Switch 2, its "switch2" keys
     // replace the top-level ones (a separate Switch 2 build); `manifestJson` keeps the file as it is.
-    void setManifest(Port& port, const json& document, std::string source)
+    void setManifest(Port& port, const json& document)
     {
-        port.manifestJson   = document;
-        port.manifestSource = std::move(source);
+        port.manifestJson = document;
         try
         {
             json effective = document;
@@ -218,22 +216,19 @@ Catalog::Loaded Catalog::fetch()
         return result;
     }
 
-    // Every port's portzone.json in one file beside ports.json; without it every port is a manual install.
-    std::map<std::string, std::pair<json, std::string>> manifests; // id -> (portzone.json, where it came from)
-    std::map<std::string, std::string> storeIcons;                 // id -> the store's SteamGridDB icon ("art")
+    // Every port's install file, in one file beside ports.json; without it every port is a manual install.
+    std::map<std::string, json> manifests;             // id -> its install file (a portzone.json)
+    std::map<std::string, std::string> storeIcons;     // id -> the store's SteamGridDB icon ("art")
     std::string indexText, indexError;
     Source indexSource = result.source;
-    const std::string indexLocation = isUrl(url) ? url.substr(0, url.rfind('/') + 1) + "manifests.json" :
-                                                   (fs::absolute(url).parent_path() / "manifests.json").string();
-    if (readStoreFile(indexLocation, "manifests.json", indexText, indexSource, indexError))
+    if (readStoreFile(storeLocation("manifests.json"), "manifests.json", indexText, indexSource, indexError))
     {
         try
         {
             // Named: a temporary in the loop's range would be destroyed before the loop runs.
             const json index = json::parse(indexText);
             for (const auto& [id, entry] : index.at("manifests").items())
-                manifests[id] = { entry.at("portzone"),
-                    entry.value("source", "") == "store draft" ? fromDraft() : fromRepository() };
+                manifests[id] = entry.at("portzone");
             if (const auto art = index.find("art"); art != index.end() && art->is_object())
                 for (const auto& [id, icon] : art->items())
                     if (icon.is_string() && icon.get<std::string>().rfind("https://", 0) == 0)
@@ -255,14 +250,13 @@ Catalog::Loaded Catalog::fetch()
         port.info  = entries[i];
         if (const auto icon = storeIcons.find(port.info.id); icon != storeIcons.end())
             port.storeIcon = icon->second;
-        const fs::path draft =
-            config().draftsDir.empty() ? fs::path() : config().draftsDir / port.info.id / "portzone.json";
+        const fs::path draft = config().draftsDir.empty() ? fs::path() : config().draftsDir / (port.info.id + ".json");
         std::string draftText;
         if (!draft.empty() && readFile(draft, draftText))
         {
             try
             {
-                setManifest(port, json::parse(draftText), draft.string());
+                setManifest(port, json::parse(draftText));
             }
             catch (const std::exception& e)
             {
@@ -270,7 +264,7 @@ Catalog::Loaded Catalog::fetch()
             }
         }
         else if (const auto found = manifests.find(port.info.id); found != manifests.end())
-            setManifest(port, found->second.first, found->second.second);
+            setManifest(port, found->second);
     }
 
     std::sort(loaded.begin(), loaded.end(), [](const Port& a, const Port& b) { return lower(a.info.title) < lower(b.info.title); });
@@ -279,27 +273,36 @@ Catalog::Loaded Catalog::fetch()
 
 std::optional<Port> Catalog::fresher(const Port& port)
 {
-    if (!config().draftsDir.empty() && fs::exists(config().draftsDir / port.info.id / "portzone.json"))
+    // A --drafts file is the one being tried: nothing replaces it.
+    if (!config().draftsDir.empty() && fs::exists(config().draftsDir / (port.info.id + ".json")))
         return std::nullopt;
-    const std::string url = ownManifestUrl(port);
-    const auto response   = http::get(url);
-    Port updated          = port;
-    if (response.error.empty() && response.status == 404)
+    const std::string location = storeLocation("ports/" + port.info.id + ".json");
+    Port updated               = port;
+    std::string text;
+    bool missing = false; // the store has no install file for it (any more)
+    if (isUrl(location))
     {
-        // The repository has none: a store draft stays; a portzone.json the repository removed goes.
-        if (!port.manifest || port.manifestSource != fromRepository())
+        const auto response = http::get(location);
+        missing             = response.error.empty() && response.status == 404;
+        if (!missing && !response.ok())
+            return std::nullopt;
+        text = response.body;
+    }
+    else
+        missing = !readFile(location, text);
+    if (missing)
+    {
+        if (port.manifestJson.is_null())
             return std::nullopt;
         updated.manifest.reset();
         updated.manifestJson = nullptr;
-        updated.manifestSource.clear();
+        updated.manifestError.clear();
         return updated;
     }
-    if (!response.ok())
-        return std::nullopt;
     json document;
     try
     {
-        document = json::parse(response.body);
+        document = json::parse(text);
     }
     catch (const std::exception& e)
     {
@@ -309,7 +312,7 @@ std::optional<Port> Catalog::fresher(const Port& port)
     if (document == port.manifestJson)
         return std::nullopt;
     updated.manifestError.clear();
-    setManifest(updated, document, url);
+    setManifest(updated, document);
     return updated;
 }
 
@@ -332,7 +335,7 @@ void Catalog::reapply()
         if (!port.manifestJson.is_null())
         {
             port.manifestError.clear();
-            setManifest(port, json(port.manifestJson), std::string(port.manifestSource));
+            setManifest(port, json(port.manifestJson));
         }
 }
 

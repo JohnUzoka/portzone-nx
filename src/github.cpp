@@ -59,37 +59,43 @@ Releases fetchReleases(const std::string& repoUrl, bool fresh)
     }
 
     Releases result;
-    const auto response = http::get("https://api.github.com/repos/" + repoPath(repoUrl) + "/releases?per_page=20", API_HEADERS);
+    const std::string api = "https://api.github.com/repos/" + repoPath(repoUrl);
+    const auto response   = http::get(api + "/releases?per_page=20", API_HEADERS);
     if (!response.ok())
     {
         result.error = apiError(response);
         return result;
     }
+    const auto add = [&result](const nlohmann::json& item) {
+        if (item.value("draft", false))
+            return;
+        Release release;
+        release.tag        = item.value("tag_name", "");
+        release.name       = item.value("name", nlohmann::json()).is_string() ? item.value("name", "") : "";
+        release.published  = item.value("published_at", nlohmann::json()).is_string() ? item.value("published_at", "") : "";
+        release.notes      = item.value("body", nlohmann::json()).is_string() ? item.value("body", "") : "";
+        release.prerelease = item.value("prerelease", false);
+        for (const auto& a : item.at("assets"))
+        {
+            Asset asset;
+            asset.name                 = a.value("name", "");
+            asset.url                  = a.value("browser_download_url", "");
+            asset.size                 = a.value("size", uint64_t(0));
+            const std::string digest   = a.value("digest", nlohmann::json()).is_string() ? a.value("digest", "") : "";
+            if (digest.rfind("sha256:", 0) == 0)
+                asset.sha256 = digest.substr(7);
+            release.assets.push_back(std::move(asset));
+        }
+        result.releases.push_back(std::move(release));
+    };
     try
     {
         for (const auto& item : nlohmann::json::parse(response.body))
-        {
-            if (item.value("draft", false))
-                continue;
-            Release release;
-            release.tag        = item.value("tag_name", "");
-            release.name       = item.value("name", nlohmann::json()).is_string() ? item.value("name", "") : "";
-            release.published  = item.value("published_at", nlohmann::json()).is_string() ? item.value("published_at", "") : "";
-            release.notes      = item.value("body", nlohmann::json()).is_string() ? item.value("body", "") : "";
-            release.prerelease = item.value("prerelease", false);
-            for (const auto& a : item.at("assets"))
-            {
-                Asset asset;
-                asset.name                 = a.value("name", "");
-                asset.url                  = a.value("browser_download_url", "");
-                asset.size                 = a.value("size", uint64_t(0));
-                const std::string digest   = a.value("digest", nlohmann::json()).is_string() ? a.value("digest", "") : "";
-                if (digest.rfind("sha256:", 0) == 0)
-                    asset.sha256 = digest.substr(7);
-                release.assets.push_back(std::move(asset));
-            }
-            result.releases.push_back(std::move(release));
-        }
+            add(item);
+        // GitHub's list sometimes comes back empty for a repository that has a release; its latest one still answers.
+        if (result.releases.empty())
+            if (const auto latest = http::get(api + "/releases/latest", API_HEADERS); latest.ok())
+                add(nlohmann::json::parse(latest.body));
     }
     catch (const std::exception& e)
     {

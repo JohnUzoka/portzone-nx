@@ -110,10 +110,7 @@
     "drafts": "Draft portzone.json files: {0}",
     "ports": "Ports",
     "ports_summary": "{0} of {1} have a portzone.json; the rest are manual installs",
-    "manifest_from": "portzone.json from {0}",
-    "port_line": "{0}: {1}",
-    "from_repository": "the repository (the store's copy)",
-    "from_draft": "the store's draft"
+    "port_line": "{0}: {1}"
   },
   "port": {
     "by_url": "by {0}  ·  {1}",

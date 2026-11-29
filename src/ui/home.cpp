@@ -233,8 +233,7 @@ namespace
         {
             if (!port.manifest && port.manifestError.empty())
                 continue;
-            const std::string source =
-                port.manifest ? brls::getStr("portzone/home/manifest_from", port.manifestSource) : port.manifestError;
+            const std::string source = port.manifest ? sectionName(port.section()) : port.manifestError;
             box->addView(textRow(brls::getStr("portzone/home/port_line", port.info.title, source), 18,
                 port.manifestError.empty() ? mutedColor() : badColor()));
         }

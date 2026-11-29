@@ -110,10 +110,7 @@
     "drafts": "Rascunhos de portzone.json: {0}",
     "ports": "Ports",
     "ports_summary": "{0} de {1} têm um portzone.json; o resto é de instalação manual",
-    "manifest_from": "portzone.json de {0}",
-    "port_line": "{0}: {1}",
-    "from_repository": "o repositório (a cópia da loja)",
-    "from_draft": "o rascunho da loja"
+    "port_line": "{0}: {1}"
   },
   "port": {
     "by_url": "por {0}  ·  {1}",

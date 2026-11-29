@@ -11,8 +11,9 @@ them, sent from a phone or PC or found on the SD card.
 
 - **Players**: copy `portzone.nro` from the [releases](https://github.com/JohnUzoka/portzone-nx/releases) to
   `switch/` on your SD card. How it works: [docs/using.md](docs/using.md).
-- **Porters**: your port is probably already listed. Add a `portzone.json` to your repository for one-button installs,
-  a checklist of the player's files and automatic file placement: [docs/portzone-json.md](docs/portzone-json.md).
+- **Porters**: your port is probably already listed. Nothing goes in your repository: the store keeps your port's
+  install file (one-button installs, a checklist of the player's files, automatic file placement), and you change it
+  by pull request or issue: [docs/portzone-json.md](docs/portzone-json.md).
 - **Adding a port to the store**: [open an issue](https://github.com/JohnUzoka/portzone-nx/issues/new?template=add-port.yml)
   with the "Add a port" form; the store lists it. Format reference: [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Building and code**: [docs/development.md](docs/development.md).
