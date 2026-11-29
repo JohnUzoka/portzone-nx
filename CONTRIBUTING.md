@@ -1,16 +1,22 @@
 # Adding a port
 
-Written for people and for coding agents. Follow it exactly; the pull request check enforces the formats.
+**To get a port into PortZone, [open an issue](https://github.com/JohnUzoka/portzone-nx/issues/new?template=add-port.yml)**
+with the form "Add a port": its repository, the game, and what a player needs. The store adds the port to its list
+and, when it can, writes a draft `portzone.json` for it; you don't need to edit anything here. Porters adding their
+own port can do the same, then put the proposed `portzone.json` in their repository whenever they like.
+
+The rest of this page is the format reference, for the maintainers (and coding agents) who add ports from those
+issues. It is exact: the store's check enforces it.
 
 A port gets into PortZone in up to two parts:
 
 | Part | Where | Required | What players get |
 |---|---|---|---|
-| An entry in `ports.json` | This repository, by pull request | Yes | The port is listed. Without a `portzone.json`, the app shows its README and release files, and the player picks where things go. |
+| An entry in `ports.json` | This repository, added from an issue | Yes | The port is listed. Without a `portzone.json`, the app shows its README and release files, and the player picks where things go. |
 | `portzone.json` | The top of the port's own repository, default branch | No | One-button install, a checklist of the player's files, automatic file placement. See [docs/portzone-json.md](docs/portzone-json.md). |
 
-Anyone can add the `ports.json` entry. Only the port's own repository can carry `portzone.json`; until it does, a
-draft can wait in `store/drafts/<id>/portzone.json` (the store uses it while the repository has none).
+Only the port's own repository can carry `portzone.json`; until it does, a draft can wait in
+`store/drafts/<id>/portzone.json` (the store uses it while the repository has none).
 
 ## The `ports.json` entry
 
@@ -43,7 +49,7 @@ Add one object to `ports` in [`store/ports.json`](store/ports.json), keeping the
 ## Where the facts come from
 
 In this order: the port's README, its install docs, its latest release notes, its issues. **Never guess a file name,
-folder or version.** If something is not written down anywhere, leave it out and say so in the pull request.
+folder or version.** If something is not written down anywhere, leave it out and say so in the issue.
 
 ## Rules
 
@@ -57,12 +63,12 @@ folder or version.** If something is not written down anywhere, leave it out and
   build picks it; [`store/art.json`](store/art.json) records which SteamGridDB game each port was matched to, and
   matches it is unsure of wait in the "Store icons to review" issue. To correct one, set its entry's `game` to the
   right SteamGridDB game id (the number in `https://www.steamgriddb.com/game/<id>`), `status` to `reviewed` and
-  `icon` to `null`; to remove one, set `status` to `none`. Either by pull request. A port's own `icon` always
-  replaces the fallback.
+  `icon` to `null`; to remove one, set `status` to `none`. Either in an issue or by pull request. A port's own
+  `icon` always replaces the fallback.
 - **Projects only.** List open repositories whose releases hold the port. No repackaged copies of someone else's
   build, and nothing that bundles a game's own files.
 - Don't copy descriptions from other stores word for word (HB App Store metadata is CC-BY-SA).
-- One port per pull request.
+- One port per issue.
 
 ## Checking your work
 
@@ -72,12 +78,13 @@ python3 store/scripts/build_store.py --check
 ```
 
 It checks `ports.json`, every port's `portzone.json` and the drafts. `store/manifests.json` and `store/sphaira.json`
-are generated: don't edit them; the store's workflow rebuilds them after your pull request is merged.
+are generated: don't edit them; the store's workflow rebuilds them once a change reaches `main`.
 
-## Pull request checklist
+## Adding a port from an issue
 
 - [ ] `ports.json` entry added, list still sorted by `id`.
 - [ ] `python3 store/scripts/build_store.py --check` passes.
-- [ ] Every file name, folder and version comes from the port's own docs (link them in the pull request).
+- [ ] Every file name, folder and version comes from the port's own docs (link them in the issue).
 - [ ] The description follows the shape above.
 - [ ] No links to game data.
+- [ ] The issue is closed with a link to the change; a draft `portzone.json`, if there is one, goes to the porter.

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Banjo-Kazooie: Nuts & Bolts (Xbox 360) from reNut's static recompilation with ReXGlue, drawn on deko3d. Needs your own Xbox 360 disc and title update 3, converted on a PC; the DLC is optional.",
+  "icon": "tools/switch/icon/banjo_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/renut-nx/renut-nx.nro",
+    "steps": [
+      {
+        "asset": "renut-nx.nro",
+        "copy": "sdmc:/switch/renut-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Start it through a Sphaira forwarder set to a 39-bit address space: that gives it four CPU cores, which a title takeover can't."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/renut-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox 360 disc and title update 3 (TU_16L61VD_0000004000000.00000000000O1)",
+        "options": [
+          {
+            "label": "renut-nx.zip from the installer, extracted",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files, packed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "L.O.G.'s Lost Challenges DLC, made into dlc/ by the installer",
+        "required": false,
+        "options": [
+          {
+            "label": "dlc/ from the installer",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "The DLC, read in place"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page makes and compiles the shaders, packs the game files (LZ4) and re-encodes music to Opus and movies to H.265, in the browser.",
+      "tool": {
+        "name": "renut-nx web installer",
+        "url": "https://chanseyisthebest.github.io/renut-nx-webinstaller/"
+      }
+    },
+    "generated": [
+      {
+        "path": "renut.toml",
+        "note": "Settings"
+      },
+      {
+        "path": "renut/",
+        "note": "Saves"
+      },
+      {
+        "path": "logs/",
+        "note": "Crash logs"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/renut-nx-webinstaller/ in a Chromium browser.",
+    "Choose your disc image (.iso) or extracted folder, title update 3's package and the DLC (optional), and press Create renut-nx.zip. It takes about 1 to 2 hours.",
+    "Extract renut-nx.zip to the root of the SD card. It makes switch/renut-nx/.",
+    "In Sphaira, find Banjo-Kazooie Nuts & Bolts, press X, choose Install Forwarder, set Address Space to 39-bit, choose Create Forwarder, then start the game from the Home Screen."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Slay the Spire 2, the Android build's Godot engine run by a native loader, with the game's C# compiled ahead of time on a PC. Needs your own Steam copy (its .pck) and the Android APK's libraries.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sls2_nx/sts2.nro",
+    "steps": [
+      {
+        "asset": "sts2.nro",
+        "copy": "sdmc:/switch/sls2_nx"
+      }
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sls2_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Your Slay the Spire 2 .pck (Steam), the Android APK's libraries, and libsts2.so built on a PC",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "sts2.pck",
+                "note": "From your Steam install"
+              },
+              {
+                "path": "libgodot_android.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libc++_shared.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libGodotFmod.android.template_release.arm64.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libspine_godot.android.template_release.arm64.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libsts2.so",
+                "note": "Built on a PC from the game's assemblies; see the README's Building section"
+              },
+              {
+                "path": "assets/",
+                "note": "From your APK"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "libsts2.so is compiled on a PC: the game's managed assemblies built ahead of time (NativeAOT), as the README's Building section describes.",
+      "tool": {
+        "name": "sts2_nx README: Building",
+        "url": "https://github.com/ChanseyIsTheBest/sts2_nx#building"
+      }
+    },
+    "generated": [
+      {
+        "path": "save/",
+        "note": "Saves"
+      }
+    ]
+  },
+  "steps": [
+    "Build libsts2.so on a PC as the README's Building section says.",
+    "Copy sts2.pck from your Steam install, the four libraries from the APK's lib/arm64-v8a/, the APK's assets/ and libsts2.so into switch/sls2_nx/ on the SD card.",
+    "Start sts2.nro."
+  ]
+}

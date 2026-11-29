@@ -159,7 +159,7 @@
             "Game Boy", "Game Boy Color", "Game Boy Advance", "DS", "3DS",
             "PlayStation", "PlayStation 2", "PlayStation 3", "PlayStation 4", "PSP", "PS Vita",
             "Xbox", "Xbox 360", "Xbox One",
-            "Master System", "Genesis", "Saturn", "Dreamcast", "Game Gear", "PC Engine"
+            "Master System", "Genesis", "32X", "Saturn", "Dreamcast", "Game Gear", "PC Engine"
           ]
         },
         "runs_on": {

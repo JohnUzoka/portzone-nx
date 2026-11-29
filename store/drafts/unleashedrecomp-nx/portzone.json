@@ -1,0 +1,69 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic Unleashed (Xbox 360) from Unleashed Recompiled, a static recompilation, built for the Switch. Needs your own Xbox 360 copy and its title update; the DLC is optional.",
+  "icon": "UnleashedRecomp/res/switch_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/UnleashedRecomp/UnleashedRecomp.nro",
+    "steps": [
+      {
+        "asset": "UnleashedRecomp.nro",
+        "copy": "sdmc:/switch/UnleashedRecomp"
+      }
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/UnleashedRecomp",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Your Xbox 360 game files and title update",
+        "options": [
+          {
+            "label": "Game folders",
+            "files": [
+              {
+                "path": "game/",
+                "note": "The game's files"
+              },
+              {
+                "path": "update/",
+                "note": "The title update"
+              },
+              {
+                "path": "patched/",
+                "note": "Patched files"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "DLC",
+        "required": false,
+        "options": [
+          {
+            "label": "DLC folder",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "Your DLC"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Put your game's folders (game/, update/, patched/ and optionally dlc/) in switch/UnleashedRecomp/ on the SD card.",
+    "Start UnleashedRecomp.nro."
+  ]
+}

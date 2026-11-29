@@ -1,0 +1,91 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Gizmoduck, the fan game's Android build (Godot 4) run natively through a wrapper that loads its engine library. Needs your own Gizmoduck-1.1.8-android.apk from the developer's itch.io page.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/gizmoduck/gizmoduck_nx.nro",
+    "steps": [
+      {
+        "asset": "gizmoduck_nx.nro",
+        "copy": "sdmc:/switch/gizmoduck"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "The album (applet mode) does not have enough memory for the Godot engine."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/gizmoduck",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Gizmoduck 1.1.8 for Android",
+        "options": [
+          {
+            "label": "The APK, unpacked on the first start",
+            "files": [
+              {
+                "path": "Gizmoduck-1.1.8-android.apk"
+              }
+            ],
+            "url": "https://gektorne.itch.io/gizmoduck"
+          },
+          {
+            "label": "Files made on a PC by scripts/extract_apk.sh",
+            "files": [
+              {
+                "path": "libgodot_android.so"
+              },
+              {
+                "path": "libc++_shared.so"
+              },
+              {
+                "path": "assets/",
+                "markers": [
+                  "project.binary",
+                  "assets.sparsepck"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the engine libraries and the game's assets from the APK, with a progress bar.",
+      "done": [
+        "libgodot_android.so",
+        "libc++_shared.so",
+        "assets/"
+      ]
+    },
+    "generated": [
+      {
+        "path": "save/",
+        "note": "Saves and the shader cache"
+      },
+      {
+        "path": "boot_stats.txt",
+        "note": "Start-up timings"
+      },
+      {
+        "path": "gizmoduck_debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Copy Gizmoduck-1.1.8-android.apk to switch/gizmoduck/.",
+    "Start gizmoduck_nx.nro with full memory: hold R while starting a game. The first start unpacks the libraries and the game's assets from the APK."
+  ]
+}

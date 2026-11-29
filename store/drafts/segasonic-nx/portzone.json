@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "SegaSonic the Hedgehog (Sega System 32 arcade) as a standalone port, its hardware emulated after MAME and checked against it frame by frame, at 60 FPS for up to three players. Needs your own MAME sonic.zip.",
+  "platform": {
+    "original": "Arcade",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sonic/sonic.nro",
+    "steps": [
+      {
+        "asset": "sonic.nro",
+        "copy": "sdmc:/switch/sonic"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": false,
+    "notes": [
+      "Plus and Minus together open the menu: reset, performance overlay, test switch, sound, exit."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sonic",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "MAME sonic.zip: SegaSonic the Hedgehog (Japan, rev. C)",
+        "options": [
+          {
+            "label": "ROM set",
+            "files": [
+              {
+                "path": "sonic.zip"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "eeprom.bin",
+        "note": "Settings and high scores"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own MAME sonic.zip (SegaSonic the Hedgehog, Japan, rev. C) to switch/sonic/. The app names any chip that is missing or bad.",
+    "Start sonic.nro from the Homebrew Menu."
+  ]
+}

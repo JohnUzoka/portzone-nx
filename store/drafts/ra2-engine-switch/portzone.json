@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Command & Conquer: Red Alert 2 - Yuri's Revenge on RA2 Engine, an open-source engine written from scratch: campaigns, skirmish and LAN play. Needs every .mix and .csf file from your own Yuri's Revenge install.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ra2engine/ra2engine.nro",
+    "steps": [
+      {
+        "asset": "ra2engine-switch-v1.4.3.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Started from the album it only gets a few hundred MB and the log warns about applet mode.",
+      "If a required file is missing, the GAME FILES NEEDED page lists it."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/ra2engine",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Red Alert 2 with Yuri's Revenge: the four required files from your install",
+        "options": [
+          {
+            "label": "Copied from your install folder",
+            "files": [
+              {
+                "path": "ra2.mix"
+              },
+              {
+                "path": "ra2md.mix"
+              },
+              {
+                "path": "language.mix"
+              },
+              {
+                "path": "multimd.mix"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "extra",
+        "label": "The other .mix and .csf files: Yuri's Revenge text, music, campaign maps, patches, cutscenes",
+        "options": [
+          {
+            "label": "Copied from your install folder",
+            "files": [
+              {
+                "path": "*.mix"
+              },
+              {
+                "path": "*.csf"
+              }
+            ]
+          }
+        ],
+        "required": false
+      }
+    ],
+    "generated": [
+      {
+        "path": "save/",
+        "note": "RA2.INI, saves and ra2engine.log"
+      }
+    ]
+  },
+  "steps": [
+    "Copy every .mix and .csf file from your Red Alert 2 install folder (the one holding ra2.mix, with Yuri's Revenge installed) to switch/ra2engine/. That is about 1 GB.",
+    "Start RA2 Engine with full memory: hold R while starting a game."
+  ]
+}

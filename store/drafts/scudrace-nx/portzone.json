@@ -1,0 +1,107 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Scud Race, wanszai's Xbox 360 build of Sega's Model 3 racer statically recompiled with the ReXGlue SDK and drawn with deko3d. Needs ScudRace-X360.zip from wanszai's release 0.0.17 and your own Scud Race ROM set.",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/scudrace-nx/scudrace-nx.nro",
+    "steps": [
+      {
+        "asset": "scudrace-nx.nro",
+        "copy": "sdmc:/switch/scudrace-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Minus + Plus opens the quick menu: resume, cheats, main menu, exit (it saves first).",
+      "1785 MHz CPU gives a steady 60 FPS; stock clock is about 51."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/scudrace-nx",
+    "inputs": [
+      {
+        "id": "x360",
+        "label": "wanszai's Scud Race Xbox 360 build, release 0.0.17 only: the ScudRace folder of ScudRace-X360.zip, unchanged",
+        "options": [
+          {
+            "label": "ScudRace-X360.zip's ScudRace folder",
+            "files": [
+              {
+                "path": "game_root/default.xex"
+              },
+              {
+                "path": "game_root/default.map"
+              },
+              {
+                "path": "game_root/ui/"
+              },
+              {
+                "path": "game_root/icon.png"
+              },
+              {
+                "path": "game_root/online.ini"
+              }
+            ],
+            "url": "https://github.com/wanszai/Scud-Race/releases/tag/0.0.17"
+          }
+        ]
+      },
+      {
+        "id": "rom",
+        "label": "Your Scud Race ROM set, the parent program revision (program ROMs epr-19688.17 to epr-19691.20; MAME's scuda set renamed works)",
+        "options": [
+          {
+            "label": "ROM set",
+            "files": [
+              {
+                "path": "game_root/scud.zip"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "joypolis",
+        "label": "Daytona USA 2 Power Edition ROM set, for the hidden JOYPOLIS course",
+        "options": [
+          {
+            "label": "ROM set",
+            "files": [
+              {
+                "path": "game_root/dayto2pe.zip"
+              }
+            ]
+          }
+        ],
+        "required": false
+      }
+    ],
+    "generated": [
+      {
+        "path": "scud.toml",
+        "note": "Settings"
+      },
+      {
+        "path": "game_root/scud_mpeg.bin",
+        "note": "Written by the game on the first start"
+      },
+      {
+        "path": "cache/",
+        "note": "The menus' decoded pictures"
+      }
+    ]
+  },
+  "steps": [
+    "Copy everything in the ScudRace folder of ScudRace-X360.zip (wanszai's release 0.0.17) to switch/scudrace-nx/game_root/.",
+    "Copy your own Scud Race ROM set as scud.zip to switch/scudrace-nx/game_root/. Optional: dayto2pe.zip there too.",
+    "Start scudrace-nx.nro with full memory: hold R while starting a game."
+  ]
+}

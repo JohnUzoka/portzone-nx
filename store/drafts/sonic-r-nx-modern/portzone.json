@@ -1,0 +1,92 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic R, the 1998 PC release decompiled to portable C (jnmartin84's sonic-r), at 60 FPS in widescreen. Needs the data folders from your own PC copy.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sonicr/sonicr.nro",
+    "steps": [
+      {
+        "asset": "sonicr.nro",
+        "copy": "sdmc:/switch/sonicr"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Minus + Plus exits to the Homebrew Menu."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sonicr",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Sonic R data from your installed 1998 PC copy, with uppercase folder names",
+        "options": [
+          {
+            "label": "Copied from your install",
+            "files": [
+              {
+                "path": "AI/"
+              },
+              {
+                "path": "BIN/"
+              },
+              {
+                "path": "CITY/"
+              },
+              {
+                "path": "EMERALD/"
+              },
+              {
+                "path": "FACTORY/"
+              },
+              {
+                "path": "GENERAL/"
+              },
+              {
+                "path": "ISLAND/"
+              },
+              {
+                "path": "RUIN/"
+              },
+              {
+                "path": "SOUND/"
+              },
+              {
+                "path": "SONICR.INF"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "music",
+        "label": "Soundtrack, named track2 to track21 (.adx, .son, .wav, .adp, .ogg, .mp3 or .flac)",
+        "options": [
+          {
+            "label": "Music folder",
+            "files": [
+              {
+                "path": "MUSIC/"
+              }
+            ]
+          }
+        ],
+        "required": false
+      }
+    ]
+  },
+  "steps": [
+    "Copy AI/, BIN/, CITY/, EMERALD/, FACTORY/, GENERAL/, ISLAND/, RUIN/, SOUND/ and SONICR.INF from your PC install of Sonic R to switch/sonicr/. Keep the folder names uppercase.",
+    "Optional: put the soundtrack in switch/sonicr/MUSIC/ as track2 to track21 (.ogg, .mp3, .flac, .wav and others).",
+    "Start sonicr.nro with full memory: hold R while starting a game."
+  ]
+}

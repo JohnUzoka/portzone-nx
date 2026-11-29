@@ -1,0 +1,91 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "DuckTales: Remastered, the 32-bit Android build run natively on the android32 runtime, at 60 FPS. Needs your own Android APK (version 1.0.2) and its OBB.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ducktales_nx/ducktales_nx.nro",
+    "steps": [
+      {
+        "asset": "ducktales_nx.nro",
+        "copy": "sdmc:/switch/ducktales_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Needs Atmosphère and a forwarder made with sphaira (Install Forwarder).",
+      "Hold L + R and press the D-pad for cheats; [game] cheats = false in config.ini turns them off."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/ducktales_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "DuckTales: Remastered 1.0.2 for Android (com.disney.ducktalesremastered_goo, versionCode 9, armeabi-v7a): the APK and its OBB",
+        "options": [
+          {
+            "label": "APK and OBB",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "Your DuckTales: Remastered 1.0.2 APK, any name"
+              },
+              {
+                "path": "obb/main.9.com.disney.ducktalesremastered_goo.obb",
+                "note": "From Android/obb/<package>/ on the phone"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "save",
+        "label": "A save from your phone",
+        "options": [
+          {
+            "label": "Save file",
+            "files": [
+              {
+                "path": "external/files/save.sav",
+                "note": "From Android/data/<package>/files/"
+              }
+            ]
+          }
+        ],
+        "required": false
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the game's three libraries from the APK."
+    },
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings, written on the first start"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log, for bug reports"
+      },
+      {
+        "path": "crash.log",
+        "note": "Written after a crash"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your DuckTales: Remastered 1.0.2 APK to switch/ducktales_nx/, and its OBB to switch/ducktales_nx/obb/.",
+    "Optional: copy save.sav from Android/data/<package>/files/ on the phone to switch/ducktales_nx/external/files/.",
+    "In sphaira, go to Homebrew > DuckTales: Remastered > Install Forwarder.",
+    "Start the new HOME menu icon. The launcher installs the 32-bit program and restarts; the first start unpacks the libraries from the APK."
+  ]
+}

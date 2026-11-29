@@ -1,0 +1,91 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "ilomilo (Xbox Live Arcade) with its Title Update #1, statically recompiled with ReXGlue and drawn with deko3d. Needs your own Xbox 360 copy and title update, converted on a PC.",
+  "icon": "tools/switch/icon/ilomilo_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ilomilo-nx/ilomilo-nx.nro",
+    "steps": [
+      {
+        "asset": "ilomilo-nx.nro",
+        "copy": "sdmc:/switch/ilomilo-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Two-player co-op: connect a second controller and press A on the \"play together\" screen."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/ilomilo-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox Live Arcade package and Title Update #1",
+        "options": [
+          {
+            "label": "ilomilo-nx.zip, extracted to the SD root",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "The \"autumn tale\" DLC",
+        "required": false,
+        "options": [
+          {
+            "label": "Added by the web installer",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "DLC packages"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer makes the game's shaders and the Switch package from your copy, in the browser; nothing is uploaded.",
+      "tool": {
+        "name": "ilomilo-nx web installer",
+        "url": "https://chanseyisthebest.github.io/ilomilo-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "ilomilo.toml",
+        "note": "Settings"
+      },
+      {
+        "path": "logs/",
+        "note": "Crash reports"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/ilomilo-nx-installer/",
+    "Give it your game package or extracted game folder, Title Update #1, and the \"autumn tale\" DLC if you have it, and create ilomilo-nx.zip.",
+    "Extract ilomilo-nx.zip to the root of the SD card. It makes switch/ilomilo-nx/.",
+    "Start ilomilo-nx.nro as the installer page says."
+  ]
+}

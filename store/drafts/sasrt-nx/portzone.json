@@ -1,0 +1,93 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic & All-Stars Racing Transformed (Xbox 360), statically recompiled with ReXGlue and drawn on deko3d. Needs your own Xbox 360 disc, Games on Demand package or extracted game, converted on a PC.",
+  "icon": "tools/switch/icon/sasrt_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sasrt-nx/sasrt.nro",
+    "steps": [
+      {
+        "asset": "sasrt.nro",
+        "copy": "sdmc:/switch/sasrt-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space.",
+      "Started from a Sphaira forwarder it gets four CPU cores.",
+      "Hold A+B+X+Y+L+R for the game menu."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sasrt-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox 360 disc image, Games on Demand package or extracted folder",
+        "options": [
+          {
+            "label": "sasrt-nx.zip from the installer, extracted",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files, packed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "Bonus Pack DLC, made into dlc/ by the installer",
+        "required": false,
+        "options": [
+          {
+            "label": "dlc/ from the installer",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "The DLC package, installed by the game at its first start"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page makes the shaders from your files, re-encodes the movies and sounds and packs the archives, in the browser.",
+      "tool": {
+        "name": "sasrt-nx web installer",
+        "url": "https://chanseyisthebest.github.io/sasrt-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "sasrt.toml",
+        "note": "Settings"
+      },
+      {
+        "path": "logs/",
+        "note": "Crash reports"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/sasrt-nx-installer/",
+    "Give it your disc image, Games on Demand package or extracted game folder (and the Bonus Pack DLC if you have it) and press Create sasrt-nx.zip.",
+    "Extract sasrt-nx.zip to the root of the SD card. It makes switch/sasrt-nx/.",
+    "In Sphaira, find the game, press X, choose Install Forwarder, set Address Space to 39-bit, choose Create Forwarder, then start it from the Home Screen."
+  ]
+}

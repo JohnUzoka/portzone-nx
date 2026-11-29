@@ -1,0 +1,85 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic & SEGA All-Stars Racing (Xbox 360), statically recompiled with ReXGlue and drawn by the Renut renderer on deko3d. Needs your own copy of the game and its Title Update #2, converted on a PC; the DLC packs are optional.",
+  "icon": "tools/switch/icon/ssasr_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ssasr-nx/ssasr-nx.nro",
+    "steps": [
+      {
+        "asset": "ssasr-nx.nro",
+        "copy": "sdmc:/switch/ssasr-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Hold A+B+X+Y+L+R for the game menu."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/ssasr-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox 360 disc and Title Update #2",
+        "options": [
+          {
+            "label": "ssasr-nx.zip from the installer, extracted",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files"
+              },
+              {
+                "path": "update/",
+                "note": "Title Update #2's files"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "DLC packs, made into dlc/ by the installer",
+        "required": false,
+        "options": [
+          {
+            "label": "dlc/ from the installer",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "The DLC packages, read in place"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page makes the shaders and packs and re-encodes the game files, in the browser.",
+      "tool": {
+        "name": "ssasr-nx web installer",
+        "url": "https://chanseyisthebest.github.io/ssasr-nx-installer/"
+      }
+    }
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/ssasr-nx-installer/",
+    "Give it your disc (an .iso or the extracted folder), Title Update #2 and, if you have them, the DLC packages.",
+    "Extract the zip it makes to the root of the SD card. It makes switch/ssasr-nx/.",
+    "Start ssasr-nx.nro with full memory."
+  ]
+}

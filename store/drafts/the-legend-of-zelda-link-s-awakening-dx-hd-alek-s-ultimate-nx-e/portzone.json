@@ -1,0 +1,75 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Link's Awakening DX HD, bighead's PC remake (ladxhd_updated), on Switch at 60 FPS handheld with Flip Grip and a touch companion panel; patches your copy on the console. Needs your own Link's Awakening DX HD v1.0.0 (PC).",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/zelda-ladxhd/ProjectZ.Switch.nro",
+    "steps": [
+      {
+        "asset": "ProjectZ.Switch.nro",
+        "copy": "sdmc:/switch/zelda-ladxhd"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Minus opens the companion panel over the game; L + R + X toggles Flip Grip.",
+      "Keep only one .nro in the folder: an old one left there is the most common crash after updating."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/zelda-ladxhd",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Link's Awakening DX HD v1.0.0 (PC), untouched: its Content and Data folders",
+        "options": [
+          {
+            "label": "Copied into original/",
+            "files": [
+              {
+                "path": "original/Content/",
+                "note": "From your untouched v1.0.0"
+              },
+              {
+                "path": "original/Data/",
+                "note": "From your untouched v1.0.0"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start checks that original/ is v1.0.0 and applies the v2.0.9 patches on the console (about a minute), making Content/ and Data/ next to the NRO.",
+      "done": [
+        "Content/",
+        "Data/"
+      ]
+    },
+    "generated": [
+      {
+        "path": "switchsettings.txt",
+        "note": "Switch settings"
+      },
+      {
+        "path": "SaveFiles/",
+        "note": "Saves"
+      }
+    ]
+  },
+  "steps": [
+    "Copy ProjectZ.Switch.nro to switch/zelda-ladxhd/.",
+    "Copy the Content and Data folders of your untouched v1.0.0 into switch/zelda-ladxhd/original/.",
+    "Start it with full memory (hold R on a game). The first start patches your copy, about a minute.",
+    "Keep original/: updates patch from it again."
+  ]
+}

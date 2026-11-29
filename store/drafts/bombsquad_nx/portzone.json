@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "BombSquad, its ARM64 Android build run natively through a wrapper, with online and LAN play. Needs the BombSquad Android 1.7.62 APK, free from the developer.",
+  "icon": "resources/icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/bombsquad_nx/bombsquad_nx.nro",
+    "steps": [
+      {
+        "asset": "bombsquad_nx.zip",
+        "unzip": "sdmc:/switch/bombsquad_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Hold R while opening an installed game, then start it from the Homebrew Menu; from the Album it does not have enough memory."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/bombsquad_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "BombSquad Android v1.7.62 APK (engine build 22837, ARM64)",
+        "options": [
+          {
+            "label": "APK, any file name ending in .apk",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "BombSquad_Android_Generic_1.7.62.apk in the README"
+              }
+            ],
+            "url": "https://files.ballistica.net/bombsquad/builds/old/BombSquad_Android_Generic_1.7.62.apk"
+          },
+          {
+            "label": "APK extracted on a computer",
+            "files": [
+              {
+                "path": "lib/arm64-v8a/libmain.so"
+              },
+              {
+                "path": "assets/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the library and game data from the APK, checks every file against the archive's checksums, then deletes the APK.",
+      "done": [
+        "libmain.so",
+        "no_backup/ballistica_files/"
+      ]
+    },
+    "generated": [
+      {
+        "path": "bombsquad_nx.cfg",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "trace.txt",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Put bombsquad_nx.nro in switch/bombsquad_nx/.",
+    "Copy your APK (BombSquad_Android_Generic_1.7.62.apk, any name ending in .apk) to switch/bombsquad_nx/.",
+    "Hold R while opening an installed game, then start BombSquad from the Homebrew Menu.",
+    "The first start unpacks the game from the APK, checks it and deletes the APK (keep_apk = 1 in bombsquad_nx.cfg keeps it)."
+  ]
+}

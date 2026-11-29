@@ -1,0 +1,84 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Legend of Zelda: A Link to the Past from the zelda3 reimplementation, with native widescreen, a companion screen, save states and RetroAchievements. Needs your own USA SNES ROM.",
+  "banner": "docs/screenshots/hero-widescreen.jpg",
+  "platform": {
+    "original": "SNES",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/Zelda3/Zelda3-ALEKS-NX.nro",
+    "steps": [
+      {
+        "asset": "Zelda3-ALEKS-NX.nro",
+        "copy": "sdmc:/switch/Zelda3"
+      }
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/Zelda3",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "A Link to the Past, USA SNES ROM",
+        "options": [
+          {
+            "label": "ROM (.sfc)",
+            "files": [
+              {
+                "path": "*.sfc",
+                "note": "Your USA ROM; keep it here"
+              }
+            ]
+          },
+          {
+            "label": "ROM (.smc)",
+            "files": [
+              {
+                "path": "*.smc",
+                "note": "Your USA ROM; keep it here"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "translation",
+        "label": "A translation ROM, for dialogue in another language",
+        "required": false,
+        "options": [
+          {
+            "label": "Translation ROM",
+            "files": [
+              {
+                "path": "languages/",
+                "note": "Never in the root: a translated ROM there is rejected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start checks your ROM and makes zelda3_assets.dat from it on the console.",
+      "done": [
+        "zelda3_assets.dat"
+      ]
+    },
+    "generated": [
+      {
+        "path": "zelda3.ini",
+        "note": "All settings"
+      }
+    ]
+  },
+  "steps": [
+    "Copy Zelda3-ALEKS-NX.nro to switch/Zelda3/.",
+    "Copy your USA ROM (.sfc or .smc) to the same folder, and keep it there.",
+    "Start Zelda3-ALEKS-NX.nro. The first start makes zelda3_assets.dat from the ROM."
+  ]
+}

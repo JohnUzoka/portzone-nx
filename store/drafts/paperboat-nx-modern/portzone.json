@@ -1,0 +1,72 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Paper Mario (N64) on PaperBoat, Harbour Masters' native port built from the decompilation, with a port menu for settings, enhancements and cheats. Needs your own Paper Mario (USA) ROM.",
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/paperboat/paperboat.nro",
+    "steps": [
+      {
+        "asset": "paperboat-switch-v1.0.2.zip",
+        "unzip": "sdmc:/switch",
+        "from": "switch/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Minus opens the port menu: settings, enhancements, cheats, mods."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/paperboat",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "Paper Mario (USA) N64 ROM, SHA-1 3837f44cda784b466c9a2d99df70d77c322b97a0",
+        "options": [
+          {
+            "label": "ROM (.z64)",
+            "files": [
+              {
+                "path": "*.z64",
+                "note": "Ideally named baserom.us.z64"
+              }
+            ]
+          },
+          {
+            "label": "Already extracted",
+            "files": [
+              {
+                "path": "pm64.o2r"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start extracts the game's assets from the ROM into pm64.o2r.",
+      "done": [
+        "pm64.o2r"
+      ]
+    },
+    "generated": [
+      {
+        "path": "paperboat.cfg.json",
+        "note": "Settings"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own Paper Mario (USA) ROM to switch/paperboat/, as baserom.us.z64 (any .z64 name works).",
+    "Start PaperBoat with full memory: hold R while starting a game. The first start makes pm64.o2r from the ROM."
+  ]
+}

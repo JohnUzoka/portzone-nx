@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic Jump, the original ARM64 Android build run by a native loader that recreates the Android NDK layer it needs. Needs your own Sonic Jump 2.5 APK.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sonicjump_nx/sonicjump_nx.nro",
+    "steps": [
+      {
+        "asset": "sonicjump_nx.nro",
+        "copy": "sdmc:/switch/sonicjump_nx"
+      }
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sonicjump_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Sonic Jump 2.5 APK",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "game.apk",
+                "note": "Your APK, unmodified; the game reads its assets from it"
+              },
+              {
+                "path": "libsonicjumpgame.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's assets/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings, documented inline"
+      },
+      {
+        "path": "purchases.txt",
+        "note": "Written at the first start"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your APK as game.apk into switch/sonicjump_nx/ on the SD card, with libsonicjumpgame.so (from lib/arm64-v8a/) and the APK's assets/ (the repository's tools/prepare_game.sh does this from your APK).",
+    "Start sonicjump_nx.nro."
+  ]
+}

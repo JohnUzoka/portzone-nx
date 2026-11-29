@@ -136,8 +136,8 @@ Real files, each a different kind of port (most are the store's drafts; TriAevum
 - **`banner`**: 16:9 PNG or JPEG (1280x720), at most 2 MB, across the top of the port's page. A screenshot of the game
   running on a Switch works well. No logos or box art you don't have the rights to.
 - **`platform.original`**: what the port was made from, from the schema's list: the system the game came out on
-  (`N64`, `3DS`, `Xbox 360`...), `PC`, or `Source` when the game's own source code is the starting point. A missing
-  system goes into the schema's list by pull request.
+  (`N64`, `3DS`, `Xbox 360`...), `PC`, or `Source` when the game's own source code is the starting point. For a
+  system missing from the list, open an issue.
 - **`platform.runs_on`**: `["switch"]`, `["switch2"]` or both. Omitted means `["switch"]`. PortZone shows the others
   but won't install them.
 

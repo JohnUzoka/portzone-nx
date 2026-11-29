@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Plants vs. Zombies Fusion, the fan project's ARM64 Android build run by a native loader that recreates the Android layer Unity needs. Needs the Plants vs Zombies Fusion 3.8.1 APK.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pvz_fusion/pvz_fusion_nx.nro",
+    "steps": [
+      {
+        "asset": "pvz_fusion_nx.nro",
+        "copy": "sdmc:/switch/pvz_fusion"
+      }
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/pvz_fusion",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from the Plants vs Zombies Fusion 3.8.1 APK (3.6.1 does not work)",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "From the APK"
+              },
+              {
+                "path": "libunity.so",
+                "note": "From the APK"
+              },
+              {
+                "path": "libil2cpp.so",
+                "note": "From the APK"
+              },
+              {
+                "path": "lib_burst_generated.so",
+                "note": "From the APK"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's assets/",
+                "markers": [
+                  "bin/Data/"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/pvz_fusion/ on the SD card, next to pvz_fusion_nx.nro.",
+    "Start pvz_fusion_nx.nro."
+  ]
+}

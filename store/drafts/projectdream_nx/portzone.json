@@ -1,0 +1,76 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic Dream Team, the Android build Project Dream makes from the macOS version, run natively through a loader drawn with deko3d. Needs your own Sonic Dream Team 1.10.1 for macOS and Project_Dream.exe, turned into the game file by the port's builder on a PC.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/projectdream_nx/projectdream_nx.nro",
+    "steps": [
+      {
+        "asset": "projectdream_nx_v1.0.2.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "The album applet does not have enough memory.",
+      "A forwarder with 4 CPU cores (sphaira: Install Forwarder, CPU Cores 4) gives the engine one more worker thread.",
+      "60 FPS needs an overclocked CPU; the port never sets clocks itself."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/projectdream_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "sdt.apk, made by projectdream_builder from your Sonic Dream Team 1.10.1 for macOS and Project_Dream.exe",
+        "options": [
+          {
+            "label": "Builder output",
+            "files": [
+              {
+                "path": "sdt.apk",
+                "note": "The game file the builder writes"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "projectdream_builder runs Project Dream's conversion from your Project_Dream.exe on your macOS game, with Unity's Android player it downloads, and writes sdt.apk.",
+      "tool": {
+        "name": "projectdream_builder (Releases page)",
+        "url": "https://github.com/aks796/projectdream_nx/releases/latest"
+      }
+    },
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "data/",
+        "note": "Saves"
+      },
+      {
+        "path": "ext/",
+        "note": "Saves and settings"
+      }
+    ]
+  },
+  "steps": [
+    "On a computer, download projectdream_builder for it from the Releases page and start it.",
+    "Give it your Sonic Dream Team 1.10.1 for macOS (the .app, or a .zip of it) and your Project_Dream.exe. It writes SD_CARD/switch/projectdream_nx/ with sdt.apk and projectdream_nx.nro (about 6 GB free needed while it works).",
+    "Copy the switch folder in SD_CARD to the root of the SD card (about 2.5 GB).",
+    "Hold R while launching any installed game, then start Sonic Dream Team from the Homebrew Menu."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Descent II, the DXX-Rebirth source port (D2X-Rebirth 0.58.6), with dual-stick controls and built-in MIDI music. Needs the game data from your own PC copy (Steam, GOG or CD).",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/descent2/d2x-switch.nro",
+    "steps": [
+      {
+        "asset": "d2x-switch_v0.58.6.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/descent2",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Descent II game data from your PC copy",
+        "options": [
+          {
+            "label": "Copied from your install",
+            "files": [
+              {
+                "path": "descent2.ham"
+              },
+              {
+                "path": "descent2.hog"
+              },
+              {
+                "path": "descent2.s22"
+              },
+              {
+                "path": "*.pig"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "descent.cfg",
+        "note": "Settings, in the release zip"
+      }
+    ]
+  },
+  "steps": [
+    "Copy descent2.ham, descent2.hog, descent2.s22, *.pig from your PC copy of Descent II to switch/descent2/.",
+    "Start d2x-switch.nro with full memory: hold R while starting a game."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Plants vs. Zombies TV Touch (the console edition on Android, with the Touch mod), its 32-bit Android build run natively through a wrapper, with Xbox 360 style controls, co-op and versus, and English text. Needs your own PvZ TV Touch 1.1.5 APK.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pvz_touch_nx/pvz_touch_nx.nro",
+    "steps": [
+      {
+        "asset": "pvz_touch_nx.zip",
+        "unzip": "sdmc:/switch/pvz_touch_nx",
+        "from": "pvz_touch_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Make a forwarder in sphaira (Homebrew, the port, Install Forwarder) and start the game from that HOME menu icon only. The first start installs the 32-bit game program for that icon (an ExeFS override in atmosphere/contents/) and restarts.",
+      "To remove it, delete the exefs.nsp the launcher wrote (title_id.txt in the folder says which icon) and uninstall the forwarder."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/pvz_touch_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "PvZ TV Touch 1.1.5 APK (com.trans.pvztv, build 260925 or 260924, armeabi-v7a)",
+        "options": [
+          {
+            "label": "APK, any file name ending in .apk",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "PvZ-TV-v1.1.5-260925-release.apk in the README"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the game's libraries, copies the English files out of the NRO and makes the English layer.",
+      "done": [
+        "libnative_code.so",
+        "libGameMain.so",
+        "libHomura.so"
+      ]
+    },
+    "generated": [
+      {
+        "path": "PvZ Touch English.apk",
+        "note": "The English files, from the NRO"
+      },
+      {
+        "path": "config.ini",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "data/files/",
+        "note": "Saves in userdata/, the English layer"
+      },
+      {
+        "path": "external/",
+        "note": "Game files the port writes"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Put pvz_touch_nx.nro in switch/pvz_touch_nx/.",
+    "Copy your APK (PvZ-TV-v1.1.5-260925-release.apk, any name ending in .apk) to switch/pvz_touch_nx/.",
+    "In sphaira, open Homebrew > Plants vs. Zombies: Touch and choose Install Forwarder.",
+    "Start the new icon on the HOME menu. The launcher installs the 32-bit program and restarts; the first start unpacks the game and makes the English layer (about half a minute)."
+  ]
+}

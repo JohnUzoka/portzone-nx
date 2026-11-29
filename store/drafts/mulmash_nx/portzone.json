@@ -1,0 +1,66 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "MUL.MASH.TAB.BA.GAL.GAL, the original ARM64 Android build run by a native loader that recreates the Android layer it needs. Needs your own MUL.MASH.TAB.BA.GAL.GAL 1.2.25 APK.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/mulmash/mulmash_nx.nro",
+    "steps": [
+      {
+        "asset": "mulmash_nx.nro",
+        "copy": "sdmc:/switch/mulmash"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/mulmash",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your MUL.MASH.TAB.BA.GAL.GAL 1.2.25 APK",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libdualbreak_android.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "libc++_shared.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/",
+                "note": "The base APK's assets/, whole"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "files/",
+        "note": "Saves"
+      },
+      {
+        "path": "config.txt",
+        "note": "Settings, documented inline"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/mulmash/ on the SD card, next to mulmash_nx.nro.",
+    "Start mulmash_nx.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

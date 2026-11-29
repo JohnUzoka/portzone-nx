@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Cyber Troopers Virtual-On (Sega Model 2B) statically recompiled to native code, with 16:9 widescreen. Needs your own MAME von.zip.",
+  "platform": {
+    "original": "Arcade",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/von/von.nro",
+    "steps": [
+      {
+        "asset": "von.nro",
+        "copy": "sdmc:/switch/von"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Plus and Minus together open the menu (SCREEN, sound mix).",
+      "With the sound set to stereo, recording a video clip crashes the system recorder and Atmosphère; stay on mono to record clips.",
+      "A CPU overclock of 1428 MHz is recommended."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/von",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "MAME von ROM set (Cyber Troopers Virtual-On)",
+        "options": [
+          {
+            "label": "MAME von.zip",
+            "files": [
+              {
+                "path": "von.zip"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own MAME von.zip (set von) to switch/von/.",
+    "Start von.nro from the Homebrew Menu. A CPU overclock of 1428 MHz is recommended."
+  ]
+}

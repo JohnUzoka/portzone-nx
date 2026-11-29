@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Android version of Baldi's Basics Classic (Unity), run natively by a loader that recreates the Android layer around the game's own libraries. Needs your own Android copy: the three arm64 libraries and assets/bin/Data from its APK.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/baldi/baldi_nx.nro",
+    "steps": [
+      {
+        "asset": "baldi_nx.nro",
+        "copy": "sdmc:/switch/baldi"
+      }
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/baldi",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Baldi's Basics Classic 1.4.5 APK",
+        "options": [
+          {
+            "label": "Unzipped from the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "libunity.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "libil2cpp.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "assets/bin/Data/",
+                "note": "From your APK's assets/bin/Data/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK (it is a zip) and copy libmain.so, libunity.so and libil2cpp.so from lib/arm64-v8a/, and assets/bin/Data/ (keeping that path) to switch/baldi/.",
+    "Start it from the Homebrew Menu, and open baldi_nx.nro."
+  ]
+}

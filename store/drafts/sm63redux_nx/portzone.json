@@ -1,0 +1,79 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Super Mario 63 Redux, its ARM64 Android (Godot 3.5) build run natively through a wrapper. Needs the Android APK, free on the Redux Team's itch.io page.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sm63redux_nx/sm63redux_nx.nro",
+    "steps": [
+      {
+        "asset": "sm63redux_nx.zip",
+        "unzip": "sdmc:/switch/sm63redux_nx",
+        "from": "sm63redux_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "The Album gives the game far less memory."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sm63redux_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Super Mario 63 Redux v0.1.6 alpha Android APK (ARM64)",
+        "options": [
+          {
+            "label": "APK, any file name ending in .apk",
+            "url": "https://redux-team.itch.io/sm63redux",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "Super Mario 63 Redux.apk in the README"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the native libraries, packs the game data into one file, checks it and deletes the APK.",
+      "done": [
+        "libgodot_android.so",
+        "assets/sm63redux.pck"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Port settings, explained in the file"
+      },
+      {
+        "path": "save/",
+        "note": "The game's settings and controls"
+      },
+      {
+        "path": "boot_stats.txt",
+        "note": "Startup timings"
+      },
+      {
+        "path": "sm63_debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Put sm63redux_nx.nro in switch/sm63redux_nx/.",
+    "Download the Android APK from redux-team.itch.io/sm63redux (Super Mario 63 Redux.apk, any name ending in .apk) and copy it to switch/sm63redux_nx/.",
+    "Hold R while opening an installed game, then start Super Mario 63 Redux from the Homebrew Menu. The first start unpacks the game from the APK and deletes it."
+  ]
+}

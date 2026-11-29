@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Flappy Bird rewritten in C++ and SDL2 from FlappyRecreator's Java recreation, with weather, a day/night cycle and a local leaderboard. Nothing else needed.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/flappy_bird_nx/flappy_bird_nx.nro",
+    "steps": [
+      {
+        "asset": "flappy_bird_nx.nro",
+        "copy": "sdmc:/switch/flappy_bird_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": false
+  },
+  "steps": [
+    "Copy flappy_bird_nx.nro to switch/flappy_bird_nx/.",
+    "Start it from the Homebrew Menu."
+  ]
+}

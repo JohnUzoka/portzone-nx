@@ -1,0 +1,105 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Daggerfall Unity's Android build, run natively by a loader that recreates the Android layer around its libraries. Needs the Android APK and the ARENA2 folder of The Elder Scrolls II: Daggerfall, which Bethesda gives away.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/daggerfall_nx/daggerfall_nx.nro",
+    "steps": [
+      {
+        "asset": "daggerfall_nx.nro",
+        "copy": "sdmc:/switch/daggerfall_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "It also starts from the Homebrew Menu, but Daggerfall wants the full memory of a title override."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/daggerfall_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from the Daggerfall Unity APK dfu_il2cpp-64bit-v1.1.1.9_mods-not-supported.apk",
+        "options": [
+          {
+            "label": "Unzipped from the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "libunity.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "libil2cpp.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "lib_burst_generated.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's whole assets/ folder"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "arena2",
+        "label": "ARENA2 from The Elder Scrolls II: Daggerfall (1680 files)",
+        "options": [
+          {
+            "label": "The ARENA2 folder, beside assets/ (not inside it)",
+            "files": [
+              {
+                "path": "arena2/",
+                "note": "Daggerfall's game data"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cursor",
+        "label": "Your own on-screen cursor",
+        "required": false,
+        "options": [
+          {
+            "label": "cursor.png, up to 64x64, transparency supported",
+            "files": [
+              {
+                "path": "cursor.png",
+                "note": "Replaces the on-screen cursor"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "pointer.cfg",
+        "note": "Stick, mouse and gyro sensitivities"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip the APK (it is a zip) and copy libmain.so, libunity.so, libil2cpp.so and lib_burst_generated.so and the whole assets/ folder to switch/daggerfall_nx/.",
+    "Copy Daggerfall's ARENA2 folder to switch/daggerfall_nx/arena2/ (not inside assets/).",
+    "Start it with a title override: hold R while starting an installed game, and open daggerfall_nx.nro."
+  ]
+}

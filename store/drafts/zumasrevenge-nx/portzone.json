@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Zuma's Revenge! (Xbox Live Arcade), statically recompiled with ReXGlue and drawn on deko3d, with touch controls. Needs your own Xbox 360 package, converted on a PC.",
+  "icon": "docs/icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/zumasrevenge-nx/zumasrevenge.nro",
+    "steps": [
+      {
+        "asset": "zumasrevenge.nro",
+        "copy": "sdmc:/switch/zumasrevenge-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space.",
+      "Album applet mode does not give the game enough memory.",
+      "The first start after installing or updating can stutter for a moment while shaders compile.",
+      "Hold A+B+X+Y+L+R for the game menu."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/zumasrevenge-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox Live Arcade package (584111E9)",
+        "options": [
+          {
+            "label": "zumasrevenge-nx.zip from the installer, extracted",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root.nxpack",
+                "note": "The game's files, packed"
+              },
+              {
+                "path": "game_root.nxidx",
+                "note": "Index of the pack"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page makes the shaders, packs the game files and re-encodes the sounds to Opus and the intro movie to H.265, in the browser.",
+      "tool": {
+        "name": "zumasrevenge-nx web installer",
+        "url": "https://chanseyisthebest.github.io/zumasrevenge-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "zumasrevenge.toml",
+        "note": "Settings; delete it for the defaults"
+      },
+      {
+        "path": "logs/",
+        "note": "Crash log only"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/zumasrevenge-nx-installer/",
+    "Give it your game (its content package, or a folder that holds it) and press Create zumasrevenge-nx.zip.",
+    "Extract zumasrevenge-nx.zip into switch/ on the SD card.",
+    "Start it with full memory (hold R while starting an installed game) or a forwarder."
+  ]
+}

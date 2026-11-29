@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Total Party Kill, the original ARM64 Android build run by a native loader that recreates the Android layer the Lime runtime needs. Needs your own Total Party Kill 1.0.3 APK (arm64-v8a).",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/totalpartykill_nx/totalpartykill.nro",
+    "steps": [
+      {
+        "asset": "totalpartykill.nro",
+        "copy": "sdmc:/switch/totalpartykill_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/totalpartykill_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Total Party Kill 1.0.3 APK (arm64-v8a)",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "liblime.so",
+                "note": "From your APK"
+              },
+              {
+                "path": "libApplicationMain.so",
+                "note": "From your APK"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's assets/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Button mapping; delete it for the defaults"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/totalpartykill_nx/ on the SD card, next to totalpartykill.nro.",
+    "Start totalpartykill.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Killer Instinct 2, the arcade game on a standalone build of MAME 0.289 that boots straight into it, with the hard disk image preloaded into RAM. Needs your own MAME kinst2.zip and compressed kinst2.chd.",
+  "platform": {
+    "original": "Arcade",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/kinst2/kinst2.nro",
+    "steps": [
+      {
+        "asset": "Killer-Instinct-2-Switch-v1.0.0.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Plus + Minus saves settings and high scores and quits.",
+      "The disk image loads into RAM during the first ~25 seconds; a brief slowdown early on is expected.",
+      "A DIFF CHD ERROR at start means the save does not match your CHD: delete diff/kinst2.dif."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/kinst2",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "MAME 0.289 kinst2 set: the ROM archive and the compressed hard disk image (CHD v5, SHA-1 e7c9291b4648eae0012ea0cc230731ed4987d1d5)",
+        "options": [
+          {
+            "label": "ROM set and CHD",
+            "files": [
+              {
+                "path": "roms/kinst2.zip",
+                "note": "Parent set, default BIOS v1.4"
+              },
+              {
+                "path": "roms/kinst2/kinst2.chd",
+                "note": "Keep it compressed; must be in the roms/kinst2/ subfolder"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "cfg/",
+        "note": "Settings"
+      },
+      {
+        "path": "diff/",
+        "note": "Settings and high scores stored against the CHD"
+      },
+      {
+        "path": "kinst2.log",
+        "note": "Log of the last session; the four before are kept"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own MAME kinst2.zip to switch/kinst2/roms/.",
+    "Copy your compressed kinst2.chd to switch/kinst2/roms/kinst2/. Don't convert it to an uncompressed CHD.",
+    "Start kinst2.nro with full memory: hold R while starting a game."
+  ]
+}

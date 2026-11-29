@@ -1,0 +1,98 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Angry Birds Space HD, its 32-bit Android build run natively through a wrapper, with controller support, a free shop and the Orbital Escapade worlds as an option. Needs your own Angry Birds Space HD 2.2.14 APK.",
+  "icon": "launcher/icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/abspace_nx/abspace_nx.nro",
+    "steps": [
+      {
+        "asset": "abspace_nx.zip",
+        "unzip": "sdmc:/switch/abspace_nx",
+        "from": "abspace_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Make a forwarder in sphaira (Homebrew, the port, Install Forwarder) and start the game from that HOME menu icon only. The first start installs the 32-bit game program for that icon (an ExeFS override in atmosphere/contents/) and restarts.",
+      "To remove it, delete the exefs.nsp the launcher wrote (title_id.txt in the folder says which icon) and uninstall the forwarder."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/abspace_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Angry Birds Space HD 2.2.14 APK for Android (com.rovio.angrybirdsspaceHD, armeabi-v7a)",
+        "options": [
+          {
+            "label": "APK, any file name ending in .apk",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "com.rovio.angrybirdsspaceHD_2.2.14.apk in the README"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "orbital",
+        "label": "Angry Birds Orbital Escapade mod (two more planets)",
+        "required": false,
+        "options": [
+          {
+            "label": "The mod's data folder, extracted",
+            "url": "https://gamejolt.com/games/OrbitalEscapade/1016788",
+            "files": [
+              {
+                "path": "data/",
+                "note": "The mod's data folder (or the whole extracted folder); found by its contents"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the game's library from the APK.",
+      "done": [
+        "libAngryBirdsSpace.so"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "data/",
+        "note": "Saves in data/files/"
+      },
+      {
+        "path": "videos/",
+        "note": "Offline copies of the linked videos (see videos/README.txt)"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Put abspace_nx.nro in switch/abspace_nx/.",
+    "Copy your APK (com.rovio.angrybirdsspaceHD_2.2.14.apk, any name ending in .apk) to switch/abspace_nx/.",
+    "Optional: copy the data folder of Angry Birds Orbital Escapade (from Game Jolt, extracted on a computer) to switch/abspace_nx/.",
+    "In sphaira: Homebrew > Angry Birds Space > Install Forwarder.",
+    "Start the new Angry Birds Space icon on the HOME menu. The first start installs the game program, restarts and unpacks the game's library from the APK."
+  ]
+}

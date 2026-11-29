@@ -1,0 +1,65 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Android version of Banana Kong (Defold), run natively by a loader that recreates the Android layer around the game's own library. Needs your own Android copy: libBananaKong.so and the assets folder from its APK.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/bananakong/bananakong_nx.nro",
+    "steps": [
+      {
+        "asset": "bananakong_nx.nro",
+        "copy": "sdmc:/switch/bananakong"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "config.txt sets the language; saves.txt edits the save (play once first, remove the # in front of a line, changes apply next start)."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/bananakong",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Banana Kong v2.0.0 APK",
+        "options": [
+          {
+            "label": "Unzipped from the APK",
+            "files": [
+              {
+                "path": "libBananaKong.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's whole assets/ folder"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings: language"
+      },
+      {
+        "path": "saves.txt",
+        "note": "Save editor, applied at the next start"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK (it is a zip) and copy libBananaKong.so from lib/arm64-v8a/ and the whole assets/ folder to switch/bananakong/.",
+    "Start it with a title override: hold R while starting an installed game, and open bananakong_nx.nro."
+  ]
+}

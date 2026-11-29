@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Osmos, the original ARM64 Android build run by a native loader that recreates the Android layer it needs. Needs your own Osmos 2.9.0 APK.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/osmos/osmos_nx.nro",
+    "steps": [
+      {
+        "asset": "osmos_nx.nro",
+        "copy": "sdmc:/switch/osmos"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/osmos",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Osmos 2.9.0 APK",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libosmos.so",
+                "note": "from your APK: lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's assets/, whole"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings, documented inline"
+      },
+      {
+        "path": "pointer.cfg",
+        "note": "Stick, mouse and gyro sensitivities"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/osmos/ on the SD card, next to osmos_nx.nro.",
+    "Start osmos_nx.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

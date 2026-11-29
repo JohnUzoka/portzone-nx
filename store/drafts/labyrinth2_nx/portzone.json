@@ -1,0 +1,97 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Labyrinth 2, its 32-bit Android build run natively through a wrapper, with the iPad game's menus and level packs, local two-player play and motion controls. Needs your own Labyrinth 2 1.29 APK.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/labyrinth2_nx/labyrinth2_nx.nro",
+    "steps": [
+      {
+        "asset": "labyrinth2_nx.zip",
+        "unzip": "sdmc:/switch/labyrinth2_nx",
+        "from": "labyrinth2_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Make a forwarder in sphaira (Homebrew, the port, Install Forwarder) and start the game from that HOME menu icon only. The first start installs the 32-bit game program for that icon (an ExeFS override in atmosphere/contents/) and restarts.",
+      "To remove it, delete the exefs.nsp the launcher wrote (title_id.txt in the folder says which icon) and uninstall the forwarder."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/labyrinth2_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Labyrinth 2 1.29 APK for Android (se.illusionlabs.labyrinth2, versionCode 20, armeabi)",
+        "options": [
+          {
+            "label": "APK, any file name ending in .apk",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "Labyrinth 2 1.29.apk in the README"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "levelpacks",
+        "label": "Level packs",
+        "required": false,
+        "options": [
+          {
+            "label": "Level pack zips",
+            "files": [
+              {
+                "path": "levelpacks/",
+                "match": "*.zip",
+                "note": "Level pack .zip files"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the game's library, files and level packs from the APK.",
+      "done": [
+        "liblabyrinthii.so"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "data/",
+        "note": "Saves, including device_id (your online ID)"
+      },
+      {
+        "path": "external/",
+        "note": "Game files the port writes"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Extract labyrinth2_nx.zip; put its files in switch/labyrinth2_nx/.",
+    "Copy your APK (Labyrinth 2 1.29.apk, any file name) to switch/labyrinth2_nx/.",
+    "Optional: put level pack .zip files in switch/labyrinth2_nx/levelpacks/.",
+    "In sphaira: Homebrew > Labyrinth 2 > Install Forwarder.",
+    "Start the new Labyrinth 2 icon on the HOME menu. The launcher installs the 32-bit program and restarts; the first start unpacks the game from the APK."
+  ]
+}

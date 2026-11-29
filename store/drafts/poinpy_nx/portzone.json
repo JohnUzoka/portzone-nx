@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "POINPY, the original ARM64 Android build run by a native loader that recreates the Android layer GameMaker needs. Needs the POINPY 1.1.17 APK (free on Google Play).",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/poinpy_nx/poinpy_nx.nro",
+    "steps": [
+      {
+        "asset": "poinpy_nx.nro",
+        "copy": "sdmc:/switch/poinpy_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/poinpy_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from the POINPY 1.1.17 APK",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libyoyo.so",
+                "note": "from your APK: lib/arm64-v8a/ (not armeabi-v7a)"
+              },
+              {
+                "path": "game.apk",
+                "note": "The APK itself, renamed"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's assets/, whole (71 files, 211 MB)"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/poinpy_nx/ on the SD card, next to poinpy_nx.nro.",
+    "Start poinpy_nx.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

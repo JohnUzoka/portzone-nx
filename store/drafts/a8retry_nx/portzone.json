@@ -1,0 +1,104 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Asphalt 8: Airborne with the Asphalt 8: Airborne Retry mod, its 32-bit Android build run natively through a wrapper that loads the game's own engine. Needs the A8R December build's three zips.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/a8retry_nx/a8retry_nx.nro",
+    "steps": [
+      {
+        "asset": "a8retry_nx.zip",
+        "unzip": "sdmc:/switch/a8retry_nx",
+        "from": "a8retry_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Make a forwarder in sphaira (Homebrew, the port, Install Forwarder) and start the game from that HOME menu icon only. The first start installs the 32-bit game program for that icon (an ExeFS override in atmosphere/contents/) and restarts.",
+      "To remove it, delete the exefs.nsp the launcher wrote (title_id.txt in the folder says which icon) and uninstall the forwarder.",
+      "OPTIONS > SWITCH has the port's settings: CPU clock, race controls and more. Online features do not work."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/a8retry_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Asphalt 8: Airborne Retry (A8R) December build: the mod's three zips",
+        "options": [
+          {
+            "label": "The three A8R zips, not extracted",
+            "files": [
+              {
+                "path": "A8R APK December.zip",
+                "note": "The mod's APK zip"
+              },
+              {
+                "path": "A8R DATA.zip",
+                "note": "Game data"
+              },
+              {
+                "path": "A8R DATA December.zip",
+                "note": "December game data"
+              }
+            ]
+          },
+          {
+            "label": "Extracted on a computer",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "The A8R APK, any file name"
+              },
+              {
+                "path": "gameloft/",
+                "note": "The gameloft folder from the data zips"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start installs the zips and deletes them; the game's first start builds the engine from the APK.",
+      "done": [
+        "A8R.apk",
+        "gameloft/",
+        "libasphalt8.so"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings, also on the start screen"
+      },
+      {
+        "path": "data/",
+        "note": "Saves"
+      },
+      {
+        "path": "external/",
+        "note": "Game files the port writes"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log for bug reports"
+      }
+    ]
+  },
+  "steps": [
+    "Extract a8retry_nx.zip; put a8retry_nx.nro in switch/a8retry_nx/.",
+    "Copy A8R APK December.zip, A8R DATA.zip and A8R DATA December.zip to switch/a8retry_nx/ as they are, without extracting them.",
+    "In sphaira, open Homebrew, choose Asphalt 8: Airborne Retry and pick Install Forwarder.",
+    "Start the new Asphalt 8: Airborne Retry icon on the HOME menu. The first start installs the zips (about 2 GB, a minute or two), deletes them and restarts."
+  ]
+}

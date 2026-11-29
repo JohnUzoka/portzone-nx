@@ -1,0 +1,66 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic Jump Fever, the original ARM64 Android build run by a native loader that recreates the Android NDK layer it needs. Needs your own Sonic Jump Fever 1.6.1 APK (arm64-v8a).",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sonicjumpfever_nx/sonicjumpfever_nx.nro",
+    "steps": [
+      {
+        "asset": "sonicjumpfever_nx.nro",
+        "copy": "sdmc:/switch/sonicjumpfever_nx"
+      }
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sonicjumpfever_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Your Sonic Jump Fever 1.6.1 APK (arm64-v8a)",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "Your APK, unmodified (any name ending in .apk); the game reads its assets and music from it"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start extracts the game's library from your APK.",
+      "done": [
+        "libsonicjumpfever.so"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings, documented inline"
+      },
+      {
+        "path": "save_edit.txt",
+        "note": "Save edits"
+      },
+      {
+        "path": "save_contents.txt",
+        "note": "Rewritten at every start"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your APK, as it is, into switch/sonicjumpfever_nx/ on the SD card.",
+    "Start sonicjumpfever_nx.nro."
+  ]
+}

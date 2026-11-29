@@ -1,0 +1,86 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic Dash 2: Sonic Boom, the original ARM64 Android build run by a native loader that recreates the Android layer Unity needs. Needs your own Sonic Dash 2 3.24.0 (its two APKs).",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sonicboomdash/sonicboomdash.nro",
+    "steps": [
+      {
+        "asset": "sonicboomdash.nro",
+        "copy": "sdmc:/switch/sonicboomdash"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Not from the Album: Unity needs more memory than the Album gets.",
+      "The first start packs assets/ into one file: a few minutes, with about 250 MB free."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sonicboomdash",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Sonic Dash 2: Sonic Boom 3.24.0 (base APK and config.arm64_v8a.apk)",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libmain.so",
+                "note": "From config.arm64_v8a.apk: lib/arm64-v8a/"
+              },
+              {
+                "path": "libunity.so",
+                "note": "From config.arm64_v8a.apk: lib/arm64-v8a/"
+              },
+              {
+                "path": "libil2cpp.so",
+                "note": "From config.arm64_v8a.apk: lib/arm64-v8a/"
+              },
+              {
+                "path": "assets/",
+                "note": "The base APK's whole assets/ folder, as it is"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start packs assets/ into a single file (a few minutes, about 250 MB free); later starts open the pack."
+    },
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Settings, documented inline"
+      },
+      {
+        "path": "save_edit.txt",
+        "note": "Save edits, all commented out"
+      },
+      {
+        "path": "save.original",
+        "note": "Your save before the first edit"
+      },
+      {
+        "path": "save_edit_result.txt",
+        "note": "What each start's edits did"
+      }
+    ]
+  },
+  "steps": [
+    "Copy only libmain.so, libunity.so and libil2cpp.so from config.arm64_v8a.apk's lib/arm64-v8a/, and the base APK's whole assets/ folder, into switch/sonicboomdash/ on the SD card.",
+    "Start sonicboomdash.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

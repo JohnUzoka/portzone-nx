@@ -1,0 +1,99 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "A Kingdom for Keflings (Xbox Live Arcade) with title update 2, statically recompiled with ReXGlue and drawn with deko3d. Needs your own Xbox 360 copy and title update, converted on a PC.",
+  "icon": "docs/icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/keflings-nx/keflings-nx.nro",
+    "steps": [
+      {
+        "asset": "keflings-nx.nro",
+        "copy": "sdmc:/switch/keflings-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Settings are in renut.toml, written at the first start."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/keflings-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox Live Arcade package (584108DB) and title update 2",
+        "options": [
+          {
+            "label": "The installer's zip, extracted to the SD root",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "deko3d_shaders.bin",
+                "note": "The shaders compiled for the Switch"
+              },
+              {
+                "path": "pipeline_list.bin",
+                "note": "Pipelines built at start"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files and title update 2's default.xexp"
+              },
+              {
+                "path": "update/",
+                "note": "Title update 2's own files"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "Kingdom Pack packages",
+        "required": false,
+        "options": [
+          {
+            "label": "Added by the web installer",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "DLC packages"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer makes the game's shaders and the Switch package from your copy, in the browser; nothing is uploaded.",
+      "tool": {
+        "name": "keflings-nx web installer",
+        "url": "https://chanseyisthebest.github.io/keflings-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "renut.toml",
+        "note": "Settings, written at the first start"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/keflings-nx-installer/",
+    "Give it your package (Content/0000000000000000/584108DB/000D0000/), title update 2 and, if you have them, the Kingdom Pack packages.",
+    "Extract the zip to the root of the SD card. It makes switch/keflings-nx/.",
+    "Start switch/keflings-nx/keflings-nx.nro from the Homebrew Menu with a title takeover: hold R while starting a game."
+  ]
+}

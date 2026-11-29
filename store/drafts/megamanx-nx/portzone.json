@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Mega Man X (SNES) from mstan's Mega Man X Recompiled, a static recompilation to C, at 60 FPS with widescreen, playable Zero, co-op and mods. Needs your own Mega Man X (USA) (Rev 1) ROM.",
+  "platform": {
+    "original": "SNES",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/MegaManX/MegaManX.nro",
+    "steps": [
+      {
+        "asset": "MegaManX-NX.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Minus + A: save states. Minus + right stick click: rewind. Minus + left stick click: back to the launcher."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/MegaManX",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "Mega Man X (USA) (Rev 1) SNES ROM; the game checks its SHA-256",
+        "options": [
+          {
+            "label": "ROM (.sfc)",
+            "files": [
+              {
+                "path": "*.sfc",
+                "note": "Ideally named mmx.sfc"
+              }
+            ]
+          },
+          {
+            "label": "ROM (.smc)",
+            "files": [
+              {
+                "path": "*.smc"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings and controls"
+      },
+      {
+        "path": "saves/",
+        "note": "Saves"
+      },
+      {
+        "path": "mods/",
+        "note": "Mods"
+      },
+      {
+        "path": "logs/",
+        "note": "Logs"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own Mega Man X (USA) (Rev 1) ROM to switch/MegaManX/, ideally named mmx.sfc.",
+    "Optional: for Zero, co-op and the X2/X3 weapons and armor, copy your Mega Man X2 (USA) and Mega Man X3 (USA) ROMs to the same folder and select them in the launcher's Mods page.",
+    "Start Mega Man X Recompiled with full memory: hold R while starting a game."
+  ]
+}

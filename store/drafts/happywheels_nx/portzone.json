@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Android version of Happy Wheels (Cocos2d-x), run natively by a loader that recreates the Android layer around the game's own library. Needs your own Android copy: libMyGame.so and the assets folder.",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/happywheels/happywheels_nx.nro",
+    "steps": [
+      {
+        "asset": "happywheels_nx.nro",
+        "copy": "sdmc:/switch/happywheels"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Not from the Album: it needs a title override or a forwarder."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/happywheels",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Happy Wheels 1.1.3 APK",
+        "options": [
+          {
+            "label": "Unzipped from the APK",
+            "files": [
+              {
+                "path": "libMyGame.so",
+                "note": "From your APK's lib/arm64-v8a/ (64-bit only)"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's whole assets/ folder"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cursor",
+        "label": "Your own on-screen cursor",
+        "required": false,
+        "options": [
+          {
+            "label": "cursor.png, up to 64x64, transparency supported",
+            "files": [
+              {
+                "path": "cursor.png",
+                "note": "Replaces the on-screen cursor"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK (it is a zip) and copy libMyGame.so from lib/arm64-v8a/ and the assets/ folder to switch/happywheels/.",
+    "Start it with a title override: hold R while starting an installed game, and open happywheels_nx.nro."
+  ]
+}

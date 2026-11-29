@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Sonic Dream Team, its Android build (Unity 2022.3) run natively through a loader that stands in for Android and draws with Vulkan through NVK. Needs your own Android APK, com.sdt.port version 1.10.3.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sdt/sdt_nx.nro",
+    "steps": [
+      {
+        "asset": "sdt_nx.nro",
+        "copy": "sdmc:/switch/sdt"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder allowing four CPU cores gives a steady 60 FPS in the heaviest level; the title override (three cores) about 57.",
+      "Optional settings go in env.txt, one NAME=value a line."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/sdt",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Sonic Dream Team for Android, package com.sdt.port, version 1.10.3, and the four libraries from its lib/arm64-v8a/ folder",
+        "options": [
+          {
+            "label": "APK and its libraries",
+            "files": [
+              {
+                "path": "base.apk",
+                "size": 2245078225,
+                "sha256": [
+                  "d4e6fb090277a4ca92f9645f3f5c80e215fe63c56382efa1b937332b7c6356f6"
+                ],
+                "note": "Your APK, unmodified, renamed to base.apk"
+              },
+              {
+                "path": "lib/libmain.so"
+              },
+              {
+                "path": "lib/libunity.so"
+              },
+              {
+                "path": "lib/libil2cpp.so"
+              },
+              {
+                "path": "lib/libUnityFramework.so"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "apk.idx",
+        "note": "List of the APK's files, built on the first start"
+      },
+      {
+        "path": "com.sdt.port/",
+        "note": "Saves"
+      },
+      {
+        "path": "cache/",
+        "note": "Compiled shader pipelines"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your Sonic Dream Team 1.10.3 APK to switch/sdt/ as base.apk, unmodified.",
+    "Open the APK as a zip and copy the four files of lib/arm64-v8a/ (libmain.so, libunity.so, libil2cpp.so, libUnityFramework.so) to switch/sdt/lib/.",
+    "Start sdt_nx.nro with full memory: hold R while starting a game. For the best frame rate, use a forwarder with four CPU cores instead (sphaira: Install Forwarder, Address Space 39-bit, CPU Cores 4)."
+  ]
+}

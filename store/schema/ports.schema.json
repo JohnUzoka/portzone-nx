@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "ports.schema.json",
   "title": "PortZone index",
-  "description": "ports.json: every listed port. Added by pull request; the port's own portzone.json, if it has one, adds the rest.",
+  "description": "ports.json: every listed port. Added from \"Add a port\" issues; the port's own portzone.json, if it has one, adds the rest.",
   "type": "object",
   "additionalProperties": false,
   "required": ["ports"],

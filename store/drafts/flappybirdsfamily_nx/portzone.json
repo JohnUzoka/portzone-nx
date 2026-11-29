@@ -1,0 +1,79 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Flappy Birds Family, its 32-bit Android build run natively through a wrapper, with a local leaderboard. Needs your own Flappy Birds Family 1.0.4 (or 1.0) APK.",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/flappybirdsfamily_nx/flappybirdsfamily_nx.nro",
+    "steps": [
+      {
+        "asset": "flappybirdsfamily_nx.zip",
+        "unzip": "sdmc:/switch/flappybirdsfamily_nx",
+        "from": "flappybirdsfamily_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Make a forwarder in sphaira (Homebrew, the port, Install Forwarder) and start the game from that HOME menu icon only. The first start installs the 32-bit game program for that icon (an ExeFS override in atmosphere/contents/) and restarts.",
+      "To remove it, delete the exefs.nsp the launcher wrote (title_id.txt in the folder says which icon) and uninstall the forwarder."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/flappybirdsfamily_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Flappy Birds Family 1.0.4 (or 1.0) APK for Android (com.dotgears.flapfire, armeabi-v7a)",
+        "options": [
+          {
+            "label": "APK, any file name ending in .apk",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "Flappy Birds Family.apk in the README"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start unpacks the game's engine from the APK.",
+      "done": [
+        "libflapfire.so"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "leaderboard.txt",
+        "note": "Local top five"
+      },
+      {
+        "path": "data/",
+        "note": "High score in data/shared_prefs/"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Put flappybirdsfamily_nx.nro in switch/flappybirdsfamily_nx/.",
+    "Copy your APK (Flappy Birds Family.apk, any name ending in .apk) to switch/flappybirdsfamily_nx/.",
+    "In sphaira, open Homebrew, select Flappy Birds Family and choose Install Forwarder.",
+    "Start the new Flappy Birds Family icon on the HOME menu. The launcher installs the 32-bit program and restarts; the first start unpacks the engine from the APK."
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Warcraft: Orcs & Humans on War1gus and the Stratagus engine, with the campaigns and maps built in. Needs the graphics and sounds extracted on a PC from your own CD, floppy or GOG copy.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/war1gus/war1gus.nro",
+    "steps": [
+      {
+        "asset": "war1gus.nro",
+        "copy": "sdmc:/switch/war1gus"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/war1gus",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Warcraft: Orcs & Humans data extracted by war1tool or the War1gus installer",
+        "options": [
+          {
+            "label": "Extracted folders",
+            "files": [
+              {
+                "path": "graphics/"
+              },
+              {
+                "path": "sounds/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "music",
+        "label": "Extracted music",
+        "options": [
+          {
+            "label": "Music folder",
+            "files": [
+              {
+                "path": "music/"
+              }
+            ]
+          }
+        ],
+        "required": false
+      },
+      {
+        "id": "videos",
+        "label": "Extracted cutscenes",
+        "options": [
+          {
+            "label": "Videos folder",
+            "files": [
+              {
+                "path": "videos/"
+              }
+            ]
+          }
+        ],
+        "required": false
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "war1tool or the War1gus installer converts the game's files into graphics, sounds, music and videos folders.",
+      "tool": {
+        "name": "War1gus",
+        "url": "https://github.com/Wargus/war1gus/releases"
+      }
+    },
+    "generated": [
+      {
+        "path": "wc1/",
+        "note": "Saves (wc1/save/) and preferences.lua"
+      },
+      {
+        "path": "war1gus.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, extract the data from your Warcraft: Orcs & Humans CD, floppy or GOG copy with war1tool (war1tool -m -v <your game folder> <output folder>) or the War1gus installer.",
+    "Copy graphics/ and sounds/ (and music/ and videos/ if you have them) to switch/war1gus/.",
+    "Start war1gus.nro with full memory: hold R while starting a game."
+  ]
+}

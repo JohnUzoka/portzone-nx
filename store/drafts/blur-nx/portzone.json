@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Blur (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d. Needs your own Xbox 360 disc and its title update 2, converted on a PC.",
+  "icon": "tools/switch/icon/blur_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/blur-nx/blur-nx.nro",
+    "steps": [
+      {
+        "asset": "blur-nx.nro",
+        "copy": "sdmc:/switch/blur-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Start it from a forwarder set to a 39-bit address space; it runs on four CPU cores that way.",
+      "Hold A+B+X+Y+L+R for the game menu (+ closes it)."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/blur-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox 360 disc and title update 2",
+        "options": [
+          {
+            "label": "blur-nx.zip, extracted to the SD root",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The disc's files, with title update 2's default.xexp"
+              },
+              {
+                "path": "update/",
+                "note": "Title update 2's other files"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer makes the game's shaders and the Switch package from your copy, in the browser; nothing is uploaded.",
+      "tool": {
+        "name": "blur-nx web installer",
+        "url": "https://chanseyisthebest.github.io/blur-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "blur.toml",
+        "note": "Settings, written at the first start"
+      },
+      {
+        "path": "renut/",
+        "note": "Your saves"
+      },
+      {
+        "path": "save_backup/",
+        "note": "A copy of each save"
+      },
+      {
+        "path": "logs/",
+        "note": "Crash logs"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/blur-nx-installer/",
+    "Give it your disc image or extracted folder, then title update 2 (its package or extracted folder), and press Create blur-nx.zip. If you have an older blur-nx, delete its switch/blur-nx/game_root folder first.",
+    "Extract blur-nx.zip to the root of the SD card. It makes switch/blur-nx/.",
+    "In Sphaira, find the game, press X, choose Install Forwarder, set Address Space to 39-bit, choose Create Forwarder, and start it from the Home Screen."
+  ]
+}

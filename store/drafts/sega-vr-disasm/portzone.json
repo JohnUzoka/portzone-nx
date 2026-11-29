@@ -1,0 +1,78 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Virtua Racing Deluxe (32X) from a full disassembly optimised with camera interpolation, as a standalone build with widescreen, cheats and an in-game settings overlay. Needs your own Virtua Racing Deluxe (USA) ROM.",
+  "platform": {
+    "original": "32X",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/virtuaracing32x/VirtuaRacingDeluxe.nro",
+    "steps": [
+      {
+        "asset": "VirtuaRacingDeluxe-v1.0.0-switch.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Minus opens the settings overlay; Plus + Minus exits."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/virtuaracing32x",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "Virtua Racing Deluxe (USA) 32X ROM (3,145,728 bytes, MD5 72b1ad0f949f68da7d0a6339ecd51a3f), or the rebuilt vr_rebuild.32x",
+        "options": [
+          {
+            "label": "Retail ROM",
+            "files": [
+              {
+                "path": "Virtua Racing Deluxe (USA).32x",
+                "size": 3145728
+              }
+            ]
+          },
+          {
+            "label": "Retail ROM as rom.bin",
+            "files": [
+              {
+                "path": "rom.bin",
+                "size": 3145728
+              }
+            ]
+          },
+          {
+            "label": "Disassembly rebuild",
+            "files": [
+              {
+                "path": "vr_rebuild.32x",
+                "size": 4194304
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings"
+      },
+      {
+        "path": "save/",
+        "note": "vrd.srm: records and rankings"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own Virtua Racing Deluxe (USA) ROM to switch/virtuaracing32x/ (named vr_rebuild.32x, rom.bin or Virtua Racing Deluxe (USA).32x).",
+    "Start VirtuaRacingDeluxe.nro with full memory: hold R while starting a game."
+  ]
+}

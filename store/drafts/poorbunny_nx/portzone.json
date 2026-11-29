@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Poor Bunny!, the original ARM64 Android build run by a native loader that recreates the Android layer the Lime runtime needs. Needs your own Poor Bunny! 1.0.9 APK (arm64-v8a).",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/poorbunny/poorbunny.nro",
+    "steps": [
+      {
+        "asset": "poorbunny.nro",
+        "copy": "sdmc:/switch/poorbunny"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/poorbunny",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Poor Bunny! 1.0.9 APK (arm64-v8a)",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "liblime.so",
+                "note": "From your APK"
+              },
+              {
+                "path": "libApplicationMain.so",
+                "note": "From your APK"
+              },
+              {
+                "path": "assets/",
+                "note": "The APK's assets/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/poorbunny/ on the SD card, next to poorbunny.nro.",
+    "Start poorbunny.nro with full memory (hold R while starting an installed game, or a forwarder)."
+  ]
+}

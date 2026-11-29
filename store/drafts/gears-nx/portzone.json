@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Gears of War (Xbox 360, title update 5), statically recompiled with ReXGlue and drawn with deko3d: 30 FPS at stock clocks. Needs your own Xbox 360 copy and title update 5, made into a package on a PC.",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/gears-nx/gears-nx.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space.",
+      "Set input_xbox_layout = true in gears.toml to use the face buttons by position, as on an Xbox pad."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/gears-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the Gears-NX installer from your Xbox 360 disc and title update 5",
+        "options": [
+          {
+            "label": "The installer's zip, extracted",
+            "files": [
+              {
+                "path": "gears-nx.nro",
+                "note": "The game"
+              },
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your game files"
+              },
+              {
+                "path": "deko3d_shaders.bin",
+                "note": "Shaders made from your game files"
+              },
+              {
+                "path": "game_root/",
+                "markers": [
+                  "default.xex",
+                  "WarGame/"
+                ],
+                "note": "The files of your disc and title update"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page checks your disc image (.iso) or extracted disc and title update 5 in the browser, downloads the port's build and makes the shaders from your game files.",
+      "tool": {
+        "name": "Gears-NX installer",
+        "url": "https://stevensnd.github.io/Gears-NX/"
+      }
+    },
+    "generated": [
+      {
+        "path": "gears.toml",
+        "note": "Settings, written at the first start; delete it to get the defaults back"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://stevensnd.github.io/Gears-NX/ in a browser.",
+    "Choose your disc (a disc image .iso or the extracted folder with default.xex and WarGame) and title update 5 (the TU_ package), and make the package.",
+    "Extract the downloaded zip to the root of the SD card. It makes switch/gears-nx/.",
+    "Start gears-nx.nro with full memory, from a forwarder set to a 39-bit address space."
+  ]
+}

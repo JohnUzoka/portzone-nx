@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Culdcept Saga (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d. Needs your own Xbox 360 disc image or its extracted folder, converted on a PC.",
+  "icon": "tools/switch/icon/culdcept_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/culdcept-nx/culdcept-nx.nro",
+    "steps": [
+      {
+        "asset": "culdcept-nx.nro",
+        "copy": "sdmc:/switch/culdcept-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Start it from a forwarder set to a 39-bit address space.",
+      "Four CPU cores take effect once culdcept.toml names your forwarder.",
+      "Hold A+B+X+Y+L+R for the game menu (+ closes it)."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/culdcept-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox 360 disc (.iso or extracted folder)",
+        "options": [
+          {
+            "label": "culdcept-nx.zip, extracted to the SD root",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer makes the game's shaders and the Switch package from your copy, in the browser; nothing is uploaded.",
+      "tool": {
+        "name": "culdcept-nx web installer",
+        "url": "https://chanseyisthebest.github.io/culdcept-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "culdcept.toml",
+        "note": "Settings and each player's buttons"
+      },
+      {
+        "path": "logs/",
+        "note": "Logs for bug reports"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/culdcept-nx-installer/",
+    "Give it your disc image or folder, leave the two re-encode options ticked, and press Create culdcept-nx.zip. Coming from an older version, delete its switch/culdcept-nx/game_root folder first.",
+    "Extract culdcept-nx.zip to the root of the SD card. It makes switch/culdcept-nx/.",
+    "In Sphaira, find the game, press X, choose Install Forwarder, set Address Space to 39-bit, choose Create Forwarder, and start it from the Home Screen."
+  ]
+}

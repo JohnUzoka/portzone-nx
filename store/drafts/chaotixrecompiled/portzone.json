@@ -1,0 +1,96 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Knuckles' Chaotix, the 32X game statically recompiled into native code from YuutaTsubasa's Chaotix Recompiled, with true widescreen in levels. Needs your own ROM of Knuckles' Chaotix (Japan, USA).",
+  "platform": {
+    "original": "32X",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/chaotix/ChaotixRecompiled.nro",
+    "steps": [
+      {
+        "asset": "ChaotixRecompiled.nro",
+        "copy": "sdmc:/switch/chaotix"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Minus opens the menu: save states, options, awards, cheats.",
+      "ZR held fast-forwards, ZL held rewinds."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/chaotix",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "Knuckles' Chaotix (Japan, USA) 32X ROM, SHA-1 0c2fff7bc79ed26507c08ac47464c3af19f7ced7",
+        "options": [
+          {
+            "label": "ROM (.32x)",
+            "files": [
+              {
+                "path": "*.32x"
+              }
+            ]
+          },
+          {
+            "label": "ROM (.bin)",
+            "files": [
+              {
+                "path": "*.bin"
+              }
+            ]
+          },
+          {
+            "label": "ROM (.md)",
+            "files": [
+              {
+                "path": "*.md"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start checks the ROM and, when you press A, copies it to Game/chaotix.32x.",
+      "done": [
+        "Game/chaotix.32x"
+      ]
+    },
+    "generated": [
+      {
+        "path": "Config/",
+        "note": "Settings (chaotix.ini)"
+      },
+      {
+        "path": "SaveData/",
+        "note": "The cartridge save and the awards"
+      },
+      {
+        "path": "States/",
+        "note": "Save states"
+      },
+      {
+        "path": "Mods/",
+        "note": "Mods"
+      },
+      {
+        "path": "Cache/",
+        "note": "Level select previews"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own Knuckles' Chaotix (Japan, USA) 32X ROM to switch/chaotix/. Any name ending in .32x, .bin or .md works.",
+    "Start ChaotixRecompiled.nro with full memory: hold R while starting a game.",
+    "On the first start, press A on the VERIFIED ROM to install it to switch/chaotix/Game/chaotix.32x. The copy from step 1 can then be deleted."
+  ]
+}

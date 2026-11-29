@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "NiGHTS into Dreams... (Xbox Live Arcade), statically recompiled with ReXGlue and drawn by reNut's renderer on deko3d. Needs your own Xbox 360 package and its title update, converted on a PC.",
+  "icon": "tools/switch/icon/nights_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/nights-nx/nights-nx.nro",
+    "steps": [
+      {
+        "asset": "nights-nx.nro",
+        "copy": "sdmc:/switch/nights-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Hold A+B+X+Y+L+R for the game menu."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/nights-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox Live Arcade package (58411268) and its title update",
+        "options": [
+          {
+            "label": "nights-nx.zip from the installer, extracted",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files and the title update's default.xexp"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page makes the shaders from your package and title update and packs the game files (movies to H.265, music to Opus), in the browser.",
+      "tool": {
+        "name": "nights-nx web installer",
+        "url": "https://chanseyisthebest.github.io/nights-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "renut.toml",
+        "note": "Settings, written at the first start"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/nights-nx-installer/ in a Chromium browser.",
+    "Give it the game's package and its title update; it makes the shaders in your browser.",
+    "Extract the zip to the root of the SD card. It makes switch/nights-nx/.",
+    "Start nights-nx.nro with full memory (hold R while starting a game)."
+  ]
+}

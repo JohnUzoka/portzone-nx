@@ -1,0 +1,97 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Witcher 2: Definitive Edition (Xbox 360), statically recompiled with ReXGlue and drawn with deko3d, with a settings menu for resolution, anti-aliasing and FSR. Needs your own Xbox 360 discs and title update 1.",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/tw2de_nx/tw2de_nx_o3_lto.nro",
+    "steps": [
+      {
+        "asset": "tw2de_nx.zip",
+        "unzip": "sdmc:/switch",
+        "from": "switch/"
+      }
+    ]
+  },
+  "launch": {
+    "notes": [
+      "The first start compiles the game's shaders on the console.",
+      "Press A repeatedly right after starting to show the settings menu again.",
+      "The game may sometimes not boot; try again."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/tw2de_nx/assets",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "The Witcher 2 for Xbox 360 (Title ID 4E4D0855, Media ID 6FEB834A): the contents of Discs 1 and 2",
+        "options": [
+          {
+            "label": "Both discs' files, merged",
+            "files": [
+              {
+                "path": "default.xex",
+                "note": "From Disc 1, with the rest of Disc 1 and then Disc 2 copied over it without replacing files"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tu1",
+        "label": "Title update 1",
+        "options": [
+          {
+            "label": "Extracted title update",
+            "files": [
+              {
+                "path": "default.xexp",
+                "note": "disc001/default.xexp from the extracted title update 1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "languages",
+        "label": "Extra languages from other Xbox 360 releases",
+        "required": false,
+        "options": [
+          {
+            "label": "Speech files",
+            "files": [
+              {
+                "path": "Data/",
+                "match": "*.w2speech",
+                "note": "Audio languages, from an Xbox 360 release (PC files don't work)"
+              }
+            ]
+          },
+          {
+            "label": "Text files",
+            "files": [
+              {
+                "path": "Data/",
+                "match": "*.w2strings",
+                "note": "Text languages, from an Xbox 360 release (PC files don't work)"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Extract tw2de_nx.zip to the root of the SD card. It makes switch/tw2de_nx/.",
+    "Copy the contents of Disc 1 to switch/tw2de_nx/assets/.",
+    "Copy the contents of Disc 2 into the same folder, skipping every file that is already there.",
+    "Copy default.xexp from the extracted title update 1 (disc001/default.xexp) to switch/tw2de_nx/assets/.",
+    "Start tw2de_nx_o3_lto.nro and let the first start compile the shaders."
+  ]
+}

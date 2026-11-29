@@ -1,0 +1,85 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Angry Birds Forever (thatboiluigi's edition of Angry Birds Classic 7.3.0), its 32-bit Android build run natively through a wrapper, with controller support. Needs your own Angry Birds Forever APK, or Rovio's Angry Birds Classic 7.3.0.",
+  "icon": "launcher/icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/abforever_nx/abforever_nx.nro",
+    "steps": [
+      {
+        "asset": "abforever_nx.zip",
+        "unzip": "sdmc:/switch/abforever_nx",
+        "from": "abforever_nx/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Make a forwarder in sphaira (Homebrew, the port, Install Forwarder) and start the game from that HOME menu icon only. The first start installs the 32-bit game program for that icon (an ExeFS override in atmosphere/contents/) and restarts.",
+      "To remove it, delete the exefs.nsp the launcher wrote (title_id.txt in the folder says which icon) and uninstall the forwarder."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/abforever_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Angry Birds Forever Beta 1 Hotfix APK (com.rovio.abclassicforever, armeabi-v7a), or Angry Birds Classic 7.3.0",
+        "options": [
+          {
+            "label": "APK, any file name ending in .apk",
+            "files": [
+              {
+                "path": "*.apk",
+                "note": "Angry Birds Classic Forever-Beta 1-Hotfix.apk in the README; renamed game.apk on first start"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "switch",
+      "summary": "The first start renames the APK game.apk and unpacks the game's library from it.",
+      "done": [
+        "game.apk",
+        "libAngryBirdsClassic.so"
+      ]
+    },
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings, explained in the file"
+      },
+      {
+        "path": "pointer.cfg",
+        "note": "Hand cursor settings"
+      },
+      {
+        "path": "data/",
+        "note": "Saves in data/files/"
+      },
+      {
+        "path": "ring_outlines.bin",
+        "note": "Highlight ring shapes, safe to delete"
+      },
+      {
+        "path": "debug.log",
+        "note": "Log"
+      }
+    ]
+  },
+  "steps": [
+    "Put abforever_nx.nro in switch/abforever_nx/.",
+    "Copy your APK (Angry Birds Classic Forever-Beta 1-Hotfix.apk, any file name) to switch/abforever_nx/.",
+    "In sphaira: Homebrew > Angry Birds Forever > Install Forwarder.",
+    "Start the new Angry Birds Forever icon on the HOME menu. The first start installs the game program, restarts and unpacks the game's library from the APK."
+  ]
+}

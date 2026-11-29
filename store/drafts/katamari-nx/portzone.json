@@ -1,0 +1,89 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Beautiful Katamari (Xbox 360), with its DLC, statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d. Needs your own Xbox 360 disc image (NTSC-U), converted on a PC.",
+  "icon": "tools/switch/icon/katamari_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/katamari-nx/katamari-nx.nro",
+    "steps": [
+      {
+        "asset": "katamari-nx.nro",
+        "copy": "sdmc:/switch/katamari-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space; the Album does not give the game enough memory.",
+      "Hold A+B+X+Y+L+R for the game menu (+ closes it).",
+      "The first time you play, it can stutter for a moment in new places while shaders compile."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/katamari-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox 360 disc image (.iso, NTSC-U)",
+        "options": [
+          {
+            "label": "katamari-nx.zip, extracted into switch/",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "DLC packages (4E4D07DC)",
+        "required": false,
+        "options": [
+          {
+            "label": "Added by the web installer",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "DLC packages"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer makes the game's shaders and the Switch package from your copy, in the browser; nothing is uploaded.",
+      "tool": {
+        "name": "katamari-nx web installer",
+        "url": "https://chanseyisthebest.github.io/katamari-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "katamari.toml",
+        "note": "Settings; deleted, it is written again with the defaults"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://chanseyisthebest.github.io/katamari-nx-installer/",
+    "Choose your disc image (with the DLC package files if you have them) or a folder you extracted the game into, and press Create katamari-nx.zip. Updating from 1.0.1, delete switch/katamari-nx/game_root/ first.",
+    "Extract katamari-nx.zip into switch/ on the SD card. It makes switch/katamari-nx/.",
+    "Start it with a title override (hold R while starting an installed game) or a forwarder set to a 39-bit address space."
+  ]
+}

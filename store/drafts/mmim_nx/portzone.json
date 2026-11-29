@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "MiiBumm's Mega Item Mod for NSMB Mario vs. Luigi, its Android build run natively through a loader drawn with deko3d, with 4-player split-screen Local Play and online rooms shared with PC. Nothing else needed.",
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/mmim_nx/mmim_nx.nro",
+    "steps": [
+      {
+        "asset": "_Switch_v1.0.3.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "From the Album it stops with \"Not enough memory\".",
+      "Settings live in switch/mmim_nx/config.txt after the first start."
+    ]
+  },
+  "steps": [
+    "Extract MMIM_Switch_v1.0.3.zip to the root of the SD card. It makes switch/mmim_nx/ with mmim_nx.nro and mmim.apk.",
+    "Hold R while launching any installed game, then start Mega Item Mod from the Homebrew Menu."
+  ]
+}

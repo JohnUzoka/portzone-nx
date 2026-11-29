@@ -1,0 +1,60 @@
+name: Add a port
+description: Ask for a Switch port to be listed in PortZone's store.
+title: "Add a port: <game>"
+labels: ["add-port"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The store adds the port to its list and, when it can, writes a draft `portzone.json` for it (one-button install,
+        a checklist of the player's files). Facts only from the port's own docs: no links to game data.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: The GitHub repository whose releases hold the Switch build.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      description: The game's name, as players know it.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: What it was made from
+      description: The system the game came out on (Xbox 360, N64, Android...), PC, or Source for an open-source game.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consoles
+    attributes:
+      label: Builds in its releases
+      options:
+        - label: Switch
+        - label: Switch 2 (a native build, not a Switch build that also runs there)
+  - type: textarea
+    id: needs
+    attributes:
+      label: What a player needs
+      description: The files the player must bring and where they go, or a link to the README section that says so.
+    validations:
+      required: true
+  - type: dropdown
+    id: porter
+    attributes:
+      label: Are you the porter?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Optional. Full memory needed, a PC step, a web installer, known problems.

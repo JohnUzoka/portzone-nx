@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Where's My Water? 2, the original ARM64 Android build run by a native loader. Needs your own Where's My Water? 2 1.9.49 APK (com.disney.wheresmywater2_goo).",
+  "icon": "icon.jpg",
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/wmw2_nx/wmw2_nx.nro",
+    "steps": [
+      {
+        "asset": "wmw2_nx.nro",
+        "copy": "sdmc:/switch/wmw2_nx"
+      }
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/wmw2_nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files from your Where's My Water? 2 1.9.49 APK",
+        "options": [
+          {
+            "label": "Files from the APK",
+            "files": [
+              {
+                "path": "libwalaber.so",
+                "note": "from your APK: lib/arm64-v8a/ (not armeabi-v7a)"
+              },
+              {
+                "path": "libfmodex.so",
+                "note": "from your APK: lib/arm64-v8a/ (not armeabi-v7a)"
+              },
+              {
+                "path": "assets/Water/",
+                "note": "The APK's assets/Water/, keeping the Water folder"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.txt",
+        "note": "Screen rotation"
+      },
+      {
+        "path": "migs_profile.json",
+        "note": "Your save: progress, audio settings and owned add-ons"
+      }
+    ]
+  },
+  "steps": [
+    "Unzip your APK on a PC (an .apk is a zip) and copy the files listed above into switch/wmw2_nx/ on the SD card, next to wmw2_nx.nro.",
+    "Start wmw2_nx.nro."
+  ]
+}
