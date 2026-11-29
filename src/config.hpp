@@ -15,7 +15,7 @@ struct Config
     std::string indexUrl = "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/ports.json";
     // The SD card: sdmc:/ on the Switch, a folder standing in for it on a PC
     fs::path sdRoot;
-    // Optional: <id>/portzone.json files read before each port's repository
+    // Optional: <id>.json install files read before the store's (to try one before it is in the store)
     fs::path draftsDir;
     // The console PortZone installs for: "switch" or "switch2" (a port's Switch 2 build). Set by the player in About
     // (PortZone can't tell a Switch 2 from a Switch); a PC build's --console wins over that setting.

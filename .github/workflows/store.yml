@@ -1,11 +1,11 @@
 name: store
 
-# Rebuilds the store's generated files (manifests.json, sphaira.json) from ports.json, the ports' own portzone.json
-# files and the drafts, and matches ports without an icon to SteamGridDB (art.json, manifests.json's "art"): on store
-# changes, and once a day so porters' edits reach PortZone and Sphaira without a pull request. main takes changes only
-# by pull request, so the bot opens one from the store-bot branch and merges it itself (no approval is required). The
-# matches it is unsure of are listed in one open issue, "Store icons to review". Pull requests only check (no
-# SteamGridDB key there).
+# Rebuilds the store's generated files (manifests.json, sphaira.json) from ports.json and the store's install files
+# (store/ports/<id>.json), and matches ports without an icon to SteamGridDB (art.json, manifests.json's "art"): on
+# store changes, and once a day. main takes changes only by pull request, so the bot opens one from the store-bot
+# branch and merges it itself (no approval is required). Two open issues list what needs a person: "Store icons to
+# review" (matches it is unsure of) and "Store installs to fix" (install files that no longer match their port's
+# newest release, checked daily). Pull requests only check (no SteamGridDB key there).
 on:
   schedule:
     - cron: "41 5 * * *"
@@ -41,7 +41,10 @@ jobs:
         if: github.event_name != 'pull_request'
         env:
           SGDB_API_KEY: ${{ secrets.SGDB_API_KEY }}
-        run: python store/scripts/build_store.py --review-out "$RUNNER_TEMP/art-review.md"
+          GITHUB_TOKEN: ${{ github.token }}
+        run: >-
+          python store/scripts/build_store.py --review-out "$RUNNER_TEMP/art-review.md"
+          --installs-out "$RUNNER_TEMP/installs.md"
       - name: Merge generated files by pull request
         if: github.event_name != 'pull_request'
         env:
@@ -58,25 +61,28 @@ jobs:
             || gh pr create --base main --head store-bot --title "$title" \
                  --body "Built by the store workflow ($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
           gh pr merge store-bot --squash --delete-branch
-      # The build writes the review list only when it looked icons up: no file, no change to the issue.
-      - name: Update the icon review issue
+      # The build writes the icon list only when it looked icons up: no file, no change to the issue.
+      - name: Update the review issues
         if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          review="$RUNNER_TEMP/art-review.md"
-          [ -f "$review" ] || exit 0
-          title="Store icons to review"
-          number=$(gh issue list --state open --search "\"$title\" in:title" --json number,title \
-            --jq "map(select(.title == \"$title\")) | first | .number // empty")
-          if [ -s "$review" ]; then
-            if [ -n "$number" ]; then
-              gh issue edit "$number" --body-file "$review"
-            else
-              gh label create store-icons --color 5319e7 \
-                --description "SteamGridDB icon matches to check" 2>/dev/null || true
-              gh issue create --title "$title" --label store-icons --body-file "$review"
+          # file, title, label, label description: the issue shows the file, or is closed when it is empty.
+          sync_issue() {
+            [ -f "$1" ] || return 0
+            number=$(gh issue list --state open --search "\"$2\" in:title" --json number,title \
+              --jq "map(select(.title == \"$2\")) | first | .number // empty")
+            if [ -s "$1" ]; then
+              if [ -n "$number" ]; then
+                gh issue edit "$number" --body-file "$1"
+              else
+                gh label create "$3" --color 5319e7 --description "$4" 2>/dev/null || true
+                gh issue create --title "$2" --label "$3" --body-file "$1"
+              fi
+            elif [ -n "$number" ]; then
+              gh issue close "$number" --comment "Nothing left."
             fi
-          elif [ -n "$number" ]; then
-            gh issue close "$number" --comment "Nothing left to review."
-          fi
+          }
+          sync_issue "$RUNNER_TEMP/art-review.md" "Store icons to review" store-icons "SteamGridDB icon matches to check"
+          sync_issue "$RUNNER_TEMP/installs.md" "Store installs to fix" store-installs \
+            "Install files that no longer match their port's releases"

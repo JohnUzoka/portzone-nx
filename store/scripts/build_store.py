@@ -1,26 +1,25 @@
 #!/usr/bin/env python3
-"""Check ports.json and build the store's generated files from it.
+"""Check the store and build its generated files.
 
-For each port, the port's own portzone.json is read from the top of its
-repository's default branch, else the store's draft (drafts/<id>/portzone.json).
+The store keeps every port's install file itself: ports/<id>.json (a portzone.json; see
+docs/portzone-json.md), beside its ports.json entry. Ports without one are manual installs.
 
-  manifests.json  every port's portzone.json, so PortZone reads one file at start
+  manifests.json  every port's install file, so PortZone reads one file at start
                   instead of one per port, and "art": fallback icons from
                   SteamGridDB for ports with no icon of their own
-  sphaira.json    Sphaira's store format: ports whose own repository has a
-                  portzone.json with a release Sphaira can install (no drafts)
+  sphaira.json    Sphaira's store format: the ports whose install Sphaira can do
   art.json        which SteamGridDB game each port is (reviewable; see CONTRIBUTING.md)
 
-  build_store.py                   check, then write all three
-  build_store.py --check           check only (pull requests); no SteamGridDB lookups
-  build_store.py --drafts DIR      read DIR/<id>/portzone.json before the repository's
-                                   (to check a portzone.json before committing it)
-  build_store.py --review-out MD   also write the ports whose game is unsure to MD
-                                   (empty when there are none; not written without the key)
+  build_store.py                     check, then write all three
+  build_store.py --check             check only (pull requests); no SteamGridDB or GitHub lookups
+  build_store.py --review-out MD     also write the ports whose game is unsure to MD
+                                     (empty when there are none; not written without the key)
+  build_store.py --installs-out MD   also check each install against its port's newest release
+                                     and write the ones that no longer match to MD (empty when none)
 
-portzone.json files come from raw.githubusercontent.com only: no GitHub API, no rate
-limit. Icons are looked up with the SteamGridDB API key in SGDB_API_KEY; without it
-the lookups are skipped and art.json is used as it is.
+Icons are looked up with the SteamGridDB API key in SGDB_API_KEY; without it the lookups are
+skipped and art.json is used as it is. Releases are read with the GitHub API, with GITHUB_TOKEN
+when it is set (60 requests an hour without it).
 """
 
 import argparse
@@ -44,8 +43,9 @@ ROOT = Path(__file__).resolve().parent.parent
 PORTS = ROOT / "ports.json"
 SPHAIRA = ROOT / "sphaira.json"
 MANIFESTS = ROOT / "manifests.json"
-DRAFTS = ROOT / "drafts"
+INSTALLS = ROOT / "ports"
 ART = ROOT / "art.json"
+STORE_REPO = "https://github.com/JohnUzoka/portzone-nx"
 PORTS_SCHEMA = ROOT / "schema" / "ports.schema.json"
 PORTZONE_SCHEMA = ROOT / "schema" / "portzone.schema.json"
 
@@ -60,32 +60,89 @@ def schema_errors(schema_path, document, where):
             for e in validator.iter_errors(document)]
 
 
-def fetch_portzone(port, drafts):
-    """(portzone.json or None, where it came from, whether it is the port's own)."""
-    if drafts:
-        draft = drafts / port["id"] / "portzone.json"
-        if draft.exists():
-            return json.loads(draft.read_text()), str(draft), True
-    repo = port["url"].removeprefix("https://github.com/")
-    url = f"https://raw.githubusercontent.com/{repo}/HEAD/{port.get('manifest', 'portzone.json')}"
+def load_install(port):
+    """(the port's install file or None, its path): ports/<id>.json."""
+    path = INSTALLS / f"{port['id']}.json"
+    if not path.exists():
+        return None, path
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "portzone"}),
-                                    timeout=30) as response:
-            return json.load(response), url, True
+        return json.loads(path.read_text()), path
+    except json.JSONDecodeError as e:
+        return e, path
+
+
+def github_releases(repo, token):
+    """The repository's 20 newest releases (no drafts), newest first; or what went wrong, as text. When GitHub's list
+    comes back empty although the repository has a release (it happens), its latest release alone."""
+    headers = {"User-Agent": "portzone", "Accept": "application/vnd.github+json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+
+    def get(path):
+        for attempt in range(3):  # GitHub answers 502 now and then
+            request = urllib.request.Request(f"https://api.github.com/repos/{repo}/{path}", headers=headers)
+            try:
+                with urllib.request.urlopen(request, timeout=30) as response:
+                    return json.load(response)
+            except urllib.error.HTTPError as e:
+                if e.code < 500 or attempt == 2:
+                    raise
+                time.sleep(2 ** attempt)
+
+    try:
+        releases = [r for r in get("releases?per_page=20") if not r.get("draft")]
+        if not releases:
+            try:
+                releases = [get("releases/latest")]
+            except urllib.error.HTTPError as e:
+                if e.code != 404:
+                    raise
+        return releases
     except urllib.error.HTTPError as e:
-        if e.code != 404:
-            raise
-    draft = DRAFTS / port["id"] / "portzone.json"
-    if draft.exists():
-        return json.loads(draft.read_text()), f"drafts/{port['id']}/portzone.json", False
-    return None, url, False
-
-
-def fetch(port, drafts):
-    try:
-        return fetch_portzone(port, drafts)
+        return f"GitHub answered {e.code}"
     except (OSError, json.JSONDecodeError) as e:
-        return e, None, False
+        return str(e)
+
+
+def install_problem(store, releases):
+    """Why PortZone can't install the port's newest release as its install file says, or None. The app takes the
+    newest release that has a file ending in every step's `asset`: when the newest doesn't, players get an older one."""
+    steps = store.get("install", {}).get("steps", [])
+    if not steps:
+        return None  # made on a PC: nothing PortZone downloads
+    if isinstance(releases, str):
+        return f"releases could not be read: {releases}"
+    eligible = [r for r in releases if store.get("release", {}).get("prerelease", False) or not r.get("prerelease")]
+    if not eligible:
+        return "no release to install"
+    newest = eligible[0]
+    names = [a["name"].lower() for a in newest.get("assets", [])]
+    missing = [s["asset"] for s in steps if not any(n.endswith(s["asset"].lower()) for n in names)]
+    if not missing:
+        return None
+    installable = next((r["tag_name"] for r in eligible
+                        if all(any(a["name"].lower().endswith(s["asset"].lower()) for a in r.get("assets", []))
+                               for s in steps)), None)
+    found = f"PortZone installs {installable} instead" if installable else "PortZone can't install any release"
+    return f"the newest release, {newest['tag_name']}, has no file ending in {', '.join(f'`{m}`' for m in missing)}: {found}"
+
+
+def installs_markdown(problems, ports):
+    """The installs that no longer match their port's releases, for the "Store installs to fix" issue; empty when
+    there are none."""
+    if not problems:
+        return ""
+    lines = [
+        f"The store's daily build found {len(problems)} ports whose install file no longer matches their releases "
+        "(a release file renamed, or none for the Switch). Fix each in `store/ports/<id>.json` by pull request: "
+        "usually `install.steps[].asset`, a suffix of the release file's name, or `from`, the zip's folder.",
+        "",
+    ]
+    for port_id, problem in sorted(problems.items(), key=lambda p: ports[p[0]]["title"].lower()):
+        port = ports[port_id]
+        lines.append(f"- **{port['title']}** ([`{port_id}.json`]({STORE_REPO}/blob/main/store/ports/{port_id}.json), "
+                     f"[releases]({port['url']}/releases)): {problem}")
+    return "\n".join(lines) + "\n"
 
 
 def sd_relative(path):
@@ -566,9 +623,10 @@ def review_markdown(ports, own_icon, art):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--check", action="store_true", help="check only; write nothing")
-    parser.add_argument("--drafts", type=Path, help="folder of <id>/portzone.json read before the repositories")
     parser.add_argument("--review-out", type=Path, metavar="MD",
                         help="write the ports whose SteamGridDB game is unsure here, as Markdown (empty when none)")
+    parser.add_argument("--installs-out", type=Path, metavar="MD",
+                        help="write the installs that no longer match their releases here, as Markdown (empty when none)")
     args = parser.parse_args()
 
     index = json.loads(PORTS.read_text())
@@ -579,29 +637,25 @@ def main():
 
     ids = [port["id"] for port in index["ports"]]
     errors += [f"{PORTS.name}: id {i!r} is listed twice" for i in sorted({i for i in ids if ids.count(i) > 1})]
-    # A repository may be listed more than once (several games from one build) when each listing names its own file.
-    sources = [(port["url"].lower(), port.get("manifest", "portzone.json")) for port in index["ports"]]
-    errors += [f"{PORTS.name}: {u} is listed twice with {m}" for u, m in sorted({s for s in sources if sources.count(s) > 1})]
-
-    # Hundreds of small reads: many at once.
-    with ThreadPoolExecutor(max_workers=16) as pool:
-        fetched = list(pool.map(lambda port: fetch(port, args.drafts), index["ports"]))
+    errors += [f"{INSTALLS.name}/{path.name}: no port {path.stem!r} in {PORTS.name}"
+               for path in sorted(INSTALLS.glob("*.json")) if path.stem not in set(ids)]
 
     packages, manifests = [], {}
-    for port, (store, source, own) in zip(index["ports"], fetched):
+    for port in index["ports"]:
+        store, path = load_install(port)
+        where = f"{INSTALLS.name}/{path.name}"
         if isinstance(store, Exception):
-            errors.append(f"{port['id']}: portzone.json could not be read: {store}")
+            errors.append(f"{where}: {store}")
             continue
         if store is None:
             continue
-        found = schema_errors(PORTZONE_SCHEMA, store, source)
+        found = schema_errors(PORTZONE_SCHEMA, store, where)
         if found:
             errors += found
             continue
-        manifests[port["id"]] = {"source": "repository" if own else "store draft", "portzone": store}
-        print(f"{port['id']}: {source}")
-        if not own:
-            continue
+        # "source" is for PortZone 0.1.3 and older: "store draft" keeps a page from dropping the file when the
+        # port's repository has none.
+        manifests[port["id"]] = {"source": "store draft", "portzone": store}
         platform = store.get("platform", port.get("platform", {}))
         if "switch" not in platform.get("runs_on", ["switch"]):
             print(f"{port['id']}: does not run on the Switch (1); not in sphaira.json")
@@ -611,7 +665,7 @@ def main():
             print(f"{port['id']}: install steps Sphaira cannot follow (none, several, or a renamed/non-.nro copy); not in sphaira.json")
             continue
         packages.append(sphaira_entry(port, store, install))
-    print(f"{len(manifests)} of {len(index['ports'])} ports have a portzone.json; the rest are manual installs")
+    print(f"{len(manifests)} of {len(index['ports'])} ports have an install file; the rest are manual installs")
 
     try:
         art = json.loads(ART.read_text()) if ART.exists() else {}
@@ -624,7 +678,7 @@ def main():
     if errors or args.check:
         return 1 if errors else 0
 
-    # A port's own icon: its portzone.json's (repository or draft), else its ports.json entry's.
+    # A port's own icon: its install file's, else its ports.json entry's.
     own_icon = {port["id"] for port in index["ports"]
                 if "icon" in port or "icon" in manifests.get(port["id"], {}).get("portzone", {})}
     art, looked_up = update_art(index["ports"], own_icon, art, os.environ.get("SGDB_API_KEY"))
@@ -640,6 +694,19 @@ def main():
     if args.review_out and looked_up:
         args.review_out.write_text(review_markdown(index["ports"], own_icon, art))
         print(f"wrote {args.review_out}")
+    if args.installs_out:
+        token = os.environ.get("GITHUB_TOKEN")
+        by_id = {port["id"]: port for port in index["ports"]}
+        checked = [pid for pid, entry in manifests.items() if entry["portzone"].get("install", {}).get("steps")]
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            releases = list(pool.map(
+                lambda pid: github_releases(by_id[pid]["url"].removeprefix("https://github.com/"), token), checked))
+        problems = {pid: problem for pid, found in zip(checked, releases)
+                    if (problem := install_problem(manifests[pid]["portzone"], found))}
+        for pid, problem in sorted(problems.items()):
+            print(f"{pid}: {problem}")
+        args.installs_out.write_text(installs_markdown(problems, by_id))
+        print(f"installs: {len(checked) - len(problems)} of {len(checked)} match their newest release; wrote {args.installs_out}")
     return 0
 
 

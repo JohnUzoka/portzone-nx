@@ -1,55 +1,65 @@
-# portzone.json: a guide for porters
+# Install files: how PortZone installs a port
 
-PortZone lists every port in its store, with or without help from the porter. A `portzone.json` in your repository
-turns your port from **Manual** (PortZone shows your README and release files; the player picks where things go) into
-**Easy Setup** or **Build on PC**:
+PortZone lists every port in its store, with or without help from the porter. An install file in the store turns a
+port from **Manual** (PortZone shows its README and release files; the player picks where things go) into **Easy
+Setup** or **Build on PC**. This page is the reference for that file, for porters and anyone who writes or fixes one.
 
-| Without `portzone.json` | With it |
+| Without an install file | With one |
 |---|---|
-| The player reads your README and picks a release file and a folder | One **Install** button that puts your release where it belongs, and **Update** when you publish a new one |
+| The player reads the README and picks a release file and a folder | One **Install** button that puts the release where it belongs, and **Update** when a new one is published |
 | The player works out which of their files go where | A checklist of what they must bring, with Found / Missing for each file, and the folder layout |
-| Files are sent or moved by hand | Players drop their files (even a whole drive's worth) on PortZone's upload page or anywhere on the SD card; PortZone puts each where you said |
-| Generic description and the owner's avatar | Your description, icon and banner; your system tag in Browse's filter |
-| | Your port in Sphaira's store too (single-file installs) |
+| Files are sent or moved by hand | Players drop their files (even a whole drive's worth) on PortZone's upload page or anywhere on the SD card; PortZone puts each where the file says |
+| Generic description and the owner's avatar | The port's description, icon and banner; its system tag in Browse's filter |
+| | The port in Sphaira's store too, when Sphaira can do its install |
 
-Which of the three a port is comes from this file alone:
+Which of the kinds a port is comes from this file alone:
 
 | Kind | When | Download button |
 |---|---|---|
-| **Manual** | No `portzone.json` | The player picks one of your release files |
-| **Easy Setup** | A `portzone.json` without a PC step | **Install** for the release files `install.steps` names |
-| **Prepare on PC** | `game_data.prepare.where: "pc"` and `install.steps` | **Install** for your `.nro`; the player makes the game files on a PC |
-| **Build on PC** | `game_data.prepare.where: "pc"`, no `install.steps` | None: your PC tool makes everything, `.nro` included |
+| **Manual** | No install file | The player picks one of the release files |
+| **Easy Setup** | An install file without a PC step | **Install** for the release files `install.steps` names |
+| **Prepare on PC** | `game_data.prepare.where: "pc"` and `install.steps` | **Install** for the `.nro`; the player makes the game files on a PC |
+| **Build on PC** | `game_data.prepare.where: "pc"`, no `install.steps` | None: the PC tool makes everything, `.nro` included |
 
 A separate Switch 2 build (its own release file, folder or `.nro`) goes in a **`switch2`** block: on a Switch 2, each
 key there (`install`, `game_data`, `launch`, `steps`) replaces the top-level one, and `platform.runs_on` lists both
 consoles. Players set which console they have in PortZone's About tab.
 
-You don't need to ask anyone: once the file is on your default branch, a game's page in PortZone picks it up the next
-time a player opens it, and the store's daily rebuild puts it in every list. Until then, the store may keep a draft for
-you in `store/drafts/<id>/portzone.json`; yours replaces it.
-
 ## Where it goes
 
-- One file named exactly `portzone.json`, at the **top** of your repository, on its **default branch**. PortZone reads
-  `https://raw.githubusercontent.com/<owner>/<repo>/HEAD/portzone.json`. A repository that makes several games (one
-  builder for Terraria and tModLoader) has one file per game; the store's `ports.json` entry for each names its file
-  with `manifest` (`"manifest": "portzone/tmodloader.json"`).
-- Images it names (`icon`, `banner`) are paths in the same repository and branch.
-- Your releases stay as they are: PortZone downloads the release files you name from GitHub Releases.
+- One file per port, `store/ports/<id>.json` in this repository, where `<id>` is the port's `id` in
+  [`store/ports.json`](../store/ports.json). It is in the `portzone.json` format described here.
+- Nothing goes in the port's own repository. A `portzone.json` there is ignored.
+- Images it names (`icon`, `banner`) are paths in the port's repository, read from its default branch. The schema
+  allows only such paths (no URLs): a PNG or JPEG, no leading `/`, no `..`.
+- The port's releases stay as they are: PortZone downloads the release files the install file names from GitHub
+  Releases.
 
 ```text
-your-repo/
-  portzone.json          <- here
-  README.md
-  res/switch/icon.jpg    <- "icon": "res/switch/icon.jpg"
-  docs/banner.jpg        <- "banner": "docs/banner.jpg"
+portzone-nx/store/ports/<id>.json   <- the install file
+
+the port's repository:
+  res/switch/icon.jpg               <- "icon": "res/switch/icon.jpg"
+  docs/banner.jpg                   <- "banner": "docs/banner.jpg"
 ```
+
+## Changing one
+
+- **Pull request** to `store/ports/<id>.json`. Without write access to this repository, fork it; GitHub's edit
+  button on the file does that for you. Pull requests run the store's check.
+- **The "Add a port" form**
+  ([open an issue](https://github.com/JohnUzoka/portzone-nx/issues/new?template=add-port.yml)) for a port not yet
+  listed, or a reply on the port's issue: the store writes the file.
+
+Once merged, a game's page in PortZone picks up the change the next time a player opens it (it re-reads the file from
+the store), and the store's rebuild puts it in every list. Every day the store checks each install file against its
+port's newest release and lists the ones that no longer match (a renamed release file, say) in one open issue, "Store
+installs to fix".
 
 ## Layout
 
 ```text
-portzone.json
+store/ports/<id>.json
 ├─ format: 1
 ├─ description, icon, banner, platform   how the port looks in the store
 ├─ release                               optional: allow prereleases
@@ -112,15 +122,15 @@ Start from this and delete what doesn't apply:
 
 ## Examples
 
-Real files, each a different kind of port (most are the store's drafts; TriAevum's is in its own repository):
+Real install files, each a different kind of port:
 
 | Port | Shows |
 |---|---|
-| [`haloce-nx`](../store/drafts/haloce-nx/portzone.json) | A disc image (`.iso` or `.xiso` as options), an optional folder of maps (`match`), extraction on first start (`prepare.where: "switch"`), many `generated` folders |
-| [`triaevum`](https://github.com/JohnUzoka/TriAevum-Switch/blob/english/portzone.json) | A cartridge dump or its extracted files, an optional texture pack found by a marker, a file the game can also download itself |
-| [`sa2-nx`](../store/drafts/sa2-nx/portzone.json) | A web installer on a PC (`prepare.where: "pc"` with `tool`), a single `.nro` copied into place |
-| [`nfsmw-nx`](../store/drafts/nfsmw-nx/portzone.json) | A PC installer that builds everything, including the `.nro` (no `install.steps`), a disc folder found by `markers` |
-| [`terraria`](../store/drafts/terraria/portzone.json) | A PC build whose output spans `switch/` and `mono/`: `game_data.dir` is the card's root (`"sdmc:/"`), no `install.steps` |
+| [`haloce-nx`](../store/ports/haloce-nx.json) | A disc image (`.iso` or `.xiso` as options), an optional folder of maps (`match`), extraction on first start (`prepare.where: "switch"`), many `generated` folders |
+| [`triaevum`](../store/ports/triaevum.json) | A cartridge dump or its extracted files, an optional texture pack found by a marker, a file the game can also download itself |
+| [`sa2-nx`](../store/ports/sa2-nx.json) | A web installer on a PC (`prepare.where: "pc"` with `tool`), a single `.nro` copied into place |
+| [`nfsmw-nx`](../store/ports/nfsmw-nx.json) | A PC installer that builds everything, including the `.nro` (no `install.steps`), a disc folder found by `markers` |
+| [`terraria`](../store/ports/terraria.json) | A PC build whose output spans `switch/` and `mono/`: `game_data.dir` is the card's root (`"sdmc:/"`), no `install.steps` |
 
 ## Fields
 
@@ -131,8 +141,8 @@ Real files, each a different kind of port (most are the store's drafts; TriAevum
   no "amazing", emoji or version numbers; don't start with the title. Example: `Sonic Adventure 2 (Xbox Live Arcade)
   recompiled to run natively at 60 FPS. Needs your own Xbox 360 copy, converted on a PC.`
 - **`icon`**: square PNG or JPEG, 256x256 or larger, at most 1 MB. Most ports already have one for their `.nro`.
-  Without one PortZone shows the store's fallback icon from SteamGridDB, else your GitHub avatar; your own `icon`
-  always replaces the store's fallback.
+  Without one PortZone shows the store's fallback icon from SteamGridDB, else the owner's GitHub avatar; an install
+  file's `icon` always replaces the store's fallback.
 - **`banner`**: 16:9 PNG or JPEG (1280x720), at most 2 MB, across the top of the port's page. A screenshot of the game
   running on a Switch works well. No logos or box art you don't have the rights to.
 - **`platform.original`**: what the port was made from, from the schema's list: the system the game came out on
@@ -199,15 +209,17 @@ One action per step, in order, starting with a verb ("Copy", "Extract", "Start")
 
 ```sh
 pip install jsonschema
-python3 store/scripts/build_store.py --check --drafts <a folder holding <id>/portzone.json>
+python3 store/scripts/build_store.py --check
 ```
 
-run from a clone of this repository, checks your file against the schema before you commit it. To see it in PortZone
-on a PC, see [development.md](development.md) (`--drafts`).
+run from a clone of this repository (or your fork) with your change in `store/ports/<id>.json`, checks every install
+file against the schema before you open the pull request; pull requests run it too. To see a file in PortZone on a
+PC before it is merged, put it in a folder as `<id>.json` and start the app with `--drafts <that folder>`; see
+[development.md](development.md).
 
 ## Rules
 
 - **No game data.** Never link to ROMs, disc images, keys, firmware or extracted game files.
 - **No ways around copy protection.** Say which file the player needs ("your own cartridge dump, .3ds"), not how to
   get it past protection: no decryption tools or key and firmware dumping guides, and no links to them.
-- **Facts from your docs.** Every file name, folder and version must match what your README and releases say.
+- **Facts from the port's docs.** Every file name, folder and version must match what its README and releases say.

@@ -8,12 +8,13 @@ source code...), the console its release runs on (Switch or Switch 2), the order
 cards or grid. **Installed** has the same search and choices. A game without an icon of its own shows one from
 SteamGridDB when the store found a match. After an update, PortZone shows what's new once. The kinds:
 
-- **Easy Setup**: the port has a `portzone.json`. One-button install, a checklist of your files, the folder layout.
+- **Easy Setup**: the store has an install file for the port. One-button install, a checklist of your files, the
+  folder layout.
 - **Prepare on PC**: PortZone installs the game; a tool on a PC makes its files from your copy. PortZone links the
   tool, shows the steps, checks the result.
 - **Build on PC**: a tool on a PC makes everything, the game included. Nothing to download in PortZone: it links the
   tool, takes what the tool made (upload page or SD card) and checks it.
-- **Manual**: no `portzone.json`. Its README and Switch release files; you pick where a file goes.
+- **Manual**: the store has no install file for it. Its README and Switch release files; you pick where a file goes.
 
 **Installed** lists what is on the SD card. **Game files** gets your files into place. **About** has the theme, the
 console, the language, updates and sources. **Y** reloads the port list.

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "ports.schema.json",
   "title": "PortZone index",
-  "description": "ports.json: every listed port. Added from \"Add a port\" issues; the port's own portzone.json, if it has one, adds the rest.",
+  "description": "ports.json: every listed port. Added from \"Add a port\" issues or by pull request; the port's install file, store/ports/<id>.json, adds the rest.",
   "type": "object",
   "additionalProperties": false,
   "required": ["ports"],
@@ -28,11 +28,6 @@
           "description": "The port's GitHub repository, exactly https://github.com/<owner>/<repo>.",
           "type": "string",
           "pattern": "^https://github\\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
-        },
-        "manifest": {
-          "description": "The port's portzone.json in its repository, as a path from the repository root. Default portzone.json. Set it when one repository makes several games (one listing each, each with its own file, like portzone/tmodloader.json).",
-          "type": "string",
-          "pattern": "^(?!/)(?!.*(^|/)\\.\\.(/|$))[^\\\\:*?]+\\.json$"
         },
         "title": { "type": "string", "minLength": 1, "maxLength": 95 },
         "author": { "type": "string", "minLength": 1, "maxLength": 63 },
