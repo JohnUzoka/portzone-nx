@@ -114,7 +114,9 @@ namespace
             chooseTheme));
         box->addView(themeRow);
 
-        // PortZone can't tell a Switch 2 from a Switch: the player says which, for ports with a Switch 2 build.
+#ifndef __SWITCH2__
+        // PortZone can't tell a Switch 2 from a Switch: the player says which, for ports with a Switch 2 build. (The
+        // Switch 2 build only runs on a Switch 2, so it has no choice to offer.)
         box->addView(header("portzone/home/console"_i18n));
         const auto consoleText = [] { return brls::getStr("portzone/home/this_console", config().console == "switch2" ? "Switch 2" : "Switch"); };
         auto consoleButton = std::make_shared<brls::Button*>(nullptr);
@@ -133,6 +135,7 @@ namespace
         auto* consoleHint = textBlock("portzone/home/console_hint"_i18n, 16, mutedColor());
         consoleHint->setMarginTop(8);
         box->addView(consoleHint);
+#endif
 
         // borealis loads the text once at start, so a new choice shows from the next start.
         box->addView(header("portzone/home/language_header"_i18n));

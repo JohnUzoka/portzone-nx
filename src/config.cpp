@@ -39,8 +39,8 @@ std::string parseArgs(int argc, char* argv[])
             c.draftsDir = fs::absolute(argv[++i]);
         else if (!std::strcmp(argv[i], "--console") && hasValue)
         {
-            c.console         = argv[++i];
-            c.consoleFromArgs = true;
+            c.console      = argv[++i];
+            c.consoleFixed = true;
         }
         else if (!std::strcmp(argv[i], "--update-repo") && hasValue)
             c.updateRepo = argv[++i];

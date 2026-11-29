@@ -63,13 +63,20 @@ if (PLATFORM_SWITCH)
     find_package(PkgConfig REQUIRED)
     pkg_check_modules(CURL REQUIRED IMPORTED_TARGET libcurl)
     target_link_libraries(${PROJECT_NAME} PRIVATE borealis PkgConfig::CURL Threads::Threads)
+    set(PORTZONE_NRO ${PROJECT_NAME})
+    if (NINTENDO_SWITCH2)
+        # Switch 2 (libounce's toolchain): released as its own .nro next to the Switch 1 one. The link map is for
+        # scripts/check-switch2-nro.py (nothing from libnx or Switch 1 Mesa in it).
+        set(PORTZONE_NRO ${PROJECT_NAME}-switch2)
+        target_link_options(${PROJECT_NAME} PRIVATE -Wl,-Map=${CMAKE_BINARY_DIR}/${PORTZONE_NRO}.map)
+    endif ()
     add_custom_target(${PROJECT_NAME}.nro DEPENDS ${PROJECT_NAME}
         # No --titleid: homebrew does not need one, and Ryujinx refuses an .nro whose NACP has one it does not know.
         COMMAND ${NX_NACPTOOL_EXE} --create "PortZone" "${PROJECT_AUTHOR}" "${VERSION_MAJOR}.${VERSION_MINOR}.${VERSION_ALTER}" ${PROJECT_NAME}.nacp
         COMMAND ${CMAKE_COMMAND} -E copy_directory ${PROJECT_RESOURCES} ${CMAKE_BINARY_DIR}/resources
         # The port list and every port's portzone.json as they were at build time: used while the store can't be reached.
         COMMAND ${CMAKE_COMMAND} -E copy ${CMAKE_CURRENT_SOURCE_DIR}/store/ports.json ${CMAKE_CURRENT_SOURCE_DIR}/store/manifests.json ${CMAKE_BINARY_DIR}/resources/
-        COMMAND ${NX_ELF2NRO_EXE} ${PROJECT_NAME}.elf ${PROJECT_NAME}.nro --icon=${PROJECT_ICON} --nacp=${PROJECT_NAME}.nacp --romfsdir=${CMAKE_BINARY_DIR}/resources)
+        COMMAND ${NX_ELF2NRO_EXE} ${PROJECT_NAME}.elf ${PORTZONE_NRO}.nro --icon=${PROJECT_ICON} --nacp=${PROJECT_NAME}.nacp --romfsdir=${CMAKE_BINARY_DIR}/resources)
 else ()
     find_package(CURL REQUIRED)
     target_link_libraries(${PROJECT_NAME} PRIVATE borealis CURL::libcurl Threads::Threads)

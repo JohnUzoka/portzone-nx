@@ -31,7 +31,7 @@ int main(int argc, char* argv[])
 
     pz::http::init();
     pz::loadSettings();
-    if (!pz::config().consoleFromArgs && !pz::settings().console.empty())
+    if (!pz::config().consoleFixed && !pz::settings().console.empty())
         pz::config().console = pz::settings().console;
 
     // borealis loads the translations once, at start: the console's language (variants mapped to the translation

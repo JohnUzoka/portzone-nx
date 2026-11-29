@@ -72,6 +72,24 @@ Status check()
         status.error = results.error;
         return status;
     }
+#ifdef __SWITCH2__
+    // The newest stable release with the Switch 2 build, portzone-switch2.nro: never the Switch 1 .nro, which
+    // ounce-hbmenu warns may crash a Switch 2.
+    for (const auto& release : results.releases)
+    {
+        if (release.prerelease)
+            continue;
+        for (const auto& asset : release.assets)
+            if (lower(asset.name) == "portzone-switch2.nro")
+            {
+                status.tag       = release.tag;
+                status.notes     = release.notes;
+                status.asset     = asset;
+                status.available = compareVersions(release.tag, PORTZONE_VERSION) > 0;
+                return status;
+            }
+    }
+#else
     // The newest stable release with PortZone's .nro: portzone.nro, or the release's only .nro.
     for (const auto& release : results.releases)
     {
@@ -94,6 +112,7 @@ Status check()
         status.available = compareVersions(release.tag, PORTZONE_VERSION) > 0;
         return status;
     }
+#endif
     status.error = brls::getStr("portzone/update/no_nro");
     return status;
 }

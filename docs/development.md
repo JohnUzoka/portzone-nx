@@ -13,12 +13,34 @@ attribute registrations that were most of their cost). After editing `library/bo
 scripts/build.sh desktop          # build/portzone, Linux (runs under WSLg on Windows)
 scripts/build.sh switch           # build_switch/portzone.nro
 scripts/build.sh switch-emulator  # build_switch_emu/portzone.nro, for Ryujinx without firmware
+scripts/build.sh switch2          # build_switch2/portzone-switch2.nro, for a Switch 2 under kaiHEN
 ```
 
 The emulator build skips the system fonts (Ryujinx has none without firmware), so text is Inter only and the button
 symbols in the bottom bar are boxes, and it sends its log (borealis, debug level) to Ryujinx's console. It is for
 testing; release the normal Switch build. The font switch lives in `library/borealis` (`BOREALIS_NO_SHARED_FONTS` in
 `switch_font.cpp` and `switch_wrapper.c`).
+
+### Switch 2
+
+The Switch 2 build runs under [kaiHEN](https://github.com/ouncebrew/kaihen) (ounce-hbloader and ounce-hbmenu). It is
+built with libounce (kaiHEN's libnx for Switch 2) and draws with OpenGL ES 3 on OunceVK's EGL, the way
+[SwitchNOW](https://github.com/davidkalil10/Switch2NOW)'s borealis does; the Switch build is unchanged (libnx, GLFW,
+desktop GL on Mesa). The image, `portzone-switch2-build` from `docker/switch2.Dockerfile`, is devkitPro's
+`devkita64:20260219` with devkitA64 updated and the Switch 2 devkit installed by
+[ounce-devkit](https://github.com/ouncebrew/ounce-devkit)'s `install.sh` at a pinned commit; the packages come from
+the `[ounce]` pacman repository as they are on the day the image is built (`docker image rm portzone-switch2-build` to
+get newer ones: ounce-hbmenu warns about programs built with an older devkit). CMake gets libounce's toolchain
+(`$DEVKITPRO/libounce/cmake/Switch2.cmake`), and everything Switch 2 is behind it: `NINTENDO_SWITCH2` in CMake,
+`__SWITCH2__` in code (in borealis: `toolchain.cmake`, `library/CMakeLists.txt`, `switch_video.{hpp,cpp}`,
+`switch_platform.{hpp,cpp}`). In the app, a Switch 2 build installs ports' Switch 2 builds (About has no console
+choice) and updates itself only to a release's `portzone-switch2.nro`.
+
+`scripts/build.sh switch2` ends with `scripts/check-switch2-nro.py`, which checks what can be checked without a Switch
+2: libounce's OUN0 mark after MOD0 (platform 2, version 1; ounce-hbmenu warns about an .nro without it), the icon and
+NACP, and that the link map has libounce and OunceVK and nothing from libnx, Switch 1 Mesa, GLFW or deko3d. No
+emulator runs kaiHEN homebrew, so whether it starts, draws and reaches the network is only known on a Switch 2
+(firmware 23.0.1 with kaiHEN). The .nro is about twice the Switch one (OunceVK is linked in statically).
 
 ## Running on a PC
 
@@ -53,8 +75,10 @@ Screenshots of every screen are in `docs/screenshots/`.
 ## Releasing
 
 Set the version in `CMakeLists.txt` (`VERSION_MAJOR`/`MINOR`/`ALTER`; the first release is 0.1.0), build the Switch
-`.nro`, and publish a GitHub release tagged `v<version>` with `build_switch/portzone.nro` attached under that name.
-Copies of PortZone already out there offer it as an update. Mark test builds as prereleases: they are not offered.
+and Switch 2 `.nro`s, and publish a GitHub release tagged `v<version>` with `build_switch/portzone.nro` and
+`build_switch2/portzone-switch2.nro` attached under those names. Copies of PortZone already out there offer it as an
+update: Switch copies take `portzone.nro`, Switch 2 copies only `portzone-switch2.nro`. Mark test builds as
+prereleases: they are not offered.
 
 ## The store
 
