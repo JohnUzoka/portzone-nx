@@ -412,6 +412,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/c13ce2ce7cd12830d03b9d996bc05388.png",
     "candidates": []
   },
+  "chaotixrecompiled": {
+    "status": "auto",
+    "game": 37279,
+    "name": "Knuckles' Chaotix",
+    "icon": "https://cdn2.steamgriddb.com/icon/26c79831bb09706f44a4e975518b1997.png",
+    "candidates": []
+  },
   "circleshootapp": {
     "status": "auto",
     "game": 5857,
@@ -1070,6 +1077,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
     "candidates": []
   },
+  "gears-nx": {
+    "status": "auto",
+    "game": 4572,
+    "name": "Gears of War",
+    "icon": "https://cdn2.steamgriddb.com/icon/4b328b4c003fbc5e8db26382f1b39354.png",
+    "candidates": []
+  },
   "gears2-nx": {
     "status": "auto",
     "game": 37163,
@@ -1554,6 +1568,13 @@
     "candidates": []
   },
   "lostodysseyrecomp": {
+    "status": "auto",
+    "game": 36456,
+    "name": "Lost Odyssey",
+    "icon": "https://cdn2.steamgriddb.com/icon/26a018f2968dbe32e887d311e62ec83e.png",
+    "candidates": []
+  },
+  "lostodysseyrecomp-switch2": {
     "status": "auto",
     "game": 36456,
     "name": "Lost Odyssey",
