@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The DS and GBA Pokémon games (Black 2 to Diamond, Emerald to FireRed, and their ROM hacks) on one widescreen picture at 60 FPS, run on the built-in melonDS and mGBA cores, with a launcher, a companion and cheats. Needs your own DS or GBA ROMs.",
+  "icon": "docs/fulldex-icon.png",
+  "platform": { "original": "DS", "runs_on": ["switch"] },
+  "install": {
+    "binary": "sdmc:/switch/pokemon-ds-wide/pokemon-ds-wide.nro",
+    "steps": [{ "asset": "pokemon-ds-wide-all-switch.zip", "unzip": "sdmc:/" }]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Settings (Y in the game list) > HOME MENU ICONS puts an icon for each game on the HOME Menu that starts it directly; the icons need sigpatches.",
+      "For full speed in busy places, set sys-clk in handheld to CPU 1785 MHz, GPU 460 MHz, memory 1600 MHz."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/pokemon-ds-wide",
+    "inputs": [
+      {
+        "id": "roms",
+        "label": "Your Pokémon ROMs: DS (Black 2, White 2, Black, White, HeartGold, SoulSilver, Platinum, Diamond, Pearl) or GBA (Emerald, Ruby, Sapphire, FireRed, LeafGreen), unchanged",
+        "options": [
+          {
+            "label": "DS ROMs",
+            "files": [{ "path": "roms/", "match": "*.nds", "note": "Any names" }]
+          },
+          {
+            "label": "GBA ROMs",
+            "files": [{ "path": "roms/", "match": "*.gba", "note": "Any names" }]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      { "path": "saves/", "note": "One save per game (black2.sav, soulsilver.sav, emerald.sav...); copy an emulator's save in under that name" }
+    ]
+  },
+  "steps": [
+    "Extract pokemon-ds-wide-all-switch.zip to the root of the SD card. It makes switch/pokemon-ds-wide/ with an empty roms folder.",
+    "Copy your DS and GBA ROMs into switch/pokemon-ds-wide/roms/ (any names).",
+    "Start pokemon-ds-wide.nro with full memory (hold R while starting a game), then pick the game."
+  ]
+}

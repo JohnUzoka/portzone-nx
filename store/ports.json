@@ -3320,12 +3320,12 @@
     },
     {
       "id": "pokemon-fulldex",
-      "url": "https://github.com/mamesj/pokemon-fulldex",
-      "title": "Pokemon: FullDex",
+      "url": "https://github.com/mamesj/fulldex",
+      "title": "Pokémon FullDex",
       "author": "mamesj",
-      "description": "Pokemon: FullDex, the Game Boy Advance version, ported to Switch. Needs your own copy of the Game Boy Advance game; its README says which files.",
+      "description": "FullDex, a launcher for the DS, Game Boy Advance and 3DS Pokémon games that runs them on one wide screen at 60 fps. Needs your own ROMs of the games.",
       "platform": {
-        "original": "Game Boy Advance"
+        "original": "DS"
       }
     },
     {
