@@ -60,7 +60,9 @@ jobs:
           gh pr view store-bot --json state --jq '.state' 2>/dev/null | grep -qx OPEN \
             || gh pr create --base main --head store-bot --title "$title" \
                  --body "Built by the store workflow ($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
-          gh pr merge store-bot --squash --delete-branch
+          # The branch stays: deleting it at once made the pull request's own check run fail (no branch to read);
+          # the next build force-pushes it.
+          gh pr merge store-bot --squash
       # The build writes the icon list only when it looked icons up: no file, no change to the issue.
       - name: Update the review issues
         if: github.event_name != 'pull_request'
