@@ -1,6 +1,19 @@
 {
   "packages": [
     {
+      "name": "aw-nx",
+      "title": "Call of Duty: Advanced Warfare",
+      "author": "yassinsolim",
+      "description": "The Xbox 360 version of Call of Duty: Advanced Warfare (2014), statically recompiled with XenonRecomp and drawn with Vulkan through Mesa's NVK: the campaign, multiplayer with bots and Exo Survival, online play through a relay shared with the Android and PC ports, and, with your title update and map packs, their maps and Exo Zombies. Needs your own Game Disc and Install Disc (USA/Europe) as .iso images; the game is built from them on a PC or online.",
+      "details": "The Xbox 360 version of Call of Duty: Advanced Warfare (2014), statically recompiled with XenonRecomp and drawn with Vulkan through Mesa's NVK: the campaign, multiplayer with bots and Exo Survival, online play through a relay shared with the Android and PC ports, and, with your title update and map packs, their maps and Exo Zombies. Needs your own Game Disc and Install Disc (USA/Europe) as .iso images; the game is built from them on a PC or online.\n\nInstall\n1. Make .iso images of your own Advanced Warfare discs for the Xbox 360, the Game Disc and the Install Disc (2014, USA/Europe); setup.sh refuses a Game Disc of another version.\n2. On a PC with Ubuntu 24.04 (on Windows, in WSL), clone https://github.com/yassinsolim/aw-nx.\n3. Run bash switch/setup.sh --game-iso \"<Game Disc>.iso\" --install-iso \"<Install Disc>.iso\" in the clone, adding --dlc <folder> with your title update 17 and map packs (the files in Content/0000000000000000/41560914 on your Xbox 360's drive) if you have them: about an hour on 8 cores.\n4. Copy what is in out/sd/ to the root of the SD card; it needs about 12 GB free.\n5. Without a PC, follow https://github.com/yassinsolim/aw-nx-builder instead of steps 2 to 4.\n6. Start aw-nx.nro with full memory: hold R while starting any game, then choose Call of Duty: Advanced Warfare.\n\nYour files, in aw-nx/\n- The game's programs, built from your own discs (required): bin/aw.nro (The campaign), bin/awmp.nro (The disc's multiplayer, with Exo Survival)\n- Multiplayer with title update 17: the map packs' maps and Exo Zombies (optional): bin/awmp17.nro (Also needs the update and all six Compatibility Packs in dlc/)\n- The files of your Game Disc and Install Disc (2014, USA/Europe) (required): game/ (The Game Disc's files; the launcher looks for default.xex here), dlc/ (The Install Disc's content/ folder, and your title update and map packs if you have them)\n\nOn a PC, with aw-nx Quick start (https://github.com/yassinsolim/aw-nx#quick-start): setup.sh (Ubuntu 24.04, or WSL on Windows) recompiles your discs' executables into the programs and unpacks both discs into out/sd/, in about an hour on 8 cores. Without a PC, aw-nx-builder builds the programs in a private GitHub repository of your own from files the launcher prepares, and the launcher unpacks your .iso files on the Switch (an exFAT card).\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- From the album, the launcher shows \"Too little memory\": the game needs about 3.2 GB.\n- The first load of each level compiles its shaders and is slow; they are kept in aw-nx/cache/, and later loads are quick.\n- A new release's fixes are in the programs you build: after updating, build them again from your discs (setup.sh, or your builder's workflow) and copy them over the old ones.\n- Help and tools, Report a problem writes aw-nx/report.txt, what a bug report needs.",
+      "url": "https://github.com/yassinsolim/aw-nx",
+      "release": "latest",
+      "asset": "aw-nx.nro",
+      "target": "sdmc:/switch/aw-nx",
+      "marker": "sdmc:/switch/aw-nx/aw-nx.nro",
+      "icon": "https://raw.githubusercontent.com/yassinsolim/aw-nx/HEAD/docs/images/icon.png"
+    },
+    {
       "name": "dxview",
       "title": "Deus Ex",
       "author": "JohnUzoka",
