@@ -155,13 +155,18 @@ Real install files, each a different kind of port:
 
 - **`install.steps`**: what to do with your release files, in order. Each step takes one file and either:
   - `"unzip": "<folder>"`: extracts the zip there, keeping its folders. A zip that holds `switch/<folder>/...`
-    unzips to `"sdmc:/"`. Add `"from": "bundle/"` to take only that folder of the zip.
+    unzips to `"sdmc:/"`. Add `"from": "bundle/"` to take only that folder of the zip. A `from` that starts with
+    `*/` means the zip's one top folder, whatever its name, for zips whose top folder carries the version
+    (`"*/"`, `"*/switch/"`). Into `"sdmc:/"`, loose files at the zip's top (a README, a licence, an `.nsp`) are left
+    out, and backslashes in a zip's paths count as folders.
   - `"copy": "<folder>"`: puts the file there as it is. Add `"name"` to rename it.
 
   `asset` matches the **end** of a file name, ignoring case; make it specific enough to skip debug builds
   (`halo-switch-release.zip`, not `.zip`). PortZone uses the newest stable release that has a file for every step. A
-  later step overwrites what an earlier one wrote, so "unzip the data, then copy the newer `.nro` over it" works. Omit
-  `steps` when a PC tool makes everything.
+  later step overwrites what an earlier one wrote, so "unzip the data, then copy the newer `.nro` over it" works, but
+  an existing file inside a `save`, `saves` or `savedata` folder is never replaced, and reinstalling or removing the
+  port never deletes one: a release that ships empty saves can't wipe the player's. Omit `steps` when a PC tool makes
+  everything.
 - **`install.binary`**: where the `.nro` ends up. Its presence is how PortZone and Sphaira know the port is installed.
 - **`release.prerelease`**: `true` when your releases are all prereleases. Otherwise players can turn on **Test
   builds** per game themselves.
@@ -174,6 +179,8 @@ Real install files, each a different kind of port:
   files go in several top-level folders (a PC build that writes `switch/Terraria.nro` and `mono/`), use `"sdmc:/"`,
   the card's root, and give paths from there (`switch/Terraria.nro`, `mono/`). Players then drop the build's folder,
   or its `switch` and `mono` folders together, and each part goes where it belongs.
+- **Without `game_data`**, PortZone installs the release and shows the port's README on its page for where the
+  player's files go, as it does for a manual install. Most of the store's install files start that way.
 - **Inputs and options**: an input is something the player brings; it is met when **every** file of **any one** of its
   options is present. Use options for alternatives (`.iso` or `.xiso`; a dump or its extracted files), and
   `"required": false` for extras such as an expansion. An option's `url` is only for files their owner gives away

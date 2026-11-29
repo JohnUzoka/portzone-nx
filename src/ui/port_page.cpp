@@ -286,7 +286,11 @@ brls::View* PortActivity::createContentView()
         releaseBox = new brls::Box(brls::Axis::COLUMN);
         releaseBox->setAlignItems(brls::AlignItems::STRETCH);
         content->addView(releaseBox);
+    }
 
+    // The README says where the player's files go whenever the install file doesn't list them.
+    if (!p.manifest || !p.manifest->gameData)
+    {
         content->addView(header("portzone/port/readme"_i18n, "portzone/port/readme_hint"_i18n));
         readmeBox = new brls::Box(brls::Axis::COLUMN);
         readmeBox->setAlignItems(brls::AlignItems::STRETCH);
@@ -315,7 +319,7 @@ void PortActivity::onContentAvailable()
                 releases = std::move(result);
                 refresh();
             });
-    if (!p.manifest)
+    if (readmeBox)
         background<github::Readme>(alive, [url = p.info.url] { return github::fetchReadme(url); },
             [this](github::Readme result) {
                 readme = std::move(result);
@@ -325,7 +329,7 @@ void PortActivity::onContentAvailable()
     if (auto running = jobFor(id); running && !running->finished)
         watch(running);
 
-    // The store's copy of portzone.json is up to a day old: a newer one in the repository rebuilds this page.
+    // manifests.json is up to a day old: a newer install file in the store rebuilds this page.
     background<std::shared_ptr<std::optional<Port>>>(alive,
         [copy = p] { return std::make_shared<std::optional<Port>>(Catalog::fresher(copy)); },
         [this, id = id](std::shared_ptr<std::optional<Port>> fresh) {

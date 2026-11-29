@@ -193,7 +193,7 @@
         },
         "unzip": { "description": "Extract the zip into this folder.", "$ref": "#/$defs/sdFolder" },
         "from": {
-          "description": "With unzip: only this folder of the zip, without the folder itself: \"bundle/\".",
+          "description": "With unzip: only this folder of the zip, without the folder itself: \"bundle/\". A first folder of \"*\" is the zip's one top folder, whatever its name (one that carries the version): \"*/\", \"*/switch/\".",
           "type": "string",
           "pattern": "^(?!/)(?!.*(^|/)\\.\\.(/|$))[^\\\\:]+/$"
         },

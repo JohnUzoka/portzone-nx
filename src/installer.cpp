@@ -104,10 +104,30 @@ namespace
         std::ofstream(recordPath(record.id)) << out.dump(2) << "\n";
     }
 
+    // Whether a file is the player's save: an existing one is never replaced by a release zip's, nor deleted.
+    bool isSave(const std::string& relative)
+    {
+        size_t start = 0;
+        while (start < relative.size())
+        {
+            size_t end = relative.find('/', start);
+            if (end == std::string::npos)
+                break; // the file's own name doesn't count
+            const std::string part = lower(relative.substr(start, end - start));
+            if (part == "save" || part == "saves" || part == "savedata")
+                return true;
+            start = end + 1;
+        }
+        return false;
+    }
+
     // Removes `relative` (under the SD root), then its parent folders while they are empty.
-    // Never the SD root or the top switch/ folder.
+    // Never the SD root, the top switch/ folder or a file in a save folder: reinstalling or removing a port keeps the
+    // player's saves, even ones its release zip shipped.
     void removeWithEmptyParents(const std::string& relative)
     {
+        if (isSave(relative))
+            return;
         std::error_code ec;
         fs::remove(config().sdRoot / relative, ec);
         fs::path parent = fs::path(relative).parent_path();
@@ -122,7 +142,8 @@ namespace
 
     // Extracts `step`'s zip. Normally everything under `from` goes into `dest`, keeping the zip's folders. A manual
     // install (guessLayout) does what Sphaira does instead: a switch/ folder goes to the SD root (loose files are
-    // left out); otherwise everything goes to `dest`, without a single shared top folder.
+    // left out); otherwise everything goes to `dest`, without a single shared top folder. Into the SD card's root,
+    // loose files (a README, a licence, an .nsp) are always left out, and an existing file in a save folder is kept.
     std::string extract(const fs::path& zipPath, const PlanStep& step, Job& job, float start, float end,
         std::vector<std::string>& files)
     {
@@ -137,11 +158,36 @@ namespace
         {
             mz_zip_archive_file_stat stat;
             mz_zip_reader_file_stat(&zip, i, &stat);
-            names.emplace_back(stat.m_filename);
+            // Some zips are made on Windows with \ between folders.
+            std::string name = stat.m_filename;
+            std::replace(name.begin(), name.end(), '\\', '/');
+            names.push_back(std::move(name));
             totalSize += stat.m_uncomp_size;
         }
 
         std::string strip = step.from;
+        // "*/..." : the zip's one top folder, whatever its name (it often carries the version).
+        if (strip.rfind("*/", 0) == 0)
+        {
+            std::string top;
+            for (const auto& name : names)
+            {
+                const auto slash = name.find('/');
+                const std::string first = slash == std::string::npos ? std::string() : name.substr(0, slash);
+                if (first.empty() || (!top.empty() && first != top))
+                {
+                    top.clear();
+                    break;
+                }
+                top = first;
+            }
+            if (top.empty())
+            {
+                mz_zip_reader_end(&zip);
+                return brls::getStr("portzone/jobs/no_folder", step.asset.name, step.from);
+            }
+            strip = top + strip.substr(1);
+        }
         bool sdRoot       = false;
         if (step.guessLayout)
         {
@@ -173,15 +219,19 @@ namespace
             mz_zip_reader_file_stat(&zip, i, &stat);
             const std::string& name = names[i];
             done += stat.m_uncomp_size;
-            if (stat.m_is_directory || !startsWithNoCase(name, strip))
+            if (stat.m_is_directory || name.empty() || name.back() == '/' || !startsWithNoCase(name, strip))
                 continue;
             const std::string rest = name.substr(strip.size());
             if (rest.empty() || !safeRelative(rest) || (sdRoot && !startsWithNoCase(rest, "switch/")))
                 continue;
+            if (destShown.empty() && rest.find('/') == std::string::npos)
+                continue; // a loose file for the SD card's root
 
             const std::string relative = destShown.empty() ? rest : destShown + "/" + rest;
             const fs::path out         = config().sdRoot / relative;
             std::error_code ec;
+            if (isSave(relative) && fs::exists(out, ec))
+                continue;
             fs::create_directories(out.parent_path(), ec);
             job.setStage(brls::getStr("portzone/jobs/extracting", rest));
             if (!mz_zip_reader_extract_to_file(&zip, i, out.string().c_str(), 0))
