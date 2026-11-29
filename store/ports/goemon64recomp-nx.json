@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/goemon64recomp-nx/goemon64recomp-nx.nro",
+    "steps": [
+      {
+        "asset": "goemon64recomp-nx.nro",
+        "copy": "sdmc:/switch/goemon64recomp-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Open the Homebrew Menu in title mode (hold R while starting a game), not from the Album.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

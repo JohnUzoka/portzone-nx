@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/gta3/gta3.nro",
+    "steps": [
+      {
+        "asset": "gta3.nro",
+        "copy": "sdmc:/switch/gta3"
+      }
+    ]
+  },
+  "steps": [
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

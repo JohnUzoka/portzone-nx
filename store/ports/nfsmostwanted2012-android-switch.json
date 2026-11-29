@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/NFSMostWanted2012/NFSMostWanted2012-0.3.2.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "steps": [
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

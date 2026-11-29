@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Game Boy Advance",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/medabots_nx/medabots_nx.nro",
+    "steps": [
+      {
+        "asset": "medabots_nx.nro",
+        "copy": "sdmc:/switch/medabots_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Launch it with Title Override (hold R while launching any installed game) rather than Applet Mode (Album).",
+    "Place your ROM in switch/medabots_nx/ as rokusho.gba (Rokusho Version) or metabee.gba (Metabee Version), and your GBA BIOS there as gba_bios.bin."
+  ]
+}

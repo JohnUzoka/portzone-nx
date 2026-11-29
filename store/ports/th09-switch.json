@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/touhou/touhou9/touhou9.nro",
+    "steps": [
+      {
+        "asset": "touhou9.nro",
+        "copy": "sdmc:/switch/touhou/touhou9"
+      }
+    ]
+  },
+  "steps": [
+    "Copy th09.dat, thbgm.dat and msgothic.ttc into switch/touhou/touhou9/."
+  ]
+}

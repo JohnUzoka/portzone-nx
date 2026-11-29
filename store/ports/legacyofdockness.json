@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/lodrecomp/LodRecomp.nro",
+    "steps": [
+      {
+        "asset": "lodrecomp.nro",
+        "copy": "sdmc:/switch/lodrecomp"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your legally dumped Castlevania: Legacy of Darkness ROM (US in .z64 format) to the same folder, and name it rom.z64."
+  ]
+}

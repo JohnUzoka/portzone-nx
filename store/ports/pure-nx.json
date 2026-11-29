@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pure-nx/pure.nro",
+    "steps": [
+      {
+        "asset": "pure.nro",
+        "copy": "sdmc:/switch/pure-nx"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your extracted game (the folder with default.xex) to sdmc:/switch/pure-nx/game_root/."
+  ]
+}

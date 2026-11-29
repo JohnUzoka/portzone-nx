@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/tasm2_nx/tasm2_nx.nro",
+    "steps": [
+      {
+        "asset": "tasm2_nx.nro",
+        "copy": "sdmc:/switch/tasm2_nx"
+      }
+    ]
+  },
+  "steps": [
+    "Add your APK and both OBB files to switch/tasm2_nx/."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/fear-nx/fear_nx.nro",
+    "steps": [
+      {
+        "asset": "fear_nx.nro",
+        "copy": "sdmc:/switch/fear-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Launch fear_nx.nro in title takeover mode: hold R while launching an installed game. Album/applet mode is unsupported.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

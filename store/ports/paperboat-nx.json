@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/paperboat/paperboat.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/switch"
+      }
+    ]
+  },
+  "steps": [
+    "Generate pm64.o2r using the matching PaperBoat desktop version and your own supported ROM, then put it in sdmc:/switch/paperboat/."
+  ]
+}

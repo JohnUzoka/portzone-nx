@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/openaok/OpenAoK.nro",
+    "steps": [
+      {
+        "asset": "-switch-v0.7.0.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "steps": [
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

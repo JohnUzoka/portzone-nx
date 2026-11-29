@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/mari0-switch/Mari0.nro",
+    "steps": [
+      {
+        "asset": "Mari0.nro",
+        "copy": "sdmc:/switch/mari0-switch"
+      }
+    ]
+  },
+  "steps": [
+    "Start it from the Homebrew Menu.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PlayStation",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/tekken3/tekken3_nx.nro",
+    "steps": [
+      {
+        "asset": "tekken3_nx.nro",
+        "copy": "sdmc:/switch/tekken3"
+      }
+    ]
+  },
+  "steps": [
+    "Place your own copy of Tekken 3 (USA) disc image (.cue and .bin) inside the switch/tekken3/disc/ subfolder."
+  ]
+}

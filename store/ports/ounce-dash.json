@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ounce-dash.nro",
+    "steps": [
+      {
+        "asset": "ounce-dash.nro",
+        "copy": "sdmc:/switch"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start kaiHEN, open hbmenu (hold R while launching a game), run Ounce Dash.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

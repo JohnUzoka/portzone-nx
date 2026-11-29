@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "GameCube",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/melee-nx/melee-nx.nro",
+    "steps": [
+      {
+        "asset": "melee-nx.nro",
+        "copy": "sdmc:/switch/melee-nx"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your NTSC-U 1.02 (GALE01) disc image to sdmc:/switch/melee-nx/GALE01.iso."
+  ]
+}

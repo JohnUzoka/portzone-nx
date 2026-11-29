@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/simpsons/SimpsonsNTSC.nro",
+    "steps": [
+      {
+        "asset": "SimpsonsNTSC.nro",
+        "copy": "sdmc:/switch/simpsons"
+      }
+    ]
+  },
+  "steps": [
+    "Copy the contents of your PC installation folder to sdmc:/switch/simpsons."
+  ]
+}

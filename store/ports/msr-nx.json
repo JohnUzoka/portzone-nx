@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "3DS",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/msr/msr.nro",
+    "steps": [
+      {
+        "asset": "-switch.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Copy the three files from your cartridge dump into switch/msr/, next to msr.nro (the README says how to make them).",
+    "Start it with title takeover: hold R while starting an installed game, then open it from the Homebrew Menu."
+  ]
+}

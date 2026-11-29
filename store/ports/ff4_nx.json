@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ff4/ff4.nro",
+    "steps": [
+      {
+        "asset": "ff4_nx.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "steps": [
+    "Copy lib/arm64-v8a/libff4.so from your APK to sdmc:/switch/ff4/libff4.so.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

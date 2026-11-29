@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/abstarwars2/abstarwars2_nx.nro",
+    "steps": [
+      {
+        "asset": "abstarwars2_nx.nro",
+        "copy": "sdmc:/switch/abstarwars2"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Install a Sphaira forwarder for it (the README says the port won't work without one) and start it from that HOME menu icon.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "GameCube",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/melee/melee-switch2-port.nro",
+    "steps": [
+      {
+        "asset": "melee-switch2-port.nro",
+        "copy": "sdmc:/switch/melee"
+      }
+    ]
+  },
+  "steps": [
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

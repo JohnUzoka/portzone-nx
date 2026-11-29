@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/jetpackjoyride_nx/jetpackjoyride_nx.nro",
+    "steps": [
+      {
+        "asset": "jetpackjoyride_nx.nro",
+        "copy": "sdmc:/switch/jetpackjoyride_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Extract the complete contents of your Jetpack Joyride 1.104.1 APK into switch/jetpackjoyride_nx/.",
+    "Start it with title takeover: hold R while starting an installed game, then open it from the Homebrew Menu."
+  ]
+}

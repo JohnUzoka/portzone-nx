@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/McOsu/McEngine.nro",
+    "steps": [
+      {
+        "asset": "mcosu.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Launch the Homebrew Menu via title takeover for full RAM, not from the Album.",
+    "Put beatmaps and skins into /switch/McOsu/Songs/ or /switch/McOsu/Skins/."
+  ]
+}

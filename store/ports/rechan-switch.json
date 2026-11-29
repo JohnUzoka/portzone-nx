@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/rechan/rechan.nro",
+    "steps": [
+      {
+        "asset": "rechan-switch.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Run ReChan from the Homebrew Menu in full application mode (title override), not Album applet mode.",
+    "Place your NTSC-U disc image (.bin, .cue + .bin, or .iso) in switch/rechan/discimage/."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Dreamcast",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/crazytaxi/crazytaxi.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting a game, then open it from the Homebrew Menu.",
+    "Copy your disc dump into sdmc:/switch/crazytaxi/disc/."
+  ]
+}

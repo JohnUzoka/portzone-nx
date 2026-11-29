@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sonic-r/sonicr.nro",
+    "steps": [
+      {
+        "asset": "sonicr.nro",
+        "copy": "sdmc:/switch/sonic-r"
+      }
+    ]
+  },
+  "steps": [
+    "Provide the original Sonic R game data from a legally owned PC copy in switch/sonic-r/.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

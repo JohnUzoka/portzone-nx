@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/a6_nx/a6_nx.nro",
+    "steps": [
+      {
+        "asset": "a6_nx.nro",
+        "copy": "sdmc:/switch/a6_nx"
+      }
+    ]
+  },
+  "steps": [
+    "In a homebrew menu that installs forwarders (such as sphaira), choose Asphalt 6: Adrenaline and install a forwarder from its options.",
+    "Start the new Asphalt 6: Adrenaline icon on the HOME menu; the first start unpacks the game data from the APK.",
+    "Put your APK in switch/a6_nx/ (its file name does not matter)."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/gdash_ounce/gdash_ounce.nro",
+    "steps": [
+      {
+        "asset": "gdash_ounce.nro",
+        "copy": "sdmc:/switch/gdash_ounce"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting an installed game, then open the Homebrew Menu.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/NearChuckle_nx/NearChuckle_nx.nro",
+    "steps": [
+      {
+        "asset": "NearChuckle_nx.nro",
+        "copy": "sdmc:/switch/NearChuckle_nx"
+      }
+    ]
+  },
+  "steps": [
+    "Copy the four folders from your Far Cry game files into game/ (shown below)."
+  ]
+}

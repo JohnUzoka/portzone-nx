@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pou_nx/pou_nx.nro",
+    "steps": [
+      {
+        "asset": "pou_nx.nro",
+        "copy": "sdmc:/switch/pou_nx"
+      }
+    ]
+  },
+  "steps": [
+    "Place your own Android Pou APK in sdmc:/switch/pou_nx/ as pou.apk."
+  ]
+}

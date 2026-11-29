@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/lbbg_nx/lbbg_nx.nro",
+    "steps": [
+      {
+        "asset": "lbbg_nx.nro",
+        "copy": "sdmc:/switch/lbbg_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Copy data01 and data02 (from the APK's assets/) into switch/lbbg_nx/.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

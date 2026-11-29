@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/fallout-ce.nro",
+    "steps": [
+      {
+        "asset": "fallout-ce.nro",
+        "copy": "sdmc:/switch"
+      }
+    ]
+  },
+  "steps": [
+    "Drag the installation files of your Fallout (GOG or Steam) into a new folder called fallout1 in your switch folder."
+  ]
+}

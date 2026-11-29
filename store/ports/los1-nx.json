@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/los1-nx/los.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it from the Homebrew Menu through a game (hold R while launching a game), not the album.",
+    "Extract disc 1 of your game into switch/los1-nx/game_root/ and disc 2 into switch/los1-nx/game_root_disc2/, with the files at the top of each folder."
+  ]
+}

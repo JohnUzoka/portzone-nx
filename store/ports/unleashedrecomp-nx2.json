@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/UnleashedRecomp/UnleashedRecomp.nro",
+    "steps": [
+      {
+        "asset": "UnleashedRecomp.nro",
+        "copy": "sdmc:/switch/UnleashedRecomp"
+      }
+    ]
+  },
+  "steps": [
+    "Run UnleashedRecomp on your computer to get the game, update, patched and (optional) dlc folders, and put them in sdmc:/switch/UnleashedRecomp/."
+  ]
+}

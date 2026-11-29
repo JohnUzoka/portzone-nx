@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/lswtcs/lswtcs_nx.nro",
+    "steps": [
+      {
+        "asset": "lswtcs_nx.nro",
+        "copy": "sdmc:/switch/lswtcs"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting an installed game (title takeover), not from the Album.",
+    "Copy libTTapp.so, Audio.dat, Levels.dat, Others.dat and Textures.dat from your v2.0.2.02 Android copy into /switch/lswtcs/."
+  ]
+}

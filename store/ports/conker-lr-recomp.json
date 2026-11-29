@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/clx/clx-vulkan.nro",
+    "steps": [
+      {
+        "asset": "conker-lr-recomp-switch-v0.57.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting a game, then open it from the Homebrew Menu.",
+    "Copy your unpacked disc folder to sdmc:/switch/clx/game/."
+  ]
+}

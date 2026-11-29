@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sm64ex-alo/sm64ex-alo.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/switch/sm64ex-alo",
+        "from": "*/"
+      }
+    ]
+  },
+  "steps": [
+    "Generate base.zip from your own ROM (see README.txt) and put it in /switch/sm64ex-alo/sm64ex_res/base.zip."
+  ]
+}

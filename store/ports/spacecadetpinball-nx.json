@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/SpaceCadetPinball-NX/SpaceCadetPinball.nro",
+    "steps": [
+      {
+        "asset": "SpaceCadetPinball.nro",
+        "copy": "sdmc:/switch/SpaceCadetPinball-NX"
+      }
+    ]
+  },
+  "steps": [
+    "Put the original game resources (Windows or Full Tilt data files) in the same folder as the .nro."
+  ]
+}

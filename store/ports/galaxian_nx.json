@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/galaxian_nx/galaxian_nx.nro",
+    "steps": [
+      {
+        "asset": "galaxian_nx.nro",
+        "copy": "sdmc:/switch/galaxian_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Hold R while starting any installed game to open the Homebrew Menu with full memory, then start the port.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

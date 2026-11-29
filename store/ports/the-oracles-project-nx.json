@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Game Boy Color",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/the-oracles-project-nx/the-oracles-project-nx.nro",
+    "steps": [
+      {
+        "asset": "the-oracles-project-nx.nro",
+        "copy": "sdmc:/switch/the-oracles-project-nx"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your ROMs into sdmc:/switch/the-oracles-project-nx/roms/."
+  ]
+}

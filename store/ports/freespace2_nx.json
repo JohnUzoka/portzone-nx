@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/freespace2_nx/freespace2.nro",
+    "steps": [
+      {
+        "asset": "freespace2.nro",
+        "copy": "sdmc:/switch/freespace2_nx"
+      }
+    ]
+  },
+  "steps": [
+    "Put all vp and MEV/mve files in the same folder as the freespace binary."
+  ]
+}

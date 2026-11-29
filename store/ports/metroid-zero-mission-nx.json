@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Game Boy Advance",
+    "runs_on": [
+      "switch",
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/mzm/mzmnx.nro",
+    "steps": [
+      {
+        "asset": "mzmnx.nro",
+        "copy": "sdmc:/switch/mzm"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own Metroid: Zero Mission GBA ROM dump to switch/mzm/mzm.gba."
+  ]
+}

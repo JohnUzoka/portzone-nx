@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "SNES",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/SuperMarioAllStars-NX/SuperMarioAllStars.nro",
+    "steps": [
+      {
+        "asset": "SuperMarioAllStars.nro",
+        "copy": "sdmc:/switch/SuperMarioAllStars-NX"
+      }
+    ]
+  },
+  "steps": [
+    "Put the ROM next to the .nro in the same subfolder on your SD card.",
+    "Start it from the Homebrew Menu."
+  ]
+}

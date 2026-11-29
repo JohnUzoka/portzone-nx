@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/shd-nx/shd.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/switch",
+        "from": "*/switch/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Without the NSP forwarder: hold R while starting any installed game and run switch/shd-nx/shd.nro (not from the Album).",
+    "Put your game files into sdmc:/switch/shd-nx/game/ (with default.xex inside)."
+  ]
+}

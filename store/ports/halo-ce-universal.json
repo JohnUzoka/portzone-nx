@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/halo/halo.nro",
+    "steps": [
+      {
+        "asset": "halo-switch-release.zip",
+        "unzip": "sdmc:/switch/halo"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start halo.nro with title takeover (hold R while you start a game, or use a forwarder), not from the album; the first start unpacks the maps.",
+    "Put your disc image next to halo.nro as switch/halo/halo.iso."
+  ]
+}

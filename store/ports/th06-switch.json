@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/touhou/touhou6/touhou6.nro",
+    "steps": [
+      {
+        "asset": "touhou6.nro",
+        "copy": "sdmc:/switch/touhou/touhou6"
+      }
+    ]
+  },
+  "steps": [
+    "Copy the data archives from your Touhou 6 PC folder into sd:/switch/touhou/touhou6/."
+  ]
+}

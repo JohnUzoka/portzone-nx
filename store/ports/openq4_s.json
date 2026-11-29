@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/openQ4/openQ4.nro",
+    "steps": [
+      {
+        "asset": "openQ4.nro",
+        "copy": "sdmc:/switch/openQ4"
+      },
+      {
+        "asset": "openQ4Config.cfg",
+        "copy": "sdmc:/switch/openQ4/baseoq4"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Copy the q4base folder from your Quake 4 installation to sdmc:/switch/openQ4/.",
+    "Put your game files where the port's README says (shown below).",
+    "Start it with full memory: hold R while starting an installed game, then open the Homebrew Menu."
+  ]
+}

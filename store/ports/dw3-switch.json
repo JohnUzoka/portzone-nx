@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PlayStation",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/dw3-switch.nro",
+    "steps": [
+      {
+        "asset": "dw3-switch.nro",
+        "copy": "sdmc:/switch"
+      }
+    ]
+  },
+  "steps": [
+    "Launch it from hbmenu (a forwarder such as Sphaira is the best way); the first boot extracts the game data from your disc.",
+    "Copy your disc (the BIN and the CUE) into switch/dw3/."
+  ]
+}

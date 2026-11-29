@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/drmariomania_nx/drmario.nro",
+    "steps": [
+      {
+        "asset": "drmario.nro",
+        "copy": "sdmc:/switch/drmariomania_nx"
+      }
+    ]
+  },
+  "steps": [
+    "Build DrMario.so from the game's C# project as the README describes.",
+    "Put your game files where the port's README says (shown below).",
+    "Start drmario.nro from the Homebrew Menu."
+  ]
+}

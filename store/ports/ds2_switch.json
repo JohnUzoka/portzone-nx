@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ds2/ds2.nro",
+    "steps": [
+      {
+        "asset": "ds2.nro",
+        "copy": "sdmc:/switch/ds2"
+      },
+      {
+        "asset": "ds2.toml",
+        "copy": "sdmc:/switch/ds2"
+      },
+      {
+        "asset": ".spvlib",
+        "copy": "sdmc:/switch/ds2"
+      },
+      {
+        "asset": ".spvlib.idx",
+        "copy": "sdmc:/switch/ds2"
+      }
+    ]
+  },
+  "steps": [
+    "For English, change user_language = 12 to user_language = 1 in ds2.toml.",
+    "Put your Xbox 360 game files in sdmc:/switch/ds2/game_root/ (original structure) and the Compatibility Pack 4 STFS file in sdmc:/switch/ds2/dlc/."
+  ]
+}

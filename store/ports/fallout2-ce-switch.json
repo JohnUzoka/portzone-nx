@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/fallout2-ce.nro",
+    "steps": [
+      {
+        "asset": "fallout2-ce.nro",
+        "copy": "sdmc:/switch"
+      }
+    ]
+  },
+  "steps": [
+    "Create fallout2_nx.ini in switch/fallout2 with the content shown in the README; without it the game crashes at launch.",
+    "Drag the installation files into a new folder called fallout2 in your switch folder."
+  ]
+}

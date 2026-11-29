@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Genesis",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/Ristar_nx/Ristar_nx.nro",
+    "steps": [
+      {
+        "asset": "Ristar_nx.nro",
+        "copy": "sdmc:/switch/Ristar_nx"
+      }
+    ]
+  },
+  "steps": [
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

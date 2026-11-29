@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/kof2002um-nx/kof2002um-nx.nro",
+    "steps": [
+      {
+        "asset": "kof2002um-nx.nro",
+        "copy": "sdmc:/switch/kof2002um-nx"
+      },
+      {
+        "asset": "kof2002um_nx.toml",
+        "copy": "sdmc:/switch/kof2002um-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting a game, then open it from the Homebrew Menu.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

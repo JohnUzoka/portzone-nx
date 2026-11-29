@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/soulcalibur2/soulcalibur2.nro",
+    "steps": [
+      {
+        "asset": "soulcalibur2.nro",
+        "copy": "sdmc:/switch/soulcalibur2"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with title takeover: hold R while starting an installed game, then open it from the Homebrew Menu.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

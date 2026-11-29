@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/chaosring3/chaosring3_nx.nro",
+    "steps": [
+      {
+        "asset": "chaosring3_nx.nro",
+        "copy": "sdmc:/switch/chaosring3"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Put your game files where the port's README says (shown below).",
+    "Start it with full memory: hold R while starting an installed game, then open the Homebrew Menu."
+  ]
+}
