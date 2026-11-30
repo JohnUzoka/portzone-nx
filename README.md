@@ -20,8 +20,8 @@ them, sent from a phone or PC or found on the SD card.
 
 ## Legal
 
-GPL-3.0 ([LICENSE](LICENSE)). Uses borealis (Apache-2.0), nlohmann/json, miniz and PicoSHA2 (MIT) and the Inter font
-(OFL), each under its own license in its folder.
+GPL-3.0 ([LICENSE](LICENSE)). Uses borealis (Apache-2.0), nlohmann/json, miniz, PicoSHA2 and toml++ (MIT) and the
+Inter font (OFL), each under its own license in its folder.
 
 PortZone is an independent project, not affiliated with or endorsed by any console maker or game publisher. Names of
 games and systems only say what a project is for and belong to their owners. PortZone and its store contain no game

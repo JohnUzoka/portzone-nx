@@ -174,7 +174,14 @@
     "loading_readme": "Cargando el README...",
     "readme_error": "No se pudo cargar el README: {0}",
     "already_working": "Ya se está trabajando en este port.",
-    "remove_confirm": "¿Quitar {0}? Solo se borran los archivos que instaló PortZone; tus archivos del juego y tus partidas guardadas se conservan."
+    "remove_confirm": "¿Quitar {0}? Solo se borran los archivos que instaló PortZone; tus archivos del juego y tus partidas guardadas se conservan.",
+    "achievements": "Logros",
+    "achievements_named": "{0} de {1} desbloqueados  ·  {2} de {3} G",
+    "achievements_unnamed": "{0} desbloqueados",
+    "achievements_no_names": "Este port guarda qué logros desbloqueaste, pero no sus nombres ({0}).",
+    "achievement_number": "Logro {0}",
+    "achievement_unlocked": "Desbloqueado",
+    "gamerscore": "{0} G"
   },
   "state": {
     "for_only": "Solo para {0}",

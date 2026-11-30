@@ -1,10 +1,12 @@
 #include "ui/port_page.hpp"
 
 #include <algorithm>
+#include <ctime>
 #include <memory>
 
 #include "catalog.hpp"
 #include "config.hpp"
+#include "languages.hpp"
 #include "markdown.hpp"
 #include "port_updates.hpp"
 #include "settings.hpp"
@@ -288,6 +290,11 @@ brls::View* PortActivity::createContentView()
         content->addView(releaseBox);
     }
 
+    // Filled once the port's achievements are read from the SD card, if it saved any.
+    achievementsBox = new brls::Box(brls::Axis::COLUMN);
+    achievementsBox->setAlignItems(brls::AlignItems::STRETCH);
+    content->addView(achievementsBox);
+
     // The README says where the player's files go whenever the install file doesn't list them.
     if (!p.manifest || !p.manifest->gameData)
     {
@@ -325,6 +332,14 @@ void PortActivity::onContentAvailable()
                 readme = std::move(result);
                 rebuild(readmeBox, intro, [this](brls::Box* box) { fillReadme(box); });
             });
+    background<std::shared_ptr<std::optional<Achievements>>>(alive,
+        [copy = p, record = loadRecord(id), language = appLanguage(settings().language)] {
+            return std::make_shared<std::optional<Achievements>>(findAchievements(copy, record, language));
+        },
+        [this](std::shared_ptr<std::optional<Achievements>> found) {
+            achievements = std::move(*found);
+            rebuild(achievementsBox, intro, [this](brls::Box* box) { fillAchievements(box); });
+        });
 
     if (auto running = jobFor(id); running && !running->finished)
         watch(running);
@@ -748,6 +763,59 @@ void PortActivity::fillReadme(brls::Box* box)
                 break;
             }
         }
+    }
+}
+
+void PortActivity::fillAchievements(brls::Box* box)
+{
+    if (!achievements)
+        return;
+    LayoutBatch batch;
+    const Achievements& all = *achievements;
+    box->addView(header("portzone/port/achievements"_i18n,
+        all.named ? brls::getStr("portzone/port/achievements_named", all.unlocked, all.list.size(), all.gamerscore,
+                        all.totalGamerscore) :
+                    brls::getStr("portzone/port/achievements_unnamed", all.unlocked)));
+    if (!all.named)
+        box->addView(textRow(brls::getStr("portzone/port/achievements_no_names", all.folder), 17, mutedColor()));
+
+    for (const auto& entry : all.list)
+    {
+        const bool unlocked = entry.unlockedAt >= 0;
+        auto* row           = new brls::Box(brls::Axis::ROW);
+        row->setFocusable(true);
+        row->setHideHighlightBackground(true);
+        row->setAlignItems(brls::AlignItems::CENTER);
+        row->setPadding(8, 8, 2, 8);
+
+        auto* text = new brls::Box(brls::Axis::COLUMN);
+        text->setGrow(1);
+        text->setShrink(1);
+        text->addView(textBlock(entry.label.empty() ? brls::getStr("portzone/port/achievement_number", entry.id) : entry.label,
+            20, unlocked ? textColor() : mutedColor()));
+        if (!entry.description.empty())
+            text->addView(textBlock(entry.description, 16, mutedColor()));
+        row->addView(text);
+
+        // "15 G  ·  2026-11-29": the gamerscore when the names say it, the day it was unlocked when the file does.
+        std::vector<std::string> side;
+        if (all.named)
+            side.push_back(brls::getStr("portzone/port/gamerscore", entry.gamerscore));
+        if (entry.unlockedAt > 0)
+        {
+            const std::time_t when = std::time_t(entry.unlockedAt);
+            char day[16]           = {};
+            if (const std::tm* local = std::localtime(&when))
+                std::strftime(day, sizeof day, "%Y-%m-%d", local);
+            side.push_back(day);
+        }
+        else if (unlocked)
+            side.push_back("portzone/port/achievement_unlocked"_i18n);
+        auto* sideLabel = label(join(side, "  ·  "), 16, unlocked ? goodColor() : mutedColor());
+        sideLabel->setWidth(220);
+        sideLabel->setHorizontalAlign(brls::HorizontalAlign::RIGHT);
+        row->addView(sideLabel);
+        box->addView(row);
     }
 }
 

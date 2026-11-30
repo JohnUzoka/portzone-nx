@@ -146,13 +146,14 @@ src/settings.*     theme, list view, start-up checks, test builds; saved in sett
 src/state.*        what is on the SD card for a port: installed, files present
 src/update.*       PortZone's own updates from its GitHub releases
 src/port_updates.* new releases of the games PortZone installed (the start-up check)
+src/achievements.* rexglue ports' achievements on the SD card (names.toml, <TitleID>.toml)
 src/threads.*      background threads (libnx has no std::thread::detach)
 src/matcher.*      which port input offered files meet, and where each goes
 src/gamefiles.*    searching the SD card for game files, moving them into place
 src/transfer.*     the upload server behind Send from phone or PC (HTTP API in transfer.hpp)
 src/ui/            borealis screens
 library/borealis   xfangfang/borealis (UI)
-third_party/       nlohmann/json, miniz, PicoSHA2
+third_party/       nlohmann/json, miniz, PicoSHA2, toml++
 resources/         logo, fonts, icons, CA bundle for the Switch, i18n/ (app text), web/ (the upload page)
 ```
 

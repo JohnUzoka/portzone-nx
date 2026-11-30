@@ -174,7 +174,14 @@
     "loading_readme": "README wird geladen...",
     "readme_error": "README konnte nicht geladen werden: {0}",
     "already_working": "An dieser Portierung wird bereits gearbeitet.",
-    "remove_confirm": "{0} entfernen? Nur die von PortZone installierten Dateien werden gelöscht; deine Spieldateien und Spielstände bleiben erhalten."
+    "remove_confirm": "{0} entfernen? Nur die von PortZone installierten Dateien werden gelöscht; deine Spieldateien und Spielstände bleiben erhalten.",
+    "achievements": "Erfolge",
+    "achievements_named": "{0} von {1} freigeschaltet  ·  {2} von {3} G",
+    "achievements_unnamed": "{0} freigeschaltet",
+    "achievements_no_names": "Diese Portierung speichert, welche Erfolge du freigeschaltet hast, aber nicht ihre Namen ({0}).",
+    "achievement_number": "Erfolg {0}",
+    "achievement_unlocked": "Freigeschaltet",
+    "gamerscore": "{0} G"
   },
   "state": {
     "for_only": "Nur für {0}",

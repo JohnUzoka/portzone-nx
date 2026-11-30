@@ -19,6 +19,11 @@ SteamGridDB when the store found a match. After an update, PortZone shows what's
 **Installed** lists what is on the SD card. **Game files** gets your files into place. **About** has the theme, the
 console, the language, updates and sources. **Y** reloads the port list.
 
+**Achievements**: a game's page lists the achievements its port saved on the SD card. Xbox 360 ports built with
+rexglue keep them in an `achievements` folder inside their own (`User/achievements/` and the like). With the names
+the port writes there (`names.toml`), every achievement shows, in your language when the game has it, with its
+gamerscore and the day you unlocked it; without them, only how many you unlocked and when.
+
 **Console** (About): Switch or Switch 2. PortZone can't tell them apart, so set it once: games with a separate Switch
 2 build install that build on a Switch 2, and games made for the other console are listed but not installed.
 

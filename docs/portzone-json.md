@@ -212,6 +212,16 @@ Real install files, each a different kind of port:
 One action per step, in order, starting with a verb ("Copy", "Extract", "Start"). Exact paths without `sdmc:/`
 (`switch/oot3dre/`). Say which versions or regions work and which don't.
 
+### Achievements
+
+Nothing to add to the install file. A rexglue port's page lists the achievements it saved: PortZone looks for an
+`achievements` folder in the port's folder (where `install.binary` is, `game_data.dir`) or one folder below it
+(`User/`, or the runtime's default `<app name>/`). It reads the runtime's `<TitleID>.toml` for what was unlocked and
+when. For names, write `names.toml` beside it at each start, as fnxf_xiii does from `default.xex`'s XDBF: a `title_id`
+(eight hex digits) and an `[[achievements]]` table each with `id`, `gamerscore`, and `label_<language>`,
+`description_<language>` and `locked_<language>` for the game's languages (`english`, `german`, `french`, `spanish`,
+`italian`). Without it, PortZone shows only how many were unlocked and when.
+
 ## Checking your file
 
 ```sh

@@ -52,7 +52,8 @@ target_include_directories(${PROJECT_NAME} PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/src
     ${CMAKE_CURRENT_SOURCE_DIR}/third_party/nlohmann
     ${CMAKE_CURRENT_SOURCE_DIR}/third_party/miniz
-    ${CMAKE_CURRENT_SOURCE_DIR}/third_party/picosha2)
+    ${CMAKE_CURRENT_SOURCE_DIR}/third_party/picosha2
+    ${CMAKE_CURRENT_SOURCE_DIR}/third_party/tomlplusplus)
 target_compile_options(${PROJECT_NAME} PRIVATE -ffunction-sections -fdata-sections)
 if (PORTZONE_EMULATOR_BUILD)
     # switch_wrapper.c is built here

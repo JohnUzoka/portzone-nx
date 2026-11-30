@@ -174,7 +174,14 @@
     "loading_readme": "正在加载README...",
     "readme_error": "无法加载README：{0}",
     "already_working": "已在处理此移植版。",
-    "remove_confirm": "要移除{0}吗？只会删除PortZone安装的文件；你的游戏文件和存档会保留。"
+    "remove_confirm": "要移除{0}吗？只会删除PortZone安装的文件；你的游戏文件和存档会保留。",
+    "achievements": "成就",
+    "achievements_named": "已解锁 {0}/{1}  ·  {2}/{3} G",
+    "achievements_unnamed": "已解锁 {0} 个",
+    "achievements_no_names": "此移植版会保存你解锁了哪些成就，但不保存成就名称（{0}）。",
+    "achievement_number": "成就 {0}",
+    "achievement_unlocked": "已解锁",
+    "gamerscore": "{0} G"
   },
   "state": {
     "for_only": "仅限{0}",
