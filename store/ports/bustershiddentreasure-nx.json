@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Genesis",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/BustersHiddenTreasure_nx/BustersHiddenTreasure_nx.nro",
+    "steps": [
+      {
+        "asset": "BustersHiddenTreasure_nx.nro",
+        "copy": "sdmc:/switch/BustersHiddenTreasure_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Put ROMs in switch/BustersHiddenTreasure_nx/roms.",
+    "Start it with title takeover: hold R while starting an installed game, then open it from the Homebrew Menu."
+  ]
+}

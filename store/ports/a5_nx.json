@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/a5_nx/a5_nx.nro",
+    "steps": [
+      {
+        "asset": "a5_nx.nro",
+        "copy": "sdmc:/switch/a5_nx"
+      }
+    ]
+  },
+  "steps": [
+    "In the Homebrew Menu, choose Asphalt 5 HD and install a forwarder from its options; launch the new Asphalt 5 HD icon on the HOME menu once your files are in place.",
+    "Put your APK and the game's data folder (asphalt5/) in sd:/switch/a5_nx/, next to a5_nx.nro."
+  ]
+}

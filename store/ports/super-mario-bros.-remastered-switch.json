@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/smbr_nx/smbr.nro",
+    "steps": [
+      {
+        "asset": "smbr.nro",
+        "copy": "sdmc:/switch/smbr_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Hold R while starting any installed game to open the Homebrew Menu with full memory, then start the port.",
+    "Copy libgodot_android.so and libc++_shared.so (arm64-v8a) and the assets/ folder from the APK to /switch/smbr_nx/.",
+    "Place your ROM before first launch, at exactly /switch/smbr_nx/save/baserom.nes."
+  ]
+}

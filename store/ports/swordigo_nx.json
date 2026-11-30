@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/swordigo/swordigo_nx.nro",
+    "steps": [
+      {
+        "asset": "swordigo_nx.nro",
+        "copy": "sdmc:/switch/swordigo"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting an installed game, then open it in the homebrew menu.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

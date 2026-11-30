@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/b3x/b3x.nro",
+    "steps": [
+      {
+        "asset": "b3x.zip",
+        "unzip": "sdmc:/switch/b3x"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Copy the extracted disc (not the ISO) to sdmc:/switch/b3x/game/.",
+    "Start it with full memory: hold R while starting an installed game, then open the Homebrew Menu."
+  ]
+}

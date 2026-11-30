@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/nfscarbon/nfscarbon.nro",
+    "steps": [
+      {
+        "asset": "nfscarbon-1.1.0.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Launch with title override: hold R while starting an installed game.",
+    "Copy your own game files into sdmc:/switch/nfscarbon/game-data/."
+  ]
+}

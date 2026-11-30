@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/openmw/openmw.nro",
+    "steps": [
+      {
+        "asset": "openmw-switch-2026-10-14.zip",
+        "unzip": "sdmc:/",
+        "from": "*/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it from the homebrew menu with title takeover.",
+    "Copy everything inside Morrowind's \"Data Files\" folder into switch/openmw/data, so that the card has switch/openmw/data/Morrowind.esm.",
+    "Copy Morrowind.ini from the Morrowind folder (next to \"Data Files\") to switch/openmw."
+  ]
+}

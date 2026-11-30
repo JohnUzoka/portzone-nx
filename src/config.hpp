@@ -17,10 +17,16 @@ struct Config
     fs::path sdRoot;
     // Optional: <id>.json install files read before the store's (to try one before it is in the store)
     fs::path draftsDir;
-    // The console PortZone installs for: "switch" or "switch2" (a port's Switch 2 build). Set by the player in About
-    // (PortZone can't tell a Switch 2 from a Switch); a PC build's --console wins over that setting.
+    // The console PortZone installs for: "switch" or "switch2" (a port's Switch 2 build). The Switch build can't tell
+    // a Switch 2 from a Switch, so the player sets it in About; the Switch 2 build (libounce) only runs on a Switch 2,
+    // and a PC build's --console wins over the setting.
+#ifdef __SWITCH2__
+    std::string console = "switch2";
+    bool consoleFixed   = true;
+#else
     std::string console = "switch";
-    bool consoleFromArgs = false;
+    bool consoleFixed   = false; // --console given: the setting in About doesn't apply
+#endif
     // Where PortZone's own releases are, for updating itself.
     std::string updateRepo = "JohnUzoka/portzone-nx";
     // PortZone's own .nro, replaced by an update: argv[0] on the Switch, --self on a PC. Empty: cannot update.

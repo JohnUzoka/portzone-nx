@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/0ad-switch/pyrogenesis.nro",
+    "steps": [
+      {
+        "asset": "pyrogenesis.nro",
+        "copy": "sdmc:/switch/0ad-switch"
+      }
+    ]
+  },
+  "steps": [
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

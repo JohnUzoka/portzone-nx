@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sh3-nx/sh3-nx.nro",
+    "steps": [
+      {
+        "asset": "sh3-nx.nro",
+        "copy": "sdmc:/switch/sh3-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with title takeover: hold R while starting an installed game, then open it from the Homebrew Menu.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/coldfear/coldfear.nro",
+    "steps": [
+      {
+        "asset": "coldfear.nro",
+        "copy": "sdmc:/switch/coldfear"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting an installed game, then open it in the homebrew menu.",
+    "Put your disc's files (default.xbe, bigfile.bin, DATA/...) or an .iso in sdmc:/switch/coldfear/game/."
+  ]
+}

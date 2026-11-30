@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/touhou/touhou15/touhou15.nro",
+    "steps": [
+      {
+        "asset": "touhou15.nro",
+        "copy": "sdmc:/switch/touhou/touhou15"
+      }
+    ]
+  },
+  "steps": [
+    "Run touhou15.nro from the Homebrew Menu, Sphaira or a home screen forwarder; if it runs out of memory from the album, hold R while starting any game for full RAM.",
+    "Copy th15.dat (v1.00b) and thbgm.dat from your copy of Touhou 15, and optionally msgothic.ttc, to switch/touhou/touhou15/."
+  ]
+}

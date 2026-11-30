@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/nfsmw-nx/nfsmw-nx.nro",
+    "steps": [
+      {
+        "asset": "nfsmw-nx-usa.nro",
+        "copy": "sdmc:/switch/nfsmw-nx",
+        "name": "nfsmw-nx.nro"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with title takeover: hold R while starting an installed game, then open it from the Homebrew Menu.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

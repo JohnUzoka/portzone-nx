@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/woodyre/woodyre.nro",
+    "steps": [
+      {
+        "asset": "-switch.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it from the Homebrew Menu, preferably by holding R while starting a game (title takeover; the Album applet has less memory).",
+    "Put an ISO image of the CD in /switch/woodyre/: the first start unpacks it into /switch/woodyre/data."
+  ]
+}

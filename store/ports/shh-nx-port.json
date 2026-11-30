@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/shh-nx/shh.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it in title mode: hold R while opening an installed game and choose Silent Hill Homecoming in hbmenu; from the Album there is not enough memory.",
+    "Put your disc's files (default.xex, the .PAK files, audio/, movies/...) in switch/shh-nx/game_root/."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "GameCube",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/SFA-NX/SFA-NX.nro",
+    "steps": [
+      {
+        "asset": "SFA-NX.nro",
+        "copy": "sdmc:/switch/SFA-NX"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start SFA-NX from the Homebrew Menu, opened by holding R while launching a game (title takeover); applet mode from the Album does not have enough memory.",
+    "Copy your disc image (GSAE01, GSAP01 or GSAJ01, as .iso, .gcm or .rvz; any file name) into switch/SFA-NX/."
+  ]
+}

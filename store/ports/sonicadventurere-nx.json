@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Dreamcast",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/SonicAdventureRe-nx/SonicAdventureRe-nx.nro",
+    "steps": [
+      {
+        "asset": "-switch.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Launch through title takeover: hold R while opening any game, then pick SonicAdventureRe-nx in the Homebrew Menu.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

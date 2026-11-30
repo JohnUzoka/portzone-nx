@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Copy the whole disc1\u2026disc4 folders into switch/LostOdysseyRecomp/game/.",
+    "Start it with title takeover: hold R while starting an installed game, then open it from the Homebrew Menu.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

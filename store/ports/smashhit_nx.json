@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/smashhit_nx/smashhit_nx.nro",
+    "steps": [
+      {
+        "asset": "smashhit_nx.nro",
+        "copy": "sdmc:/switch/smashhit_nx"
+      }
+    ]
+  },
+  "steps": [
+    "In sphaira, choose Homebrew > Smash Hit > Install Forwarder, then start the game from its HOME menu icon.",
+    "Copy your APK into switch/smashhit_nx/ (any file name ending in .apk)."
+  ]
+}

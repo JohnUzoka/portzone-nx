@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Game Boy Advance",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/SonAdvance-nx/SonAdvance-nx.nro",
+    "steps": [
+      {
+        "asset": "-switch.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your Sonic Advance dump into switch/SonAdvance-nx/ (any file name ending in .gba; keep only one .gba there)."
+  ]
+}

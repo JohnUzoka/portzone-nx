@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/openmw.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/switch"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Run it from NSP hbmenu or a game override; applet mode does not offer enough memory.",
+    "Copy the Data Files folder and Morrowind.ini from your Morrowind installation into /switch/openmw/data/."
+  ]
+}

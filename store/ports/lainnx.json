@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PlayStation",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/LainNX/LainNX.nro",
+    "steps": [
+      {
+        "asset": "lainnx_nro.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Launch LainNX from the Homebrew Menu, not in applet mode.",
+    "Rename laingame.com to laingame.zip and extract all folders except voice to switch/LainNX."
+  ]
+}

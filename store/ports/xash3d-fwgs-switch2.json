@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/halflife.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your own Half-Life valve folder from Steam into switch/xash3d/. It must be the version from before the 25th Anniversary update (Steam beta steam_legacy)."
+  ]
+}

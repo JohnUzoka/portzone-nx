@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Arcade",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/sonic_fighters_nx/sonic_fighters_nx.nro",
+    "steps": [
+      {
+        "asset": "sonic_fighters_nx.nro",
+        "copy": "sdmc:/switch/sonic_fighters_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting a game, then open it from the Homebrew Menu.",
+    "Place your own compatible sfight.zip in switch/sonic_fighters_nx/."
+  ]
+}

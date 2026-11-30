@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/lnsor/lnsor_nx.nro",
+    "steps": [
+      {
+        "asset": "lnsor_nx.nro",
+        "copy": "sdmc:/switch/lnsor"
+      }
+    ]
+  },
+  "steps": [
+    "Copy libLEGO_Pixel_Mobile.so (from the APK's lib/arm64-v8a/) and the extracted assets/ folder to /switch/lnsor/."
+  ]
+}

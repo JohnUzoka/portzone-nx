@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/rehatched-nx/rehatched-nx.nro",
+    "steps": [
+      {
+        "asset": "rehatched_switch_release.zip",
+        "unzip": "sdmc:/",
+        "from": "rehatched_switch_release/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting an installed game (title takeover), not from the Album.",
+    "Put everything extracted from your Angry Birds Trilogy disc image in sdmc:/switch/rehatched-nx/game_root/."
+  ]
+}

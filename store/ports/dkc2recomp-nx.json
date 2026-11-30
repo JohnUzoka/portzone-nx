@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "SNES",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/dkc2/dkc2-ounce.nro",
+    "steps": [
+      {
+        "asset": "dkc2-ounce.nro",
+        "copy": "sdmc:/switch/dkc2"
+      }
+    ]
+  },
+  "steps": [
+    "Place your own copy of the game in switch/dkc2/rom.sfc."
+  ]
+}

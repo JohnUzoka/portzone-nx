@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pewdiepie_nx/pewdiepie_nx.nro",
+    "steps": [
+      {
+        "asset": "pewdiepie_nx.nro",
+        "copy": "sdmc:/switch/pewdiepie_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it in application/title takeover mode: hold R while opening an installed game to enter hbmenu.",
+    "Put your own ARM64 PewDiePie 1.4.6 APK, renamed to pewdiepie.apk, in switch/pewdiepie_nx/ (do not extract it)."
+  ]
+}

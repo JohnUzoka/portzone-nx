@@ -174,7 +174,14 @@
     "loading_readme": "Carregando o README...",
     "readme_error": "Não foi possível carregar o README: {0}",
     "already_working": "Já estou trabalhando neste port.",
-    "remove_confirm": "Remover {0}? Só os arquivos que o PortZone instalou serão apagados; seus arquivos do jogo e dados salvos ficam."
+    "remove_confirm": "Remover {0}? Só os arquivos que o PortZone instalou serão apagados; seus arquivos do jogo e dados salvos ficam.",
+    "achievements": "Conquistas",
+    "achievements_named": "{0} de {1} desbloqueadas  ·  {2} de {3} G",
+    "achievements_unnamed": "{0} desbloqueadas",
+    "achievements_no_names": "Este port salva quais conquistas você desbloqueou, mas não os nomes delas ({0}).",
+    "achievement_number": "Conquista {0}",
+    "achievement_unlocked": "Desbloqueada",
+    "gamerscore": "{0} G"
   },
   "state": {
     "for_only": "Só para {0}",

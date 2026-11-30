@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/stickwithit/stickwithit_nx.nro",
+    "steps": [
+      {
+        "asset": "stickwithit_nx.nro",
+        "copy": "sdmc:/switch/stickwithit"
+      }
+    ]
+  },
+  "steps": [
+    "Run the repository's Python script with your Stick With It 0.5.1 app files and place them in switch/stickwithit/."
+  ]
+}

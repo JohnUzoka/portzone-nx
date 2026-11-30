@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/fnv/fnv.nro",
+    "steps": [
+      {
+        "asset": "fnv.nro",
+        "copy": "sdmc:/switch/fnv"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start hbmenu through kaiHEN (hold R while starting a game), then pick Fallout New Vegas.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/street-nx/street.nro",
+    "steps": [
+      {
+        "asset": "street.nro",
+        "copy": "sdmc:/switch/street-nx"
+      },
+      {
+        "asset": "street-settings.toml",
+        "copy": "sdmc:/switch/street-nx"
+      },
+      {
+        "asset": "LICENSES.txt",
+        "copy": "sdmc:/switch/street-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting an installed game (title takeover), not from the Album.",
+    "Copy the files of your disc to SD:/switch/street-nx/game/: default.xbe and the data folder."
+  ]
+}

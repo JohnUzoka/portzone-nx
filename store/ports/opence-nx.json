@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/OpenCE.nro",
+    "steps": [
+      {
+        "asset": "opence.nro",
+        "copy": "sdmc:/switch"
+      }
+    ]
+  },
+  "steps": [
+    "Make a new folder named OpenCE in your switch folder and place your extracted maps folder in there."
+  ]
+}

@@ -3288,19 +3288,6 @@
       }
     },
     {
-      "id": "ouncedash",
-      "url": "https://github.com/Malev0/OunceDash",
-      "title": "Geometry Dash (Malev0, Switch 2)",
-      "author": "Malev0",
-      "description": "OunceDash, a Switch 2 homebrew loader for kaiHEN that runs Geometry Dash natively from its Android APK, at up to 120 fps. Needs your own Geometry Dash APK for Android (arm64); the PC version's Resources folder is optional, for sharper textures.",
-      "platform": {
-        "original": "Mobile",
-        "runs_on": [
-          "switch2"
-        ]
-      }
-    },
-    {
       "id": "outrun2-decomp",
       "url": "https://github.com/r4dius/outrun2-decomp",
       "title": "Outrun 2006: Coast 2 Coast",

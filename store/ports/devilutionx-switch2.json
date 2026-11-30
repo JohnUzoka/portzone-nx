@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/devilutionx.nro",
+    "steps": [
+      {
+        "asset": "devilutionx.nro",
+        "copy": "sdmc:/switch"
+      }
+    ]
+  },
+  "steps": [
+    "Copy DIABDAT.MPQ from your legally obtained Diablo installation into the same folder as the .nro (switch/)."
+  ]
+}

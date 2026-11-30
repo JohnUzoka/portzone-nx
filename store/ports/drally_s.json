@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/dRally/dRally.nro",
+    "steps": [
+      {
+        "asset": "drally.nro",
+        "copy": "sdmc:/switch/dRally"
+      }
+    ]
+  },
+  "steps": [
+    "Copy the Death Rally 1.1 game files (ENGINE.BPA, IBFILES.BPA, MENU.BPA, MUSICS.BPA, TR0.BPA ... TR9.BPA) to sdmc:/switch/dRally/."
+  ]
+}

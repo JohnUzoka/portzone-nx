@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Genesis",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/MickeyDonald_nx/MickeyDonald_nx.nro",
+    "steps": [
+      {
+        "asset": "MickeyDonald_nx.nro",
+        "copy": "sdmc:/switch/MickeyDonald_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Run it with the Homebrew Launcher via Title Override (hold R while launching a game).",
+    "Put your USA ROMs in switch/MickeyDonald_nx/roms/."
+  ]
+}

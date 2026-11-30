@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/maxpayne/max_nx.nro",
+    "steps": [
+      {
+        "asset": "max_nx.nro",
+        "copy": "sdmc:/switch/maxpayne"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting an installed game (title takeover), not from the Album.",
+    "Extract the contents of the assets folder from your version 2.1.131 .apk, plus lib/arm64-v8a/libGame.so and lib/arm64-v8a/libc++_shared.so, to /switch/maxpayne/."
+  ]
+}

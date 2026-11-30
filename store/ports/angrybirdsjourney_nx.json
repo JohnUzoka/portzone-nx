@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/angrybirdsjourney_nx/angrybirdsjourney_nx.nro",
+    "steps": [
+      {
+        "asset": "angrybirdsjourney_nx.nro",
+        "copy": "sdmc:/switch/angrybirdsjourney_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Extract your Angry Birds Journey 3.8.4 APK and copy its complete contents to switch/angrybirdsjourney_nx/.",
+    "Start it with title takeover: hold R while starting an installed game, then open it from the Homebrew Menu."
+  ]
+}

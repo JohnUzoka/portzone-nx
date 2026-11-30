@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/papasburgeria_nx/papasburgeria_nx.nro",
+    "steps": [
+      {
+        "asset": "papasburgeria_nx.nro",
+        "copy": "sdmc:/switch/papasburgeria_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting an installed game (title takeover), not from the Album.",
+    "Put your original Papa's Burgeria To Go! 1.3.2 APK beside the NRO as game.apk in sd:/switch/papasburgeria_nx/."
+  ]
+}

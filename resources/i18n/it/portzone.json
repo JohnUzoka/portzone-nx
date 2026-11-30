@@ -174,7 +174,14 @@
     "loading_readme": "Caricamento del README...",
     "readme_error": "Impossibile caricare il README: {0}",
     "already_working": "È già in corso un'operazione su questo port.",
-    "remove_confirm": "Rimuovere {0}? Vengono eliminati solo i file installati da PortZone; i tuoi file di gioco e i salvataggi restano."
+    "remove_confirm": "Rimuovere {0}? Vengono eliminati solo i file installati da PortZone; i tuoi file di gioco e i salvataggi restano.",
+    "achievements": "Obiettivi",
+    "achievements_named": "{0} di {1} sbloccati  ·  {2} di {3} G",
+    "achievements_unnamed": "{0} sbloccati",
+    "achievements_no_names": "Questo port salva quali obiettivi hai sbloccato, ma non i loro nomi ({0}).",
+    "achievement_number": "Obiettivo {0}",
+    "achievement_unlocked": "Sbloccato",
+    "gamerscore": "{0} G"
   },
   "state": {
     "for_only": "Solo per {0}",

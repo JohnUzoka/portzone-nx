@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/costumequest_nx/costumequest_nx.nro",
+    "steps": [
+      {
+        "asset": "costumequest_nx.nro",
+        "copy": "sdmc:/switch/costumequest_nx"
+      }
+    ]
+  },
+  "steps": [
+    "In Sphaira, go to Homebrew > Costume Quest and choose Install Forwarder; the port does not work without Sphaira's forwarder.",
+    "Start the game from its HOME menu icon; the first start unpacks the game's libraries from the APK.",
+    "Copy your Costume Quest 1.1.7 32-bit Android APK into switch/costumequest_nx/ (the name of the APK does not matter)."
+  ]
+}

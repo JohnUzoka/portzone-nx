@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pvz2_nx/pvz2_nx.nro",
+    "steps": [
+      {
+        "asset": "pvz2_nx.nro",
+        "copy": "sdmc:/switch/pvz2_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Hold R when opening the homebrew menu through a game, or run it as a forwarded app; applet mode does not work properly.",
+    "Put your pvz2.xapk in switch/pvz2_nx/."
+  ]
+}

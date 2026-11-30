@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "GameCube",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/dusklight.nro",
+    "steps": [
+      {
+        "asset": "dusklight.nro",
+        "copy": "sdmc:/switch"
+      }
+    ]
+  },
+  "steps": [
+    "Launch it once; it creates sdmc:/TwilitRealm/Dusklight/.",
+    "Put your TP dump (any name/format) into sdmc:/TwilitRealm/Dusklight/."
+  ]
+}

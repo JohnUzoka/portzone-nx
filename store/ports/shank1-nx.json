@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/shank1-nx/shank1.nro",
+    "steps": [
+      {
+        "asset": "shank1.nro",
+        "copy": "sdmc:/switch/shank1-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start shank1.nro in title takeover mode (hold R while launching an installed game) or with a 39-bit forwarder.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

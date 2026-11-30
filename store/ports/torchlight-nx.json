@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/torchlight/torchlight.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Launch Torchlight with full memory: a Home menu forwarder (recommended) or title override (hold R while starting any installed game); the Album does not provide enough memory.",
+    "Copy your Torchlight Xbox Live Arcade package file into switch/torchlight/ (its name does not matter); the first launch installs the game files from it."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ctr_timetravel_nx/ctr_timetravel_nx.nro",
+    "steps": [
+      {
+        "asset": "ctr_timetravel_nx.nro",
+        "copy": "sdmc:/switch/ctr_timetravel_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting an installed game (title takeover), not from the Album.",
+    "Extract the complete contents of your APK (version 1.18.0, Amazon Kids Edition) into /switch/ctr_timetravel_nx/."
+  ]
+}

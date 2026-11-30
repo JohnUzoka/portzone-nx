@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "SNES",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/MagicalQuest_nx/MagicalQuest_nx.nro",
+    "steps": [
+      {
+        "asset": "magicalquest_nx.nro",
+        "copy": "sdmc:/switch/MagicalQuest_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Run it from the Homebrew Menu with title override (hold R while launching a game).",
+    "Place a USA good ROM dump in the same MagicalQuest_nx folder."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/BM64Recompiled.nro",
+    "steps": [
+      {
+        "asset": ".nro",
+        "copy": "sdmc:/switch",
+        "name": "BM64Recompiled.nro"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Launch it from the Homebrew Menu in title override mode: hold R while opening any game.",
+    "Put your Bomberman 64 ROM in sdmc:/switch/bm64recomp/, sdmc:/switch/ or the root of the SD card."
+  ]
+}

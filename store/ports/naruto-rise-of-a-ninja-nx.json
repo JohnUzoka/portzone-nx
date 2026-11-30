@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/naruto-rise-of-a-ninja-nx/naruto.nro",
+    "steps": [
+      {
+        "asset": "naruto.nro",
+        "copy": "sdmc:/switch/naruto-rise-of-a-ninja-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with a title override (hold R while starting any game) or a Sphaira forwarder with 4 CPU cores and a 39-bit address space.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

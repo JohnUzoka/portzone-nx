@@ -6,6 +6,7 @@
 
 #include <borealis.hpp>
 
+#include "achievements.hpp"
 #include "github.hpp"
 #include "installer.hpp"
 #include "ui/widgets.hpp"
@@ -41,6 +42,7 @@ class PortActivity : public brls::Activity
     void fillLayout(brls::Box* box);
     void fillReleaseFiles(brls::Box* box);
     void fillReadme(brls::Box* box);
+    void fillAchievements(brls::Box* box);
 
     void install(InstallPlan plan);
     void confirmRemove();
@@ -56,10 +58,12 @@ class PortActivity : public brls::Activity
     brls::Box* layoutBox     = nullptr;
     brls::Box* releaseBox    = nullptr;
     brls::Box* readmeBox     = nullptr;
+    brls::Box* achievementsBox = nullptr;
     brls::Label* progress    = nullptr;
 
     std::optional<github::Releases> releases;
     std::optional<github::Readme> readme;
+    std::optional<Achievements> achievements;
     std::shared_ptr<Job> job;
 };
 

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/Mega Man W/Mega Man W.nro",
+    "steps": [
+      {
+        "asset": "-SD-card.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "steps": [
+    "Place your own Mega Man W.pck in sd:/switch/Mega Man W/.",
+    "Start it from the Homebrew Menu."
+  ]
+}

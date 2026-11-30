@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ys1x/ys1x_nx.nro",
+    "steps": [
+      {
+        "asset": "ys1x_nx.nro",
+        "copy": "sdmc:/switch/ys1x"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Hold R while launching an installed title to start ys1x_nx.nro with full memory, or set up a forwarder; it won't run from the Album.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

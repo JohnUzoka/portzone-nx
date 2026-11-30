@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ctr_experiments_nx/ctr_experiments_nx.nro",
+    "steps": [
+      {
+        "asset": "ctr_experiments_nx.nro",
+        "copy": "sdmc:/switch/ctr_experiments_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with a game override (hold R while launching a title) or a forwarder; it does not work in applet/album mode.",
+    "Extract the complete contents of your Cut the Rope: Experiments GOLD APK (not just lib/ or assets/) into switch/ctr_experiments_nx/."
+  ]
+}

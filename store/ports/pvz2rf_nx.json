@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pvz2_rf_nx/pvz2_rf_nx.nro",
+    "steps": [
+      {
+        "asset": "pvz2_rf_nx.nro",
+        "copy": "sdmc:/switch/pvz2_rf_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Place the Reflourished APK at sd:/switch/pvz2_rf_nx/pvz2ref.apk.",
+    "Start it with full memory: hold R while starting an installed game, then open the Homebrew Menu."
+  ]
+}

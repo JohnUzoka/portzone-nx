@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/gdash_nx/gdash_nx.nro",
+    "steps": [
+      {
+        "asset": "gdash_nx.nro",
+        "copy": "sdmc:/switch/gdash_nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it by holding R while opening an installed title, or with a forwarder; it does not run in applet/album mode.",
+    "Copy libcocos2dcpp.so and libfmod.so from your 2.2.14x arm64 APK's lib/arm64-v8a/, and the entire contents of its assets/ folder into an assets/ folder, to switch/gdash_nx/."
+  ]
+}

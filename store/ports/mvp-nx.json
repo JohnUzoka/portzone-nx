@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/mvp05/mvp05.nro",
+    "steps": [
+      {
+        "asset": "mvp05.nro",
+        "copy": "sdmc:/switch/mvp05"
+      },
+      {
+        "asset": "mvp05-settings.toml",
+        "copy": "sdmc:/switch/mvp05"
+      },
+      {
+        "asset": "LICENSES.txt",
+        "copy": "sdmc:/switch/mvp05"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with full memory: hold R while starting an installed game (title takeover), not from the Album.",
+    "Copy every file of the disc into sdmc:/switch/mvp05/game/, or put the .iso there."
+  ]
+}

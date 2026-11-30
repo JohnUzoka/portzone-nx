@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/2s2h/2ship.nro",
+    "steps": [
+      {
+        "asset": "2ship-switch.zip",
+        "unzip": "sdmc:/switch/2s2h",
+        "from": "2ship-switch/"
+      }
+    ]
+  },
+  "steps": [
+    "Generate mm.o2r from your Majora's Mask ROM with a PC build of 2ship2harkinian 5.0.1 and put it in the 2s2h folder."
+  ]
+}

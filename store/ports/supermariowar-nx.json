@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "PC",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/supermariowar/smw.nro",
+    "steps": [
+      {
+        "asset": "smw.nro",
+        "copy": "sdmc:/switch/supermariowar"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with title override (hold R while starting an installed game), not the Album."
+  ]
+}

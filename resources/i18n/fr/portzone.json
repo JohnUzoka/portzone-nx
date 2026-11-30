@@ -174,7 +174,14 @@
     "loading_readme": "Chargement du README...",
     "readme_error": "Impossible de charger le README : {0}",
     "already_working": "Une opération est déjà en cours sur ce portage.",
-    "remove_confirm": "Supprimer {0} ? Seuls les fichiers installés par PortZone sont effacés ; vos fichiers du jeu et vos sauvegardes sont conservés."
+    "remove_confirm": "Supprimer {0} ? Seuls les fichiers installés par PortZone sont effacés ; vos fichiers du jeu et vos sauvegardes sont conservés.",
+    "achievements": "Succès",
+    "achievements_named": "{0} sur {1} débloqués  ·  {2} sur {3} G",
+    "achievements_unnamed": "{0} débloqués",
+    "achievements_no_names": "Ce portage enregistre les succès que vous avez débloqués, mais pas leurs noms ({0}).",
+    "achievement_number": "Succès {0}",
+    "achievement_unlocked": "Débloqué",
+    "gamerscore": "{0} G"
   },
   "state": {
     "for_only": "Pour {0} uniquement",

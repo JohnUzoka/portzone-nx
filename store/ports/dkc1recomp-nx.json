@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "SNES",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/dkc1/dkc1.nro",
+    "steps": [
+      {
+        "asset": "dkc1.nro",
+        "copy": "sdmc:/switch/dkc1"
+      }
+    ]
+  },
+  "steps": [
+    "Place your USA 1.0 ROM at switch/dkc1/rom.sfc."
+  ]
+}

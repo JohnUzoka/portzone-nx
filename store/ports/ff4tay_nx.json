@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/ff4tay/ff4tay_nx.nro",
+    "steps": [
+      {
+        "asset": "ff4tay_nx.nro",
+        "copy": "sdmc:/switch/ff4tay"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with a game override (hold R on a title) or a forwarder; it does not work in applet/album mode.",
+    "From your .apk, extract lib/arm64-v8a/libff4a.so and assets/main.obb to switch/ff4tay/."
+  ]
+}

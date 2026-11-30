@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/MegaMan64Recompiled/MegaMan64Recompiled.nro",
+    "steps": [
+      {
+        "asset": "MegaMan64Recompiled.nro",
+        "copy": "sdmc:/switch/MegaMan64Recompiled"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Put your ROM in switch/MegaMan64Recompiled/, named MegaMan64.us.rev1.z64.",
+    "Start it with title takeover: hold R while starting an installed game, then open it from the Homebrew Menu."
+  ]
+}

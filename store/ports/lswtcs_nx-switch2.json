@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch2"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/lswtcs/lswtcs-sx2.nro",
+    "steps": [
+      {
+        "asset": "lswtcs-sx2.nro",
+        "copy": "sdmc:/switch/lswtcs"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with application memory through a game host, not the Album.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

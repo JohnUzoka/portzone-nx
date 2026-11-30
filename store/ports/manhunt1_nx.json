@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/manhunt1_nx/manhunt.nro",
+    "steps": [
+      {
+        "asset": "manhunt1-nx-v1.0.0.zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start manhunt.nro in title-takeover mode: hold R while opening any installed game; from the album applet it does not get enough memory.",
+    "Copy your game files into switch/manhunt1_nx/game/ (DEFAULT.xbe, audio/, levels/)."
+  ]
+}

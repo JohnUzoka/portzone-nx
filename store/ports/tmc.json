@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Game Boy Advance",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/tmc/tmc_switch.nro",
+    "steps": [
+      {
+        "asset": "-usa-v0.2.5.nro",
+        "copy": "sdmc:/switch/tmc",
+        "name": "tmc_switch.nro"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Hold R while starting any installed game to open the Homebrew Menu with full memory, then start the port.",
+    "Put your own USA ROM (.gba) in sdmc:/switch/tmc/."
+  ]
+}

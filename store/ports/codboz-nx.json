@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/boz/codboz.nro",
+    "steps": [
+      {
+        "asset": "codboz.nro",
+        "copy": "sdmc:/switch/boz"
+      }
+    ]
+  },
+  "steps": [
+    "Add the game data from your own copy to switch/boz/; the README lists the files (shown below)."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/mini-ninjas/mini-ninjas.nro",
+    "steps": [
+      {
+        "asset": "mini-ninjas.nro",
+        "copy": "sdmc:/switch/mini-ninjas"
+      },
+      {
+        "asset": "mini-ninjas-runtime.zip",
+        "unzip": "sdmc:/switch/mini-ninjas"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "steps": [
+    "Start it with title takeover: hold R while starting an installed game, then open it from the Homebrew Menu.",
+    "Put your game files where the port's README says (shown below)."
+  ]
+}

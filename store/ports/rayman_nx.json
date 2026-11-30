@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "platform": {
+    "original": "Mobile",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/rayman_nx/rayman_nx.nro",
+    "steps": [
+      {
+        "asset": "rayman_nx.nro",
+        "copy": "sdmc:/switch/rayman_nx"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your APK into switch/rayman_nx/ and the contents of your phone's files folder into switch/rayman_nx/external/files/."
+  ]
+}
