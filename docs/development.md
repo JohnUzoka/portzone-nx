@@ -107,7 +107,9 @@ store/scripts/build_store.py       checks the store, writes the generated files 
 - `.github/workflows/store.yml` rebuilds the generated files and `art.json` on store changes and once a day;
   pull requests run `build_store.py --check`. Its daily run also checks each install file against its port's newest
   release (`--installs-out`, with `GITHUB_TOKEN`) and keeps the ones that no longer match in one open issue, "Store
-  installs to fix" (label `store-installs`), beside "Store icons to review" (below). main takes changes only by pull
+  installs to fix" (label `store-installs`): Switch files renamed in the newest release, or no release PortZone can
+  install. A newest release with no Switch build at all isn't listed, since PortZone installs the newest one that has
+  it. Beside it, "Store icons to review" (below). main takes changes only by pull
   request (a ruleset, no approval required), so the workflow pushes its build to the `store-bot` branch and merges its
   own pull request from there. This needs the repository setting "Allow GitHub Actions to create and approve pull
   requests".

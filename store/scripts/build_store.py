@@ -104,9 +104,15 @@ def github_releases(repo, token):
         return str(e)
 
 
+# A release file built for the Switch, by its name: "-Switch.zip", "foo_nx.nro", "bar-nx2.zip".
+SWITCH_FILE = re.compile(r"switch|(^|[^a-z])nx([^a-z]|$)|\.nro$", re.IGNORECASE)
+
+
 def install_problem(store, releases):
-    """Why PortZone can't install the port's newest release as its install file says, or None. The app takes the
-    newest release that has a file ending in every step's `asset`: when the newest doesn't, players get an older one."""
+    """What to fix in the install file, or None. The app takes the newest release that has a file ending in every
+    step's `asset`. A newest release without one is only a problem when it has Switch files of another name (they were
+    renamed: players get an older release), or when no release has them; one with no Switch build at all just isn't
+    for the Switch, and PortZone already installs the newest that is."""
     steps = store.get("install", {}).get("steps", [])
     if not steps:
         return None  # made on a PC: nothing PortZone downloads
@@ -116,15 +122,22 @@ def install_problem(store, releases):
     if not eligible:
         return "no release to install"
     newest = eligible[0]
-    names = [a["name"].lower() for a in newest.get("assets", [])]
-    missing = [s["asset"] for s in steps if not any(n.endswith(s["asset"].lower()) for n in names)]
+    names = [a["name"] for a in newest.get("assets", [])]
+    missing = [s["asset"] for s in steps if not any(n.lower().endswith(s["asset"].lower()) for n in names)]
     if not missing:
         return None
     installable = next((r["tag_name"] for r in eligible
                         if all(any(a["name"].lower().endswith(s["asset"].lower()) for a in r.get("assets", []))
                                for s in steps)), None)
+    switch_files = [n for n in names if SWITCH_FILE.search(n)]
+    if installable and not switch_files:
+        return None
+    wanted = ", ".join(f"`{m}`" for m in missing)
     found = f"PortZone installs {installable} instead" if installable else "PortZone can't install any release"
-    return f"the newest release, {newest['tag_name']}, has no file ending in {', '.join(f'`{m}`' for m in missing)}: {found}"
+    if switch_files:
+        return (f"the newest release, {newest['tag_name']}, has {', '.join(f'`{n}`' for n in switch_files)} but no "
+                f"file ending in {wanted}: {found}")
+    return f"the newest release, {newest['tag_name']}, has no file ending in {wanted}: {found}"
 
 
 def installs_markdown(problems, ports):
@@ -134,8 +147,10 @@ def installs_markdown(problems, ports):
         return ""
     lines = [
         f"The store's daily build found {len(problems)} ports whose install file no longer matches their releases "
-        "(a release file renamed, or none for the Switch). Fix each in `store/ports/<id>.json` by pull request: "
-        "usually `install.steps[].asset`, a suffix of the release file's name, or `from`, the zip's folder.",
+        "(Switch files renamed in the newest release, or no release PortZone can install). Fix each in "
+        "`store/ports/<id>.json` by pull request: usually `install.steps[].asset`, a suffix of the release file's "
+        "name, or `from`, the zip's folder. A newest release with no Switch build at all isn't listed: PortZone "
+        "installs the newest one that has it.",
         "",
     ]
     for port_id, problem in sorted(problems.items(), key=lambda p: ports[p[0]]["title"].lower()):

@@ -1414,32 +1414,11 @@
     "candidates": []
   },
   "jak-project-switch2": {
-    "status": "review",
-    "game": null,
-    "name": null,
+    "status": "reviewed",
+    "game": 5285926,
+    "name": "Jak and Daxter Collection",
     "icon": null,
-    "candidates": [
-      {
-        "game": 5285926,
-        "name": "Jak and Daxter Collection"
-      },
-      {
-        "game": 37452,
-        "name": "Jak and Daxter: The Precursor Legacy"
-      },
-      {
-        "game": 35892,
-        "name": "Jak and Daxter: The Lost Frontier"
-      },
-      {
-        "game": 36801,
-        "name": "Jak II"
-      },
-      {
-        "game": 38498,
-        "name": "Jak X: Combat Racing"
-      }
-    ]
+    "candidates": []
   },
   "jazz2": {
     "status": "reviewed",
@@ -2258,13 +2237,6 @@
     "game": 5448946,
     "name": "Slay the Spire 2",
     "icon": "https://cdn2.steamgriddb.com/icon/c5a817fec1885ae3782069d1987bc375.png",
-    "candidates": []
-  },
-  "ouncedash": {
-    "status": "auto",
-    "game": 5427,
-    "name": "Geometry Dash",
-    "icon": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
     "candidates": []
   },
   "outrun2-decomp": {
