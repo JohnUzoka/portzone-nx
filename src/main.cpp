@@ -9,6 +9,7 @@
 #include "http.hpp"
 #include "languages.hpp"
 #include "settings.hpp"
+#include "threads.hpp"
 #include "ui/home.hpp"
 
 int main(int argc, char* argv[])
@@ -51,6 +52,9 @@ int main(int argc, char* argv[])
     while (brls::Application::mainLoop())
         ;
 
+    // What the homebrew loader runs next (a restart after an update) needs every thread gone first: see threads.hpp.
+    pz::http::stopAll();
+    pz::stopBackground(15);
     pz::http::cleanup();
     return EXIT_SUCCESS;
 }
