@@ -4,6 +4,7 @@
 
 #include <borealis/core/logger.hpp>
 
+#include <atomic>
 #include <cstdio>
 
 #ifndef PORTZONE_VERSION
@@ -45,8 +46,15 @@ namespace
         return std::fwrite(data, size, count, static_cast<FILE*>(user)) * size;
     }
 
+    // Set by stopAll; checked from curl's progress callback, which runs about once a second even while waiting.
+    std::atomic<bool> stopping{false};
+
+    int onStopCheck(void*, curl_off_t, curl_off_t, curl_off_t, curl_off_t) { return stopping ? 1 : 0; }
+
     int onProgress(void* user, curl_off_t total, curl_off_t done, curl_off_t, curl_off_t)
     {
+        if (stopping)
+            return 1;
         const auto* progress = static_cast<const Progress*>(user);
         return (*progress)(uint64_t(done), uint64_t(total)) ? 0 : 1;
     }
@@ -64,6 +72,8 @@ namespace
         curl_easy_setopt(curl, CURLOPT_LOW_SPEED_LIMIT, 1L);
         curl_easy_setopt(curl, CURLOPT_LOW_SPEED_TIME, 30L);
         curl_easy_setopt(curl, CURLOPT_FAILONERROR, 0L);
+        curl_easy_setopt(curl, CURLOPT_NOPROGRESS, 0L);
+        curl_easy_setopt(curl, CURLOPT_XFERINFOFUNCTION, onStopCheck);
 #ifdef __SWITCH__
         // Mozilla's CA bundle from curl.se, shipped in the app's romfs.
         curl_easy_setopt(curl, CURLOPT_CAINFO, "romfs:/certs/cacert.pem");
@@ -93,6 +103,8 @@ namespace
 
 void init() { curl_global_init(CURL_GLOBAL_DEFAULT); }
 
+void stopAll() { stopping = true; }
+
 void cleanup() { curl_global_cleanup(); }
 
 Response get(const std::string& url, const std::vector<std::string>& headers)
@@ -120,8 +132,7 @@ Response download(const std::string& url, const std::filesystem::path& to, const
     CURL* curl = prepare(url, nullptr, response);
     curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, onFile);
     curl_easy_setopt(curl, CURLOPT_WRITEDATA, file);
-    curl_easy_setopt(curl, CURLOPT_NOPROGRESS, 0L);
-    curl_easy_setopt(curl, CURLOPT_XFERINFOFUNCTION, onProgress);
+    curl_easy_setopt(curl, CURLOPT_XFERINFOFUNCTION, onProgress); // over prepare's onStopCheck; it checks stopAll too
     curl_easy_setopt(curl, CURLOPT_XFERINFODATA, &progress);
     const CURLcode code = curl_easy_perform(curl);
     if (std::fclose(file) != 0 && code == CURLE_OK)

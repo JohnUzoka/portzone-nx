@@ -21,6 +21,9 @@ struct Response
 };
 
 void init();
+// At exit: every transfer, running or started later, ends within about a second ("cancelled").
+void stopAll();
+// After stopAll and once no thread uses curl (threads.hpp's stopBackground).
 void cleanup();
 
 Response get(const std::string& url, const std::vector<std::string>& headers = {});
