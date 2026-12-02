@@ -1,5 +1,6 @@
 #include "github.hpp"
 
+#include <algorithm>
 #include <ctime>
 #include <map>
 #include <mutex>
@@ -92,10 +93,22 @@ Releases fetchReleases(const std::string& repoUrl, bool fresh)
     {
         for (const auto& item : nlohmann::json::parse(response.body))
             add(item);
-        // GitHub's list sometimes comes back empty for a repository that has a release; its latest one still answers.
-        if (result.releases.empty())
+        // GitHub's list can lag behind its newest release (empty for a repository with one release, or missing a
+        // release published minutes ago) while /releases/latest already answers with it. Asked when the list is
+        // empty, and for fresh lists (PortZone's own update check), where the newest release is the point.
+        if (fresh || result.releases.empty())
             if (const auto latest = http::get(api + "/releases/latest", API_HEADERS); latest.ok())
-                add(nlohmann::json::parse(latest.body));
+            {
+                const auto item       = nlohmann::json::parse(latest.body);
+                const std::string tag = item.value("tag_name", "");
+                const bool listed     = std::any_of(result.releases.begin(), result.releases.end(),
+                    [&tag](const Release& release) { return release.tag == tag; });
+                if (!tag.empty() && !listed)
+                {
+                    add(item); // newer than everything the list has: first
+                    std::rotate(result.releases.rbegin(), result.releases.rbegin() + 1, result.releases.rend());
+                }
+            }
     }
     catch (const std::exception& e)
     {

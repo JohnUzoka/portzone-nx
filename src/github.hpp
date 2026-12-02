@@ -29,7 +29,8 @@ struct Releases
     std::string error;
 };
 
-// One GitHub API call per repository per session; later calls reuse it unless `fresh`.
+// One GitHub API call per repository per session; later calls reuse it unless `fresh`. A fresh list also asks for the
+// repository's latest release (a second call), which GitHub's list can be missing for a while after it is published.
 Releases fetchReleases(const std::string& repoUrl, bool fresh = false);
 
 struct Picked
