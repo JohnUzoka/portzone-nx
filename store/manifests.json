@@ -1090,7 +1090,6 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "The Xbox 360 version of Call of Duty: Advanced Warfare (2014), statically recompiled with XenonRecomp and drawn with Vulkan through Mesa's NVK: the campaign, multiplayer with bots and Exo Survival, online play through a relay shared with the Android and PC ports, and, with your title update and map packs, their maps and Exo Zombies. Needs your own Game Disc and Install Disc (USA/Europe) as .iso images; the game is built from them on a PC or online.",
-        "icon": "docs/images/icon.png",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -23371,6 +23370,7 @@
     "asura-nx": "https://cdn2.steamgriddb.com/icon/d1247a8f91c70206c37031f7f979d8a8.png",
     "atomic-bomberman": "https://cdn2.steamgriddb.com/icon/6d1c762d9c16395a7e258d098091ee00.png",
     "avp-gold-nx-modern": "https://cdn2.steamgriddb.com/icon/cf13d0708d43d18fdba8f98bfc6ab42b.png",
+    "aw-nx": "https://cdn2.steamgriddb.com/icon/3a949b73791f1930f6178c6432cc9931.png",
     "babel-recomp": "https://cdn2.steamgriddb.com/icon/c44cc3a1dafb37ba0bec93b81ee3796a.png",
     "battleblockrecomp-nx": "https://cdn2.steamgriddb.com/icon/cc6259186164ddfe838f0de7b64a922b.png",
     "battleship-switch": "https://cdn2.steamgriddb.com/icon/9b698eb3105bd82528f23d0c92dedfc0.png",
