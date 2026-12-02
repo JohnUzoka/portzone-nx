@@ -22,8 +22,18 @@ struct PortState
 
 PortState portState(const Port& port);
 
-// The ids of `ports` that are installed (portState's `installed`), cheaply: one listing of PortZone's install records
-// and a check for each port with a portzone.json, instead of portState's reads for every port.
+// What installedIds needs of a port: cheap to copy to another thread, unlike a Port with its install file.
+struct InstallProbe
+{
+    std::string id;
+    std::string binary; // the install file's install.binary; "" without an install file
+};
+std::vector<InstallProbe> installProbes(const std::vector<Port>& ports);
+
+// The ids of the ports that are installed (portState's `installed`), cheaply: one listing of PortZone's install
+// records and an SD check for each port with an install file, instead of portState's reads for every port. Still
+// one check per port: hundreds on the Switch's SD card, so off the UI thread where it repeats.
+std::set<std::string> installedIds(const std::vector<InstallProbe>& probes);
 std::set<std::string> installedIds(const std::vector<Port>& ports);
 
 // One line for lists: "Ready to play", "Installed · files missing", ...

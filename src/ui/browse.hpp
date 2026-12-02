@@ -1,6 +1,8 @@
 #pragma once
 
 #include <chrono>
+#include <optional>
+#include <set>
 #include <string>
 #include <vector>
 
@@ -92,6 +94,9 @@ class BrowseView : public brls::Box
     std::vector<PortCard*> cards;     // every card built, in order (the views belong to `list`)
     unsigned generation = 0;          // bumped when the list is rebuilt: states read for the old one are dropped
     std::chrono::steady_clock::time_point statesRead; // when the cards' states were last read
+    // Installed only: the installed ports as last checked in the background (willAppear); wanted() checks itself,
+    // on the UI thread, only before the first check is in.
+    std::optional<std::set<std::string>> installedNow;
     AliveFlag alive             = std::make_shared<bool>(true);
 };
 

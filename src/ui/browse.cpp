@@ -240,8 +240,22 @@ void BrowseView::willAppear(bool resetState)
     rebuild(banner, filtersButton, [this](brls::Box*) { fillBanner(); });
     if (!refreshDue(statesRead))
         return;
-    if (installedOnly && wanted() != shown)
-        apply(); // something was installed or removed
+    if (installedOnly)
+    {
+        // Hundreds of SD card checks: in the background, or moving through the sidebar stalls on this tab.
+        using Ids = std::shared_ptr<std::set<std::string>>;
+        ui::background<Ids>(alive,
+            [probes = installProbes(Catalog::get().ports)] {
+                return std::make_shared<std::set<std::string>>(installedIds(probes));
+            },
+            [this](Ids found) {
+                installedNow = std::move(*found);
+                if (wanted() != shown)
+                    apply(); // something was installed or removed
+                else
+                    readStates(0);
+            });
+    }
     else
         readStates(0);
 }
@@ -412,7 +426,9 @@ std::vector<std::string> BrowseView::wanted() const
 {
     // The catalog is already A-Z by title.
     const std::string query = lower(search);
-    const std::set<std::string> installed = installedOnly ? installedIds(Catalog::get().ports) : std::set<std::string>();
+    const std::set<std::string> installed = !installedOnly ? std::set<std::string>() :
+        installedNow                                       ? *installedNow :
+                                                             installedIds(Catalog::get().ports);
     std::vector<const Port*> ports;
     for (const auto& port : Catalog::get().ports)
         if (matches(port, filter) && (systemFilter.empty() || port.originalPlatform() == systemFilter) &&

@@ -23,7 +23,16 @@ PortState portState(const Port& port)
     return state;
 }
 
-std::set<std::string> installedIds(const std::vector<Port>& ports)
+std::vector<InstallProbe> installProbes(const std::vector<Port>& ports)
+{
+    std::vector<InstallProbe> probes;
+    probes.reserve(ports.size());
+    for (const Port& port : ports)
+        probes.push_back({ port.info.id, port.manifest ? port.manifest->binary : std::string() });
+    return probes;
+}
+
+std::set<std::string> installedIds(const std::vector<InstallProbe>& probes)
 {
     // installed/<id>.json, one per port PortZone installed (installer.cpp's recordPath).
     std::set<std::string> recorded;
@@ -33,14 +42,16 @@ std::set<std::string> installedIds(const std::vector<Port>& ports)
             recorded.insert(it->path().stem().string());
 
     std::set<std::string> out;
-    for (const Port& port : ports)
+    for (const InstallProbe& probe : probes)
     {
         std::error_code existsError;
-        if (port.manifest ? fs::exists(sdPath(port.manifest->binary), existsError) : recorded.count(port.info.id) > 0)
-            out.insert(port.info.id);
+        if (!probe.binary.empty() ? fs::exists(sdPath(probe.binary), existsError) : recorded.count(probe.id) > 0)
+            out.insert(probe.id);
     }
     return out;
 }
+
+std::set<std::string> installedIds(const std::vector<Port>& ports) { return installedIds(installProbes(ports)); }
 
 bool stateGood(const Port& port, const PortState& state)
 {
