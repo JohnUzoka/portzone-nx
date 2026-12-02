@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Horizon, Minecraft: Java Edition rewritten from scratch in Rust, ported to Switch, with splitscreen, Microsoft sign-in and in-game updates. Needs your own Minecraft: Java Edition, prepared on a PC.",
-  "icon": "docs/media/icon-256.png",
+  "icon": "docs/media/brand/icon-1024.png",
   "platform": {
     "original": "PC",
     "runs_on": [
