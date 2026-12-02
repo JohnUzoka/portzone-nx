@@ -225,21 +225,17 @@ namespace
         box->addView(textRow("portzone/home/sgdb_credit"_i18n, 18, mutedColor()));
         if (!config().draftsDir.empty())
             box->addView(textRow(brls::getStr("portzone/home/drafts", config().draftsDir.string())));
-        // Only the ports with something to say: a portzone.json, or one that couldn't be used. A row for each of the
-        // hundreds of others would make this tab slow to open and long to scroll.
+        // The count, then only the install files that couldn't be used. A row for every port with one (hundreds) made
+        // this tab, rebuilt each time the sidebar reaches it, slow to open and to leave.
         size_t withManifest = 0;
         for (const auto& port : Catalog::get().ports)
             withManifest += port.manifest ? 1 : 0;
         box->addView(header("portzone/home/ports"_i18n,
             brls::getStr("portzone/home/ports_summary", withManifest, Catalog::get().ports.size())));
         for (const auto& port : Catalog::get().ports)
-        {
-            if (!port.manifest && port.manifestError.empty())
-                continue;
-            const std::string source = port.manifest ? sectionName(port.section()) : port.manifestError;
-            box->addView(textRow(brls::getStr("portzone/home/port_line", port.info.title, source), 18,
-                port.manifestError.empty() ? mutedColor() : badColor()));
-        }
+            if (!port.manifestError.empty())
+                box->addView(textRow(brls::getStr("portzone/home/port_line", port.info.title, port.manifestError), 18,
+                    badColor()));
         frame->setContentView(box);
         return frame;
     }
