@@ -313,7 +313,7 @@
       "asset": "aw-nx.nro",
       "target": "sdmc:/switch/aw-nx",
       "marker": "sdmc:/switch/aw-nx/aw-nx.nro",
-      "icon": "https://raw.githubusercontent.com/yassinsolim/aw-nx/HEAD/docs/images/icon.png"
+      "icon": "https://github.com/yassinsolim.png?size=256"
     },
     {
       "name": "babel-recomp",

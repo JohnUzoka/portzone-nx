@@ -188,6 +188,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/cf13d0708d43d18fdba8f98bfc6ab42b.png",
     "candidates": []
   },
+  "aw-nx": {
+    "status": "auto",
+    "game": 1975,
+    "name": "Call of Duty: Advanced Warfare",
+    "icon": "https://cdn2.steamgriddb.com/icon/3a949b73791f1930f6178c6432cc9931.png",
+    "candidates": []
+  },
   "babel-recomp": {
     "status": "auto",
     "game": 36661,
