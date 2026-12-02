@@ -2128,7 +2128,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/horizon/horizon.nro",
-      "icon": "https://raw.githubusercontent.com/JohnUzoka/horizon-nx/HEAD/docs/media/icon-256.png"
+      "icon": "https://raw.githubusercontent.com/JohnUzoka/horizon-nx/HEAD/docs/media/brand/icon-1024.png"
     },
     {
       "name": "hp2_switch",
