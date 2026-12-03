@@ -322,6 +322,12 @@ class SteamGridDB:
             query["mimes"] = mime
         return self._api(f"/icons/game/{game}?{urllib.parse.urlencode(query)}") or []
 
+    def square_grids(self, game):
+        """The game's static square covers (512x512, 1024x1024), PNG or JPEG: for games with no icon."""
+        query = {"dimensions": "512x512,1024x1024", "mimes": ",".join(ICON_MIMES), "types": "static",
+                 "nsfw": "false", "humor": "false", "epilepsy": "false"}
+        return self._api(f"/grids/game/{game}?{urllib.parse.urlencode(query)}") or []
+
     def size(self, url):
         """Content-Length of an image, or None when the CDN doesn't say or doesn't have it."""
         try:
@@ -496,18 +502,28 @@ def match_game(sgdb, port):
 
 def pick_icon(sgdb, game):
     """The game's best static icon: HTTPS, square-ish, at most 1 MiB; PNG before JPEG; square, then 256-512 px,
-    then highest score. None when there is none."""
+    then highest score. Without one, its best square cover (SteamGridDB's 512x512 and 1024x1024 grids), many games
+    having covers but no icon. None when there is neither."""
+    def first_small(images):
+        for image in images[:10]:
+            size = sgdb.size(image["url"])
+            if size is not None and size <= ICON_MAX_BYTES:
+                return image["url"]
+        return None
+
     for mime in ICON_MIMES:
         icons = [i for i in sgdb.icons(game, mime)
                  if i.get("mime") == mime and str(i.get("url", "")).startswith("https://")
                  and i.get("width") and i.get("height") and 0.8 <= i["width"] / i["height"] <= 1.25]
         icons.sort(key=lambda i: (i["width"] != i["height"], not 256 <= max(i["width"], i["height"]) <= 512,
                                   -(i.get("score") or 0)))
-        for icon in icons[:10]:
-            size = sgdb.size(icon["url"])
-            if size is not None and size <= ICON_MAX_BYTES:
-                return icon["url"]
-    return None
+        if found := first_small(icons):
+            return found
+    grids = [g for g in sgdb.square_grids(game)
+             if g.get("mime") in ICON_MIMES and str(g.get("url", "")).startswith("https://")
+             and g.get("width") and g.get("width") == g.get("height")]
+    grids.sort(key=lambda g: (g["width"] != 512, -(g.get("score") or 0)))
+    return first_small(grids)
 
 
 def art_entry(sgdb, port, entry):
