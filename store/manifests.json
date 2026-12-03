@@ -7030,7 +7030,8 @@
           "On a PC, open https://stevensnd.github.io/Gears-NX/ in a browser.",
           "Choose your disc (a disc image .iso or the extracted folder with default.xex and WarGame) and title update 5 (the TU_ package), and make the package.",
           "Extract the downloaded zip to the root of the SD card. It makes switch/gears-nx/.",
-          "Start gears-nx.nro with full memory, from a forwarder set to a 39-bit address space."
+          "Start gears-nx.nro with full memory, from a forwarder set to a 39-bit address space.",
+          "To update, make the update package on the installer page and extract it over switch/gears-nx/. The .nro on the releases page doesn't run on its own: it needs the shaders the installer makes for that build, so PortZone doesn't install it."
         ]
       }
     },
