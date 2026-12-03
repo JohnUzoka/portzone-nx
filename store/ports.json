@@ -1173,6 +1173,16 @@
       }
     },
     {
+      "id": "dmc_devil",
+      "url": "https://github.com/BanhMi93P/dmc_devil-nx",
+      "title": "DmC: Devil May Cry",
+      "author": "BanhMi93P",
+      "description": "DmC: Devil May Cry, the Xbox 360 version, statically recompiled to run natively on Switch. Needs your own Xbox 360 game files and its Title Update 1 package.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "doa2u-nx",
       "url": "https://github.com/toniisound/doa2u-nx",
       "title": "Dead or Alive 2 Ultimate",
@@ -2083,6 +2093,16 @@
       }
     },
     {
+      "id": "itc-nx",
+      "url": "https://github.com/EN07Z/itc-nx",
+      "title": "Import Tuner Challenge",
+      "author": "EN07Z",
+      "description": "Import Tuner Challenge (Xbox 360), statically recompiled to run natively on Switch. Needs your own Xbox 360 disc image (.iso) or extracted disc, converted on a PC.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "jak-project-switch",
       "url": "https://github.com/fildicio/jak-project-switch",
       "title": "Jak and Daxter Trilogy",
@@ -2426,6 +2446,16 @@
         "runs_on": [
           "switch2"
         ]
+      }
+    },
+    {
+      "id": "lp3-nx",
+      "url": "https://github.com/ramonDias07/LP3-nx",
+      "title": "Lost Planet 3",
+      "author": "ramonDias07",
+      "description": "Lost Planet 3 (Xbox 360), statically recompiled to run natively on Switch. Needs your own Xbox 360 disc image (.iso, no title update), converted with a Windows PC tool.",
+      "platform": {
+        "original": "Xbox 360"
       }
     },
     {
@@ -2894,6 +2924,16 @@
       "title": "Call of Duty: Modern Warfare 2",
       "author": "kyokoxdev",
       "description": "Call of Duty: Modern Warfare 2, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
+      "id": "mw3-nx",
+      "url": "https://github.com/BanhMi93P/mw3-nx",
+      "title": "Call of Duty: Modern Warfare 3",
+      "author": "BanhMi93P",
+      "description": "Call of Duty: Modern Warfare 3, the Xbox 360 version, statically recompiled to run natively on Switch, with Singleplayer, Spec Ops and offline Multiplayer with bots. Needs your own Xbox 360 game files from the USA/Europe release and its Title Update 24 package.",
       "platform": {
         "original": "Xbox 360"
       }
@@ -3472,6 +3512,16 @@
       }
     },
     {
+      "id": "pgr3-nx",
+      "url": "https://github.com/ChanseyIsTheBest/pgr3-nx",
+      "title": "Project Gotham Racing 3",
+      "author": "ChanseyIsTheBest",
+      "description": "Project Gotham Racing 3 (Xbox 360), statically recompiled to run natively on Switch, with Geometry Wars: Retro Evolved. Needs your own PAL Xbox 360 disc and Title Update #5, converted on a PC.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "phigros_nx",
       "url": "https://github.com/ChanseyIsTheBest/phigros_nx",
       "title": "Phigros",
@@ -3830,6 +3880,16 @@
       "title": "Banjo-Kazooie: Nuts & Bolts",
       "author": "ChanseyIsTheBest",
       "description": "Banjo-Kazooie: Nuts & Bolts, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
+      "id": "reoblivion",
+      "url": "https://github.com/nxoblivion/NXOblivion",
+      "title": "The Elder Scrolls IV: Oblivion",
+      "author": "nxoblivion",
+      "description": "The Elder Scrolls IV: Oblivion (Xbox 360), statically recompiled and built on your PC by its Windows installer. Needs your own Xbox 360 disc of the original release (not the Game of the Year Edition), as a disc image (.iso) or its files.",
       "platform": {
         "original": "Xbox 360"
       }
@@ -4251,6 +4311,16 @@
       "title": "Skate 3 Rust Engine",
       "author": "JohnUzoka",
       "description": "Skate 3 Rust Engine, a Rust and Bevy skating game built from years of Skate 3 reverse-engineering research, ported to Switch with bevy-horizon, with in-game updates. Needs your own Skate 3 Xbox 360 disc, set up by the PC version."
+    },
+    {
+      "id": "sleeping_dogs-nx",
+      "url": "https://github.com/BanhMi93P/sleeping-dogs-nx",
+      "title": "Sleeping Dogs",
+      "author": "BanhMi93P",
+      "description": "Sleeping Dogs, the Xbox 360 version, statically recompiled to run natively on Switch. Needs your own Xbox 360 game files and its Title Update 1 package.",
+      "platform": {
+        "original": "Xbox 360"
+      }
     },
     {
       "id": "slither_nx",
@@ -4817,6 +4887,16 @@
       "description": "Tekken 3, the PlayStation version, ported to Switch. Needs your own copy of the PlayStation game; its README says which files.",
       "platform": {
         "original": "PlayStation"
+      }
+    },
+    {
+      "id": "tekken6-nx",
+      "url": "https://github.com/xsaja/tekken6-nx",
+      "title": "Tekken 6",
+      "author": "xsaja",
+      "description": "Tekken 6 (Xbox 360), statically recompiled to run natively on Switch. Needs your own European Xbox 360 disc (Rev 1), converted on a PC.",
+      "platform": {
+        "original": "Xbox 360"
       }
     },
     {
