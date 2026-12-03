@@ -16244,6 +16244,97 @@
         ]
       }
     },
+    "reoblivion": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "The Elder Scrolls IV: Oblivion (Xbox 360), statically recompiled and built on your PC by its Windows installer. Needs your own Xbox 360 disc of the original release (not the Game of the Year Edition), as a disc image (.iso) or its files.",
+        "platform": {
+          "original": "Xbox 360",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "release": {
+          "prerelease": true
+        },
+        "install": {
+          "binary": "sdmc:/switch/reoblivion/reoblivion.nro"
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Don't start it from the Album: it gives homebrew too little memory.",
+            "The frame cap is 30 by default; oblivion_renut_frame_cap = 60.0 in switch/reoblivion/oblivion.toml lifts it.",
+            "L+R+Up hides or shows the FPS counter.",
+            "Shaders the installer did not compile in advance are compiled the first time they are needed."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/",
+          "inputs": [
+            {
+              "id": "build",
+              "label": "What OblivionNX-Installer.exe builds and installs from your Xbox 360 disc (original release, title ID 425307D1)",
+              "options": [
+                {
+                  "label": "The installer's switch and oblivion folders",
+                  "files": [
+                    {
+                      "path": "switch/reoblivion/reoblivion.nro",
+                      "note": "The game, built on your PC"
+                    },
+                    {
+                      "path": "switch/reoblivion/deko3d_glsl.bin",
+                      "note": "The game's shaders, translated on your PC"
+                    },
+                    {
+                      "path": "oblivion/assets/",
+                      "markers": [
+                        "default.xex",
+                        "Oblivion.ini",
+                        "data/",
+                        "Data2/"
+                      ],
+                      "note": "Your game files, copied by the installer"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "The Windows installer checks your disc's default.xex, then translates and compiles the game code and its shaders on your PC (a few minutes, about 3 GB of disk) and installs the result with your game files.",
+            "tool": {
+              "name": "NXOblivion installer",
+              "url": "https://github.com/nxoblivion/NXOblivion/releases"
+            }
+          },
+          "generated": [
+            {
+              "path": "switch/reoblivion/deko3d_shaders.bin",
+              "note": "The shaders compiled for the Switch GPU; the console adds to it"
+            },
+            {
+              "path": "switch/reoblivion/oblivion.toml",
+              "note": "Settings, written by the game when missing"
+            },
+            {
+              "path": "switch/reoblivion/logs/",
+              "note": "Logs; attach them to bug reports"
+            }
+          ]
+        },
+        "steps": [
+          "On a Windows 10/11 PC (64-bit), download NXOblivion-<version>-installer.zip from the releases, unpack it and keep the folder together.",
+          "Start OblivionNX-Installer.exe and pick your disc image (.iso) or its extracted files (default.xex, Oblivion.ini, data, Data2). Only the original Xbox 360 release works; the installer checks it.",
+          "Build, then Install to the SD card's drive, or over USB with DBI's MTP responder. Installing to a folder, copy its switch and oblivion folders to the root of the SD card.",
+          "Start NXOblivion with full memory: hold R while starting any game until the Homebrew Menu appears."
+        ]
+      }
+    },
     "resident-code-veronica-nx-port": {
       "source": "store draft",
       "portzone": {
@@ -23435,6 +23526,7 @@
     "dkc2recomp-nx": "https://cdn2.steamgriddb.com/icon/cb2b01a7f6fb5da3ed42be4fcf80e4be.png",
     "dkc2recomp-switch": "https://cdn2.steamgriddb.com/icon/418c7ad085b6351c0722fc254bd6fd93.png",
     "dkc3recomp-nx": "https://cdn2.steamgriddb.com/icon/418c7ad085b6351c0722fc254bd6fd93.png",
+    "dmc_devil": "https://cdn2.steamgriddb.com/icon/4671aeaf49c792689533b00664a5c3ef.png",
     "doa2u-nx": "https://cdn2.steamgriddb.com/icon/2c11a011210e0b1ccfa7db763c716960.png",
     "doa3-nx": "https://cdn2.steamgriddb.com/icon/8eb6146109901d8476f13b19f5706203.png",
     "docklight": "https://cdn2.steamgriddb.com/icon/d2d5ed7eddb632adc3d91b947834aeac.png",
@@ -23501,6 +23593,7 @@
     "iceage2-sw": "https://cdn2.steamgriddb.com/icon/8c05cf5bf084d8a1908738d8f5f6bad7.png",
     "infinityblade_nx": "https://cdn2.steamgriddb.com/icon/41a4930d64c23bbfd176830081da1f41.png",
     "isaac-switch-native": "https://cdn2.steamgriddb.com/icon/b790198028e7b75cde4173bc1c825c64.png",
+    "itc-nx": "https://cdn2.steamgriddb.com/icon/7bc39d4937be0ebfc5f1b917c62a458b.png",
     "jak-project-switch": "https://cdn2.steamgriddb.com/icon/7278d0d386dcc62e9c1bd86449fd41de.png",
     "jak-project-switch2": "https://cdn2.steamgriddb.com/icon/7278d0d386dcc62e9c1bd86449fd41de.png",
     "jazz2": "https://cdn2.steamgriddb.com/icon/8a0eb8d491d2ba09e7f6cf8b33eca257.png",
@@ -23527,6 +23620,7 @@
     "los1-nx": "https://cdn2.steamgriddb.com/icon/5a6a3585884802546d5c8d4d8cbd7739.png",
     "lostodysseyrecomp": "https://cdn2.steamgriddb.com/icon/26a018f2968dbe32e887d311e62ec83e.png",
     "lostodysseyrecomp-switch2": "https://cdn2.steamgriddb.com/icon/26a018f2968dbe32e887d311e62ec83e.png",
+    "lp3-nx": "https://cdn2.steamgriddb.com/icon/630b6159ab1a4be8b302739904f8beff.png",
     "lswtcs_nx": "https://cdn2.steamgriddb.com/icon/ce7715383bc3db796cdd375c1c4d2a13.png",
     "lswtcs_nx-switch2": "https://cdn2.steamgriddb.com/icon/ce7715383bc3db796cdd375c1c4d2a13.png",
     "lswtfa_nx": "https://cdn2.steamgriddb.com/icon/e317f8e550a112aa3947547bc7c83fa9.png",
@@ -23569,6 +23663,7 @@
     "msr-nx": "https://cdn2.steamgriddb.com/icon/a3ab4ff8fa4deed2e3bae3a5077675f0.png",
     "mvp-nx": "https://cdn2.steamgriddb.com/icon/6753aa5dd1f979351e5cb7f6db6c7b5b.png",
     "mw2nx": "https://cdn2.steamgriddb.com/icon/665eaec789085e82f89b03c310430355.png",
+    "mw3-nx": "https://cdn2.steamgriddb.com/icon/1ccfe2c0b2410701a7ea1f4f3d3e046c.png",
     "naruto-rise-of-a-ninja-nx": "https://cdn2.steamgriddb.com/icon/38ed4039c0b33e2ec51cc4579405d03e.png",
     "nbajam_nx": "https://cdn2.steamgriddb.com/icon/2469b65df41de51708518ffe8dc9c08b.png",
     "nearchuckle_nx": "https://cdn2.steamgriddb.com/icon/86158a6b3924670a32dad65bbc41bd95.png",
@@ -23616,6 +23711,7 @@
     "partyboard-nx": "https://cdn2.steamgriddb.com/icon/3e60e09c222f206c725385f53d7e567c.png",
     "perfect_dark-switch2": "https://cdn2.steamgriddb.com/icon/e1053e26abd1df9918c6d29040fa6e60.png",
     "pewdiepie_nx": "https://cdn2.steamgriddb.com/icon/57fb60bd7737412b1e8f63c3447dfc54.png",
+    "pgr3-nx": "https://cdn2.steamgriddb.com/icon/9e2b4dcbb16f06136b8121ba68c237b5.png",
     "pokemmo-nx": "https://cdn2.steamgriddb.com/icon/ffc58105bf6f8a91aba0fa2d99e6f106.png",
     "pou_nx": "https://cdn2.steamgriddb.com/icon/56138186020206c2b1d99be41c8dc9b8.png",
     "project-dam-nx": "https://cdn2.steamgriddb.com/icon/c967fb654df41177901d1f5f135bf9e6.png",
@@ -23641,6 +23737,7 @@
     "redriver2-switch": "https://cdn2.steamgriddb.com/icon/68e5aed89d5b0902a3b88078268bc9b8.png",
     "reflex909-2ship2harkinian-switch": "https://cdn2.steamgriddb.com/icon/4e0928de075538c593fbdabb0c5ef2c3.png",
     "rehatched-nx": "https://cdn2.steamgriddb.com/icon/d576556711ce6a6cf8bb14f698ef66d4.png",
+    "reoblivion": "https://cdn2.steamgriddb.com/icon/beb22abb9ec56c0cf7ec7d811dd91a56.png",
     "resident-code-veronica-nx-port": "https://cdn2.steamgriddb.com/icon/619427579e7b067421f6aa89d4a8990c.png",
     "ristar_nx": "https://cdn2.steamgriddb.com/icon/f3971ac4ef3eb040dadaeed846ac6b4e.png",
     "rondo-nx": "https://cdn2.steamgriddb.com/icon/6a1249dfc7679f6c64c937d9c8432874.png",
@@ -23677,6 +23774,7 @@
     "sims3-nx": "https://cdn2.steamgriddb.com/icon/cd18a8e0f4ac598650630bec7152d9ef.png",
     "singularity-nx": "https://cdn2.steamgriddb.com/icon/ea415b5f7047769aac77f70df7226a85.png",
     "skate3rust": "https://cdn2.steamgriddb.com/icon/f8dfa1bc1dfc7fe4bbd53f1aeb099deb.png",
+    "sleeping_dogs-nx": "https://cdn2.steamgriddb.com/icon/d2e353dae1f2806edac299d7874eceb5.png",
     "slither_nx": "https://cdn2.steamgriddb.com/icon/6106c564e568969d698ddd9c43632195.png",
     "sm127_nx": "https://cdn2.steamgriddb.com/icon/0f132d56f03842186821ce5d5fd63cb7.png",
     "sm63redux_nx": "https://cdn2.steamgriddb.com/icon/ba2cec26293a1db3489823447cd00914.png",
@@ -23719,6 +23817,7 @@
     "teenyfigure_nx": "https://cdn2.steamgriddb.com/icon/35675fd71a153bf3baab29b904e525c8.png",
     "teenytitans_nx": "https://cdn2.steamgriddb.com/icon/00650747d878eecae4d468a880de38b2.png",
     "tekken3-nx": "https://cdn2.steamgriddb.com/icon/07ac249c38dbc96a98836118f6b5ae57.png",
+    "tekken6-nx": "https://cdn2.steamgriddb.com/icon/649c73a98a5b1f897c05b5f18593354d.png",
     "terraria": "https://cdn2.steamgriddb.com/icon/912b92ae7dbedd0344a6580a7b90efc6.png",
     "tf2_nx": "https://cdn2.steamgriddb.com/icon/95a9c1ab8cfc34b99f4a66da707e504f.png",
     "th06-switch": "https://cdn2.steamgriddb.com/icon/c678aec6e828c899b32a099c14ee882c.png",
