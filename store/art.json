@@ -759,7 +759,7 @@
     "status": "auto",
     "game": 5444545,
     "name": "DevilutionX",
-    "icon": null,
+    "icon": "https://cdn2.steamgriddb.com/grid/f32d2f3429b281c6b407409fc81ec057.png",
     "candidates": []
   },
   "dishonored-nx": {
@@ -1774,7 +1774,7 @@
     "status": "auto",
     "game": 17353,
     "name": "McOsu",
-    "icon": null,
+    "icon": "https://cdn2.steamgriddb.com/grid/968b56a449fa839704ee6f06083ce215.jpg",
     "candidates": []
   },
   "medabots-nx": {
@@ -2138,7 +2138,7 @@
     "status": "auto",
     "game": 37411,
     "name": "Black & White",
-    "icon": null,
+    "icon": "https://cdn2.steamgriddb.com/grid/02826839d3ba0147c556e72553e00785.png",
     "candidates": []
   },
   "openblops-nx": {
@@ -2222,7 +2222,7 @@
     "status": "auto",
     "game": 2048,
     "name": "Starbound",
-    "icon": null,
+    "icon": "https://cdn2.steamgriddb.com/grid/d778132dac0481009b6e952e81d16be8.png",
     "candidates": []
   },
   "osmos_nx": {
@@ -3125,7 +3125,7 @@
     "status": "reviewed",
     "game": 36754,
     "name": "StarCraft 64",
-    "icon": null,
+    "icon": "https://cdn2.steamgriddb.com/grid/fee79fbfc607384445488460f044cca6.jpg",
     "candidates": []
   },
   "starfox-enhanced": {
@@ -3433,7 +3433,7 @@
     "status": "reviewed",
     "game": 36754,
     "name": "StarCraft 64",
-    "icon": null,
+    "icon": "https://cdn2.steamgriddb.com/grid/fee79fbfc607384445488460f044cca6.jpg",
     "candidates": []
   },
   "thwww-switch": {
@@ -3587,7 +3587,7 @@
     "status": "auto",
     "game": 5296922,
     "name": "Very Little Nightmares",
-    "icon": null,
+    "icon": "https://cdn2.steamgriddb.com/grid/2ccba500ed5c6a1de7a368f27e54b1b4.jpg",
     "candidates": []
   },
   "vovochka": {
@@ -3685,7 +3685,7 @@
     "status": "auto",
     "game": 2048,
     "name": "Starbound",
-    "icon": null,
+    "icon": "https://cdn2.steamgriddb.com/grid/d778132dac0481009b6e952e81d16be8.png",
     "candidates": []
   },
   "ys1x_nx": {
