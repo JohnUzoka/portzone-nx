@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Elder Scrolls IV: Oblivion (Xbox 360), statically recompiled and built on your PC by its Windows installer. Needs your own Xbox 360 disc of the original release (not the Game of the Year Edition), as a disc image (.iso) or its files.",
+  "platform": { "original": "Xbox 360", "runs_on": ["switch"] },
+  "release": { "prerelease": true },
+  "install": {
+    "binary": "sdmc:/switch/reoblivion/reoblivion.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Don't start it from the Album: it gives homebrew too little memory.",
+      "The frame cap is 30 by default; oblivion_renut_frame_cap = 60.0 in switch/reoblivion/oblivion.toml lifts it.",
+      "L+R+Up hides or shows the FPS counter.",
+      "Shaders the installer did not compile in advance are compiled the first time they are needed."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/",
+    "inputs": [
+      {
+        "id": "build",
+        "label": "What OblivionNX-Installer.exe builds and installs from your Xbox 360 disc (original release, title ID 425307D1)",
+        "options": [
+          {
+            "label": "The installer's switch and oblivion folders",
+            "files": [
+              { "path": "switch/reoblivion/reoblivion.nro", "note": "The game, built on your PC" },
+              { "path": "switch/reoblivion/deko3d_glsl.bin", "note": "The game's shaders, translated on your PC" },
+              {
+                "path": "oblivion/assets/",
+                "markers": ["default.xex", "Oblivion.ini", "data/", "Data2/"],
+                "note": "Your game files, copied by the installer"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The Windows installer checks your disc's default.xex, then translates and compiles the game code and its shaders on your PC (a few minutes, about 3 GB of disk) and installs the result with your game files.",
+      "tool": { "name": "NXOblivion installer", "url": "https://github.com/nxoblivion/NXOblivion/releases" }
+    },
+    "generated": [
+      { "path": "switch/reoblivion/deko3d_shaders.bin", "note": "The shaders compiled for the Switch GPU; the console adds to it" },
+      { "path": "switch/reoblivion/oblivion.toml", "note": "Settings, written by the game when missing" },
+      { "path": "switch/reoblivion/logs/", "note": "Logs; attach them to bug reports" }
+    ]
+  },
+  "steps": [
+    "On a Windows 10/11 PC (64-bit), download NXOblivion-<version>-installer.zip from the releases, unpack it and keep the folder together.",
+    "Start OblivionNX-Installer.exe and pick your disc image (.iso) or its extracted files (default.xex, Oblivion.ini, data, Data2). Only the original Xbox 360 release works; the installer checks it.",
+    "Build, then Install to the SD card's drive, or over USB with DBI's MTP responder. Installing to a folder, copy its switch and oblivion folders to the root of the SD card.",
+    "Start NXOblivion with full memory: hold R while starting any game until the Homebrew Menu appears."
+  ]
+}
