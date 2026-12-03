@@ -804,6 +804,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/418c7ad085b6351c0722fc254bd6fd93.png",
     "candidates": []
   },
+  "dmc_devil": {
+    "status": "auto",
+    "game": 2265,
+    "name": "DmC: Devil May Cry",
+    "icon": "https://cdn2.steamgriddb.com/icon/4671aeaf49c792689533b00664a5c3ef.png",
+    "candidates": []
+  },
   "doa2u-nx": {
     "status": "auto",
     "game": 5438133,
@@ -1413,6 +1420,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/b790198028e7b75cde4173bc1c825c64.png",
     "candidates": []
   },
+  "itc-nx": {
+    "status": "auto",
+    "game": 5376437,
+    "name": "Import Tuner Challenge",
+    "icon": "https://cdn2.steamgriddb.com/icon/7bc39d4937be0ebfc5f1b917c62a458b.png",
+    "candidates": []
+  },
   "jak-project-switch": {
     "status": "reviewed",
     "game": 5285926,
@@ -1649,6 +1663,13 @@
     "game": 36456,
     "name": "Lost Odyssey",
     "icon": "https://cdn2.steamgriddb.com/icon/26a018f2968dbe32e887d311e62ec83e.png",
+    "candidates": []
+  },
+  "lp3-nx": {
+    "status": "auto",
+    "game": 2419,
+    "name": "Lost Planet 3",
+    "icon": "https://cdn2.steamgriddb.com/icon/630b6159ab1a4be8b302739904f8beff.png",
     "candidates": []
   },
   "lswtcs_nx": {
@@ -1971,6 +1992,13 @@
     "game": 710,
     "name": "Call of Duty: Modern Warfare 2",
     "icon": "https://cdn2.steamgriddb.com/icon/665eaec789085e82f89b03c310430355.png",
+    "candidates": []
+  },
+  "mw3-nx": {
+    "status": "auto",
+    "game": 10029,
+    "name": "Call of Duty: Modern Warfare 3",
+    "icon": "https://cdn2.steamgriddb.com/icon/1ccfe2c0b2410701a7ea1f4f3d3e046c.png",
     "candidates": []
   },
   "naruto-rise-of-a-ninja-nx": {
@@ -2372,6 +2400,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/57fb60bd7737412b1e8f63c3447dfc54.png",
     "candidates": []
   },
+  "pgr3-nx": {
+    "status": "auto",
+    "game": 5270687,
+    "name": "Project Gotham Racing 3",
+    "icon": "https://cdn2.steamgriddb.com/icon/9e2b4dcbb16f06136b8121ba68c237b5.png",
+    "candidates": []
+  },
   "phigros_nx": {
     "status": "auto",
     "game": 5468886,
@@ -2615,6 +2650,13 @@
     "game": 37213,
     "name": "Banjo-Kazooie: Nuts & Bolts",
     "icon": "https://cdn2.steamgriddb.com/icon/f88920d4589dae7abec2eb05fca153e3.png",
+    "candidates": []
+  },
+  "reoblivion": {
+    "status": "auto",
+    "game": 2331,
+    "name": "The Elder Scrolls IV: Oblivion ",
+    "icon": "https://cdn2.steamgriddb.com/icon/beb22abb9ec56c0cf7ec7d811dd91a56.png",
     "candidates": []
   },
   "resident-code-veronica-nx-port": {
@@ -2902,6 +2944,13 @@
     "game": 5249006,
     "name": "Skate 3",
     "icon": "https://cdn2.steamgriddb.com/icon/f8dfa1bc1dfc7fe4bbd53f1aeb099deb.png",
+    "candidates": []
+  },
+  "sleeping_dogs-nx": {
+    "status": "auto",
+    "game": 1767,
+    "name": "Sleeping Dogs",
+    "icon": "https://cdn2.steamgriddb.com/icon/d2e353dae1f2806edac299d7874eceb5.png",
     "candidates": []
   },
   "slither_nx": {
@@ -3287,6 +3336,13 @@
     "game": 34876,
     "name": "Tekken 3",
     "icon": "https://cdn2.steamgriddb.com/icon/07ac249c38dbc96a98836118f6b5ae57.png",
+    "candidates": []
+  },
+  "tekken6-nx": {
+    "status": "auto",
+    "game": 29851,
+    "name": "Tekken 6",
+    "icon": "https://cdn2.steamgriddb.com/icon/649c73a98a5b1f897c05b5f18593354d.png",
     "candidates": []
   },
   "terraria": {
