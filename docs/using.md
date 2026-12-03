@@ -65,6 +65,10 @@ When two ports want the same file, or two files fit one game (two `.3ds` dumps),
   back from a game's page tries again, at most every two minutes; a game's page that finds an update also marks it.
 - **Test builds**: a game whose repository has prereleases gets a **Test builds** switch on its page. On, Install,
   Update and the check use the newest release, prereleases included.
+- **The console's date**: downloads need it right. A date in the past (a reboot can reset it to January when the
+  console can't reach Nintendo's time servers) makes every website's certificate look not yet valid, so the store,
+  icons and updates fail. Browse and Installed then show a red banner with the console's date: set today's date in
+  System Settings > System > Date and Time.
 
 ## What PortZone does and doesn't touch
 

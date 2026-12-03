@@ -36,6 +36,8 @@
     "portzone_available": "PortZone {0} è disponibile",
     "you_have": "Hai la {0}. Scopri le novità e aggiorna in un solo passaggio.",
     "later": "Più tardi",
+    "clock_wrong": "La data della tua Switch è {0}. I download non riescono finché non è corretta.",
+    "clock_fix": "Con una data nel passato il certificato di ogni sito web non risulta ancora valido, quindi negozio, icone e aggiornamenti non si scaricano. Imposta la data di oggi in Impostazioni di sistema > Console > Data e ora, poi riapri PortZone.",
     "updates_one": "{0} gioco installato ha un aggiornamento",
     "updates_other": "{0} giochi installati hanno aggiornamenti",
     "open_to_update": "Apri un gioco per aggiornarlo.",

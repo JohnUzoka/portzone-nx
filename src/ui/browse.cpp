@@ -4,6 +4,7 @@
 #include <map>
 #include <set>
 
+#include "clock.hpp"
 #include "port_updates.hpp"
 #include "settings.hpp"
 #include "state.hpp"
@@ -164,6 +165,16 @@ BrowseView::BrowseView(bool installedOnly)
 
 void BrowseView::fillBanner()
 {
+    if (clockBehind())
+    {
+        auto* row = card(brls::Axis::COLUMN);
+        row->setMarginBottom(16);
+        row->setBorderColor(badColor());
+        row->setBorderThickness(2);
+        row->addView(textBlock(brls::getStr("portzone/browse/clock_wrong", consoleDate()), 20, badColor()));
+        row->addView(textBlock("portzone/browse/clock_fix"_i18n, 16, mutedColor()));
+        banner->addView(row);
+    }
     fillPortUpdates();
     const update::Status& status = update::current();
     if (installedOnly || !status.available || status.dismissed)

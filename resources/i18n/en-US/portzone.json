@@ -36,6 +36,8 @@
     "portzone_available": "PortZone {0} is available",
     "you_have": "You have {0}. See what's new, and update in one step.",
     "later": "Later",
+    "clock_wrong": "Your Switch's date is {0}. Downloads fail until it's set right.",
+    "clock_fix": "A date in the past makes every website's certificate look not yet valid, so the store, icons and updates can't download. Set today's date in System Settings > System > Date and Time, then open PortZone again.",
     "updates_one": "{0} installed game has an update",
     "updates_other": "{0} installed games have updates",
     "open_to_update": "Open a game to update it.",
