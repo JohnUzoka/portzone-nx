@@ -36,6 +36,8 @@
     "portzone_available": "PortZone {0}现已推出",
     "you_have": "当前版本为{0}。查看新内容，一步完成更新。",
     "later": "以后再说",
+    "clock_wrong": "你的Switch日期是{0}。在改正之前，下载都会失败。",
+    "clock_fix": "日期停在过去时，所有网站的证书都会被视为尚未生效，商店、图标和更新都无法下载。请在设置 > 主机 > 日期与时间中设为今天的日期，然后重新打开PortZone。",
     "updates_one": "{0}个已安装的游戏有更新",
     "updates_other": "{0}个已安装的游戏有更新",
     "open_to_update": "打开游戏即可更新。",
