@@ -2980,6 +2980,19 @@
       "icon": "https://raw.githubusercontent.com/ChanseyIsTheBest/mulmash_nx/HEAD/icon.jpg"
     },
     {
+      "name": "mw3-nx",
+      "title": "Call of Duty: Modern Warfare 3",
+      "author": "BanhMi93P",
+      "description": "Call of Duty: Modern Warfare 3, the Xbox 360 version, statically recompiled to run natively on Switch, with Singleplayer, Spec Ops and offline Multiplayer with bots. Needs your own Xbox 360 game files from the USA/Europe release and its Title Update 24 package.",
+      "details": "Call of Duty: Modern Warfare 3, the Xbox 360 version, statically recompiled to run natively on Switch, with Singleplayer, Spec Ops and offline Multiplayer with bots. Needs your own Xbox 360 game files from the USA/Europe release and its Title Update 24 package.\n\nInstall\n1. Copy your extracted Xbox 360 Call of Duty: Modern Warfare 3 (USA, Europe) game files (default.xex, default_mp.xex and the rest of the disc) into sdmc:/switch/mw3-nx/game/.\n2. Copy your Title Update 24 package (tu00000002_00000000) into sdmc:/switch/mw3-nx/Update/; it is required. Optional DLC packages go in sdmc:/switch/mw3-nx/dlc/.\n3. COD_MW3.nro is Singleplayer and Spec Ops; COD_MW3_MP.nro in the same folder is offline Multiplayer with bots.\n4. Start it with full memory: hold R while starting a game, then open it from the Homebrew Menu, or make a 39-bit forwarder with Sphaira.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
+      "url": "https://github.com/BanhMi93P/mw3-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/",
+      "marker": "sdmc:/switch/mw3-nx/COD_MW3.nro",
+      "icon": "https://github.com/BanhMi93P.png?size=256"
+    },
+    {
       "name": "naruto-rise-of-a-ninja-nx",
       "title": "Naruto: Rise of a Ninja",
       "author": "malinkin-s",

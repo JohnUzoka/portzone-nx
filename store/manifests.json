@@ -12253,6 +12253,37 @@
         ]
       }
     },
+    "mw3-nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "platform": {
+          "original": "Xbox 360",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/mw3-nx/COD_MW3.nro",
+          "steps": [
+            {
+              "asset": ".zip",
+              "unzip": "sdmc:/"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true
+        },
+        "steps": [
+          "Copy your extracted Xbox 360 Call of Duty: Modern Warfare 3 (USA, Europe) game files (default.xex, default_mp.xex and the rest of the disc) into sdmc:/switch/mw3-nx/game/.",
+          "Copy your Title Update 24 package (tu00000002_00000000) into sdmc:/switch/mw3-nx/Update/; it is required. Optional DLC packages go in sdmc:/switch/mw3-nx/dlc/.",
+          "COD_MW3.nro is Singleplayer and Spec Ops; COD_MW3_MP.nro in the same folder is offline Multiplayer with bots.",
+          "Start it with full memory: hold R while starting a game, then open it from the Homebrew Menu, or make a 39-bit forwarder with Sphaira."
+        ]
+      }
+    },
     "naruto-rise-of-a-ninja-nx": {
       "source": "store draft",
       "portzone": {
