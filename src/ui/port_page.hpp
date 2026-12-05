@@ -46,6 +46,8 @@ class PortActivity : public brls::Activity
 
     void install(InstallPlan plan);
     void confirmRemove();
+    void chooseLaunch();
+    void confirmLaunch(const std::string& path);
     void watch(std::shared_ptr<Job> job);
     void poll(std::shared_ptr<Job> watched);
 

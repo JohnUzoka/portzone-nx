@@ -38,12 +38,47 @@ find_package(Threads REQUIRED)
 
 file(GLOB_RECURSE APP_SRC ${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp)
 list(APPEND APP_SRC ${CMAKE_CURRENT_SOURCE_DIR}/third_party/miniz/miniz.c)
+# The forwarder embeds a real, locally built NSO/NPDM. Switch 2 and desktop never compile or link libnx code.
+if (PLATFORM_SWITCH AND NOT NINTENDO_SWITCH2)
+    enable_language(ASM)
+    set(PORTZONE_FORWARDER_DIR ${CMAKE_CURRENT_SOURCE_DIR}/third_party/forwarder)
+    set(PORTZONE_FORWARDER_EXEFS ${CMAKE_CURRENT_BINARY_DIR}/forwarder/exefs)
+    file(MAKE_DIRECTORY ${PORTZONE_FORWARDER_EXEFS})
+    find_program(PORTZONE_ELF2NSO NAMES elf2nso HINTS "${DEVKITPRO}/tools/bin")
+    find_program(PORTZONE_NPDMTOOL NAMES npdmtool HINTS "${DEVKITPRO}/tools/bin")
+    if (NOT PORTZONE_ELF2NSO OR NOT PORTZONE_NPDMTOOL)
+        message(FATAL_ERROR "Switch 1 forwarders require devkitPro elf2nso and npdmtool (switch-tools)")
+    endif ()
+    add_executable(portzone_hbl ${PORTZONE_FORWARDER_DIR}/main.c ${PORTZONE_FORWARDER_DIR}/trampoline.s)
+    set_target_properties(portzone_hbl PROPERTIES C_STANDARD 11 C_STANDARD_REQUIRED ON)
+    target_compile_definitions(portzone_hbl PRIVATE VERSION="245e6f3-portzone")
+    target_compile_options(portzone_hbl PRIVATE -ffunction-sections -fdata-sections)
+    target_link_options(portzone_hbl PRIVATE -Wl,--gc-sections -Wl,-wrap,exit)
+    target_link_libraries(portzone_hbl PRIVATE nx)
+    add_custom_command(OUTPUT ${PORTZONE_FORWARDER_EXEFS}/main
+        COMMAND ${PORTZONE_ELF2NSO} $<TARGET_FILE:portzone_hbl> ${PORTZONE_FORWARDER_EXEFS}/main
+        DEPENDS portzone_hbl VERBATIM)
+    add_custom_command(OUTPUT ${PORTZONE_FORWARDER_EXEFS}/main.npdm
+        COMMAND ${PORTZONE_NPDMTOOL} ${PORTZONE_FORWARDER_DIR}/hbl.json ${PORTZONE_FORWARDER_EXEFS}/main.npdm
+        DEPENDS ${PORTZONE_FORWARDER_DIR}/hbl.json VERBATIM)
+    configure_file(${PORTZONE_FORWARDER_DIR}/assets.S.in ${CMAKE_CURRENT_BINARY_DIR}/forwarder/assets.S @ONLY)
+    set_source_files_properties(${CMAKE_CURRENT_BINARY_DIR}/forwarder/assets.S PROPERTIES
+        OBJECT_DEPENDS "${PORTZONE_FORWARDER_EXEFS}/main;${PORTZONE_FORWARDER_EXEFS}/main.npdm")
+    add_custom_target(portzone_forwarder_assets DEPENDS ${PORTZONE_FORWARDER_EXEFS}/main ${PORTZONE_FORWARDER_EXEFS}/main.npdm)
+    list(APPEND APP_SRC ${CMAKE_CURRENT_BINARY_DIR}/forwarder/assets.S)
+else ()
+    list(FILTER APP_SRC EXCLUDE REGEX "/src/forwarder/")
+endif ()
 if (PLATFORM_SWITCH)
     list(APPEND APP_SRC ${BOREALIS_LIBRARY}/lib/platforms/switch/switch_wrapper.c)
 endif ()
 
 program_target(${PROJECT_NAME} "${APP_SRC}")
 set_target_properties(${PROJECT_NAME} PROPERTIES CXX_STANDARD 17 CXX_STANDARD_REQUIRED ON)
+if (PLATFORM_SWITCH AND NOT NINTENDO_SWITCH2)
+    add_dependencies(${PROJECT_NAME} portzone_forwarder_assets)
+    target_compile_definitions(${PROJECT_NAME} PRIVATE PORTZONE_SWITCH1_FORWARDER)
+endif ()
 
 target_compile_definitions(${PROJECT_NAME} PRIVATE
     PORTZONE_VERSION="${VERSION_MAJOR}.${VERSION_MINOR}.${VERSION_ALTER}"

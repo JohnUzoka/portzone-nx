@@ -42,6 +42,27 @@ NACP, and that the link map has libounce and OunceVK and nothing from libnx, Swi
 emulator runs kaiHEN homebrew, so whether it starts, draws and reaches the network is only known on a Switch 2
 (firmware 23.0.1 with kaiHEN). The .nro is about twice the Switch one (OunceVK is linked in statically).
 
+### HOME-menu forwarders
+
+Switch 1 builds compile the pinned loader sources in `third_party/forwarder/` to NSO and NPDM with devkitPro
+`elf2nso` and `npdmtool`, then embed them as assembler data. `src/forwarder/` builds the program/control/meta NCAs;
+`src/forwarder.cpp` performs SD-content installation, collision checks, NS registration and owned removal.
+`third_party/forwarder/NOTICE` records the Sphaira/nx-hbloader provenance and licenses. No `prod.keys` reader or
+general-purpose game installer is included. Switch 2 and desktop exclude the libnx backend.
+
+Ownership records in `config/portzone/forwarders/` are written and committed before storage mutation. Success is
+recorded only after content, metadata and HOME-menu registration; interrupted transactions remain recoverable.
+Removal verifies the recorded title/content IDs before deleting anything. Hardware proof must include creation,
+launch and removal of an isolated test title, not an existing user's shortcut.
+
+`launch::request` queues an NRO handoff; `main` calls `launch::finish` only after HTTP shutdown and worker joins.
+A failed join cancels the handoff. PortZone's update restart uses the same path. Launching does not grant another
+address space or CPU-core access; the UI warns about those inherited limits before closing the application.
+
+Run `scripts/check-achievements.sh` with the desktop build image available to check the real reader against an
+isolated temporary SD card: ID zero and integer boundaries, both unlock formats, all locale mappings and fallback
+text. The runner removes its fixtures and does not change the checkout or the user's SD files.
+
 ## Running on a PC
 
 In your browser, which works even when WSL cannot open Linux windows:

@@ -31,6 +31,28 @@ gamerscore and the day you unlocked it; without them, only how many you unlocked
 Japanese, Simplified Chinese; any other shows English). **Language** in About overrides it from the next start. Game
 titles and descriptions stay as their porters wrote them. The upload page follows the browser's language.
 
+## Launching and HOME-menu shortcuts
+
+**Launch** on an installed game's page hands its NRO to the homebrew loader and closes PortZone. If the package
+has several NROs (MW3's campaign and multiplayer, for example), choose which one to launch. A confirmation warns
+that the game inherits PortZone's memory and address space. Ports that require full memory cannot launch from
+Album mode; reopen PortZone through a title override or its forwarder. For a port that requires 39-bit or four
+CPU cores, use a dedicated shortcut with the settings its author recommends. Desktop builds do not launch NROs.
+
+**HOME-menu shortcut** creates an optional dedicated forwarder on Switch 1. It needs full-memory mode,
+Atmosphere-compatible CFW, and access to the console's content/application-manager services. It takes the icon
+from the installed NRO; there is no PC tool, key-file download, or `prod.keys` requirement.
+
+- Choose the NRO and address space (32-, 36- or 39-bit). Three CPU cores is the safe default. Four-core mode has
+  a separate warning: core 3 is shared with system services, so only enable it when the porter recommends it.
+- **Create shortcut** asks for confirmation before registering a HOME-menu title. Keep PortZone open until it
+  finishes. This is a content installation on the SD card, not just copying a file into `switch/`.
+- **Remove shortcut** removes only a shortcut recorded as PortZone's. It does not touch the game's NRO, game
+  files or saves, and cannot remove shortcuts made by Sphaira or another installer. Remove first to change settings.
+- An interrupted installation retains a recovery record and offers removal before another creation attempt.
+  A title-ID collision is an error, not permission to overwrite another application.
+- Switch 2 and desktop builds explain that shortcut installation is unsupported; they do not create fake records.
+
 ## Getting your files onto the SD card
 
 PortZone matches what you offer against what each port needs and puts every file where its port wants it; you never
@@ -74,3 +96,5 @@ When two ports want the same file, or two files fit one game (two `.3ds` dumps),
 
 PortZone never downloads game data. Release downloads are checked against GitHub's SHA-256. Removing a port deletes
 only the files PortZone installed (recorded in `sdmc:/config/portzone/installed/`); your game files and saves stay.
+HOME-menu shortcuts are separate: remove them on the game's shortcut page. Their ownership/recovery records are
+in `sdmc:/config/portzone/forwarders/`; do not delete those records before removing the shortcuts.

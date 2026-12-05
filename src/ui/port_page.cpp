@@ -7,10 +7,12 @@
 #include "catalog.hpp"
 #include "config.hpp"
 #include "languages.hpp"
+#include "launch.hpp"
 #include "markdown.hpp"
 #include "port_updates.hpp"
 #include "settings.hpp"
 #include "state.hpp"
+#include "ui/forwarder_page.hpp"
 #include "ui/sdsearch_page.hpp"
 #include "ui/transfer_page.hpp"
 
@@ -494,6 +496,19 @@ void PortActivity::fillStatus(brls::Box* box)
         progress->setText(!error.empty() ? error : job->stage());
     }
     box->addView(progress);
+    if (p.runsHere() && !busy)
+    {
+        if (state.installed)
+        {
+            auto* play = button("portzone/port/launch"_i18n, [this] { chooseLaunch(); }, true);
+            play->setMarginTop(12);
+            box->addView(play);
+        }
+        auto* shortcut = button("portzone/forwarder/title"_i18n,
+            [this] { brls::Application::pushActivity(new ForwarderActivity(id)); });
+        shortcut->setMarginTop(12);
+        box->addView(shortcut);
+    }
 }
 
 void PortActivity::fillNeeds(brls::Box* box)
@@ -834,6 +849,44 @@ void PortActivity::confirmRemove()
     dialog->addButton("portzone/port/remove"_i18n, [this] {
         if (auto started = startRemove(id))
             watch(started);
+    });
+    dialog->open();
+}
+
+void PortActivity::chooseLaunch()
+{
+    const auto paths = launch::binaries(port());
+    if (paths.empty())
+    {
+        brls::Application::notify("portzone/forwarder/no_binary"_i18n);
+        return;
+    }
+    if (paths.size() == 1)
+    {
+        confirmLaunch(paths.front());
+        return;
+    }
+    std::vector<std::string> names;
+    names.reserve(paths.size());
+    for (const auto& path : paths)
+        names.push_back(fs::path(path).filename().string());
+    auto* dropdown = new brls::Dropdown("portzone/port/choose_binary"_i18n, names, [](int) {}, 0,
+        [this, alive = alive, paths](int selected) {
+            if (*alive && selected >= 0 && size_t(selected) < paths.size())
+                confirmLaunch(paths[size_t(selected)]);
+        });
+    brls::Application::pushActivity(new brls::Activity(dropdown));
+}
+
+void PortActivity::confirmLaunch(const std::string& path)
+{
+    auto* dialog = new brls::Dialog(brls::getStr("portzone/port/launch_warning", port().info.title, sdShown(path)));
+    dialog->addButton("portzone/common/cancel"_i18n, [] {});
+    dialog->addButton("portzone/port/launch"_i18n, [this, path] {
+        const bool needsMemory = port().manifest && port().manifest->fullMemory;
+        const std::string error = launch::request(path, needsMemory);
+        if (!error.empty())
+            brls::Application::notify(error);
     });
     dialog->open();
 }

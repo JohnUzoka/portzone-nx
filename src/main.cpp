@@ -8,6 +8,7 @@
 #include "config.hpp"
 #include "http.hpp"
 #include "languages.hpp"
+#include "launch.hpp"
 #include "settings.hpp"
 #include "threads.hpp"
 #include "ui/home.hpp"
@@ -52,9 +53,9 @@ int main(int argc, char* argv[])
     while (brls::Application::mainLoop())
         ;
 
-    // What the homebrew loader runs next (a restart after an update) needs every thread gone first: see threads.hpp.
+    // A loader handoff must wait until every worker has released its heap-backed stack.
     pz::http::stopAll();
-    pz::stopBackground(15);
+    const bool workersStopped = pz::stopBackground(15);
     pz::http::cleanup();
-    return EXIT_SUCCESS;
+    return pz::launch::finish(workersStopped) ? EXIT_SUCCESS : EXIT_FAILURE;
 }
