@@ -11,6 +11,7 @@
 
 #include "catalog.hpp"
 #include "config.hpp"
+#include "forwarder.hpp"
 #include "installer.hpp"
 
 namespace pz::launch
@@ -18,6 +19,36 @@ namespace pz::launch
 namespace
 {
 std::string nextPath;
+std::string nextForwarder;
+
+void showLaunchError(const std::string& error)
+{
+    std::fprintf(stderr, "%s\n", error.c_str());
+#ifdef __SWITCH__
+    if (R_FAILED(appletInitialize()))
+        return;
+    if (R_FAILED(hidInitialize()))
+    {
+        appletExit();
+        return;
+    }
+    consoleInit(nullptr);
+    std::printf("PortZone could not launch the game.\n\n%s\n\nPress A, B or + to return.\n", error.c_str());
+    PadState pad;
+    padConfigureInput(1, HidNpadStyleSet_NpadStandard);
+    padInitializeDefault(&pad);
+    while (appletMainLoop())
+    {
+        padUpdate(&pad);
+        if (padGetButtonsDown(&pad) & (HidNpadButton_A | HidNpadButton_B | HidNpadButton_Plus))
+            break;
+        consoleUpdate(nullptr);
+    }
+    consoleExit(nullptr);
+    hidExit();
+    appletExit();
+#endif
+}
 }
 
 std::vector<std::string> binaries(const Port& port)
@@ -59,6 +90,7 @@ std::string request(const std::string& nroPath, bool requiresFullMemory)
     if (!file || std::string(magic, sizeof(magic)) != "NRO0")
         return "The selected file is not a readable NRO.";
     nextPath = path.generic_string();
+    nextForwarder.clear();
     brls::Application::quit();
     return "";
 #else
@@ -68,21 +100,44 @@ std::string request(const std::string& nroPath, bool requiresFullMemory)
 #endif
 }
 
+std::string requestForwarder(const std::string& portId)
+{
+    const std::string error = forwarder::checkLaunch(portId);
+    if (!error.empty())
+        return error;
+    nextForwarder = portId;
+    nextPath.clear();
+    brls::Application::quit();
+    return "";
+}
+
 bool finish(bool workersStopped)
 {
-    if (nextPath.empty())
+    if (nextPath.empty() && nextForwarder.empty())
         return true;
     if (!workersStopped)
     {
-        std::fprintf(stderr, "Launch cancelled: background workers did not stop.\n");
+        showLaunchError("Launch cancelled: background workers did not stop.");
         return false;
+    }
+    if (!nextForwarder.empty())
+    {
+        const std::string error = forwarder::launchInstalled(nextForwarder);
+        if (!error.empty())
+        {
+            showLaunchError(error);
+            return false;
+        }
+        return true;
     }
 #ifdef __SWITCH__
     const std::string argv = "\"" + nextPath + "\"";
     const Result result = envSetNextLoad(nextPath.c_str(), argv.c_str());
     if (R_FAILED(result))
     {
-        std::fprintf(stderr, "Loader handoff failed: 0x%08X\n", result);
+        char error[96];
+        std::snprintf(error, sizeof(error), "Loader handoff failed: 0x%08X", result);
+        showLaunchError(error);
         return false;
     }
 #endif

@@ -15,6 +15,7 @@
 #include <mutex>
 #include <stdexcept>
 #include <unistd.h>
+#include <utility>
 
 namespace pz::forwarder
 {
@@ -24,6 +25,10 @@ using Json = nlohmann::json;
 std::mutex transactionMutex;
 constexpr size_t MaxIconSize = 128 * 1024;
 
+void require(bool condition, const char* message)
+{
+    if (!condition) throw std::runtime_error(message);
+}
 void require(bool condition, const std::string& message)
 {
     if (!condition) throw std::runtime_error(message);
@@ -95,6 +100,10 @@ struct Owned
     std::array<NcmContentId, 3> contents{};
     std::array<NcmPlaceHolderId, 3> placeholders{};
 };
+fs::path completionPath(const Owned& owned)
+{
+    return journalPath(owned.portId).string() + "." + hexId(&owned.contents[0], sizeof(NcmContentId)) + ".complete";
+}
 std::optional<Owned> readOwned(const std::string& portId)
 {
     const auto path = journalPath(portId);
@@ -116,9 +125,7 @@ std::optional<Owned> readOwned(const std::string& portId)
     owned.record.nroPath = json.at("nroPath").get<std::string>();
     owned.record.addressBits = json.at("addressBits").get<int>();
     owned.record.cpuCores = json.at("cpuCores").get<int>();
-    const std::string state = json.at("state").get<std::string>();
-    require(state == "installed" || state == "installing", "Unrecognized forwarder transaction state.");
-    owned.record.pending = state == "installing";
+    require(json.at("state").get<std::string>() == "installing", "Unrecognized forwarder transaction state.");
     require(validPath(owned.record.nroPath) && owned.record.titleId == titleFor(owned.record.nroPath) &&
         (owned.record.addressBits == 32 || owned.record.addressBits == 36 || owned.record.addressBits == 39) &&
         (owned.record.cpuCores == 3 || owned.record.cpuCores == 4), "Invalid forwarder ownership record; refusing to touch any title.");
@@ -132,14 +139,38 @@ std::optional<Owned> readOwned(const std::string& portId)
                 std::memcmp(&owned.placeholders[i], &owned.placeholders[j], sizeof(NcmPlaceHolderId)) != 0,
                 "Invalid forwarder ownership record: duplicate transaction identifiers.");
     }
+    const auto completion = completionPath(owned);
+    const bool complete = fs::exists(completion, ec);
+    require(!ec, "Cannot read the forwarder completion marker: " + ec.message());
+    if (complete)
+        require(fs::is_regular_file(completion, ec) && !ec && fs::file_size(completion, ec) == 0 && !ec,
+            "Invalid forwarder completion marker; refusing to touch any title.");
+    owned.record.pending = !complete;
     return owned;
 }
 void writeOwned(const Owned& owned)
 {
+    // SD rename cannot replace an existing file. Keep the pre-mutation journal immutable;
+    // a generation-specific, empty completion marker records successful NS/NCM registration.
+    if (!owned.record.pending)
+    {
+        const std::string completion = completionPath(owned).string();
+        const int fd = ::open(completion.c_str(), O_WRONLY | O_CREAT | O_EXCL, 0600);
+        require(fd >= 0, "Cannot create the forwarder completion marker.");
+        const bool flushed = ::fsync(fd) == 0;
+        const bool closed = ::close(fd) == 0;
+        if (!flushed || !closed)
+        {
+            ::unlink(completion.c_str());
+            throw std::runtime_error("Cannot flush the forwarder completion marker.");
+        }
+        check(fsdevCommitDevice("sdmc"), "Committing the forwarder completion marker");
+        return;
+    }
     Json json = {{"owner", "portzone-forwarder"}, {"schema", 1}, {"portId", owned.portId},
         {"titleId", owned.record.titleId}, {"nroPath", owned.record.nroPath},
         {"addressBits", owned.record.addressBits}, {"cpuCores", owned.record.cpuCores},
-        {"state", owned.record.pending ? "installing" : "installed"},
+        {"state", "installing"},
         {"contents", Json::array()}, {"placeholders", Json::array()}};
     for (size_t i = 0; i < 3; ++i) {
         json["contents"].push_back(hexId(&owned.contents[i], sizeof(owned.contents[i])));
@@ -165,8 +196,9 @@ void writeOwned(const Owned& owned)
     if (::close(fd) != 0) ok = false;
     if (!ok) { ::unlink(temporary.c_str()); throw std::runtime_error("Cannot flush the forwarder ownership record to the SD card."); }
     if (::rename(temporary.c_str(), path.string().c_str()) != 0) {
+        const int error = errno;
         ::unlink(temporary.c_str());
-        throw std::runtime_error("Cannot atomically publish the forwarder ownership record.");
+        throw std::runtime_error("Cannot publish the forwarder ownership journal: " + std::string(std::strerror(error)));
     }
     check(fsdevCommitDevice("sdmc"), "Committing the forwarder ownership record");
 }
@@ -174,12 +206,16 @@ void eraseOwned(const Owned& owned)
 {
     const auto path = journalPath(owned.portId);
     std::error_code ec;
+    fs::remove(completionPath(owned), ec);
+    require(!ec, "The title was removed, but its completion marker could not be removed: " + ec.message());
     fs::remove(path, ec);
     require(!ec, "The title was removed, but its ownership record could not be removed: " + ec.message());
     const Result rc = fsdevCommitDevice("sdmc");
     if (R_FAILED(rc)) {
         // A failed removal must not discard the only durable ownership/recovery information.
-        writeOwned(owned);
+        Owned recovery = owned;
+        recovery.record.pending = true;
+        writeOwned(recovery);
         check(rc, "Committing ownership-record removal");
     }
 }
@@ -426,6 +462,34 @@ void requireRunMode()
         "Forwarders require full-memory application mode. Open Homebrew Menu through a title override (hold R while opening a title), not Album/applet mode.");
     require(hosversionIsAtmosphere(), "Forwarders require Atmosphere-compatible CFW with unsigned NCA/NPDM loading and homebrew service permissions. Stock firmware is unsupported.");
 }
+Owned readyToLaunch(const std::string& portId, Services& services)
+{
+    require(config().console == "switch", "Registered forwarder launching is only supported on Switch 1.");
+    const auto type = appletGetAppletType();
+    require(type == AppletType_Application || type == AppletType_SystemApplication
+        || (type == AppletType_LibraryApplet && hosversionAtLeast(5, 0, 0)),
+        "This applet mode cannot start an installed application. Reopen PortZone in full-memory mode.");
+    require(validId(portId), "Invalid forwarder port ID.");
+    auto owned = readOwned(portId);
+    require(owned.has_value() && !owned->record.pending, "The shortcut is missing or its installation is incomplete. Remove it to recover.");
+    services.open(false);
+    require(hasApplication(owned->record.titleId) && databaseExists(services, owned->record.titleId),
+        "The recorded shortcut is no longer installed.");
+    verifyOwnership(services, *owned, true, true);
+    for (const auto& content : owned->contents)
+        require(contentExists(services, content), "The shortcut has missing content. Remove it and create it again.");
+    std::ifstream file(sdPath(owned->record.nroPath), std::ios::binary);
+    NroHeader header{};
+    file.seekg(sizeof(NroStart));
+    file.read(reinterpret_cast<char*>(&header), sizeof(header));
+    require(file && header.magic == NROHEADER_MAGIC, "The shortcut's target NRO is missing or invalid. Reinstall the game first.");
+    return std::move(*owned);
+}
+
+void NX_NORETURN exitApplication(int)
+{
+    svcExitProcess();
+}
 } // namespace
 
 bool supported() { return config().console == "switch"; }
@@ -547,6 +611,35 @@ std::string remove(const std::string& portId)
         return {};
     } catch (const std::exception& e) { return e.what(); }
 }
+std::string checkLaunch(const std::string& portId)
+{
+    std::lock_guard<std::mutex> lock(transactionMutex);
+    try {
+        Services services;
+        readyToLaunch(portId, services);
+        return {};
+    } catch (const std::exception& e) { return e.what(); }
+}
+
+std::string launchInstalled(const std::string& portId)
+{
+    std::lock_guard<std::mutex> lock(transactionMutex);
+    bool applet = false;
+    try {
+        check(appletInitialize(), "Opening applet services for registered-title launch");
+        applet = true;
+        Services services;
+        const Owned owned = readyToLaunch(portId, services);
+        check(appletRequestLaunchApplication(owned.record.titleId, nullptr), "Starting the installed forwarder");
+        // Normal libnx service cleanup still runs, but returning to hbloader would keep the old title alive.
+        envSetExitFuncPtr(exitApplication);
+        appletExit();
+        return {};
+    } catch (const std::exception& e) {
+        if (applet) appletExit();
+        return e.what();
+    }
+}
 } // namespace pz::forwarder
 
 #else
@@ -556,5 +649,7 @@ bool supported() { return false; }
 std::optional<Record> installed(const std::string&) { return std::nullopt; }
 std::string create(const Options&) { return "Forwarder installation is available only in the Switch 1/libnx build; Switch 2 and desktop are unsupported."; }
 std::string remove(const std::string&) { return "Forwarder removal is available only in the Switch 1/libnx build; Switch 2 and desktop are unsupported."; }
+std::string checkLaunch(const std::string&) { return "Registered forwarder launching is available only on Switch 1."; }
+std::string launchInstalled(const std::string&) { return "Registered forwarder launching is available only on Switch 1."; }
 } // namespace pz::forwarder
 #endif

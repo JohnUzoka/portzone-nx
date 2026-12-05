@@ -33,19 +33,25 @@ titles and descriptions stay as their porters wrote them. The upload page follow
 
 ## Launching and HOME-menu shortcuts
 
-**Launch** on an installed game's page hands its NRO to the homebrew loader and closes PortZone. If the package
-has several NROs (MW3's campaign and multiplayer, for example), choose which one to launch. A confirmation warns
-that the game inherits PortZone's memory and address space. Ports that require full memory cannot launch from
-Album mode; reopen PortZone through a title override or its forwarder. For a port that requires 39-bit or four
-CPU cores, use a dedicated shortcut with the settings its author recommends. Desktop builds do not launch NROs.
+**Launch** on an installed game's page first uses a valid shortcut created by PortZone. After confirmation,
+PortZone closes completely and starts the registered title, so the game gets that shortcut's address space and
+CPU-core settings. An interrupted shortcut must be recovered before launching; a failed title request is shown
+as an error, not silently replaced with an NRO launch under different settings.
 
-**HOME-menu shortcut** creates an optional dedicated forwarder on Switch 1. It needs full-memory mode,
+Without a PortZone-owned shortcut, Launch hands the NRO to the existing homebrew loader. If the package has
+several NROs (MW3's campaign and multiplayer, for example), choose one. The confirmation warns that it inherits
+PortZone's memory and address space; games needing full memory cannot take this path from Album mode. Reopen
+PortZone through a title override or use a dedicated forwarder. Desktop builds do not launch Switch NROs.
+
+**Install shortcut** opens optional HOME-menu shortcut setup on Switch 1. It needs full-memory mode,
 Atmosphere-compatible CFW, and access to the console's content/application-manager services. It takes the icon
 from the installed NRO; there is no PC tool, key-file download, or `prod.keys` requirement.
 
-- Choose the NRO and address space (32-, 36- or 39-bit). Three CPU cores is the safe default. Four-core mode has
-  a separate warning: core 3 is shared with system services, so only enable it when the porter recommends it.
-- **Create shortcut** asks for confirmation before registering a HOME-menu title. Keep PortZone open until it
+- The default is 36-bit address space and three CPU cores; no technical choice is required. If the package has
+  several NROs, choose which one the shortcut starts. **About → Advanced shortcut settings** has the 32-/39-bit
+  and four-core options. Changes apply only to new shortcuts; existing shortcuts keep their settings.
+  Four-core mode has its own warning about shared system services.
+- **Install shortcut** asks for confirmation before registering a HOME-menu title. Keep PortZone open until it
   finishes. This is a content installation on the SD card, not just copying a file into `switch/`.
 - **Remove shortcut** removes only a shortcut recorded as PortZone's. It does not touch the game's NRO, game
   files or saves, and cannot remove shortcuts made by Sphaira or another installer. Remove first to change settings.

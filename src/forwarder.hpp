@@ -33,4 +33,7 @@ std::optional<Record> installed(const std::string& portId);
 // One owned shortcut per port; remove it first to change its target or settings. No NRO is launched here.
 std::string create(const Options& options);
 std::string remove(const std::string& portId);
+// Check before leaving the UI, then revalidate and request the title after worker shutdown.
+std::string checkLaunch(const std::string& portId);
+std::string launchInstalled(const std::string& portId);
 } // namespace pz::forwarder

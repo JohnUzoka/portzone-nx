@@ -22,6 +22,8 @@ Settings& settings()
 
 void loadSettings()
 {
+    settings().shortcutAddressBits = 36;
+    settings().shortcutCpuCores = 3;
     // Before last_version existed, or before any setting was saved: an earlier PortZone left its cache.
     std::error_code ec;
     if (fs::exists(dataDir() / "cache", ec))
@@ -42,6 +44,12 @@ void loadSettings()
         settings().console      = console == "switch" || console == "switch2" ? console : "";
         settings().language     = json.value("language", "");
         settings().lastVersion  = json.value("last_version", std::string("0"));
+        const auto bits = json.find("shortcut_address_bits");
+        if (bits != json.end() && bits->is_number_integer() && (*bits == 32 || *bits == 36 || *bits == 39))
+            settings().shortcutAddressBits = bits->get<int>();
+        const auto cores = json.find("shortcut_cpu_cores");
+        if (cores != json.end() && cores->is_number_integer() && (*cores == 3 || *cores == 4))
+            settings().shortcutCpuCores = cores->get<int>();
     }
     catch (const std::exception&)
     {
@@ -60,6 +68,8 @@ void saveSettings()
         { "console", settings().console },
         { "language", settings().language },
         { "last_version", settings().lastVersion },
+        { "shortcut_address_bits", settings().shortcutAddressBits },
+        { "shortcut_cpu_cores", settings().shortcutCpuCores },
     };
     std::ofstream(settingsPath()) << json.dump(2) << "\n";
 }

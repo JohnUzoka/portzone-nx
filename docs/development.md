@@ -54,14 +54,22 @@ Ownership records in `config/portzone/forwarders/` are written and committed bef
 recorded only after content, metadata and HOME-menu registration; interrupted transactions remain recoverable.
 Removal verifies the recorded title/content IDs before deleting anything. Hardware proof must include creation,
 launch and removal of an isolated test title, not an existing user's shortcut.
+The pre-mutation JSON journal stays immutable: SD rename cannot replace an existing file. An empty,
+content-generation-specific completion marker records success; removal clears the marker and journal together.
 
-`launch::request` queues an NRO handoff; `main` calls `launch::finish` only after HTTP shutdown and worker joins.
-A failed join cancels the handoff. PortZone's update restart uses the same path. Launching does not grant another
-address space or CPU-core access; the UI warns about those inherited limits before closing the application.
+`launch::request` queues an NRO handoff; `launch::requestForwarder` queues an owned, validated application title.
+`main` executes either only after HTTP shutdown and worker joins; a failed join cancels the handoff. NROs use
+`envSetNextLoad`, including update restart. Registered titles use `appletRequestLaunchApplication`, then replace
+the loader-return callback with a real process exit; normal libnx service cleanup still runs. Ownership is checked
+again at handoff. The application API supports application mode and library-applet mode on firmware 5.0.0+;
+forwarder creation itself remains restricted to full-memory mode. Failed requests are displayed rather than
+silently falling back to another environment.
 
 Run `scripts/check-achievements.sh` with the desktop build image available to check the real reader against an
 isolated temporary SD card: ID zero and integer boundaries, both unlock formats, all locale mappings and fallback
 text. The runner removes its fixtures and does not change the checkout or the user's SD files.
+`scripts/check-shortcut-settings.sh` checks legacy defaults, supported address-space/core combinations across
+save/reload, and invalid numeric or string values that must not enable unintended shortcut settings.
 
 ## Running on a PC
 

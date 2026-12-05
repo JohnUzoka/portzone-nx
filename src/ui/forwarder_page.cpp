@@ -6,6 +6,7 @@
 #include "catalog.hpp"
 #include "config.hpp"
 #include "launch.hpp"
+#include "settings.hpp"
 
 using namespace brls::literals;
 
@@ -14,6 +15,8 @@ namespace pz::ui
 
 ForwarderActivity::ForwarderActivity(std::string id) : id(std::move(id))
 {
+    addressBits = settings().shortcutAddressBits;
+    cpuCores = settings().shortcutCpuCores;
     if (const Port* port = Catalog::get().find(this->id))
     {
         title = port->info.title;
@@ -36,7 +39,6 @@ brls::View* ForwarderActivity::createContentView()
     intro->setFocusable(true);
     intro->setHideHighlightBackground(true);
     intro->addView(textBlock("portzone/forwarder/hint"_i18n, 20));
-    intro->addView(textBlock("portzone/forwarder/settings_hint"_i18n, 18, mutedColor()));
     content->addView(intro);
     options = new brls::Box(brls::Axis::COLUMN);
     options->setAlignItems(brls::AlignItems::STRETCH);
@@ -105,10 +107,8 @@ void ForwarderActivity::fill()
             if (record->pending)
                 box->addView(textBlock("portzone/forwarder/interrupted"_i18n, 20, badColor()));
             else
-                box->addView(textBlock(brls::getStr("portzone/forwarder/installed", sdShown(record->nroPath),
-                    record->addressBits, record->cpuCores), 20));
+                box->addView(textBlock("portzone/forwarder/installed"_i18n, 20));
             box->addView(button("portzone/forwarder/remove"_i18n, [this] { confirm(true); }));
-            box->addView(textBlock("portzone/forwarder/replace_hint"_i18n, 18, mutedColor()));
             return;
         }
         if (binaries.empty())
@@ -116,29 +116,13 @@ void ForwarderActivity::fill()
             box->addView(textBlock("portzone/forwarder/no_binary"_i18n, 20, mutedColor()));
             return;
         }
-        box->addView(button(brls::getStr("portzone/forwarder/binary", sdShown(binaries[binaryIndex])), [this] {
-            binaryIndex = (binaryIndex + 1) % binaries.size();
-            fill();
-        }));
-        box->addView(button(brls::getStr("portzone/forwarder/address", addressBits), [this] {
-            addressBits = addressBits == 36 ? 39 : addressBits == 39 ? 32 : 36;
-            fill();
-        }));
-        box->addView(button(brls::getStr("portzone/forwarder/cores", cpuCores), [this] {
-            if (cpuCores == 4)
-            {
-                cpuCores = 3;
+        if (binaries.size() > 1)
+        {
+            box->addView(button(brls::getStr("portzone/forwarder/binary", fs::path(binaries[binaryIndex]).filename().string()), [this] {
+                binaryIndex = (binaryIndex + 1) % binaries.size();
                 fill();
-                return;
-            }
-            auto* dialog = new brls::Dialog("portzone/forwarder/four_cores_warning"_i18n);
-            dialog->addButton("portzone/common/cancel"_i18n, [] {});
-            dialog->addButton("portzone/forwarder/enable_four"_i18n, [this] {
-                cpuCores = 4;
-                fill();
-            });
-            dialog->open();
-        }));
+            }));
+        }
         box->addView(button("portzone/forwarder/create"_i18n, [this] { confirm(false); }, true));
     });
 }
@@ -146,7 +130,7 @@ void ForwarderActivity::fill()
 void ForwarderActivity::confirm(bool removing)
 {
     auto* dialog = new brls::Dialog(removing ? "portzone/forwarder/remove_confirm"_i18n
-        : brls::getStr("portzone/forwarder/create_confirm", title, addressBits, cpuCores));
+        : brls::getStr("portzone/forwarder/create_confirm", title));
     dialog->addButton("portzone/common/cancel"_i18n, [] {});
     dialog->addButton(removing ? "portzone/forwarder/remove"_i18n : "portzone/forwarder/create"_i18n,
         [this, removing] { start(removing); });

@@ -6,6 +6,7 @@
 
 #include "catalog.hpp"
 #include "config.hpp"
+#include "forwarder.hpp"
 #include "languages.hpp"
 #include "launch.hpp"
 #include "markdown.hpp"
@@ -504,7 +505,7 @@ void PortActivity::fillStatus(brls::Box* box)
             play->setMarginTop(12);
             box->addView(play);
         }
-        auto* shortcut = button("portzone/forwarder/title"_i18n,
+        auto* shortcut = button("portzone/forwarder/create"_i18n,
             [this] { brls::Application::pushActivity(new ForwarderActivity(id)); });
         shortcut->setMarginTop(12);
         box->addView(shortcut);
@@ -855,6 +856,23 @@ void PortActivity::confirmRemove()
 
 void PortActivity::chooseLaunch()
 {
+    if (const auto shortcut = forwarder::installed(id))
+    {
+        if (shortcut->pending)
+        {
+            brls::Application::notify("portzone/forwarder/interrupted"_i18n);
+            return;
+        }
+        auto* dialog = new brls::Dialog(brls::getStr("portzone/forwarder/launch_confirm", port().info.title));
+        dialog->addButton("portzone/common/cancel"_i18n, [] {});
+        dialog->addButton("portzone/port/launch"_i18n, [this] {
+            const std::string error = launch::requestForwarder(id);
+            if (!error.empty())
+                brls::Application::notify(error);
+        });
+        dialog->open();
+        return;
+    }
     const auto paths = launch::binaries(port());
     if (paths.empty())
     {
@@ -880,7 +898,7 @@ void PortActivity::chooseLaunch()
 
 void PortActivity::confirmLaunch(const std::string& path)
 {
-    auto* dialog = new brls::Dialog(brls::getStr("portzone/port/launch_warning", port().info.title, sdShown(path)));
+    auto* dialog = new brls::Dialog(brls::getStr("portzone/port/launch_warning", port().info.title));
     dialog->addButton("portzone/common/cancel"_i18n, [] {});
     dialog->addButton("portzone/port/launch"_i18n, [this, path] {
         const bool needsMemory = port().manifest && port().manifest->fullMemory;
