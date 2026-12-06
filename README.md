@@ -6,7 +6,7 @@ them, sent from a phone or PC or found on the SD card.
 
 <p>
   <img src="docs/screenshots/01-browse-cards.png" alt="Browse" width="49%">
-  <img src="docs/screenshots/04-halo.png" alt="A port's page" width="49%">
+  <img src="docs/screenshots/16-gears-shortcut-install.jpg" alt="Gears of War page with Launch and Install shortcut" width="49%">
 </p>
 
 - **Players**: copy `portzone.nro` from the [releases](https://github.com/JohnUzoka/portzone-nx/releases) to
