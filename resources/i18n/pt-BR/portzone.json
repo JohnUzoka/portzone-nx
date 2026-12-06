@@ -131,12 +131,11 @@
     "enable_four": "Ativar quatro núcleos",
     "create": "Instalar atalho",
     "remove_confirm": "Remover este atalho HOME? O jogo, arquivos e saves ficam.",
-    "create_confirm": "Instalar um atalho HOME para {0}? Isso adiciona um título ao console. Mantenha PortZone aberto até terminar.",
+    "create_confirm": "AVISO: instalar um atalho HOME pode fazer seu Switch ser banido dos serviços online da Nintendo.\n\nInstalar um atalho para {0}? Mantenha PortZone aberto até terminar.",
     "removing": "Removendo atalho…",
     "creating": "Criando atalho…",
     "removed": "Atalho removido",
     "created": "Atalho criado",
-    "launch_confirm": "Iniciar {0} pelo atalho instalado? PortZone fecha e o jogo abre.",
     "interrupted": "Uma instalação anterior foi interrompida. Remova os restos antes de tentar novamente."
   },
   "port": {
@@ -155,7 +154,6 @@
     "choose_binary": "Escolha o que iniciar",
     "launch_failed": "Não foi possível iniciar o jogo.\n\n{0}\n\nFeche o PortZone e abra de novo antes de tentar novamente.",
     "close_app": "Fechar PortZone",
-    "launch_warning": "Iniciar {0}? PortZone fecha. O jogo usa a configuração atual do PortZone; se precisar de ajustes especiais, instale um atalho dedicado.",
     "full_memory": "Inicie com memória total: segure R ao abrir um jogo ou use um forwarder. Não abra pelo Álbum.",
     "release_files": "Arquivos da versão",
     "release_files_hint": "Escolha um para baixar e extrair",

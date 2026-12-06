@@ -131,12 +131,11 @@
     "enable_four": "Vier Kerne aktivieren",
     "create": "Verknüpfung installieren",
     "remove_confirm": "Diese HOME-Menü-Verknüpfung entfernen? Spiel, Dateien und Speicherstände bleiben.",
-    "create_confirm": "Eine HOME-Menü-Verknüpfung für {0} installieren? Dadurch wird ein Titel auf der Konsole hinzugefügt. Lass PortZone bis zum Abschluss offen.",
+    "create_confirm": "WARNUNG: Das Installieren einer HOME-Menü-Verknüpfung kann dazu führen, dass deine Switch von Nintendos Online-Diensten gesperrt wird.\n\nVerknüpfung für {0} installieren? Lass PortZone bis zum Abschluss offen.",
     "removing": "Verknüpfung wird entfernt…",
     "creating": "Verknüpfung wird erstellt…",
     "removed": "Verknüpfung entfernt",
     "created": "Verknüpfung erstellt",
-    "launch_confirm": "{0} über die installierte Verknüpfung starten? PortZone wird geschlossen und das Spiel geöffnet.",
     "interrupted": "Eine frühere Installation wurde unterbrochen. Entferne ihre Reste vor einem neuen Versuch."
   },
   "port": {
@@ -155,7 +154,6 @@
     "choose_binary": "Auswählen, was gestartet wird",
     "launch_failed": "Das Spiel konnte nicht gestartet werden.\n\n{0}\n\nSchließe PortZone und öffne es vor einem neuen Versuch erneut.",
     "close_app": "PortZone schließen",
-    "launch_warning": "{0} starten? PortZone wird geschlossen. Das Spiel nutzt PortZones aktuelle Einstellungen. Benötigt es besondere Einstellungen, installiere stattdessen eine eigene Verknüpfung.",
     "full_memory": "Mit vollem Speicher starten: Halte beim Starten eines Spiels R gedrückt oder nutze einen Forwarder. Nicht über das Album.",
     "release_files": "Versionsdateien",
     "release_files_hint": "Wähle eine zum Herunterladen und Entpacken",

@@ -33,14 +33,14 @@ titles and descriptions stay as their porters wrote them. The upload page follow
 
 ## Launching and HOME-menu shortcuts
 
-**Launch** on an installed game's page first uses a valid shortcut created by PortZone. After confirmation,
+**Launch** on an installed game's page immediately uses a valid shortcut created by PortZone, with no launch prompt.
 PortZone closes completely and starts the registered title, so the game gets that shortcut's address space and
 CPU-core settings. An interrupted shortcut must be recovered before launching; a failed title request is shown
 as an error, not silently replaced with an NRO launch under different settings.
 
 Without a PortZone-owned shortcut, Launch hands the NRO to the existing homebrew loader. If the package has
-several NROs (MW3's campaign and multiplayer, for example), choose one. The confirmation warns that it inherits
-PortZone's memory and address space; games needing full memory cannot take this path from Album mode. Reopen
+several NROs (MW3's campaign and multiplayer, for example), choose one; it launches immediately after selection.
+The NRO inherits PortZone's memory and address space; games needing full memory cannot take this path from Album mode. Reopen
 PortZone through a title override or use a dedicated forwarder. Desktop builds do not launch Switch NROs.
 
 **Install shortcut** opens optional HOME-menu shortcut setup on Switch 1. It needs full-memory mode,
@@ -51,8 +51,9 @@ from the installed NRO; there is no PC tool, key-file download, or `prod.keys` r
   several NROs, choose which one the shortcut starts. **About → Advanced shortcut settings** has the 32-/39-bit
   and four-core options. Changes apply only to new shortcuts; existing shortcuts keep their settings.
   Four-core mode has its own warning about shared system services.
-- **Install shortcut** asks for confirmation before registering a HOME-menu title. Keep PortZone open until it
-  finishes. This is a content installation on the SD card, not just copying a file into `switch/`.
+- **Install shortcut** shows a ban-risk warning before registering a HOME-menu title: installing unofficial
+  shortcuts can get the console banned from Nintendo's online services. Cancel leaves it unchanged. Keep PortZone
+  open until installation finishes. This writes registered content to the SD card, not just a file into `switch/`.
 - **Remove shortcut** removes only a shortcut recorded as PortZone's. It does not touch the game's NRO, game
   files or saves, and cannot remove shortcuts made by Sphaira or another installer. Remove first to change settings.
 - An interrupted installation retains a recovery record and offers removal before another creation attempt.

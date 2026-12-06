@@ -863,14 +863,9 @@ void PortActivity::chooseLaunch()
             brls::Application::notify("portzone/forwarder/interrupted"_i18n);
             return;
         }
-        auto* dialog = new brls::Dialog(brls::getStr("portzone/forwarder/launch_confirm", port().info.title));
-        dialog->addButton("portzone/common/cancel"_i18n, [] {});
-        dialog->addButton("portzone/port/launch"_i18n, [this] {
-            const std::string error = launch::requestForwarder(id);
-            if (!error.empty())
-                brls::Application::notify(error);
-        });
-        dialog->open();
+        const std::string error = launch::requestForwarder(id);
+        if (!error.empty())
+            brls::Application::notify(error);
         return;
     }
     const auto paths = launch::binaries(port());
@@ -881,7 +876,7 @@ void PortActivity::chooseLaunch()
     }
     if (paths.size() == 1)
     {
-        confirmLaunch(paths.front());
+        launchBinary(paths.front());
         return;
     }
     std::vector<std::string> names;
@@ -891,22 +886,17 @@ void PortActivity::chooseLaunch()
     auto* dropdown = new brls::Dropdown("portzone/port/choose_binary"_i18n, names, [](int) {}, 0,
         [this, alive = alive, paths](int selected) {
             if (*alive && selected >= 0 && size_t(selected) < paths.size())
-                confirmLaunch(paths[size_t(selected)]);
+                launchBinary(paths[size_t(selected)]);
         });
     brls::Application::pushActivity(new brls::Activity(dropdown));
 }
 
-void PortActivity::confirmLaunch(const std::string& path)
+void PortActivity::launchBinary(const std::string& path)
 {
-    auto* dialog = new brls::Dialog(brls::getStr("portzone/port/launch_warning", port().info.title));
-    dialog->addButton("portzone/common/cancel"_i18n, [] {});
-    dialog->addButton("portzone/port/launch"_i18n, [this, path] {
-        const bool needsMemory = port().manifest && port().manifest->fullMemory;
-        const std::string error = launch::request(path, needsMemory);
-        if (!error.empty())
-            brls::Application::notify(error);
-    });
-    dialog->open();
+    const bool needsMemory = port().manifest && port().manifest->fullMemory;
+    const std::string error = launch::request(path, needsMemory);
+    if (!error.empty())
+        brls::Application::notify(error);
 }
 
 void PortActivity::watch(std::shared_ptr<Job> running)

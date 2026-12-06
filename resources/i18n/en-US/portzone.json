@@ -131,12 +131,11 @@
     "enable_four": "Enable four cores",
     "create": "Install shortcut",
     "remove_confirm": "Remove this HOME-menu shortcut? The game, files and saves stay.",
-    "create_confirm": "Install a HOME-menu shortcut for {0}? This adds a title to the console. Keep PortZone open until it finishes.",
+    "create_confirm": "WARNING: Installing a HOME-menu shortcut can get your Switch banned from Nintendo’s online services.\n\nInstall a shortcut for {0}? Keep PortZone open until it finishes.",
     "removing": "Removing shortcut…",
     "creating": "Creating shortcut…",
     "removed": "Shortcut removed",
     "created": "Shortcut created",
-    "launch_confirm": "Launch {0} using the installed shortcut? PortZone closes and the game opens.",
     "interrupted": "An earlier installation was interrupted. Remove its remaining content before trying again."
   },
   "port": {
@@ -155,7 +154,6 @@
     "choose_binary": "Choose what to launch",
     "launch_failed": "Could not launch the game.\n\n{0}\n\nClose PortZone and reopen it before trying again.",
     "close_app": "Close PortZone",
-    "launch_warning": "Launch {0}? PortZone closes. This uses PortZone’s current setup; if the game needs special settings, install a dedicated shortcut instead.",
     "full_memory": "Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
     "release_files": "Release files",
     "release_files_hint": "Pick one to download and extract",

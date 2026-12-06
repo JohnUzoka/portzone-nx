@@ -131,12 +131,11 @@
     "enable_four": "启用四个核心",
     "create": "安装快捷方式",
     "remove_confirm": "删除这个HOME快捷方式？游戏、文件和存档会保留。",
-    "create_confirm": "为{0}安装HOME快捷方式？这会在主机上添加一个标题。完成前请勿关闭PortZone。",
+    "create_confirm": "警告：安装HOME快捷方式可能导致你的Switch被任天堂在线服务封禁。\n\n为{0}安装快捷方式？完成前请勿关闭PortZone。",
     "removing": "正在删除快捷方式…",
     "creating": "正在创建快捷方式…",
     "removed": "快捷方式已删除",
     "created": "快捷方式已创建",
-    "launch_confirm": "使用已安装的快捷方式启动{0}？PortZone将关闭，游戏将打开。",
     "interrupted": "先前的安装被中断。请先删除残留内容再重试。"
   },
   "port": {
@@ -155,7 +154,6 @@
     "choose_binary": "选择要启动的内容",
     "launch_failed": "无法启动游戏。\n\n{0}\n\n请关闭PortZone并重新打开后再试。",
     "close_app": "关闭PortZone",
-    "launch_warning": "启动{0}？PortZone将关闭。游戏使用PortZone当前的设置；如果需要特殊设置，请安装专用快捷方式。",
     "full_memory": "请以完整内存启动：启动游戏时按住R，或使用前端启动器（forwarder）。不要从相册启动。",
     "release_files": "发布文件",
     "release_files_hint": "选择一个下载并解压",

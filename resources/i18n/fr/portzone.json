@@ -131,12 +131,11 @@
     "enable_four": "Activer quatre cœurs",
     "create": "Installer le raccourci",
     "remove_confirm": "Supprimer ce raccourci HOME ? Le jeu, les fichiers et les sauvegardes restent.",
-    "create_confirm": "Installer un raccourci HOME pour {0} ? Un titre sera ajouté à la console. Gardez PortZone ouvert jusqu’à la fin.",
+    "create_confirm": "ATTENTION : installer un raccourci HOME peut entraîner le bannissement de votre Switch des services en ligne de Nintendo.\n\nInstaller un raccourci pour {0} ? Gardez PortZone ouvert jusqu’à la fin.",
     "removing": "Suppression du raccourci…",
     "creating": "Création du raccourci…",
     "removed": "Raccourci supprimé",
     "created": "Raccourci créé",
-    "launch_confirm": "Lancer {0} via le raccourci installé ? PortZone se ferme et le jeu s’ouvre.",
     "interrupted": "Une installation précédente a été interrompue. Supprimez ses restes avant de réessayer."
   },
   "port": {
@@ -155,7 +154,6 @@
     "choose_binary": "Choisir quoi lancer",
     "launch_failed": "Impossible de lancer le jeu.\n\n{0}\n\nFermez PortZone puis rouvrez-le avant de réessayer.",
     "close_app": "Fermer PortZone",
-    "launch_warning": "Lancer {0} ? PortZone se ferme. Le jeu utilise les paramètres actuels de PortZone ; s’il nécessite des paramètres particuliers, installez un raccourci dédié.",
     "full_memory": "Lancez-le avec toute la mémoire : maintenez R en lançant un jeu, ou utilisez un forwarder. Pas depuis l'Album.",
     "release_files": "Fichiers de la version",
     "release_files_hint": "Choisissez-en un à télécharger et extraire",

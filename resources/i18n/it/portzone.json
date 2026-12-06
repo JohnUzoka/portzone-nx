@@ -131,12 +131,11 @@
     "enable_four": "Abilita quattro core",
     "create": "Installa collegamento",
     "remove_confirm": "Rimuovere questo collegamento HOME? Il gioco, i file e i salvataggi restano.",
-    "create_confirm": "Installare un collegamento HOME per {0}? Aggiunge un titolo alla console. Tieni PortZone aperto fino al termine.",
+    "create_confirm": "ATTENZIONE: installare un collegamento HOME può causare il ban della Switch dai servizi online Nintendo.\n\nInstallare un collegamento per {0}? Tieni PortZone aperto fino al termine.",
     "removing": "Rimozione collegamento…",
     "creating": "Creazione collegamento…",
     "removed": "Collegamento rimosso",
     "created": "Collegamento creato",
-    "launch_confirm": "Avviare {0} tramite il collegamento installato? PortZone si chiude e il gioco si apre.",
     "interrupted": "Un’installazione precedente è stata interrotta. Rimuovi i resti prima di riprovare."
   },
   "port": {
@@ -155,7 +154,6 @@
     "choose_binary": "Scegli cosa avviare",
     "launch_failed": "Impossibile avviare il gioco.\n\n{0}\n\nChiudi PortZone e riaprilo prima di riprovare.",
     "close_app": "Chiudi PortZone",
-    "launch_warning": "Avviare {0}? PortZone si chiude. Il gioco usa le impostazioni attuali di PortZone; se richiede impostazioni particolari, installa un collegamento dedicato.",
     "full_memory": "Avvialo con tutta la memoria: tieni premuto R mentre avvii un gioco, oppure usa un forwarder. Non dall'Album.",
     "release_files": "File della versione",
     "release_files_hint": "Scegline uno da scaricare ed estrarre",

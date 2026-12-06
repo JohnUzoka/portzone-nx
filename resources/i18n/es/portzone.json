@@ -131,12 +131,11 @@
     "enable_four": "Activar cuatro núcleos",
     "create": "Instalar acceso directo",
     "remove_confirm": "¿Eliminar este acceso directo de HOME? El juego, archivos y partidas se conservan.",
-    "create_confirm": "¿Instalar un acceso directo de HOME para {0}? Añade un título a la consola. Mantén PortZone abierto hasta que termine.",
+    "create_confirm": "ADVERTENCIA: Instalar un acceso directo de HOME puede provocar que Nintendo bloquee tu Switch en sus servicios en línea.\n\n¿Instalar un acceso directo para {0}? Mantén PortZone abierto hasta que termine.",
     "removing": "Eliminando acceso directo…",
     "creating": "Creando acceso directo…",
     "removed": "Acceso directo eliminado",
     "created": "Acceso directo creado",
-    "launch_confirm": "¿Iniciar {0} con el acceso directo instalado? PortZone se cierra y se abre el juego.",
     "interrupted": "Una instalación anterior se interrumpió. Elimina sus restos antes de volver a intentarlo."
   },
   "port": {
@@ -155,7 +154,6 @@
     "choose_binary": "Elige qué iniciar",
     "launch_failed": "No se pudo iniciar el juego.\n\n{0}\n\nCierra PortZone y ábrelo de nuevo antes de reintentarlo.",
     "close_app": "Cerrar PortZone",
-    "launch_warning": "¿Iniciar {0}? PortZone se cierra. Usa los ajustes actuales de PortZone; si el juego necesita ajustes especiales, instala un acceso directo dedicado.",
     "full_memory": "Inícialo con toda la memoria: mantén pulsado R al iniciar un juego o usa un forwarder. No desde el Álbum.",
     "release_files": "Archivos de la versión",
     "release_files_hint": "Elige uno para descargarlo y extraerlo",
