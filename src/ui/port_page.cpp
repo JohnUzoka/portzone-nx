@@ -6,11 +6,14 @@
 
 #include "catalog.hpp"
 #include "config.hpp"
+#include "forwarder.hpp"
 #include "languages.hpp"
+#include "launch.hpp"
 #include "markdown.hpp"
 #include "port_updates.hpp"
 #include "settings.hpp"
 #include "state.hpp"
+#include "ui/forwarder_page.hpp"
 #include "ui/sdsearch_page.hpp"
 #include "ui/transfer_page.hpp"
 
@@ -23,6 +26,12 @@ namespace
 {
 
     constexpr float INDENT = 28;
+
+    struct ShortcutLookup
+    {
+        bool owned = false;
+        std::vector<forwarder::ExternalShortcut> external;
+    };
 
     std::string join(const std::vector<std::string>& parts, const std::string& separator)
     {
@@ -358,6 +367,11 @@ void PortActivity::onContentAvailable()
 
 void PortActivity::refresh()
 {
+    const uint64_t generation = ++shortcutGeneration;
+    shortcutInstalled.reset();
+    externalShortcuts.clear();
+    if (!forwarder::supported())
+        shortcutInstalled = false;
     rebuild(statusBox, intro, [this](brls::Box* box) { fillStatus(box); });
     if (needsBox)
         rebuild(needsBox, intro, [this](brls::Box* box) { fillNeeds(box); });
@@ -365,6 +379,20 @@ void PortActivity::refresh()
         rebuild(layoutBox, intro, [this](brls::Box* box) { fillLayout(box); });
     if (releaseBox)
         rebuild(releaseBox, intro, [this](brls::Box* box) { fillReleaseFiles(box); });
+    if (!shortcutInstalled)
+        background<std::shared_ptr<ShortcutLookup>>(alive, [id = id, paths = launch::binaries(port())] {
+            auto result = std::make_shared<ShortcutLookup>();
+            result->owned = forwarder::installed(id).has_value();
+            if (!result->owned && !paths.empty())
+                result->external = forwarder::findExternal(paths);
+            return result;
+        }, [this, generation](std::shared_ptr<ShortcutLookup> result) {
+            if (generation != shortcutGeneration)
+                return;
+            shortcutInstalled = result->owned;
+            externalShortcuts = std::move(result->external);
+            rebuild(statusBox, intro, [this](brls::Box* box) { fillStatus(box); });
+        });
 }
 
 void PortActivity::fillStatus(brls::Box* box)
@@ -408,10 +436,13 @@ void PortActivity::fillStatus(brls::Box* box)
     actions->setAlignItems(brls::AlignItems::CENTER);
 
     if (busy)
-        actions->addView(button("portzone/port/cancel_download"_i18n, [this] {
-            if (job)
-                job->cancel = true;
-        }));
+    {
+        if (job->cancelable)
+            actions->addView(button("portzone/port/cancel_download"_i18n, [this] {
+                if (job)
+                    job->cancel = true;
+            }));
+    }
     else if (p.runsHere() && p.manifest && !p.manifest->installSteps.empty())
     {
         const Manifest& manifest = *p.manifest;
@@ -494,6 +525,42 @@ void PortActivity::fillStatus(brls::Box* box)
         progress->setText(!error.empty() ? error : job->stage());
     }
     box->addView(progress);
+    if (p.runsHere() && !busy)
+    {
+        if (!shortcutInstalled)
+            box->addView(textBlock("portzone/forwarder/checking"_i18n, 18, mutedColor()));
+        else
+        {
+            if (state.installed)
+            {
+                auto* play = button("portzone/port/launch"_i18n, [this] { chooseLaunch(); }, true);
+                play->setMarginTop(12);
+                box->addView(play);
+            }
+            if (!*shortcutInstalled && !externalShortcuts.empty())
+            {
+                auto* status = button("portzone/forwarder/external_installed"_i18n, [] {
+                    auto* dialog = new brls::Dialog("portzone/forwarder/external_explanation"_i18n);
+                    dialog->addButton("OK", [] {});
+                    dialog->open();
+                });
+                status->setMarginTop(12);
+                box->addView(status);
+            }
+            else
+            {
+                auto* shortcut = button(*shortcutInstalled ? "portzone/forwarder/remove"_i18n : "portzone/forwarder/create"_i18n,
+                    [this] {
+                        if (shortcutInstalled.value_or(false))
+                            confirmShortcutRemove();
+                        else
+                            brls::Application::pushActivity(new ForwarderActivity(id));
+                    });
+                shortcut->setMarginTop(12);
+                box->addView(shortcut);
+            }
+        }
+    }
 }
 
 void PortActivity::fillNeeds(brls::Box* box)
@@ -836,6 +903,114 @@ void PortActivity::confirmRemove()
             watch(started);
     });
     dialog->open();
+}
+
+void PortActivity::confirmShortcutRemove()
+{
+    auto* dialog = new brls::Dialog("portzone/forwarder/remove_confirm"_i18n);
+    dialog->addButton("portzone/common/cancel"_i18n, [] {});
+    dialog->addButton("portzone/forwarder/remove"_i18n, [this] {
+        const std::string working = "portzone/forwarder/removing"_i18n;
+        const std::string done = "portzone/forwarder/removed"_i18n;
+        auto started = startJob(id, [id = id, working, done](Job& running) {
+            running.setStage(working);
+            const std::string error = forwarder::remove(id);
+            if (!error.empty())
+                running.fail(error);
+            else
+                running.setStage(done);
+        });
+        if (!started)
+        {
+            brls::Application::notify("portzone/port/already_working"_i18n);
+            return;
+        }
+        started->cancelable = false;
+        watch(std::move(started));
+    });
+    dialog->open();
+}
+
+void PortActivity::chooseExternalShortcut()
+{
+    if (externalShortcuts.empty())
+        return;
+    if (externalShortcuts.size() == 1)
+    {
+        launchExternalShortcut(externalShortcuts.front());
+        return;
+    }
+    auto choices = std::make_shared<std::vector<forwarder::ExternalShortcut>>(externalShortcuts);
+    std::vector<std::string> names;
+    names.reserve(choices->size());
+    for (const auto& shortcut : *choices)
+        names.push_back(shortcut.name + " · " + fs::path(shortcut.nroPath).filename().string());
+    auto* dropdown = new brls::Dropdown("portzone/forwarder/choose_existing"_i18n, names, [](int) {}, 0,
+        [this, alive = alive, choices](int selected) {
+            if (*alive && selected >= 0 && size_t(selected) < choices->size())
+                launchExternalShortcut((*choices)[size_t(selected)]);
+        });
+    brls::Application::pushActivity(new brls::Activity(dropdown));
+}
+
+void PortActivity::launchExternalShortcut(const forwarder::ExternalShortcut& shortcut)
+{
+    const std::string error = launch::requestExternal(shortcut);
+    if (!error.empty())
+    {
+        brls::Application::notify(error);
+        refresh();
+    }
+}
+
+void PortActivity::chooseLaunch()
+{
+    if (const auto shortcut = forwarder::installed(id))
+    {
+        if (shortcut->pending)
+        {
+            brls::Application::notify("portzone/forwarder/interrupted"_i18n);
+            return;
+        }
+        const std::string error = launch::requestForwarder(id);
+        if (!error.empty())
+            brls::Application::notify(error);
+        return;
+    }
+    if (!externalShortcuts.empty())
+    {
+        chooseExternalShortcut();
+        return;
+    }
+    const auto paths = launch::binaries(port());
+    if (paths.empty())
+    {
+        brls::Application::notify("portzone/forwarder/no_binary"_i18n);
+        return;
+    }
+    if (paths.size() == 1)
+    {
+        launchBinary(paths.front());
+        return;
+    }
+    std::vector<std::string> names;
+    names.reserve(paths.size());
+    for (const auto& path : paths)
+        names.push_back(fs::path(path).filename().string());
+    auto* dropdown = new brls::Dropdown("portzone/port/choose_binary"_i18n, names, [](int) {}, 0,
+        [this, alive = alive, paths](int selected) {
+            if (*alive && selected >= 0 && size_t(selected) < paths.size())
+                launchBinary(paths[size_t(selected)]);
+        });
+    brls::Application::pushActivity(new brls::Activity(dropdown));
+}
+
+void PortActivity::launchBinary(const std::string& path)
+{
+    const bool needsMemory = port().manifest && port().manifest->fullMemory;
+    const std::string error = launch::request(path, needsMemory);
+    if (!error.empty())
+        brls::Application::notify(error);
 }
 
 void PortActivity::watch(std::shared_ptr<Job> running)

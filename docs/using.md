@@ -16,8 +16,9 @@ SteamGridDB when the store found a match. After an update, PortZone shows what's
   tool, takes what the tool made (upload page or SD card) and checks it.
 - **Manual**: the store has no install file for it. Its README and Switch release files; you pick where a file goes.
 
-**Installed** lists what is on the SD card. **Game files** gets your files into place. **About** has the theme, the
-console, the language, updates and sources. **Y** reloads the port list.
+**Installed** lists ports for the configured console whose NRO or installation record is on the SD card. A shared
+NRO path does not make a Switch 2-only port appear installed on Switch 1, or vice versa. **Game files** gets your
+files into place. **About** has the theme, console, language, updates and sources. **Y** reloads the port list.
 
 **Achievements**: a game's page lists the achievements its port saved on the SD card. Xbox 360 ports built with
 rexglue keep them in an `achievements` folder inside their own (`User/achievements/` and the like). With the names
@@ -30,6 +31,41 @@ gamerscore and the day you unlocked it; without them, only how many you unlocked
 **Language**: PortZone follows the console's language (English, Spanish, French, German, Italian, Portuguese (Brazil),
 Japanese, Simplified Chinese; any other shows English). **Language** in About overrides it from the next start. Game
 titles and descriptions stay as their porters wrote them. The upload page follows the browser's language.
+
+## Launching and HOME-menu shortcuts
+
+**Launch** on an installed game's page immediately uses a valid PortZone-owned shortcut or a verified existing
+shortcut, with no launch prompt. An owned shortcut takes priority; when several external shortcuts target the
+game's NROs, choose one. PortZone closes completely and starts the registered title with its address-space and
+CPU-core settings. An interrupted owned shortcut must be recovered before launching. A failed title request is
+shown as an error, not silently replaced with an NRO launch under different settings.
+
+Without a matching shortcut, Launch hands the NRO to the existing homebrew loader. If the package has
+several NROs (MW3's campaign and multiplayer, for example), choose one; it launches immediately after selection.
+The NRO inherits PortZone's memory and address space; games needing full memory cannot take this path from Album mode. Reopen
+PortZone through a title override or use a dedicated forwarder. Desktop builds do not launch Switch NROs.
+
+**Existing shortcut detected** means PortZone verified the installed shortcut's explicit NRO target, not its
+display name. Select it for a brief explanation: back up saves, remove the software from the HOME menu,
+then install a PortZone shortcut to manage it here. PortZone never removes these external shortcuts.
+
+**Install shortcut** opens optional HOME-menu shortcut setup on Switch 1. It needs full-memory mode,
+Atmosphere-compatible CFW, and access to the console's content/application-manager services. It takes the icon
+from the installed NRO; there is no PC tool, key-file download, or `prod.keys` requirement.
+
+- The default is 36-bit address space and three CPU cores; no technical choice is required. If the package has
+  several NROs, choose which one the shortcut starts. **About → Advanced shortcut settings** has the 32-/39-bit
+  and four-core options. Changes apply only to new shortcuts; existing shortcuts keep their settings.
+  Four-core mode has its own warning about shared system services.
+- **Install shortcut** shows a ban-risk warning before registering a HOME-menu title: installing unofficial
+  shortcuts can get the console banned from Nintendo's online services. Cancel leaves it unchanged. Keep PortZone
+  open until installation finishes. This writes registered content to the SD card, not just a file into `switch/`.
+- The game-page action changes to **Remove shortcut** when PortZone has an owned shortcut. It opens the removal
+  confirmation directly and changes back to **Install shortcut** afterward. Removal leaves the game's NRO, files
+  and saves untouched; shortcuts made by Sphaira or another installer are never removed. Remove first to change settings.
+- An interrupted installation retains a recovery record and offers removal before another creation attempt.
+  A title-ID collision is an error, not permission to overwrite another application.
+- Switch 2 and desktop builds explain that shortcut installation is unsupported; they do not create fake records.
 
 ## Getting your files onto the SD card
 
@@ -74,3 +110,5 @@ When two ports want the same file, or two files fit one game (two `.3ds` dumps),
 
 PortZone never downloads game data. Release downloads are checked against GitHub's SHA-256. Removing a port deletes
 only the files PortZone installed (recorded in `sdmc:/config/portzone/installed/`); your game files and saves stay.
+HOME-menu shortcuts are separate: remove them on the game's shortcut page. Their ownership/recovery records are
+in `sdmc:/config/portzone/forwarders/`; do not delete those records before removing the shortcuts.

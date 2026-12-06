@@ -2,8 +2,9 @@
 
 #include <algorithm>
 #include <cctype>
-#include <cstdlib>
+#include <charconv>
 #include <fstream>
+#include <limits>
 #include <map>
 #include <sstream>
 
@@ -84,23 +85,24 @@ std::map<uint32_t, int64_t> readUnlocks(const fs::path& path)
     {
         for (const auto& [key, value] : *unlocked)
         {
-            const std::string text(key.str());
-            char* end           = nullptr;
-            const unsigned long id = std::strtoul(text.c_str(), &end, 10);
-            if (text.empty() || *end != '\0' || id == 0)
+            const auto text = key.str();
+            uint32_t id = 0;
+            const auto parsed = std::from_chars(text.data(), text.data() + text.size(), id);
+            if (parsed.ec != std::errc{} || parsed.ptr != text.data() + text.size())
                 continue;
             int64_t filetime = 0;
             if (const auto* entry = value.as_table())
                 filetime = (*entry)["filetime"].value_or<int64_t>(0);
             // 100 ns steps since 1601 -> seconds since 1970
-            out[uint32_t(id)] = filetime > 0 ? filetime / 10000000 - 11644473600LL : 0;
+            out[id] = filetime > 0 ? filetime / 10000000 - 11644473600LL : 0;
         }
     }
     else if (const auto* list = (*table)["unlocked"].as_array())
     {
         for (const auto& node : *list)
-            if (const auto id = node.value<int64_t>(); id && *id > 0)
-                out[uint32_t(*id)] = 0;
+            if (const auto* id = node.as_integer(); id && id->get() >= 0
+                && id->get() <= std::numeric_limits<uint32_t>::max())
+                out[static_cast<uint32_t>(id->get())] = 0;
     }
     return out;
 }
@@ -117,6 +119,20 @@ std::string xboxLanguage(const std::string& language)
         return "spanish";
     if (base == "it")
         return "italian";
+    if (base == "ja")
+        return "japanese";
+    if (base == "pt")
+        return "portuguese";
+    if (base == "zh")
+        return language == "zh-Hant" || language.rfind("zh-Hant-", 0) == 0
+                || language == "zh-TW" || language == "zh-HK" || language == "zh-MO"
+            ? "tchinese" : "schinese";
+    if (base == "ru")
+        return "russian";
+    if (base == "pl")
+        return "polish";
+    if (base == "ko")
+        return "korean";
     return "english";
 }
 
@@ -218,11 +234,12 @@ std::optional<Achievements> findAchievements(const Port& port, const std::option
             const auto* entry = node.as_table();
             if (!entry)
                 continue;
-            Achievement a;
-            a.id         = uint32_t((*entry)["id"].value_or<int64_t>(0));
-            a.gamerscore = uint32_t((*entry)["gamerscore"].value_or<int64_t>(0));
-            if (a.id == 0)
+            const auto* id = (*entry)["id"].as_integer();
+            if (!id || id->get() < 0 || id->get() > std::numeric_limits<uint32_t>::max())
                 continue;
+            Achievement a;
+            a.id         = static_cast<uint32_t>(id->get());
+            a.gamerscore = uint32_t((*entry)["gamerscore"].value_or<int64_t>(0));
             a.label = text(*entry, "label", lang);
             if (auto unlocked = unlocks.find(a.id); unlocked != unlocks.end())
             {

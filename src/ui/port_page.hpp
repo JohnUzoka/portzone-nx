@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstdint>
 #include <memory>
 #include <optional>
 #include <string>
@@ -7,6 +8,7 @@
 #include <borealis.hpp>
 
 #include "achievements.hpp"
+#include "forwarder.hpp"
 #include "github.hpp"
 #include "installer.hpp"
 #include "ui/widgets.hpp"
@@ -46,6 +48,11 @@ class PortActivity : public brls::Activity
 
     void install(InstallPlan plan);
     void confirmRemove();
+    void confirmShortcutRemove();
+    void chooseLaunch();
+    void chooseExternalShortcut();
+    void launchExternalShortcut(const forwarder::ExternalShortcut& shortcut);
+    void launchBinary(const std::string& path);
     void watch(std::shared_ptr<Job> job);
     void poll(std::shared_ptr<Job> watched);
 
@@ -65,6 +72,9 @@ class PortActivity : public brls::Activity
     std::optional<github::Readme> readme;
     std::optional<Achievements> achievements;
     std::shared_ptr<Job> job;
+    std::optional<bool> shortcutInstalled; // unset while the owned-state check is in flight
+    std::vector<forwarder::ExternalShortcut> externalShortcuts;
+    uint64_t shortcutGeneration = 0;
 };
 
 } // namespace pz::ui

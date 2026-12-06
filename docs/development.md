@@ -42,6 +42,48 @@ NACP, and that the link map has libounce and OunceVK and nothing from libnx, Swi
 emulator runs kaiHEN homebrew, so whether it starts, draws and reaches the network is only known on a Switch 2
 (firmware 23.0.1 with kaiHEN). The .nro is about twice the Switch one (OunceVK is linked in statically).
 
+### HOME-menu forwarders
+
+Switch 1 builds compile the pinned loader sources in `third_party/forwarder/` to NSO and NPDM with devkitPro
+`elf2nso` and `npdmtool`, then embed them as assembler data. `src/forwarder/` builds the program/control/meta NCAs;
+`src/forwarder.cpp` performs SD-content installation, collision checks, NS registration and owned removal.
+`third_party/forwarder/NOTICE` records the Sphaira/nx-hbloader provenance and licenses. No `prod.keys` reader or
+general-purpose game installer is included. Switch 2 and desktop exclude the libnx backend.
+
+Ownership records in `config/portzone/forwarders/` are written and committed before storage mutation. Success is
+recorded only after content, metadata and HOME-menu registration; interrupted transactions remain recoverable.
+Removal verifies the recorded title/content IDs before deleting anything. Hardware proof must include creation,
+launch and removal of an isolated test title, not an existing user's shortcut.
+The pre-mutation JSON journal stays immutable: SD rename cannot replace an existing file. An empty,
+content-generation-specific completion marker records success; removal clears the marker and journal together.
+
+External recognition is separate from ownership. NS/NCM identity and resolver paths must agree before inspecting
+a single-base, single-program title. `src/forwarder/program_reader.cpp` reads its registered NCA through the
+content-storage filesystem, decrypts the header with the existing SPL-derived key, and checks IVFC pages before
+reading plaintext `nextNroPath`/`nextArgv`. Return/redirection markers are not permanent matches. The bounded
+reader does not copy whole archives or require downloaded keys. Names are display labels, never match criteria.
+`cache/recognized-shortcuts.json` avoids reopening unchanged content; it never authorizes deletion. External
+launches inspect the installed target again rather than trusting the cache.
+
+`launch::request` and `launch::requestForwarder` stop HTTP work and join workers before leaving the UI;
+`launch::shutdownWorkers` records the result so main does not repeat that shutdown. A failed preparation closes
+with an explicit error rather than silently changing launch modes.
+NRO handoffs use `envSetNextLoad` after teardown, including update restart. Registered-title requests use
+`appletRequestLaunchApplication` while the current window still has foreground rights, then enable libnx's full
+application-exit mode (`__nx_applet_exit_mode = 1`) and quit. That mode performs the HOS self-exit handshake;
+a raw `svcExitProcess` skips it. Ownership is rechecked before requesting the title. The API supports application
+mode and library-applet mode on firmware 5.0.0+; creation itself remains restricted to full-memory mode.
+
+Run `scripts/check-achievements.sh` with the desktop build image available to check the real reader against an
+isolated temporary SD card: ID zero and integer boundaries, both unlock formats, all locale mappings and fallback
+text. The runner removes its fixtures and does not change the checkout or the user's SD files.
+`scripts/check-shortcut-settings.sh` checks legacy defaults, supported address-space/core combinations across
+save/reload, and invalid numeric or string values that must not enable unintended shortcut settings.
+`scripts/check-installed-console.sh` checks shared NRO paths and manual installation records against both console
+selections. Unsupported variants do not enter Installed; dual-console ports remain eligible.
+`scripts/check-forwarder-target.sh` checks exact argument snapshots, name-independent SD-path matching, loader
+syntax and malformed/oversized fields.
+
 ## Running on a PC
 
 In your browser, which works even when WSL cannot open Linux windows:

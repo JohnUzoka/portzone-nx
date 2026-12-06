@@ -15,14 +15,14 @@ namespace pz
 // What is on the SD card for one port right now.
 struct PortState
 {
-    bool installed = false;              // the .nro is there (or, for a manual port, PortZone installed it)
+    bool installed = false;              // runs on this console and its .nro/installation record is present
     std::optional<InstallRecord> record; // what PortZone installed
     std::optional<DataCheck> data;       // the player's files, when the port lists them
 };
 
 PortState portState(const Port& port);
 
-// What installedIds needs of a port: cheap to copy to another thread, unlike a Port with its install file.
+// Runnable ports only: cheap installedIds inputs for another thread, unlike a Port with its install file.
 struct InstallProbe
 {
     std::string id;

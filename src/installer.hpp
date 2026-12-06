@@ -45,6 +45,7 @@ class Job
 {
   public:
     std::atomic<bool> cancel { false };   // honoured while downloading
+    std::atomic<bool> cancelable { true }; // UI capability; atomic title removal cannot be cancelled
     std::atomic<bool> finished { false };
     std::atomic<float> fraction { 0 };
 

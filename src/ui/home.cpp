@@ -183,6 +183,47 @@ namespace
         languageHint->setMarginTop(8);
         box->addView(languageHint);
 
+#ifndef __SWITCH2__
+        box->addView(header("portzone/forwarder/advanced"_i18n));
+        box->addView(textBlock("portzone/forwarder/settings_hint"_i18n, 16, mutedColor()));
+        const auto addressText = [] {
+            return brls::getStr("portzone/forwarder/address", settings().shortcutAddressBits);
+        };
+        auto addressButton = std::make_shared<brls::Button*>(nullptr);
+        *addressButton = button(addressText(), [addressButton, addressText] {
+            auto& bits = settings().shortcutAddressBits;
+            bits = bits == 36 ? 39 : bits == 39 ? 32 : 36;
+            saveSettings();
+            (*addressButton)->setText(addressText());
+        });
+        const auto coresText = [] {
+            return brls::getStr("portzone/forwarder/cores", settings().shortcutCpuCores);
+        };
+        auto coresButton = std::make_shared<brls::Button*>(nullptr);
+        *coresButton = button(coresText(), [coresButton, coresText] {
+            if (settings().shortcutCpuCores == 4)
+            {
+                settings().shortcutCpuCores = 3;
+                saveSettings();
+                (*coresButton)->setText(coresText());
+                return;
+            }
+            auto* dialog = new brls::Dialog("portzone/forwarder/four_cores_warning"_i18n);
+            dialog->addButton("portzone/common/cancel"_i18n, [] {});
+            dialog->addButton("portzone/forwarder/enable_four"_i18n, [coresButton, coresText] {
+                settings().shortcutCpuCores = 4;
+                saveSettings();
+                (*coresButton)->setText(coresText());
+            });
+            dialog->open();
+        });
+        auto* shortcutRow = new brls::Box(brls::Axis::ROW);
+        shortcutRow->setMarginTop(8);
+        shortcutRow->addView(*addressButton);
+        shortcutRow->addView(*coresButton);
+        box->addView(shortcutRow);
+#endif
+
         box->addView(header("portzone/home/updates"_i18n));
         const update::Status& status = update::current();
         std::string state            = "portzone/home/not_checked"_i18n;

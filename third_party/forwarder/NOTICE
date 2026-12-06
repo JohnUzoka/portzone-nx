@@ -1,0 +1,28 @@
+PortZone forwarder implementation provenance
+
+Pinned upstream: https://github.com/NaGaa95/sphaira
+Commit: 245e6f35f96cb874e0aa42e2b9f4d36c329c1de7 (master fetched 2026-12-05)
+
+The NCA/PFS0/IVFC builder in src/forwarder/nca.cpp and the layouts in
+src/forwarder/formats.hpp are narrowly adapted from sphaira/source/owo.cpp
+and sphaira/include/yati/nx/{nca,npdm,ncm}.hpp. SPL header-key derivation is
+from sphaira/source/yati/nx/keys.cpp (parse_keys with read_from_file=false).
+NS commands 16, 17, 27 and 404 are from sphaira/source/yati/nx/ns.cpp.
+Sphaira is GPL-3.0; see LICENSE. owo credits hacbrewpack for RomFS creation
+and yati for installation. PortZone uses a flat, allocation-bounded RomFS
+builder and transactional installation instead of the upstream installer.
+No ticket, game installer, prod.keys reader or game-launching UI is imported.
+
+main.c, trampoline.s and hbl.json are sourced from the same pinned commit's
+hbl/ directory. The loader derives from nx-hbloader (ISC); the upstream
+copyright and permission notice are reproduced in nx-hbloader.LICENSE.
+The pinned Sphaira modifications are GPL-3.0. main.c is narrowed to permanent
+forwarders: transient core-launch redirection/return files are omitted and
+NRO size/segment bounds are validated. Its notice identifies this adaptation.
+
+The exact executable assets exefs/main (NSO) and exefs/main.npdm required by
+owo are not prebuilt blobs in upstream: hbl/CMakeLists.txt generates them
+from these sources using devkitPro elf2nso and npdmtool. PortZone likewise
+builds them locally and embeds them with assembler .incbin, not C++ #embed.
+This keeps the application compatible with C++17 and needs no downloaded
+binary payload or new third-party runtime dependency.

@@ -4,11 +4,9 @@
 #include <cctype>
 #include <vector>
 
-#ifdef __SWITCH__
-#include <switch.h>
-#endif
 
 #include "config.hpp"
+#include "launch.hpp"
 
 #ifndef PORTZONE_VERSION
 #define PORTZONE_VERSION "dev"
@@ -128,10 +126,12 @@ bool canInstall() { return !config().selfPath.empty(); }
 void restart()
 {
 #ifdef __SWITCH__
-    const std::string self = config().selfPath.string();
-    envSetNextLoad(self.c_str(), self.c_str());
-#endif
+    const std::string error = launch::request(config().selfPath.string());
+    if (!error.empty())
+        brls::Application::notify(error);
+#else
     brls::Application::quit();
+#endif
 }
 
 } // namespace pz::update
