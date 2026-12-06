@@ -124,7 +124,7 @@
     "installed": "ショートカットをインストール済み",
     "remove": "ショートカットを削除",
     "external_installed": "既存のショートカットを検出",
-    "external_explanation": "PortZoneでは管理していません。ここで管理するには、セーブをバックアップし、元のインストーラーで削除してからPortZoneのショートカットをインストールしてください。",
+    "external_explanation": "PortZoneでは管理していません。セーブをバックアップし、HOMEメニューからソフトを削除してから、PortZoneのショートカットをインストールするとここで管理できます。",
     "choose_existing": "ショートカットを選択",
     "no_binary": "先にゲームのNROをインストールしてください。",
     "binary": "ゲームファイル: {0}",

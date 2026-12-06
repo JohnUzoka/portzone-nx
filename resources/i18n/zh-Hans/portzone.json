@@ -124,7 +124,7 @@
     "installed": "快捷方式已安装",
     "remove": "删除快捷方式",
     "external_installed": "检测到已有快捷方式",
-    "external_explanation": "不由PortZone管理。若要在此管理，请备份存档，用原安装程序删除它，再安装PortZone快捷方式。",
+    "external_explanation": "不由PortZone管理。请备份存档，从HOME菜单删除软件，再安装PortZone快捷方式，即可在此管理。",
     "choose_existing": "选择快捷方式",
     "no_binary": "请先安装游戏的NRO文件。",
     "binary": "游戏文件：{0}",

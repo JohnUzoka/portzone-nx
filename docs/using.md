@@ -46,7 +46,7 @@ The NRO inherits PortZone's memory and address space; games needing full memory 
 PortZone through a title override or use a dedicated forwarder. Desktop builds do not launch Switch NROs.
 
 **Existing shortcut detected** means PortZone verified the installed shortcut's explicit NRO target, not its
-display name. Select it for a brief explanation: back up saves, remove the shortcut with its original installer,
+display name. Select it for a brief explanation: back up saves, remove the software from the HOME menu,
 then install a PortZone shortcut to manage it here. PortZone never removes these external shortcuts.
 
 **Install shortcut** opens optional HOME-menu shortcut setup on Switch 1. It needs full-memory mode,

@@ -124,7 +124,7 @@
     "installed": "Acceso directo instalado",
     "remove": "Eliminar acceso directo",
     "external_installed": "Acceso directo existente detectado",
-    "external_explanation": "No gestionado por PortZone. Para gestionarlo aquí, respalda las partidas, elimínalo con su instalador original e instala un acceso directo de PortZone.",
+    "external_explanation": "No gestionado por PortZone. Respalda las partidas, elimina el programa desde el menú HOME e instala un acceso directo de PortZone para gestionarlo aquí.",
     "choose_existing": "Elegir acceso directo",
     "no_binary": "Instala primero el NRO del juego.",
     "binary": "Archivo del juego: {0}",

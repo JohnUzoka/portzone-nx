@@ -124,7 +124,7 @@
     "installed": "Shortcut installed",
     "remove": "Remove shortcut",
     "external_installed": "Existing shortcut detected",
-    "external_explanation": "Not managed by PortZone. To manage it here, back up saves, remove it using its original installer, then install a PortZone shortcut.",
+    "external_explanation": "Not managed by PortZone. Back up saves, remove the software from the HOME menu, then install a PortZone shortcut to manage it here.",
     "choose_existing": "Choose shortcut",
     "no_binary": "Install the game’s NRO first.",
     "binary": "Game file: {0}",

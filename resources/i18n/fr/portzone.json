@@ -124,7 +124,7 @@
     "installed": "Raccourci installé",
     "remove": "Supprimer le raccourci",
     "external_installed": "Raccourci existant détecté",
-    "external_explanation": "Non géré par PortZone. Pour le gérer ici, sauvegardez vos parties, supprimez-le avec son installateur d’origine, puis installez un raccourci PortZone.",
+    "external_explanation": "Non géré par PortZone. Sauvegardez vos parties, supprimez le logiciel depuis le menu HOME, puis installez un raccourci PortZone pour le gérer ici.",
     "choose_existing": "Choisir un raccourci",
     "no_binary": "Installez d’abord le NRO du jeu.",
     "binary": "Fichier du jeu : {0}",

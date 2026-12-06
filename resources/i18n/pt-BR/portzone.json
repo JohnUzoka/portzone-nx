@@ -124,7 +124,7 @@
     "installed": "Atalho instalado",
     "remove": "Remover atalho",
     "external_installed": "Atalho existente detectado",
-    "external_explanation": "Não gerenciado pelo PortZone. Para gerenciá-lo aqui, faça backup dos saves, remova pelo instalador original e instale um atalho PortZone.",
+    "external_explanation": "Não gerenciado pelo PortZone. Faça backup dos saves, remova o software pelo menu HOME e instale um atalho PortZone para gerenciá-lo aqui.",
     "choose_existing": "Escolher atalho",
     "no_binary": "Instale primeiro o NRO do jogo.",
     "binary": "Arquivo do jogo: {0}",

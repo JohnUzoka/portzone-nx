@@ -124,7 +124,7 @@
     "installed": "Collegamento installato",
     "remove": "Rimuovi collegamento",
     "external_installed": "Collegamento esistente rilevato",
-    "external_explanation": "Non gestito da PortZone. Per gestirlo qui, fai un backup dei salvataggi, rimuovilo con il suo installer originale e installa un collegamento PortZone.",
+    "external_explanation": "Non gestito da PortZone. Fai un backup dei salvataggi, elimina il software dal menu HOME e installa un collegamento PortZone per gestirlo qui.",
     "choose_existing": "Scegli collegamento",
     "no_binary": "Installa prima il NRO del gioco.",
     "binary": "File del gioco: {0}",
