@@ -153,6 +153,8 @@
     "launching": "Launching",
     "launch": "Launch",
     "choose_binary": "Choose what to launch",
+    "launch_failed": "Could not launch the game.\n\n{0}\n\nClose PortZone and reopen it before trying again.",
+    "close_app": "Close PortZone",
     "launch_warning": "Launch {0}? PortZone closes. This uses PortZone’s current setup; if the game needs special settings, install a dedicated shortcut instead.",
     "full_memory": "Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
     "release_files": "Release files",

@@ -3,23 +3,29 @@
 #include <algorithm>
 #include <cstdio>
 #include <fstream>
+#include <optional>
 
 #include <borealis.hpp>
 #ifdef __SWITCH__
 #include <switch.h>
+#endif
+#ifdef PORTZONE_SWITCH1_FORWARDER
+extern "C" u32 __nx_applet_exit_mode;
 #endif
 
 #include "catalog.hpp"
 #include "config.hpp"
 #include "forwarder.hpp"
 #include "installer.hpp"
+#include "http.hpp"
+#include "threads.hpp"
 
 namespace pz::launch
 {
 namespace
 {
 std::string nextPath;
-std::string nextForwarder;
+std::optional<bool> shutdownState;
 
 void showLaunchError(const std::string& error)
 {
@@ -49,6 +55,30 @@ void showLaunchError(const std::string& error)
     appletExit();
 #endif
 }
+
+void abortLaunch(const std::string& error, bool fullExit)
+{
+#ifdef PORTZONE_SWITCH1_FORWARDER
+    if (fullExit)
+        __nx_applet_exit_mode = 1;
+#else
+    (void)fullExit;
+#endif
+    auto* dialog = new brls::Dialog(brls::getStr("portzone/port/launch_failed", error));
+    dialog->setCancelable(false);
+    dialog->addButton(brls::getStr("portzone/port/close_app"), [] { brls::Application::quit(); });
+    dialog->open();
+}
+}
+
+bool shutdownWorkers()
+{
+    if (!shutdownState)
+    {
+        http::stopAll();
+        shutdownState = stopBackground(15);
+    }
+    return *shutdownState;
 }
 
 std::vector<std::string> binaries(const Port& port)
@@ -89,8 +119,12 @@ std::string request(const std::string& nroPath, bool requiresFullMemory)
     file.read(magic, sizeof(magic));
     if (!file || std::string(magic, sizeof(magic)) != "NRO0")
         return "The selected file is not a readable NRO.";
+    if (!shutdownWorkers())
+    {
+        abortLaunch("Background workers did not stop. The game was not launched.", true);
+        return "";
+    }
     nextPath = path.generic_string();
-    nextForwarder.clear();
     brls::Application::quit();
     return "";
 #else
@@ -105,7 +139,18 @@ std::string requestForwarder(const std::string& portId)
     const std::string error = forwarder::checkLaunch(portId);
     if (!error.empty())
         return error;
-    nextForwarder = portId;
+    if (!shutdownWorkers())
+    {
+        abortLaunch("Background workers did not stop. The shortcut was not launched.", true);
+        return "";
+    }
+    // The application launch request must be sent while this window still has foreground rights.
+    const std::string launchError = forwarder::launchInstalled(portId);
+    if (!launchError.empty())
+    {
+        abortLaunch(launchError, false);
+        return "";
+    }
     nextPath.clear();
     brls::Application::quit();
     return "";
@@ -113,22 +158,12 @@ std::string requestForwarder(const std::string& portId)
 
 bool finish(bool workersStopped)
 {
-    if (nextPath.empty() && nextForwarder.empty())
+    if (nextPath.empty())
         return true;
     if (!workersStopped)
     {
         showLaunchError("Launch cancelled: background workers did not stop.");
         return false;
-    }
-    if (!nextForwarder.empty())
-    {
-        const std::string error = forwarder::launchInstalled(nextForwarder);
-        if (!error.empty())
-        {
-            showLaunchError(error);
-            return false;
-        }
-        return true;
     }
 #ifdef __SWITCH__
     const std::string argv = "\"" + nextPath + "\"";

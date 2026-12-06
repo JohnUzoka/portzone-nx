@@ -17,6 +17,9 @@
 #include <unistd.h>
 #include <utility>
 
+// libnx weak configuration: force the full applet exit protocol for an NRO title handoff.
+extern "C" u32 __nx_applet_exit_mode;
+
 namespace pz::forwarder
 {
 namespace
@@ -486,10 +489,6 @@ Owned readyToLaunch(const std::string& portId, Services& services)
     return std::move(*owned);
 }
 
-void NX_NORETURN exitApplication(int)
-{
-    svcExitProcess();
-}
 } // namespace
 
 bool supported() { return config().console == "switch"; }
@@ -631,8 +630,9 @@ std::string launchInstalled(const std::string& portId)
         Services services;
         const Owned owned = readyToLaunch(portId, services);
         check(appletRequestLaunchApplication(owned.record.titleId, nullptr), "Starting the installed forwarder");
-        // Normal libnx service cleanup still runs, but returning to hbloader would keep the old title alive.
-        envSetExitFuncPtr(exitApplication);
+        // NRO exit normally returns to hbloader. The SDK's full-exit mode performs the HOS self-exit
+        // handshake, retains the needed applet services, and installs its own process-exit callback.
+        __nx_applet_exit_mode = 1;
         appletExit();
         return {};
     } catch (const std::exception& e) {

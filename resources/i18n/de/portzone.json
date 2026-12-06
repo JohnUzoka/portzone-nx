@@ -153,6 +153,8 @@
     "launching": "Starten",
     "launch": "Starten",
     "choose_binary": "Auswählen, was gestartet wird",
+    "launch_failed": "Das Spiel konnte nicht gestartet werden.\n\n{0}\n\nSchließe PortZone und öffne es vor einem neuen Versuch erneut.",
+    "close_app": "PortZone schließen",
     "launch_warning": "{0} starten? PortZone wird geschlossen. Das Spiel nutzt PortZones aktuelle Einstellungen. Benötigt es besondere Einstellungen, installiere stattdessen eine eigene Verknüpfung.",
     "full_memory": "Mit vollem Speicher starten: Halte beim Starten eines Spiels R gedrückt oder nutze einen Forwarder. Nicht über das Album.",
     "release_files": "Versionsdateien",

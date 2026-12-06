@@ -153,6 +153,8 @@
     "launching": "Lancement",
     "launch": "Lancer",
     "choose_binary": "Choisir quoi lancer",
+    "launch_failed": "Impossible de lancer le jeu.\n\n{0}\n\nFermez PortZone puis rouvrez-le avant de réessayer.",
+    "close_app": "Fermer PortZone",
     "launch_warning": "Lancer {0} ? PortZone se ferme. Le jeu utilise les paramètres actuels de PortZone ; s’il nécessite des paramètres particuliers, installez un raccourci dédié.",
     "full_memory": "Lancez-le avec toute la mémoire : maintenez R en lançant un jeu, ou utilisez un forwarder. Pas depuis l'Album.",
     "release_files": "Fichiers de la version",

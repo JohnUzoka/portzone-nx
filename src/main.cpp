@@ -10,7 +10,6 @@
 #include "languages.hpp"
 #include "launch.hpp"
 #include "settings.hpp"
-#include "threads.hpp"
 #include "ui/home.hpp"
 
 int main(int argc, char* argv[])
@@ -54,8 +53,7 @@ int main(int argc, char* argv[])
         ;
 
     // A loader handoff must wait until every worker has released its heap-backed stack.
-    pz::http::stopAll();
-    const bool workersStopped = pz::stopBackground(15);
+    const bool workersStopped = pz::launch::shutdownWorkers();
     pz::http::cleanup();
     return pz::launch::finish(workersStopped) ? EXIT_SUCCESS : EXIT_FAILURE;
 }

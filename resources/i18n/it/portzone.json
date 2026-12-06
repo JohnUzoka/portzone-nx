@@ -153,6 +153,8 @@
     "launching": "Avvio",
     "launch": "Avvia",
     "choose_binary": "Scegli cosa avviare",
+    "launch_failed": "Impossibile avviare il gioco.\n\n{0}\n\nChiudi PortZone e riaprilo prima di riprovare.",
+    "close_app": "Chiudi PortZone",
     "launch_warning": "Avviare {0}? PortZone si chiude. Il gioco usa le impostazioni attuali di PortZone; se richiede impostazioni particolari, installa un collegamento dedicato.",
     "full_memory": "Avvialo con tutta la memoria: tieni premuto R mentre avvii un gioco, oppure usa un forwarder. Non dall'Album.",
     "release_files": "File della versione",

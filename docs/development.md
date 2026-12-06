@@ -57,13 +57,14 @@ launch and removal of an isolated test title, not an existing user's shortcut.
 The pre-mutation JSON journal stays immutable: SD rename cannot replace an existing file. An empty,
 content-generation-specific completion marker records success; removal clears the marker and journal together.
 
-`launch::request` queues an NRO handoff; `launch::requestForwarder` queues an owned, validated application title.
-`main` executes either only after HTTP shutdown and worker joins; a failed join cancels the handoff. NROs use
-`envSetNextLoad`, including update restart. Registered titles use `appletRequestLaunchApplication`, then replace
-the loader-return callback with a real process exit; normal libnx service cleanup still runs. Ownership is checked
-again at handoff. The application API supports application mode and library-applet mode on firmware 5.0.0+;
-forwarder creation itself remains restricted to full-memory mode. Failed requests are displayed rather than
-silently falling back to another environment.
+`launch::request` and `launch::requestForwarder` stop HTTP work and join workers before leaving the UI;
+`launch::shutdownWorkers` records the result so main does not repeat that shutdown. A failed preparation closes
+with an explicit error rather than silently changing launch modes.
+NRO handoffs use `envSetNextLoad` after teardown, including update restart. Registered-title requests use
+`appletRequestLaunchApplication` while the current window still has foreground rights, then enable libnx's full
+application-exit mode (`__nx_applet_exit_mode = 1`) and quit. That mode performs the HOS self-exit handshake;
+a raw `svcExitProcess` skips it. Ownership is rechecked before requesting the title. The API supports application
+mode and library-applet mode on firmware 5.0.0+; creation itself remains restricted to full-memory mode.
 
 Run `scripts/check-achievements.sh` with the desktop build image available to check the real reader against an
 isolated temporary SD card: ID zero and integer boundaries, both unlock formats, all locale mappings and fallback
