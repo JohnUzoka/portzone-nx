@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstdint>
 #include <memory>
 #include <optional>
 #include <string>
@@ -46,6 +47,7 @@ class PortActivity : public brls::Activity
 
     void install(InstallPlan plan);
     void confirmRemove();
+    void confirmShortcutRemove();
     void chooseLaunch();
     void launchBinary(const std::string& path);
     void watch(std::shared_ptr<Job> job);
@@ -67,6 +69,8 @@ class PortActivity : public brls::Activity
     std::optional<github::Readme> readme;
     std::optional<Achievements> achievements;
     std::shared_ptr<Job> job;
+    std::optional<bool> shortcutInstalled; // unset while the owned-state check is in flight
+    uint64_t shortcutGeneration = 0;
 };
 
 } // namespace pz::ui

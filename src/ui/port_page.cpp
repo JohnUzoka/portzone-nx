@@ -361,6 +361,10 @@ void PortActivity::onContentAvailable()
 
 void PortActivity::refresh()
 {
+    const uint64_t generation = ++shortcutGeneration;
+    shortcutInstalled.reset();
+    if (!forwarder::supported())
+        shortcutInstalled = false;
     rebuild(statusBox, intro, [this](brls::Box* box) { fillStatus(box); });
     if (needsBox)
         rebuild(needsBox, intro, [this](brls::Box* box) { fillNeeds(box); });
@@ -368,6 +372,14 @@ void PortActivity::refresh()
         rebuild(layoutBox, intro, [this](brls::Box* box) { fillLayout(box); });
     if (releaseBox)
         rebuild(releaseBox, intro, [this](brls::Box* box) { fillReleaseFiles(box); });
+    if (!shortcutInstalled)
+        background<bool>(alive, [id = id] { return forwarder::installed(id).has_value(); },
+            [this, generation](bool installed) {
+                if (generation != shortcutGeneration)
+                    return;
+                shortcutInstalled = installed;
+                rebuild(statusBox, intro, [this](brls::Box* box) { fillStatus(box); });
+            });
 }
 
 void PortActivity::fillStatus(brls::Box* box)
@@ -411,10 +423,13 @@ void PortActivity::fillStatus(brls::Box* box)
     actions->setAlignItems(brls::AlignItems::CENTER);
 
     if (busy)
-        actions->addView(button("portzone/port/cancel_download"_i18n, [this] {
-            if (job)
-                job->cancel = true;
-        }));
+    {
+        if (job->cancelable)
+            actions->addView(button("portzone/port/cancel_download"_i18n, [this] {
+                if (job)
+                    job->cancel = true;
+            }));
+    }
     else if (p.runsHere() && p.manifest && !p.manifest->installSteps.empty())
     {
         const Manifest& manifest = *p.manifest;
@@ -505,10 +520,20 @@ void PortActivity::fillStatus(brls::Box* box)
             play->setMarginTop(12);
             box->addView(play);
         }
-        auto* shortcut = button("portzone/forwarder/create"_i18n,
-            [this] { brls::Application::pushActivity(new ForwarderActivity(id)); });
-        shortcut->setMarginTop(12);
-        box->addView(shortcut);
+        if (!shortcutInstalled)
+            box->addView(textBlock("portzone/forwarder/checking"_i18n, 18, mutedColor()));
+        else
+        {
+            auto* shortcut = button(*shortcutInstalled ? "portzone/forwarder/remove"_i18n : "portzone/forwarder/create"_i18n,
+                [this] {
+                    if (shortcutInstalled.value_or(false))
+                        confirmShortcutRemove();
+                    else
+                        brls::Application::pushActivity(new ForwarderActivity(id));
+                });
+            shortcut->setMarginTop(12);
+            box->addView(shortcut);
+        }
     }
 }
 
@@ -850,6 +875,32 @@ void PortActivity::confirmRemove()
     dialog->addButton("portzone/port/remove"_i18n, [this] {
         if (auto started = startRemove(id))
             watch(started);
+    });
+    dialog->open();
+}
+
+void PortActivity::confirmShortcutRemove()
+{
+    auto* dialog = new brls::Dialog("portzone/forwarder/remove_confirm"_i18n);
+    dialog->addButton("portzone/common/cancel"_i18n, [] {});
+    dialog->addButton("portzone/forwarder/remove"_i18n, [this] {
+        const std::string working = "portzone/forwarder/removing"_i18n;
+        const std::string done = "portzone/forwarder/removed"_i18n;
+        auto started = startJob(id, [id = id, working, done](Job& running) {
+            running.setStage(working);
+            const std::string error = forwarder::remove(id);
+            if (!error.empty())
+                running.fail(error);
+            else
+                running.setStage(done);
+        });
+        if (!started)
+        {
+            brls::Application::notify("portzone/port/already_working"_i18n);
+            return;
+        }
+        started->cancelable = false;
+        watch(std::move(started));
     });
     dialog->open();
 }

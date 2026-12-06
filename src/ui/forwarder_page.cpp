@@ -162,6 +162,7 @@ void ForwarderActivity::start(bool removing)
         brls::Application::notify("portzone/port/already_working"_i18n);
         return;
     }
+    started->cancelable = false;
     message.clear();
     job = std::move(started);
     fill();

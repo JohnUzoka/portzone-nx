@@ -54,8 +54,9 @@ from the installed NRO; there is no PC tool, key-file download, or `prod.keys` r
 - **Install shortcut** shows a ban-risk warning before registering a HOME-menu title: installing unofficial
   shortcuts can get the console banned from Nintendo's online services. Cancel leaves it unchanged. Keep PortZone
   open until installation finishes. This writes registered content to the SD card, not just a file into `switch/`.
-- **Remove shortcut** removes only a shortcut recorded as PortZone's. It does not touch the game's NRO, game
-  files or saves, and cannot remove shortcuts made by Sphaira or another installer. Remove first to change settings.
+- The game-page action changes to **Remove shortcut** when PortZone has an owned shortcut. It opens the removal
+  confirmation directly and changes back to **Install shortcut** afterward. Removal leaves the game's NRO, files
+  and saves untouched; shortcuts made by Sphaira or another installer are never removed. Remove first to change settings.
 - An interrupted installation retains a recovery record and offers removal before another creation attempt.
   A title-ID collision is an error, not permission to overwrite another application.
 - Switch 2 and desktop builds explain that shortcut installation is unsupported; they do not create fake records.
