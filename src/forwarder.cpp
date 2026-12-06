@@ -3,6 +3,7 @@
 
 #if defined(PORTZONE_SWITCH1_FORWARDER) && !defined(__SWITCH2__) && !defined(NINTENDO_SWITCH2)
 #include "forwarder/nx.hpp"
+#include "forwarder/external.hpp"
 #include <json.hpp>
 #include <borealis/extern/nanovg/stb_image.h>
 #include <algorithm>
@@ -238,7 +239,7 @@ struct Services
         if (ns) nsExit();
         if (ncm) ncmExit();
     }
-    void open(bool needCrypto)
+    void open(bool needCrypto, bool needStorage = true)
     {
         check(ncmInitialize(), "Opening NCM"); ncm = true;
         check(nsInitialize(), "Opening NS"); ns = true;
@@ -246,8 +247,10 @@ struct Services
             check(nsGetApplicationManagerInterface(&manager), "Opening the NS application manager");
             ownManager = true;
         } else manager = *nsGetServiceSession_ApplicationManagerInterface();
-        check(ncmOpenContentStorage(&storage, NcmStorageId_SdCard), "Opening SD content storage");
-        check(ncmOpenContentMetaDatabase(&database, NcmStorageId_SdCard), "Opening the SD content database");
+        if (needStorage) {
+            check(ncmOpenContentStorage(&storage, NcmStorageId_SdCard), "Opening SD content storage");
+            check(ncmOpenContentMetaDatabase(&database, NcmStorageId_SdCard), "Opening the SD content database");
+        }
         if (needCrypto) { check(splCryptoInitialize(), "Opening SPL crypto"); crypto = true; }
     }
 };
@@ -640,6 +643,65 @@ std::string launchInstalled(const std::string& portId)
         return e.what();
     }
 }
+
+std::vector<ExternalShortcut> findExternal(const std::vector<std::string>& nroPaths)
+{
+    std::lock_guard<std::mutex> lock(transactionMutex);
+    if (!supported()) return {};
+    try {
+        Services services;
+        services.open(false, false);
+        return nx::discoverExternal(&services.manager, nroPaths);
+    } catch (const std::exception& error) {
+        std::fprintf(stderr, "Existing shortcut discovery: %s\n", error.what());
+        return {};
+    } catch (...) { return {}; } // Failure is not recognition and never supplies a synthetic title.
+}
+
+std::string checkExternalLaunch(const ExternalShortcut& shortcut)
+{
+    std::lock_guard<std::mutex> lock(transactionMutex);
+    try {
+        require(config().console == "switch", "Existing shortcut launching is supported only on Switch 1.");
+        const auto type = appletGetAppletType();
+        require(type == AppletType_Application || type == AppletType_SystemApplication ||
+            (type == AppletType_LibraryApplet && hosversionAtLeast(5, 0, 0)),
+            "This applet mode cannot start an installed application. Reopen PortZone in full-memory mode.");
+        Services services;
+        services.open(false, false);
+        nx::verifyExternal(&services.manager, shortcut);
+        return {};
+    } catch (const std::exception& e) {
+        nx::invalidateExternal(shortcut.titleId);
+        return e.what();
+    }
+}
+
+std::string launchExternal(const ExternalShortcut& shortcut)
+{
+    std::lock_guard<std::mutex> lock(transactionMutex);
+    bool applet = false;
+    try {
+        require(config().console == "switch", "Existing shortcut launching is supported only on Switch 1.");
+        check(appletInitialize(), "Opening applet services for existing-shortcut launch");
+        applet = true;
+        const auto type = appletGetAppletType();
+        require(type == AppletType_Application || type == AppletType_SystemApplication ||
+            (type == AppletType_LibraryApplet && hosversionAtLeast(5, 0, 0)),
+            "This applet mode cannot start an installed application. Reopen PortZone in full-memory mode.");
+        Services services;
+        services.open(false, false);
+        nx::verifyExternal(&services.manager, shortcut);
+        check(appletRequestLaunchApplication(shortcut.titleId, nullptr), "Starting the verified existing shortcut");
+        __nx_applet_exit_mode = 1;
+        appletExit();
+        return {};
+    } catch (const std::exception& e) {
+        if (applet) appletExit();
+        nx::invalidateExternal(shortcut.titleId);
+        return e.what();
+    }
+}
 } // namespace pz::forwarder
 
 #else
@@ -651,5 +713,8 @@ std::string create(const Options&) { return "Forwarder installation is available
 std::string remove(const std::string&) { return "Forwarder removal is available only in the Switch 1/libnx build; Switch 2 and desktop are unsupported."; }
 std::string checkLaunch(const std::string&) { return "Registered forwarder launching is available only on Switch 1."; }
 std::string launchInstalled(const std::string&) { return "Registered forwarder launching is available only on Switch 1."; }
+std::vector<ExternalShortcut> findExternal(const std::vector<std::string>&) { return {}; }
+std::string checkExternalLaunch(const ExternalShortcut&) { return "Existing shortcut launching is available only on Switch 1; desktop and Switch 2 are unsupported."; }
+std::string launchExternal(const ExternalShortcut&) { return "Existing shortcut launching is available only on Switch 1; desktop and Switch 2 are unsupported."; }
 } // namespace pz::forwarder
 #endif

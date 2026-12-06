@@ -16,8 +16,9 @@ SteamGridDB when the store found a match. After an update, PortZone shows what's
   tool, takes what the tool made (upload page or SD card) and checks it.
 - **Manual**: the store has no install file for it. Its README and Switch release files; you pick where a file goes.
 
-**Installed** lists what is on the SD card. **Game files** gets your files into place. **About** has the theme, the
-console, the language, updates and sources. **Y** reloads the port list.
+**Installed** lists ports for the configured console whose NRO or installation record is on the SD card. A shared
+NRO path does not make a Switch 2-only port appear installed on Switch 1, or vice versa. **Game files** gets your
+files into place. **About** has the theme, console, language, updates and sources. **Y** reloads the port list.
 
 **Achievements**: a game's page lists the achievements its port saved on the SD card. Xbox 360 ports built with
 rexglue keep them in an `achievements` folder inside their own (`User/achievements/` and the like). With the names
@@ -33,15 +34,20 @@ titles and descriptions stay as their porters wrote them. The upload page follow
 
 ## Launching and HOME-menu shortcuts
 
-**Launch** on an installed game's page immediately uses a valid shortcut created by PortZone, with no launch prompt.
-PortZone closes completely and starts the registered title, so the game gets that shortcut's address space and
-CPU-core settings. An interrupted shortcut must be recovered before launching; a failed title request is shown
-as an error, not silently replaced with an NRO launch under different settings.
+**Launch** on an installed game's page immediately uses a valid PortZone-owned shortcut or a verified existing
+shortcut, with no launch prompt. An owned shortcut takes priority; when several external shortcuts target the
+game's NROs, choose one. PortZone closes completely and starts the registered title with its address-space and
+CPU-core settings. An interrupted owned shortcut must be recovered before launching. A failed title request is
+shown as an error, not silently replaced with an NRO launch under different settings.
 
-Without a PortZone-owned shortcut, Launch hands the NRO to the existing homebrew loader. If the package has
+Without a matching shortcut, Launch hands the NRO to the existing homebrew loader. If the package has
 several NROs (MW3's campaign and multiplayer, for example), choose one; it launches immediately after selection.
 The NRO inherits PortZone's memory and address space; games needing full memory cannot take this path from Album mode. Reopen
 PortZone through a title override or use a dedicated forwarder. Desktop builds do not launch Switch NROs.
+
+**Existing shortcut detected** means PortZone verified the installed shortcut's explicit NRO target, not its
+display name. Select it for a brief explanation: back up saves, remove the shortcut with its original installer,
+then install a PortZone shortcut to manage it here. PortZone never removes these external shortcuts.
 
 **Install shortcut** opens optional HOME-menu shortcut setup on Switch 1. It needs full-memory mode,
 Atmosphere-compatible CFW, and access to the console's content/application-manager services. It takes the icon

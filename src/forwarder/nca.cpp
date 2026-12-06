@@ -422,24 +422,6 @@ bool patch_npdm(std::vector<u8>& data, u64 titleId, int addressBits, int cpuCore
     return true;
 }
 
-Result derive_header_key(std::array<u8, 32>& key)
-{
-    // Only the SPL portion of keys::parse_keys(out, false); no prod.keys or ticket material.
-    constexpr u8 kekSource[16] = {
-        0x1F, 0x12, 0x91, 0x3A, 0x4A, 0xCB, 0xF0, 0x0D, 0x4C, 0xDE, 0x3A, 0xF6, 0xD5, 0x23, 0x88, 0x2A
-    };
-    constexpr u8 keySource[32] = {
-        0x5A, 0x3E, 0xD8, 0x4F, 0xDE, 0xC0, 0xD8, 0x26, 0x31, 0xF7, 0xE2, 0x5D, 0x19, 0x7B, 0xF5, 0xD0,
-        0x1C, 0x9B, 0x7B, 0xFA, 0xF6, 0x28, 0x18, 0x3D, 0x71, 0xF6, 0x4D, 0x73, 0xF1, 0x50, 0xB9, 0xD2
-    };
-    u8 kek[16]{};
-    Result rc = splCryptoGenerateAesKek(kekSource, 0, 0, kek);
-    if (R_SUCCEEDED(rc)) rc = splCryptoGenerateAesKey(kek, keySource, key.data());
-    if (R_SUCCEEDED(rc)) rc = splCryptoGenerateAesKey(kek, keySource + 16, key.data() + 16);
-    std::memset(kek, 0, sizeof(kek));
-    return rc;
-}
-
 void create_meta(u64 tid, const std::array<u8, 32>& key, Package& package)
 {
     struct CnmtHeader {
@@ -502,11 +484,28 @@ void create_meta(u64 tid, const std::array<u8, 32>& key, Package& package)
     package.metadata.infos[2] = infos[1].info;
 }
 } // namespace
+Result deriveHeaderKey(std::array<u8, 32>& key)
+{
+    // Only the SPL portion of keys::parse_keys(out, false); no prod.keys or ticket material.
+    constexpr u8 kekSource[16] = {
+        0x1F, 0x12, 0x91, 0x3A, 0x4A, 0xCB, 0xF0, 0x0D, 0x4C, 0xDE, 0x3A, 0xF6, 0xD5, 0x23, 0x88, 0x2A
+    };
+    constexpr u8 keySource[32] = {
+        0x5A, 0x3E, 0xD8, 0x4F, 0xDE, 0xC0, 0xD8, 0x26, 0x31, 0xF7, 0xE2, 0x5D, 0x19, 0x7B, 0xF5, 0xD0,
+        0x1C, 0x9B, 0x7B, 0xFA, 0xF6, 0x28, 0x18, 0x3D, 0x71, 0xF6, 0x4D, 0x73, 0xF1, 0x50, 0xB9, 0xD2
+    };
+    u8 kek[16]{};
+    Result rc = splCryptoGenerateAesKek(kekSource, 0, 0, kek);
+    if (R_SUCCEEDED(rc)) rc = splCryptoGenerateAesKey(kek, keySource, key.data());
+    if (R_SUCCEEDED(rc)) rc = splCryptoGenerateAesKey(kek, keySource + 16, key.data() + 16);
+    std::memset(kek, 0, sizeof(kek));
+    return rc;
+}
 
 std::string build(const Options& options, u64 titleId, Package& out)
 {
     std::array<u8, 32> key{};
-    const Result rc = derive_header_key(key);
+    const Result rc = deriveHeaderKey(key);
     if (R_FAILED(rc)) {
         char message[160];
         std::snprintf(message, sizeof(message), "Cannot derive the NCA header key through SPL (0x%08X). Allow spl:crypto in your CFW homebrew permissions.", rc);

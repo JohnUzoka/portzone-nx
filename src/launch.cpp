@@ -156,6 +156,27 @@ std::string requestForwarder(const std::string& portId)
     return "";
 }
 
+std::string requestExternal(const forwarder::ExternalShortcut& shortcut)
+{
+    const std::string error = forwarder::checkExternalLaunch(shortcut);
+    if (!error.empty())
+        return error;
+    if (!shutdownWorkers())
+    {
+        abortLaunch("Background workers did not stop. The shortcut was not launched.", true);
+        return "";
+    }
+    const std::string launchError = forwarder::launchExternal(shortcut);
+    if (!launchError.empty())
+    {
+        abortLaunch(launchError, false);
+        return "";
+    }
+    nextPath.clear();
+    brls::Application::quit();
+    return "";
+}
+
 bool finish(bool workersStopped)
 {
     if (nextPath.empty())

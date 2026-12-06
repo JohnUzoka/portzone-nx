@@ -27,6 +27,12 @@ namespace
 
     constexpr float INDENT = 28;
 
+    struct ShortcutLookup
+    {
+        bool owned = false;
+        std::vector<forwarder::ExternalShortcut> external;
+    };
+
     std::string join(const std::vector<std::string>& parts, const std::string& separator)
     {
         std::string out;
@@ -363,6 +369,7 @@ void PortActivity::refresh()
 {
     const uint64_t generation = ++shortcutGeneration;
     shortcutInstalled.reset();
+    externalShortcuts.clear();
     if (!forwarder::supported())
         shortcutInstalled = false;
     rebuild(statusBox, intro, [this](brls::Box* box) { fillStatus(box); });
@@ -373,13 +380,19 @@ void PortActivity::refresh()
     if (releaseBox)
         rebuild(releaseBox, intro, [this](brls::Box* box) { fillReleaseFiles(box); });
     if (!shortcutInstalled)
-        background<bool>(alive, [id = id] { return forwarder::installed(id).has_value(); },
-            [this, generation](bool installed) {
-                if (generation != shortcutGeneration)
-                    return;
-                shortcutInstalled = installed;
-                rebuild(statusBox, intro, [this](brls::Box* box) { fillStatus(box); });
-            });
+        background<std::shared_ptr<ShortcutLookup>>(alive, [id = id, paths = launch::binaries(port())] {
+            auto result = std::make_shared<ShortcutLookup>();
+            result->owned = forwarder::installed(id).has_value();
+            if (!result->owned && !paths.empty())
+                result->external = forwarder::findExternal(paths);
+            return result;
+        }, [this, generation](std::shared_ptr<ShortcutLookup> result) {
+            if (generation != shortcutGeneration)
+                return;
+            shortcutInstalled = result->owned;
+            externalShortcuts = std::move(result->external);
+            rebuild(statusBox, intro, [this](brls::Box* box) { fillStatus(box); });
+        });
 }
 
 void PortActivity::fillStatus(brls::Box* box)
@@ -514,25 +527,38 @@ void PortActivity::fillStatus(brls::Box* box)
     box->addView(progress);
     if (p.runsHere() && !busy)
     {
-        if (state.installed)
-        {
-            auto* play = button("portzone/port/launch"_i18n, [this] { chooseLaunch(); }, true);
-            play->setMarginTop(12);
-            box->addView(play);
-        }
         if (!shortcutInstalled)
             box->addView(textBlock("portzone/forwarder/checking"_i18n, 18, mutedColor()));
         else
         {
-            auto* shortcut = button(*shortcutInstalled ? "portzone/forwarder/remove"_i18n : "portzone/forwarder/create"_i18n,
-                [this] {
-                    if (shortcutInstalled.value_or(false))
-                        confirmShortcutRemove();
-                    else
-                        brls::Application::pushActivity(new ForwarderActivity(id));
+            if (state.installed)
+            {
+                auto* play = button("portzone/port/launch"_i18n, [this] { chooseLaunch(); }, true);
+                play->setMarginTop(12);
+                box->addView(play);
+            }
+            if (!*shortcutInstalled && !externalShortcuts.empty())
+            {
+                auto* status = button("portzone/forwarder/external_installed"_i18n, [] {
+                    auto* dialog = new brls::Dialog("portzone/forwarder/external_explanation"_i18n);
+                    dialog->addButton("OK", [] {});
+                    dialog->open();
                 });
-            shortcut->setMarginTop(12);
-            box->addView(shortcut);
+                status->setMarginTop(12);
+                box->addView(status);
+            }
+            else
+            {
+                auto* shortcut = button(*shortcutInstalled ? "portzone/forwarder/remove"_i18n : "portzone/forwarder/create"_i18n,
+                    [this] {
+                        if (shortcutInstalled.value_or(false))
+                            confirmShortcutRemove();
+                        else
+                            brls::Application::pushActivity(new ForwarderActivity(id));
+                    });
+                shortcut->setMarginTop(12);
+                box->addView(shortcut);
+            }
         }
     }
 }
@@ -905,6 +931,38 @@ void PortActivity::confirmShortcutRemove()
     dialog->open();
 }
 
+void PortActivity::chooseExternalShortcut()
+{
+    if (externalShortcuts.empty())
+        return;
+    if (externalShortcuts.size() == 1)
+    {
+        launchExternalShortcut(externalShortcuts.front());
+        return;
+    }
+    auto choices = std::make_shared<std::vector<forwarder::ExternalShortcut>>(externalShortcuts);
+    std::vector<std::string> names;
+    names.reserve(choices->size());
+    for (const auto& shortcut : *choices)
+        names.push_back(shortcut.name + " · " + fs::path(shortcut.nroPath).filename().string());
+    auto* dropdown = new brls::Dropdown("portzone/forwarder/choose_existing"_i18n, names, [](int) {}, 0,
+        [this, alive = alive, choices](int selected) {
+            if (*alive && selected >= 0 && size_t(selected) < choices->size())
+                launchExternalShortcut((*choices)[size_t(selected)]);
+        });
+    brls::Application::pushActivity(new brls::Activity(dropdown));
+}
+
+void PortActivity::launchExternalShortcut(const forwarder::ExternalShortcut& shortcut)
+{
+    const std::string error = launch::requestExternal(shortcut);
+    if (!error.empty())
+    {
+        brls::Application::notify(error);
+        refresh();
+    }
+}
+
 void PortActivity::chooseLaunch()
 {
     if (const auto shortcut = forwarder::installed(id))
@@ -917,6 +975,11 @@ void PortActivity::chooseLaunch()
         const std::string error = launch::requestForwarder(id);
         if (!error.empty())
             brls::Application::notify(error);
+        return;
+    }
+    if (!externalShortcuts.empty())
+    {
+        chooseExternalShortcut();
         return;
     }
     const auto paths = launch::binaries(port());

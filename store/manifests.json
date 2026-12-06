@@ -10156,35 +10156,6 @@
         ]
       }
     },
-    "kohaku743-horizon-nx": {
-      "source": "store draft",
-      "portzone": {
-        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
-        "format": 1,
-        "platform": {
-          "original": "PC",
-          "runs_on": [
-            "switch"
-          ]
-        },
-        "install": {
-          "binary": "sdmc:/switch/horizon/horizon.nro",
-          "steps": [
-            {
-              "asset": ".zip",
-              "unzip": "sdmc:/"
-            }
-          ]
-        },
-        "launch": {
-          "full_memory": true
-        },
-        "steps": [
-          "Start it with full memory: hold R while starting a game, then open it from the Homebrew Menu.",
-          "Put your game files where the port's README says (shown below)."
-        ]
-      }
-    },
     "labyrinth2_nx": {
       "source": "store draft",
       "portzone": {
@@ -23637,7 +23608,6 @@
     "killer-instinct-2-nx-modern": "https://cdn2.steamgriddb.com/icon/fae0cf06831c3d5a43008b5ce036f541.png",
     "killer-instinct-nx-modern": "https://cdn2.steamgriddb.com/icon/41e8693d38aa185bd08f08741a28c831.png",
     "kof2002um-nx": "https://cdn2.steamgriddb.com/icon/4c3419c75074a0734e4d1851aa66eb8b.png",
-    "kohaku743-horizon-nx": "https://cdn2.steamgriddb.com/icon/4a5b76e7170df685ed8b75c7dacce268.png",
     "layton2_nx": "https://cdn2.steamgriddb.com/icon/6db291ac9963003618ca6aa15063c4d6.png",
     "layton3_nx": "https://cdn2.steamgriddb.com/icon/19649525679258a5920e4dd1f6339d47.png",
     "layton_nx": "https://cdn2.steamgriddb.com/icon/ea6b2efbdd4255a9f1b3bbc6399b58f4.png",

@@ -57,6 +57,14 @@ launch and removal of an isolated test title, not an existing user's shortcut.
 The pre-mutation JSON journal stays immutable: SD rename cannot replace an existing file. An empty,
 content-generation-specific completion marker records success; removal clears the marker and journal together.
 
+External recognition is separate from ownership. NS/NCM identity and resolver paths must agree before inspecting
+a single-base, single-program title. `src/forwarder/program_reader.cpp` reads its registered NCA through the
+content-storage filesystem, decrypts the header with the existing SPL-derived key, and checks IVFC pages before
+reading plaintext `nextNroPath`/`nextArgv`. Return/redirection markers are not permanent matches. The bounded
+reader does not copy whole archives or require downloaded keys. Names are display labels, never match criteria.
+`cache/recognized-shortcuts.json` avoids reopening unchanged content; it never authorizes deletion. External
+launches inspect the installed target again rather than trusting the cache.
+
 `launch::request` and `launch::requestForwarder` stop HTTP work and join workers before leaving the UI;
 `launch::shutdownWorkers` records the result so main does not repeat that shutdown. A failed preparation closes
 with an explicit error rather than silently changing launch modes.
@@ -71,6 +79,10 @@ isolated temporary SD card: ID zero and integer boundaries, both unlock formats,
 text. The runner removes its fixtures and does not change the checkout or the user's SD files.
 `scripts/check-shortcut-settings.sh` checks legacy defaults, supported address-space/core combinations across
 save/reload, and invalid numeric or string values that must not enable unintended shortcut settings.
+`scripts/check-installed-console.sh` checks shared NRO paths and manual installation records against both console
+selections. Unsupported variants do not enter Installed; dual-console ports remain eligible.
+`scripts/check-forwarder-target.sh` checks exact argument snapshots, name-independent SD-path matching, loader
+syntax and malformed/oversized fields.
 
 ## Running on a PC
 

@@ -10,6 +10,8 @@ namespace pz
 PortState portState(const Port& port)
 {
     PortState state;
+    if (!port.runsHere())
+        return state;
     state.record = loadRecord(port.info.id);
     if (port.manifest)
     {
@@ -28,7 +30,8 @@ std::vector<InstallProbe> installProbes(const std::vector<Port>& ports)
     std::vector<InstallProbe> probes;
     probes.reserve(ports.size());
     for (const Port& port : ports)
-        probes.push_back({ port.info.id, port.manifest ? port.manifest->binary : std::string() });
+        if (port.runsHere())
+            probes.push_back({ port.info.id, port.manifest ? port.manifest->binary : std::string() });
     return probes;
 }
 
