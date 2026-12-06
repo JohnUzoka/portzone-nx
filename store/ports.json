@@ -2276,16 +2276,6 @@
       }
     },
     {
-      "id": "kohaku743-horizon-nx",
-      "url": "https://github.com/KoHaku743/horizon-nx",
-      "title": "Minecraft Rust (KoHaku743)",
-      "author": "KoHaku743",
-      "description": "Minecraft Rust (KoHaku743), the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.",
-      "platform": {
-        "original": "PC"
-      }
-    },
-    {
       "id": "labyrinth2_nx",
       "url": "https://github.com/aks796/labyrinth2_nx",
       "title": "Labyrinth 2",

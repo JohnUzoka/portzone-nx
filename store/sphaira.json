@@ -2354,19 +2354,6 @@
       "icon": "https://raw.githubusercontent.com/ChanseyIsTheBest/killerbean_nx/HEAD/icon.jpg"
     },
     {
-      "name": "kohaku743-horizon-nx",
-      "title": "Minecraft Rust (KoHaku743)",
-      "author": "KoHaku743",
-      "description": "Minecraft Rust (KoHaku743), the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.",
-      "details": "Minecraft Rust (KoHaku743), the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.\n\nInstall\n1. Start it with full memory: hold R while starting a game, then open it from the Homebrew Menu.\n2. Put your game files where the port's README says (shown below).\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
-      "url": "https://github.com/KoHaku743/horizon-nx",
-      "release": "latest",
-      "asset": ".zip",
-      "target": "sdmc:/",
-      "marker": "sdmc:/switch/horizon/horizon.nro",
-      "icon": "https://github.com/KoHaku743.png?size=256"
-    },
-    {
       "name": "labyrinth2_nx",
       "title": "Labyrinth 2",
       "author": "aks796",
