@@ -11,7 +11,7 @@
     "binary": "sdmc:/switch/manhunt1_nx/manhunt.nro",
     "steps": [
       {
-        "asset": "manhunt1-nx-v1.0.0.zip",
+        "asset": "manhunt1-nx-v1.2.0.zip",
         "unzip": "sdmc:/"
       }
     ]

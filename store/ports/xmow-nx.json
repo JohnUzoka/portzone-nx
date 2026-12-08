@@ -11,7 +11,7 @@
     "binary": "sdmc:/switch/XMOW/XMOW.nro",
     "steps": [
       {
-        "asset": "xmow-nx-v0.1.34s.zip",
+        "asset": "xmow-nx-v1.0.zip",
         "unzip": "sdmc:/"
       }
     ]

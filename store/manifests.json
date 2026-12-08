@@ -7485,7 +7485,7 @@
           "binary": "sdmc:/switch/gta4nx/gta4nx.nro",
           "steps": [
             {
-              "asset": "-performance.zip",
+              "asset": "GTA4NX-Performance-v75.zip",
               "unzip": "sdmc:/"
             }
           ]
@@ -11092,7 +11092,7 @@
           "binary": "sdmc:/switch/manhunt1_nx/manhunt.nro",
           "steps": [
             {
-              "asset": "manhunt1-nx-v1.0.0.zip",
+              "asset": "manhunt1-nx-v1.2.0.zip",
               "unzip": "sdmc:/"
             }
           ]
@@ -13007,7 +13007,7 @@
           "binary": "sdmc:/switch/openaok/OpenAoK.nro",
           "steps": [
             {
-              "asset": "-switch-v0.7.0.zip",
+              "asset": "-switch-v0.7.1.zip",
               "unzip": "sdmc:/"
             }
           ]
@@ -13648,7 +13648,7 @@
           "binary": "sdmc:/switch/outrun2/OutRun2006-NX.nro",
           "steps": [
             {
-              "asset": "OutRun2006-Switch-test-1.zip",
+              "asset": "OutRun2006-Switch-0.9.zip",
               "unzip": "sdmc:/switch/outrun2"
             }
           ]
@@ -15053,8 +15053,9 @@
           "binary": "sdmc:/switch/project-dam/project-dam.nro",
           "steps": [
             {
-              "asset": "project-dam.nro",
-              "copy": "sdmc:/switch/project-dam"
+              "asset": "project-dam-0.1.0.zip",
+              "unzip": "sdmc:/switch",
+              "from": "*/switch/"
             }
           ]
         },
@@ -15063,7 +15064,8 @@
         },
         "steps": [
           "Start it with full memory: hold R while starting an installed game, then open it in the homebrew menu.",
-          "Copy your ROM to switch/project-dam/data/ge007.ntsc-final.z64."
+          "Copy your ROM to switch/project-dam/data/ge007.ntsc-final.z64.",
+          "On a PC with Python 3, run the release's prepare-assets/prepare-assets.py against the SD card: it writes the converted model and level files into switch/project-dam/data/ (see the README in the release)."
         ]
       }
     },
@@ -22921,7 +22923,7 @@
           "binary": "sdmc:/switch/XMOW/XMOW.nro",
           "steps": [
             {
-              "asset": "xmow-nx-v0.1.34s.zip",
+              "asset": "xmow-nx-v1.0.zip",
               "unzip": "sdmc:/"
             }
           ]

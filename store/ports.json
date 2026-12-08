@@ -2929,6 +2929,16 @@
       }
     },
     {
+      "id": "mw3nx",
+      "url": "https://github.com/dxmxlxtxxn/mw3nx",
+      "title": "Call of Duty: Modern Warfare 3 (MW3NX)",
+      "author": "dxmxlxtxxn",
+      "description": "Call of Duty: Modern Warfare 3, the Xbox 360 version, statically recompiled to run natively on Switch as one installed title, with Campaign, Special Ops and Multiplayer over System Link. Needs your own Xbox 360 disc (USA) dumped to an ISO plus its Title Update 24, prepared on a PC, and installs as an .nsp with an NSP installer.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "naruto-rise-of-a-ninja-nx",
       "url": "https://github.com/malinkin-s/naruto-rise-of-a-ninja-nx",
       "title": "Naruto: Rise of a Ninja",
@@ -3603,7 +3613,7 @@
     },
     {
       "id": "project-dam-nx",
-      "url": "https://github.com/christphe/project-dam-nx",
+      "url": "https://github.com/christphe/project-dam-nx-old",
       "title": "GoldenEye 007",
       "author": "christphe",
       "description": "GoldenEye 007, the N64 version, ported to Switch. Needs your own copy of the N64 game; its README says which files.",
