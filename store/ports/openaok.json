@@ -14,7 +14,7 @@
     "binary": "sdmc:/switch/openaok/OpenAoK.nro",
     "steps": [
       {
-        "asset": "-switch-v0.7.0.zip",
+        "asset": "-switch-v0.7.1.zip",
         "unzip": "sdmc:/"
       }
     ]

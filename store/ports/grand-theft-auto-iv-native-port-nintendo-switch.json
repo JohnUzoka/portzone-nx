@@ -11,7 +11,7 @@
     "binary": "sdmc:/switch/gta4nx/gta4nx.nro",
     "steps": [
       {
-        "asset": "-performance.zip",
+        "asset": "GTA4NX-Performance-v75.zip",
         "unzip": "sdmc:/"
       }
     ]

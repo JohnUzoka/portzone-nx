@@ -14,7 +14,7 @@
     "binary": "sdmc:/switch/outrun2/OutRun2006-NX.nro",
     "steps": [
       {
-        "asset": "OutRun2006-Switch-test-1.zip",
+        "asset": "OutRun2006-Switch-0.9.zip",
         "unzip": "sdmc:/switch/outrun2"
       }
     ]

@@ -1825,7 +1825,7 @@
       "details": "Grand Theft Auto IV, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.\n\nInstall\n1. Hold R while starting any installed game to open the Homebrew Menu with full memory, then start the port.\n2. Copy your extracted disc's game files to sdmc:/switch/gta4nx/install/gta4_disc/ and Title Update 8 to sdmc:/switch/gta4nx/install/.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
       "url": "https://github.com/kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
       "release": "latest",
-      "asset": "-performance.zip",
+      "asset": "GTA4NX-Performance-v75.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/gta4nx/gta4nx.nro",
       "icon": "https://github.com/kabba536.png?size=256"
@@ -2610,7 +2610,7 @@
       "details": "Manhunt, the Xbox version, ported to Switch. Needs your own copy of the Xbox game; its README says which files.\n\nInstall\n1. Start manhunt.nro in title-takeover mode: hold R while opening any installed game; from the album applet it does not get enough memory.\n2. Copy your game files into switch/manhunt1_nx/game/ (DEFAULT.xbe, audio/, levels/).\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
       "url": "https://github.com/marmota94/manhunt1_nx",
       "release": "latest",
-      "asset": "manhunt1-nx-v1.0.0.zip",
+      "asset": "manhunt1-nx-v1.2.0.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/manhunt1_nx/manhunt.nro",
       "icon": "https://github.com/marmota94.png?size=256"
@@ -3196,7 +3196,7 @@
       "details": "Age of Empires II: The Age of Kings, the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.\n\nInstall\n1. Put your game files where the port's README says (shown below).\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
       "url": "https://github.com/Zaydme/openaok",
       "release": "latest",
-      "asset": "-switch-v0.7.0.zip",
+      "asset": "-switch-v0.7.1.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/openaok/OpenAoK.nro",
       "icon": "https://github.com/Zaydme.png?size=256"
@@ -3353,7 +3353,7 @@
       "details": "Outrun 2006: Coast 2 Coast, the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.\n\nInstall\n1. Start it from the Homebrew Menu in full-memory mode: hold R while starting a game.\n2. Copy your OutRun 2006 Coast 2 Coast installation (Steam version) to switch/outrun2/.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
       "url": "https://github.com/r4dius/outrun2-decomp",
       "release": "latest",
-      "asset": "OutRun2006-Switch-test-1.zip",
+      "asset": "OutRun2006-Switch-0.9.zip",
       "target": "sdmc:/switch/outrun2",
       "marker": "sdmc:/switch/outrun2/OutRun2006-NX.nro",
       "icon": "https://github.com/r4dius.png?size=256"
@@ -3664,11 +3664,12 @@
       "title": "GoldenEye 007",
       "author": "christphe",
       "description": "GoldenEye 007, the N64 version, ported to Switch. Needs your own copy of the N64 game; its README says which files.",
-      "details": "GoldenEye 007, the N64 version, ported to Switch. Needs your own copy of the N64 game; its README says which files.\n\nInstall\n1. Start it with full memory: hold R while starting an installed game, then open it in the homebrew menu.\n2. Copy your ROM to switch/project-dam/data/ge007.ntsc-final.z64.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
-      "url": "https://github.com/christphe/project-dam-nx",
+      "details": "GoldenEye 007, the N64 version, ported to Switch. Needs your own copy of the N64 game; its README says which files.\n\nInstall\n1. Start it with full memory: hold R while starting an installed game, then open it in the homebrew menu.\n2. Copy your ROM to switch/project-dam/data/ge007.ntsc-final.z64.\n3. On a PC with Python 3, run the release's prepare-assets/prepare-assets.py against the SD card: it writes the converted model and level files into switch/project-dam/data/ (see the README in the release).\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
+      "url": "https://github.com/christphe/project-dam-nx-old",
       "release": "latest",
-      "asset": "project-dam.nro",
-      "target": "sdmc:/switch/project-dam",
+      "asset": "project-dam-0.1.0.zip",
+      "target": "sdmc:/switch",
+      "stripPrefix": "*/switch/",
       "marker": "sdmc:/switch/project-dam/project-dam.nro",
       "icon": "https://github.com/christphe.png?size=256"
     },
@@ -5661,7 +5662,7 @@
       "details": "X-Men Origins: Wolverine - Uncaged Edition, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.\n\nInstall\n1. Put your game files where the port's README says (shown below).\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
       "url": "https://github.com/ramonDias07/XMOW-nx",
       "release": "latest",
-      "asset": "xmow-nx-v0.1.34s.zip",
+      "asset": "xmow-nx-v1.0.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/XMOW/XMOW.nro",
       "icon": "https://github.com/ramonDias07.png?size=256"
