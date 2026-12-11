@@ -2197,6 +2197,19 @@
       "icon": "https://raw.githubusercontent.com/ChanseyIsTheBest/insaniquarium_nx/HEAD/assets/icon.jpg"
     },
     {
+      "name": "itc-nx",
+      "title": "Import Tuner Challenge",
+      "author": "EN07Z",
+      "description": "Import Tuner Challenge (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d. Needs your own Xbox 360 disc image (.iso) or extracted game folder, converted on a PC.",
+      "details": "Import Tuner Challenge (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d. Needs your own Xbox 360 disc image (.iso) or extracted game folder, converted on a PC.\n\nInstall\n1. On a PC, open https://en07z.github.io/itc-nx-installer/\n2. Choose your Import Tuner Challenge Xbox 360 .iso or extracted folder and press Create itc-nx.zip.\n3. Extract itc-nx.zip to the root of your SD card so everything lands in switch/itc-nx/ (or install itc-nx.nro here and drop the generated files into PortZone).\n4. In Sphaira, find Import Tuner Challenge, press X, choose Install Forwarder, set Address Space to 39-bit, choose Create Forwarder, and start it from the Home Screen.\n\nYour files, in switch/itc-nx/\n- Files made by the web installer from your Xbox 360 disc image (.iso) or extracted folder (required): deko3d_glsl.bin (Translated game shaders made from your copy), game_root/ (The game's files, packed (.lz4b and default.xex))\n- Precompiled Switch shader cache from the web installer (recommended to avoid compile stutters) (optional): deko3d_shaders.bin (Precompiled DKSH shader cache), deko3d_shaders.bin.idx (DKSH shader cache index), pipeline_list.bin (Shader pipelines prebuilt at startup)\n\nOn a PC, with itc-nx web installer (https://en07z.github.io/itc-nx-installer/): The web installer extracts and optimizes the shaders, compiles the Switch DKSH cache, and packs the game archives right in your browser; nothing is uploaded.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- In Sphaira, set Address Space to 39-bit when creating a forwarder, or start with title takeover (hold R while opening an installed game); Album applet mode does not have enough memory.\n- Hold A+B+X+Y+L+R for the game menu (+ closes it).\n- Updating from an earlier build, delete switch/itc-nx/game_root/ before extracting a new package (keep switch/itc-nx/renut/ for saves).",
+      "url": "https://github.com/EN07Z/itc-nx",
+      "release": "latest",
+      "asset": "itc-nx.nro",
+      "target": "sdmc:/switch/itc-nx",
+      "marker": "sdmc:/switch/itc-nx/itc-nx.nro",
+      "icon": "https://raw.githubusercontent.com/EN07Z/itc-nx/HEAD/tools/switch/icon/itc_icon.jpg"
+    },
+    {
       "name": "jazz2",
       "title": "Jazz Jackrabbit 2",
       "author": "deathkiller",
