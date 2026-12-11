@@ -1,0 +1,105 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Import Tuner Challenge (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d. Needs your own Xbox 360 disc image (.iso) or extracted game folder, converted on a PC.",
+  "icon": "tools/switch/icon/itc_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/itc-nx/itc-nx.nro",
+    "steps": [
+      {
+        "asset": "itc-nx.nro",
+        "copy": "sdmc:/switch/itc-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "In Sphaira, set Address Space to 39-bit when creating a forwarder, or start with title takeover (hold R while opening an installed game); Album applet mode does not have enough memory.",
+      "Hold A+B+X+Y+L+R for the game menu (+ closes it).",
+      "Updating from an earlier build, delete switch/itc-nx/game_root/ before extracting a new package (keep switch/itc-nx/renut/ for saves)."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/itc-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the web installer from your Xbox 360 disc image (.iso) or extracted folder",
+        "options": [
+          {
+            "label": "itc-nx.zip from the web installer, extracted",
+            "files": [
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Translated game shaders made from your copy"
+              },
+              {
+                "path": "game_root/",
+                "note": "The game's files, packed (.lz4b and default.xex)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shader_cache",
+        "label": "Precompiled Switch shader cache from the web installer (recommended to avoid compile stutters)",
+        "required": false,
+        "options": [
+          {
+            "label": "Compiled shaders from itc-nx.zip",
+            "files": [
+              {
+                "path": "deko3d_shaders.bin",
+                "note": "Precompiled DKSH shader cache"
+              },
+              {
+                "path": "deko3d_shaders.bin.idx",
+                "note": "DKSH shader cache index"
+              },
+              {
+                "path": "pipeline_list.bin",
+                "note": "Shader pipelines prebuilt at startup"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer extracts and optimizes the shaders, compiles the Switch DKSH cache, and packs the game archives right in your browser; nothing is uploaded.",
+      "tool": {
+        "name": "itc-nx web installer",
+        "url": "https://en07z.github.io/itc-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "renut.toml",
+        "note": "Settings saved from the game menu"
+      },
+      {
+        "path": "renut/",
+        "note": "Save data and achievements"
+      },
+      {
+        "path": "logs/",
+        "note": "Runtime logs"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://en07z.github.io/itc-nx-installer/",
+    "Choose your Import Tuner Challenge Xbox 360 .iso or extracted folder and press Create itc-nx.zip.",
+    "Extract itc-nx.zip to the root of your SD card so everything lands in switch/itc-nx/ (or install itc-nx.nro here and drop the generated files into PortZone).",
+    "In Sphaira, find Import Tuner Challenge, press X, choose Install Forwarder, set Address Space to 39-bit, choose Create Forwarder, and start it from the Home Screen."
+  ]
+}
