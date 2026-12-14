@@ -12960,6 +12960,81 @@
         ]
       }
     },
+    "nplus-nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "N+ (Xbox Live Arcade), statically recompiled with ReXGlue and drawn with deko3d. Needs your own copy of the Xbox 360 game (no title update), converted on a PC.",
+        "icon": "installer/icon.png",
+        "platform": {
+          "original": "Xbox 360",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/nplus-nx/nplus-nx.nro",
+          "steps": [
+            {
+              "asset": "nplus-nx.nro",
+              "copy": "sdmc:/switch/nplus-nx"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/nplus-nx",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "The game's files, made by the web installer from your Xbox 360 N+ package (title ID 5841085C, default.xex version 0.0.1.4, no title update) or from a folder extracted from it with all 27 files",
+              "options": [
+                {
+                  "label": "nplus-nx.zip from the installer, extracted",
+                  "files": [
+                    {
+                      "path": "game_root/",
+                      "note": "The game's 27 files (default.xex, Data0.zip, Data1.zip and the rest), unchanged"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "The installer page reads your game file in the browser, checks it and packs nplus-nx.zip. Nothing is uploaded.",
+            "tool": {
+              "name": "N+ web installer",
+              "url": "https://jedisolar1.github.io/N_PLUS-NX/"
+            }
+          },
+          "generated": [
+            {
+              "path": "renut.toml",
+              "note": "Settings"
+            },
+            {
+              "path": "renut/",
+              "note": "The port's profile data; keep it when updating"
+            },
+            {
+              "path": "logs/",
+              "note": "Diagnostic logs"
+            }
+          ]
+        },
+        "steps": [
+          "On a PC, open https://jedisolar1.github.io/N_PLUS-NX/ in desktop Chrome, Edge or Firefox.",
+          "Give it your N+ game file (the LIVE package with no extension, from 5841085C\\000D0000\\) or a folder extracted from it that holds all 27 files, then click Create nplus-nx.zip.",
+          "Extract nplus-nx.zip to the root of the SD card; it already contains switch/.",
+          "Start nplus-nx.nro with full memory (hold R while starting a game)."
+        ]
+      }
+    },
     "nsmbw-nx": {
       "source": "store draft",
       "portzone": {
@@ -24637,7 +24712,7 @@
     },
     "gen1recomp": {
       "added": 1795720066,
-      "updated": 1797173244
+      "updated": 1797286472
     },
     "gen2recomped": {
       "added": 1795720066,
@@ -25193,6 +25268,10 @@
     "nova3-nx": {
       "added": 1795720066,
       "updated": 1791729575
+    },
+    "nplus-nx": {
+      "added": 1797286567,
+      "updated": 1797041690
     },
     "nsmbw-nx": {
       "added": 1795720066,
