@@ -23977,5 +23977,2211 @@
     "yttd-nx": "https://cdn2.steamgriddb.com/icon/6f6d7ea73f8b34354a3ecc69f872abfd.png",
     "zelda-la-dx-hd-updated": "https://cdn2.steamgriddb.com/icon/440924c5948e05070663f88e69e8242b.png",
     "zomboid-switch": "https://cdn2.steamgriddb.com/icon/30999ce1f0a35aeff9a456e4487f9924.png"
+  },
+  "dates": {
+    "0ad-switch": {
+      "added": 1795720066,
+      "updated": 1782860112
+    },
+    "2ship2harkinian-switch": {
+      "added": 1795720066,
+      "updated": 1769805565
+    },
+    "2ship2harkinian-switch2": {
+      "added": 1795917771,
+      "updated": 1795438311
+    },
+    "a5_nx": {
+      "added": 1795720066,
+      "updated": 1795298993
+    },
+    "a6_nx": {
+      "added": 1795720066,
+      "updated": 1795024140
+    },
+    "a7_nx": {
+      "added": 1795720066,
+      "updated": 1795300846
+    },
+    "a8retry_nx": {
+      "added": 1795720066,
+      "updated": 1790849223
+    },
+    "abc_nx": {
+      "added": 1795720066,
+      "updated": 1796321467
+    },
+    "abforever_nx": {
+      "added": 1795720066,
+      "updated": 1791266873
+    },
+    "abreloaded_nx": {
+      "added": 1795720066,
+      "updated": 1788160981
+    },
+    "abreloaded_nx-switch2": {
+      "added": 1795917771,
+      "updated": 1796272485
+    },
+    "abspace_nx": {
+      "added": 1795720066,
+      "updated": 1796871526
+    },
+    "abstarwars2_nx": {
+      "added": 1795720066,
+      "updated": 1791426373
+    },
+    "abyssal_nx": {
+      "added": 1795720066,
+      "updated": 1791027255
+    },
+    "acgc-switch-port": {
+      "added": 1795720066,
+      "updated": 1796275334
+    },
+    "acpc_nx": {
+      "added": 1795720066,
+      "updated": 1793738062
+    },
+    "alice-nx": {
+      "added": 1795720066,
+      "updated": 1793913711
+    },
+    "angrybirds2_nx": {
+      "added": 1795720066,
+      "updated": 1793738070
+    },
+    "angrybirdsas_nx": {
+      "added": 1795720066,
+      "updated": 1797244841
+    },
+    "angrybirdsclassic_nx": {
+      "added": 1795720066,
+      "updated": 1790248872
+    },
+    "angrybirdsjourney_nx": {
+      "added": 1795720066,
+      "updated": 1793738072
+    },
+    "aodx-recomp": {
+      "added": 1795720066
+    },
+    "aom_nx": {
+      "added": 1795720066,
+      "updated": 1796320881
+    },
+    "assassinscreed_nx": {
+      "added": 1795720066,
+      "updated": 1792301992
+    },
+    "asura-nx": {
+      "added": 1795720066,
+      "updated": 1795452366
+    },
+    "atomic-bomberman": {
+      "added": 1795720066,
+      "updated": 1793456598
+    },
+    "avp-gold-nx-modern": {
+      "added": 1795720066,
+      "updated": 1789309106
+    },
+    "aw-nx": {
+      "added": 1795943109,
+      "updated": 1797098180
+    },
+    "babel-recomp": {
+      "added": 1795720066,
+      "updated": 1795930446
+    },
+    "badpiggies_nx": {
+      "added": 1795720066,
+      "updated": 1790135098
+    },
+    "baldi_nx": {
+      "added": 1795720066,
+      "updated": 1786834513
+    },
+    "bananakong_nx": {
+      "added": 1795720066,
+      "updated": 1789697569
+    },
+    "bangaio-nx": {
+      "added": 1795720066,
+      "updated": 1793841860
+    },
+    "battd_nx": {
+      "added": 1795720066,
+      "updated": 1790198633
+    },
+    "battleblockrecomp-nx": {
+      "added": 1795720066,
+      "updated": 1792643027
+    },
+    "battleship-switch": {
+      "added": 1795720066,
+      "updated": 1781318788
+    },
+    "battleshipnx": {
+      "added": 1795720066,
+      "updated": 1790144038
+    },
+    "bejeweled3-nx": {
+      "added": 1795720066,
+      "updated": 1795582530
+    },
+    "ben10-nx": {
+      "added": 1795720066,
+      "updated": 1793930882
+    },
+    "black-nx-port": {
+      "added": 1795720066,
+      "updated": 1794586061
+    },
+    "bloons_pop_nx": {
+      "added": 1795720066,
+      "updated": 1789151184
+    },
+    "blur-nx": {
+      "added": 1795720066,
+      "updated": 1795671494
+    },
+    "bm64switch": {
+      "added": 1795720066,
+      "updated": 1792198055
+    },
+    "bo2-360-nx": {
+      "added": 1795720066,
+      "updated": 1793754164
+    },
+    "bo2-requiem-nx": {
+      "added": 1795720066,
+      "updated": 1796076909
+    },
+    "bombsquad_nx": {
+      "added": 1795720066,
+      "updated": 1788760996
+    },
+    "bouncemasters_nx": {
+      "added": 1795720066,
+      "updated": 1788428626
+    },
+    "brextreme-nx": {
+      "added": 1795720066,
+      "updated": 1793756748
+    },
+    "bs_joyride_nx": {
+      "added": 1795720066,
+      "updated": 1789377770
+    },
+    "bse_rebombed_nx": {
+      "added": 1795720066,
+      "updated": 1788780221
+    },
+    "btd5_nx": {
+      "added": 1795720066,
+      "updated": 1790222081
+    },
+    "budokai3-nx": {
+      "added": 1795720066,
+      "updated": 1795732751
+    },
+    "buffy-nx": {
+      "added": 1795720066,
+      "updated": 1792617350
+    },
+    "burgershop2_nx": {
+      "added": 1795720066,
+      "updated": 1784123236
+    },
+    "burgershop_nx": {
+      "added": 1795720066,
+      "updated": 1784122642
+    },
+    "burnout3-sw": {
+      "added": 1795720066,
+      "updated": 1792593297
+    },
+    "bustershiddentreasure-nx": {
+      "added": 1795720066,
+      "updated": 1794918983
+    },
+    "cannonball-nx-modern": {
+      "added": 1795720066,
+      "updated": 1788265576
+    },
+    "cardwars_nx": {
+      "added": 1795720066,
+      "updated": 1796325342
+    },
+    "castleminerz-nx": {
+      "added": 1795720066,
+      "updated": 1795376453
+    },
+    "cbfd-switch": {
+      "added": 1795720066,
+      "updated": 1792359736
+    },
+    "celosia-nx": {
+      "added": 1795720066
+    },
+    "chaotixrecompiled": {
+      "added": 1795915861,
+      "updated": 1796706160
+    },
+    "circleshootapp": {
+      "added": 1795720066
+    },
+    "clayjamclassic_nx": {
+      "added": 1795720066,
+      "updated": 1785149979
+    },
+    "cod-boz-arm64-nx": {
+      "added": 1795720066,
+      "updated": 1791437270
+    },
+    "cod-nx": {
+      "added": 1795720066,
+      "updated": 1793738411
+    },
+    "cod-strike-team-nx": {
+      "added": 1795720066,
+      "updated": 1794038151
+    },
+    "codboz-nx": {
+      "added": 1795720066,
+      "updated": 1790589561
+    },
+    "coi_nx": {
+      "added": 1795720066,
+      "updated": 1796321456
+    },
+    "cold-fear-nx-port": {
+      "added": 1795720066,
+      "updated": 1794440212
+    },
+    "colorsheep_nx": {
+      "added": 1795720066,
+      "updated": 1784418682
+    },
+    "condemned2bsx360-port-switch": {
+      "added": 1795720066,
+      "updated": 1797170905
+    },
+    "condemnedcox360-port-switch": {
+      "added": 1795720066,
+      "updated": 1797161032
+    },
+    "conker-lr-recomp": {
+      "added": 1795720066,
+      "updated": 1794045824
+    },
+    "cosmologyofkyoto-recompiled": {
+      "added": 1795720066,
+      "updated": 1793348298
+    },
+    "costumequest_nx": {
+      "added": 1795720066,
+      "updated": 1791606061
+    },
+    "cr3_nx": {
+      "added": 1795720066,
+      "updated": 1793738129
+    },
+    "crazytaxy_nx": {
+      "added": 1795720066,
+      "updated": 1782907020
+    },
+    "css_nx": {
+      "added": 1795720066,
+      "updated": 1796321479
+    },
+    "ct2-nx": {
+      "added": 1795720066,
+      "updated": 1794191973
+    },
+    "ct3-nx": {
+      "added": 1795720066,
+      "updated": 1794854887
+    },
+    "ct_nx": {
+      "added": 1795720066,
+      "updated": 1796321462
+    },
+    "ctdc-nx": {
+      "added": 1795720066,
+      "updated": 1793820181
+    },
+    "ctr2_nx": {
+      "added": 1795720066,
+      "updated": 1796321473
+    },
+    "ctr_experiments_nx": {
+      "added": 1795720066,
+      "updated": 1787144956
+    },
+    "ctr_magic_nx": {
+      "added": 1795720066,
+      "updated": 1787366593
+    },
+    "ctr_nx": {
+      "added": 1795720066,
+      "updated": 1796321468
+    },
+    "ctr_timetravel_nx": {
+      "added": 1795720066,
+      "updated": 1787753596
+    },
+    "culdcept-nx": {
+      "added": 1795720066,
+      "updated": 1795294488
+    },
+    "cutarev-sh4-nx": {
+      "added": 1795720066,
+      "updated": 1792711759
+    },
+    "cvhd-recomp": {
+      "added": 1795720066,
+      "updated": 1796846803
+    },
+    "cvrevamped_nx": {
+      "added": 1795720066,
+      "updated": 1792071339
+    },
+    "cznn999-cod-nx": {
+      "added": 1795720066,
+      "updated": 1793582679
+    },
+    "daggerfall_nx": {
+      "added": 1795720066,
+      "updated": 1788856816
+    },
+    "dantes-inferno-nx": {
+      "added": 1795720066
+    },
+    "dantheman_nx": {
+      "added": 1795720066,
+      "updated": 1791585151
+    },
+    "datadefense_nx": {
+      "added": 1795720066,
+      "updated": 1788407568
+    },
+    "daytona-nx-modern": {
+      "added": 1795720066,
+      "updated": 1794387415
+    },
+    "dcr_sea_nx": {
+      "added": 1795720066,
+      "updated": 1790849726
+    },
+    "deadpool-nx": {
+      "added": 1795720066,
+      "updated": 1796220257
+    },
+    "deadspace_nx": {
+      "added": 1795720066,
+      "updated": 1791323090
+    },
+    "defjam-sw": {
+      "added": 1795720066,
+      "updated": 1791562359
+    },
+    "descent1-nx-modern": {
+      "added": 1795720066,
+      "updated": 1788939262
+    },
+    "descent2-nx-modern": {
+      "added": 1795720066,
+      "updated": 1788939272
+    },
+    "dethrace-switch-fw21": {
+      "added": 1795720066,
+      "updated": 1793208423
+    },
+    "deusexgo_nx": {
+      "added": 1795720066,
+      "updated": 1790129573
+    },
+    "devilutionx": {
+      "added": 1795720066,
+      "updated": 1761843617
+    },
+    "devilutionx-nx-modern": {
+      "added": 1795720066,
+      "updated": 1788528607
+    },
+    "devilutionx-switch2": {
+      "added": 1795917771,
+      "updated": 1795124218
+    },
+    "dishonored-nx": {
+      "added": 1795720066,
+      "updated": 1794782436
+    },
+    "dk64recomp-nx": {
+      "added": 1795720066,
+      "updated": 1791726407
+    },
+    "dkc1recomp-nx": {
+      "added": 1795720066,
+      "updated": 1788993827
+    },
+    "dkc2recomp-nx": {
+      "added": 1795720066,
+      "updated": 1795825464
+    },
+    "dkc2recomp-switch": {
+      "added": 1795720066,
+      "updated": 1790073366
+    },
+    "dkc3recomp-nx": {
+      "added": 1795720066,
+      "updated": 1795909084
+    },
+    "dmc_devil": {
+      "added": 1796335985,
+      "updated": 1796170914
+    },
+    "doa2u-nx": {
+      "added": 1795720066
+    },
+    "doa3-nx": {
+      "added": 1795720066
+    },
+    "docklight": {
+      "added": 1795720066,
+      "updated": 1787065833
+    },
+    "domazinus-racewave46-switch": {
+      "added": 1795720066,
+      "updated": 1792278376
+    },
+    "downhill-revived": {
+      "added": 1795720066,
+      "updated": 1795484120
+    },
+    "drally_s": {
+      "added": 1795720066,
+      "updated": 1794928678
+    },
+    "drmariomania_nx": {
+      "added": 1795720066,
+      "updated": 1785764218
+    },
+    "ds1-nx": {
+      "added": 1795720066,
+      "updated": 1793257609
+    },
+    "ds2-nx": {
+      "added": 1795720066,
+      "updated": 1793125558
+    },
+    "ds2_switch": {
+      "added": 1795720066,
+      "updated": 1793981726
+    },
+    "ds3-nx": {
+      "added": 1795720066,
+      "updated": 1793134348
+    },
+    "ducktales-nx": {
+      "added": 1795720066,
+      "updated": 1791021248
+    },
+    "dukedashington_nx": {
+      "added": 1795720066,
+      "updated": 1789863614
+    },
+    "dunwall": {
+      "added": 1795720066
+    },
+    "dusklight": {
+      "added": 1795720066,
+      "updated": 1783040453
+    },
+    "dusklight-nx": {
+      "added": 1795720066,
+      "updated": 1789860021
+    },
+    "dusklight-switch2": {
+      "added": 1795917771,
+      "updated": 1794620521
+    },
+    "dw3-switch": {
+      "added": 1795720066,
+      "updated": 1794503386
+    },
+    "dxview": {
+      "added": 1795725288,
+      "updated": 1793892436
+    },
+    "earntodie2_nx": {
+      "added": 1795720066,
+      "updated": 1792105241
+    },
+    "f-zero-nx-modern": {
+      "added": 1795720066,
+      "updated": 1789831994
+    },
+    "fallout-ce-switch": {
+      "added": 1795720066,
+      "updated": 1779407007
+    },
+    "fallout2-ce-switch": {
+      "added": 1795720066,
+      "updated": 1779394901
+    },
+    "fc4-nx": {
+      "added": 1795720066
+    },
+    "fear-nx": {
+      "added": 1795720066,
+      "updated": 1793992782
+    },
+    "feedingfrenzy-nx": {
+      "added": 1795720066,
+      "updated": 1795582171
+    },
+    "feedingfrenzy2-nx": {
+      "added": 1795720066,
+      "updated": 1795582284
+    },
+    "ff3_3d_nx": {
+      "added": 1795720066,
+      "updated": 1796321464
+    },
+    "ff4_3d_nx": {
+      "added": 1795720066,
+      "updated": 1796321470
+    },
+    "ff4_nx": {
+      "added": 1795720066,
+      "updated": 1784880810
+    },
+    "ff4tay_nx": {
+      "added": 1795720066,
+      "updated": 1796321477
+    },
+    "ffd2_nx": {
+      "added": 1795720066,
+      "updated": 1796321462
+    },
+    "ffd_nx": {
+      "added": 1795720066,
+      "updated": 1796321456
+    },
+    "ffxiii-2-nx": {
+      "added": 1795720066,
+      "updated": 1795145385
+    },
+    "fheroes2": {
+      "added": 1795720066,
+      "updated": 1794170736
+    },
+    "fiestarun_nx": {
+      "added": 1795720066,
+      "updated": 1791377121
+    },
+    "flappy_bird_nx": {
+      "added": 1795720066,
+      "updated": 1787968118
+    },
+    "flappybirdsfamily_nx": {
+      "added": 1795720066,
+      "updated": 1790849229
+    },
+    "flatout2-sw": {
+      "added": 1795720066,
+      "updated": 1792334785
+    },
+    "fnvounce": {
+      "added": 1795917771,
+      "updated": 1796459658
+    },
+    "fnxf_xiii": {
+      "added": 1795720066,
+      "updated": 1795187838
+    },
+    "freespace2_nx": {
+      "added": 1795720066,
+      "updated": 1782695778
+    },
+    "fruitninjaclassic_nx": {
+      "added": 1795720066,
+      "updated": 1787100211
+    },
+    "futari-nx": {
+      "added": 1795720066,
+      "updated": 1793182124
+    },
+    "galaxian_nx": {
+      "added": 1795720066,
+      "updated": 1791031740
+    },
+    "gdash_nx": {
+      "added": 1795720066,
+      "updated": 1793738032
+    },
+    "gdash_nx-switch2": {
+      "added": 1795917771,
+      "updated": 1797023550
+    },
+    "gears-nx": {
+      "added": 1795915861,
+      "updated": 1796193869
+    },
+    "gears2-nx": {
+      "added": 1795720066,
+      "updated": 1794052301
+    },
+    "gen1recomp": {
+      "added": 1795720066,
+      "updated": 1797173244
+    },
+    "gen2recomped": {
+      "added": 1795720066,
+      "updated": 1796957689
+    },
+    "gh3-nx": {
+      "added": 1795720066
+    },
+    "ghostship": {
+      "added": 1795720066,
+      "updated": 1788757037
+    },
+    "gizmoduck-nx-modern": {
+      "added": 1795720066,
+      "updated": 1789522705
+    },
+    "godfather-nx": {
+      "added": 1795720066,
+      "updated": 1794535409
+    },
+    "goemon64recomp-nx": {
+      "added": 1795720066,
+      "updated": 1796467525
+    },
+    "goldenballoon_nx": {
+      "added": 1795720066,
+      "updated": 1786519562
+    },
+    "gow-collection-nx": {
+      "added": 1795720066,
+      "updated": 1795464120
+    },
+    "grand-theft-auto-iv-native-port-nintendo-switch": {
+      "added": 1795720066,
+      "updated": 1796315525
+    },
+    "granny2_nx": {
+      "added": 1795720066,
+      "updated": 1794511000
+    },
+    "granny3_nx": {
+      "added": 1795720066,
+      "updated": 1794831518
+    },
+    "granny_nx": {
+      "added": 1795720066,
+      "updated": 1797242833
+    },
+    "gta3-nx": {
+      "added": 1795720066,
+      "updated": 1792173667
+    },
+    "gtactw_nx": {
+      "added": 1795720066,
+      "updated": 1796321453
+    },
+    "gtalcs_nx": {
+      "added": 1795720066,
+      "updated": 1793738111
+    },
+    "gtasa_nx": {
+      "added": 1795720066,
+      "updated": 1793738057
+    },
+    "guardian-heroes-recomp-public": {
+      "added": 1795720066,
+      "updated": 1795708342
+    },
+    "guardian-heroes-recomp-switch2": {
+      "added": 1795917771,
+      "updated": 1795444446
+    },
+    "guwange-nx": {
+      "added": 1795720066,
+      "updated": 1793182813
+    },
+    "gzdoom-nx-2026": {
+      "added": 1795720066,
+      "updated": 1788004397
+    },
+    "gzdoom-nx-modern": {
+      "added": 1795720066,
+      "updated": 1789140391
+    },
+    "halo-ce-universal": {
+      "added": 1795720066,
+      "updated": 1796008468
+    },
+    "haloce-nx": {
+      "added": 1795720066,
+      "updated": 1795063750
+    },
+    "happywheels_nx": {
+      "added": 1795720066,
+      "updated": 1786447029
+    },
+    "hard-corps-uprising-recompiled": {
+      "added": 1795720066,
+      "updated": 1795351124
+    },
+    "hcr_nx": {
+      "added": 1795720066,
+      "updated": 1787607652
+    },
+    "heartstar_nx": {
+      "added": 1795720066,
+      "updated": 1789863098
+    },
+    "hexic2-nx": {
+      "added": 1795720066,
+      "updated": 1793841806
+    },
+    "hexichd-nx": {
+      "added": 1795720066,
+      "updated": 1793774014
+    },
+    "hitmango_nx": {
+      "added": 1795720066,
+      "updated": 1790131640
+    },
+    "hl2_nx": {
+      "added": 1795720066,
+      "updated": 1796321473
+    },
+    "hmd_nx": {
+      "added": 1795720066,
+      "updated": 1785797511
+    },
+    "horizon": {
+      "added": 1795725288,
+      "updated": 1796931243
+    },
+    "horizon-switch2": {
+      "added": 1795728813,
+      "updated": 1795122250
+    },
+    "hotpursuitnx": {
+      "added": 1795720066,
+      "updated": 1789700893
+    },
+    "hp2_switch": {
+      "added": 1795720066,
+      "updated": 1795066069
+    },
+    "iceage2-sw": {
+      "added": 1795720066,
+      "updated": 1793648192
+    },
+    "ilomilo-nx": {
+      "added": 1795915861,
+      "updated": 1795659318
+    },
+    "infinityblade_nx": {
+      "added": 1795720066,
+      "updated": 1788246270
+    },
+    "insaniquarium_nx": {
+      "added": 1795720066,
+      "updated": 1788687032
+    },
+    "isaac-switch-native": {
+      "added": 1795720066,
+      "updated": 1796909926
+    },
+    "itc-nx": {
+      "added": 1796335985,
+      "updated": 1796776845
+    },
+    "jak-project-switch": {
+      "added": 1795720066,
+      "updated": 1795466570
+    },
+    "jak-project-switch2": {
+      "added": 1795917771,
+      "updated": 1796444332
+    },
+    "jazz2": {
+      "added": 1795720066,
+      "updated": 1792232094
+    },
+    "jet-set-radio-nx": {
+      "added": 1795720066,
+      "updated": 1794021031
+    },
+    "jetpackjoyride_nx": {
+      "added": 1795720066,
+      "updated": 1793738049
+    },
+    "jetpackjoyride_nx-switch2": {
+      "added": 1795917771,
+      "updated": 1795219133
+    },
+    "jetsetradiofuture-unleashed-nx": {
+      "added": 1795720066,
+      "updated": 1796081107
+    },
+    "kameo-nx": {
+      "added": 1795720066,
+      "updated": 1793839907
+    },
+    "kartpadnx": {
+      "added": 1795720066,
+      "updated": 1797242647
+    },
+    "katamari-nx": {
+      "added": 1795720066,
+      "updated": 1797219445
+    },
+    "keflings-nx": {
+      "added": 1795720066,
+      "updated": 1793843181
+    },
+    "ketsui-nx": {
+      "added": 1795720066,
+      "updated": 1793181236
+    },
+    "khux_nx": {
+      "added": 1795720066,
+      "updated": 1793738077
+    },
+    "killer-instinct-2-nx-modern": {
+      "added": 1795720066,
+      "updated": 1790678746
+    },
+    "killer-instinct-nx-modern": {
+      "added": 1795720066,
+      "updated": 1790660660
+    },
+    "killerbean_nx": {
+      "added": 1795720066,
+      "updated": 1787017344
+    },
+    "kof2002um-nx": {
+      "added": 1795720066,
+      "updated": 1794458696
+    },
+    "labyrinth2_nx": {
+      "added": 1795720066,
+      "updated": 1790849944
+    },
+    "lainnx": {
+      "added": 1795720066,
+      "updated": 1793976615
+    },
+    "laracroftgo_nx": {
+      "added": 1795720066,
+      "updated": 1790128121
+    },
+    "layton2_nx": {
+      "added": 1795720066,
+      "updated": 1796321494
+    },
+    "layton3_nx": {
+      "added": 1795720066,
+      "updated": 1796321499
+    },
+    "layton_nx": {
+      "added": 1795720066,
+      "updated": 1796321480
+    },
+    "laytonbmr_nx": {
+      "added": 1795720066,
+      "updated": 1793818038
+    },
+    "lazarus": {
+      "added": 1795720066
+    },
+    "lbbg_nx": {
+      "added": 1795720066,
+      "updated": 1793738106
+    },
+    "legacyofdockness": {
+      "added": 1795720066,
+      "updated": 1790304708
+    },
+    "legobatman-recomp": {
+      "added": 1795720066,
+      "updated": 1795020040
+    },
+    "lm-nx": {
+      "added": 1795720066,
+      "updated": 1793551670
+    },
+    "lnsor_nx": {
+      "added": 1795720066,
+      "updated": 1796509407
+    },
+    "los1-nx": {
+      "added": 1795720066,
+      "updated": 1795101742
+    },
+    "lostodysseyrecomp": {
+      "added": 1795720066,
+      "updated": 1794477151
+    },
+    "lostodysseyrecomp-switch2": {
+      "added": 1795915861,
+      "updated": 1796703697
+    },
+    "lp3-nx": {
+      "added": 1796335985,
+      "updated": 1797145833
+    },
+    "lswtcs_nx": {
+      "added": 1795720066,
+      "updated": 1793738059
+    },
+    "lswtcs_nx-switch2": {
+      "added": 1795917771,
+      "updated": 1795180050
+    },
+    "lswtfa_nx": {
+      "added": 1795720066,
+      "updated": 1793738108
+    },
+    "luanti-nx": {
+      "added": 1795720066,
+      "updated": 1792122285
+    },
+    "lummm_nx": {
+      "added": 1795720066,
+      "updated": 1789368334
+    },
+    "madagascar-nx-port": {
+      "added": 1795720066,
+      "updated": 1794521308
+    },
+    "magicalquesttrilogy-nx": {
+      "added": 1795720066,
+      "updated": 1794922375
+    },
+    "manhunt1_nx": {
+      "added": 1795720066,
+      "updated": 1796182415
+    },
+    "marathonrecomp-nx": {
+      "added": 1795720066,
+      "updated": 1790918389
+    },
+    "mari0-switch": {
+      "added": 1795720066,
+      "updated": 1786635270
+    },
+    "mari0_ae_nx": {
+      "added": 1795720066,
+      "updated": 1789239462
+    },
+    "masseffect-nx": {
+      "added": 1795720066,
+      "updated": 1796937359
+    },
+    "max_nx_v2.1.131": {
+      "added": 1795720066,
+      "updated": 1796321541
+    },
+    "mbhaxe-switch": {
+      "added": 1795720066,
+      "updated": 1788091406
+    },
+    "mc3_nx": {
+      "added": 1795720066,
+      "updated": 1793185820
+    },
+    "mc4_nx": {
+      "added": 1795720066,
+      "updated": 1793103838
+    },
+    "mcla-nx": {
+      "added": 1795720066,
+      "updated": 1796054307
+    },
+    "mcosu-nx": {
+      "added": 1795720066,
+      "updated": 1786185846
+    },
+    "medabots-nx": {
+      "added": 1795720066,
+      "updated": 1796547905
+    },
+    "mega-man-w-switch-homebrew": {
+      "added": 1795720066,
+      "updated": 1793089805
+    },
+    "megaman64recomp-nx": {
+      "added": 1795720066,
+      "updated": 1792652952
+    },
+    "megamanx-nx": {
+      "added": 1795720066,
+      "updated": 1795060329
+    },
+    "melee-nx": {
+      "added": 1795720066,
+      "updated": 1791334221
+    },
+    "melee-switch2-port": {
+      "added": 1795917771,
+      "updated": 1795886828
+    },
+    "metroid-zero-mission-nx": {
+      "added": 1795720066,
+      "updated": 1795065581
+    },
+    "mgr-nx-deko": {
+      "added": 1795720066,
+      "updated": 1792770139
+    },
+    "mgstts-nx": {
+      "added": 1795720066
+    },
+    "mhnwis-nx": {
+      "added": 1795720066
+    },
+    "mickeyanddonaldcollection-nx": {
+      "added": 1795720066,
+      "updated": 1794917828
+    },
+    "minecraft-switch": {
+      "added": 1795720066,
+      "updated": 1792607377
+    },
+    "mini-ninjas-nx": {
+      "added": 1795720066,
+      "updated": 1793881358
+    },
+    "mk9-nx": {
+      "added": 1795720066,
+      "updated": 1794136632
+    },
+    "mkdd-nx": {
+      "added": 1795720066,
+      "updated": 1797132041
+    },
+    "mksc-nx": {
+      "added": 1795720066,
+      "updated": 1795645437
+    },
+    "mmim_nx": {
+      "added": 1795720066,
+      "updated": 1795204695
+    },
+    "mmxregenesis_nx": {
+      "added": 1795720066,
+      "updated": 1793729407
+    },
+    "mp2-nx": {
+      "added": 1795720066,
+      "updated": 1795285962
+    },
+    "mp3-nx": {
+      "added": 1795720066
+    },
+    "mph-nx": {
+      "added": 1795720066,
+      "updated": 1794282062
+    },
+    "mpo_nx": {
+      "added": 1795720066,
+      "updated": 1791244737
+    },
+    "mrot4-dkc1recomp-nx": {
+      "added": 1795720066,
+      "updated": 1791537900
+    },
+    "mspacmanmazemadnessrecomp": {
+      "added": 1795720066,
+      "updated": 1792453737
+    },
+    "msr-nx": {
+      "added": 1795720066,
+      "updated": 1794451561
+    },
+    "mulmash_nx": {
+      "added": 1795720066,
+      "updated": 1788440558
+    },
+    "mvp-nx": {
+      "added": 1795720066,
+      "updated": 1793149097
+    },
+    "mw2nx": {
+      "added": 1795720066,
+      "updated": 1795996409
+    },
+    "mw3-nx": {
+      "added": 1796335985,
+      "updated": 1796239342
+    },
+    "mw3nx": {
+      "added": 1796710337,
+      "updated": 1796699331
+    },
+    "naruto-rise-of-a-ninja-nx": {
+      "added": 1795720066,
+      "updated": 1794152235
+    },
+    "nbajam_nx": {
+      "added": 1795720066,
+      "updated": 1784143625
+    },
+    "nearchuckle_nx": {
+      "added": 1795720066,
+      "updated": 1790512474
+    },
+    "nfs-carbon-nx": {
+      "added": 1795720066,
+      "updated": 1793321030
+    },
+    "nfscarbon-nx": {
+      "added": 1795720066,
+      "updated": 1796935760
+    },
+    "nfshp2_switch_port": {
+      "added": 1795720066,
+      "updated": 1794988840
+    },
+    "nfsmostwanted2012-android-switch": {
+      "added": 1795720066,
+      "updated": 1794258789
+    },
+    "nfsmw-nx": {
+      "added": 1795720066,
+      "updated": 1790538511
+    },
+    "nfsmw-nx-switch2": {
+      "added": 1795917771,
+      "updated": 1795343720
+    },
+    "nfsu1-sw": {
+      "added": 1795720066,
+      "updated": 1792088781
+    },
+    "nfsu2-sw": {
+      "added": 1795720066,
+      "updated": 1792334640
+    },
+    "nfsuc-sw": {
+      "added": 1795720066,
+      "updated": 1792335037
+    },
+    "nier-nx": {
+      "added": 1795720066,
+      "updated": 1796833293
+    },
+    "night100": {
+      "added": 1795720066,
+      "updated": 1792164520
+    },
+    "nights-nx": {
+      "added": 1795720066,
+      "updated": 1795416551
+    },
+    "nova3-nx": {
+      "added": 1795720066,
+      "updated": 1791729575
+    },
+    "nsmbw-nx": {
+      "added": 1795720066,
+      "updated": 1796516339
+    },
+    "nsmbw-switch": {
+      "added": 1795720066,
+      "updated": 1796288604
+    },
+    "nx-diffuser": {
+      "added": 1795720066,
+      "updated": 1786761278
+    },
+    "nx-vvvvvv--recomp": {
+      "added": 1795720066,
+      "updated": 1777934299
+    },
+    "nx-yumenikki": {
+      "added": 1795720066,
+      "updated": 1794326421
+    },
+    "nzportable": {
+      "added": 1795720066,
+      "updated": 1797116483
+    },
+    "openaok": {
+      "added": 1795720066,
+      "updated": 1796432711
+    },
+    "openblack": {
+      "added": 1795720066,
+      "updated": 1793142635
+    },
+    "openblops-nx": {
+      "added": 1795720066,
+      "updated": 1796077896
+    },
+    "opence-nx": {
+      "added": 1795720066,
+      "updated": 1791631430
+    },
+    "openmohaa_nx": {
+      "added": 1795720066,
+      "updated": 1793738124
+    },
+    "openmw": {
+      "added": 1795720066,
+      "updated": 1786918900
+    },
+    "openmw-nx": {
+      "added": 1795720066,
+      "updated": 1792043933
+    },
+    "openomf-nx-modern": {
+      "added": 1795720066,
+      "updated": 1789048528
+    },
+    "openq4_s": {
+      "added": 1795720066,
+      "updated": 1794765500
+    },
+    "openrct2-switch": {
+      "added": 1795720066,
+      "updated": 1789041153
+    },
+    "opentrickynx": {
+      "added": 1795720066,
+      "updated": 1792675239
+    },
+    "operation-darkness-nx": {
+      "added": 1795720066,
+      "updated": 1794582944
+    },
+    "oracles-nx": {
+      "added": 1795720066,
+      "updated": 1791642817
+    },
+    "osbm": {
+      "added": 1795720066,
+      "updated": 1784858787
+    },
+    "osmos_nx": {
+      "added": 1795720066,
+      "updated": 1788304196
+    },
+    "ounce-dash": {
+      "added": 1795917771,
+      "updated": 1795814875
+    },
+    "ounce-the-spire-2": {
+      "added": 1795917771,
+      "updated": 1797172925
+    },
+    "outrun2-decomp": {
+      "added": 1795720066,
+      "updated": 1796098703
+    },
+    "outrunners-port": {
+      "added": 1795720066,
+      "updated": 1796426367
+    },
+    "pacman-nx": {
+      "added": 1795720066,
+      "updated": 1795603431
+    },
+    "papapear_nx": {
+      "added": 1795720066,
+      "updated": 1788933137
+    },
+    "papapizzatg_nx": {
+      "added": 1795720066,
+      "updated": 1787265299
+    },
+    "papasburgeria_nx": {
+      "added": 1795720066,
+      "updated": 1792394073
+    },
+    "papascluckeria_nx": {
+      "added": 1795720066,
+      "updated": 1792355862
+    },
+    "papaspaleteria_nx": {
+      "added": 1795720066,
+      "updated": 1792354216
+    },
+    "paperboat-nx": {
+      "added": 1795720066,
+      "updated": 1790633786
+    },
+    "paperboat-nx-modern": {
+      "added": 1795720066,
+      "updated": 1790858847
+    },
+    "papersplease_nx": {
+      "added": 1795720066,
+      "updated": 1785296456
+    },
+    "partyboard-nx": {
+      "added": 1795720066,
+      "updated": 1794074332
+    },
+    "pcl_nx": {
+      "added": 1795720066,
+      "updated": 1790301673
+    },
+    "peggle1-nx": {
+      "added": 1795720066,
+      "updated": 1795581035
+    },
+    "peggle2-nx": {
+      "added": 1795720066,
+      "updated": 1792661418
+    },
+    "perfect_dark": {
+      "added": 1795720066,
+      "updated": 1715679683
+    },
+    "perfect_dark-switch2": {
+      "added": 1795917771,
+      "updated": 1795092482
+    },
+    "pewdiepie_nx": {
+      "added": 1795720066,
+      "updated": 1795039426
+    },
+    "pgr3-nx": {
+      "added": 1796335985,
+      "updated": 1796297138
+    },
+    "phigros_nx": {
+      "added": 1795720066,
+      "updated": 1787225994
+    },
+    "phigros_nx_cn": {
+      "added": 1795720066,
+      "updated": 1790773550
+    },
+    "poinpy_nx": {
+      "added": 1795720066,
+      "updated": 1786073808
+    },
+    "pokemmo-nx": {
+      "added": 1795720066,
+      "updated": 1794279323
+    },
+    "pokemon-fulldex": {
+      "added": 1795720066,
+      "updated": 1797276522
+    },
+    "pokersmash-nx": {
+      "added": 1795915861,
+      "updated": 1795698386
+    },
+    "poorbunny_nx": {
+      "added": 1795720066,
+      "updated": 1789886314
+    },
+    "port0r": {
+      "added": 1795720066,
+      "updated": 1795562217
+    },
+    "pou_nx": {
+      "added": 1795720066,
+      "updated": 1787597866
+    },
+    "project-dam-nx": {
+      "added": 1795720066,
+      "updated": 1794432890
+    },
+    "project8-sw": {
+      "added": 1795720066,
+      "updated": 1790883051
+    },
+    "projectdream_nx": {
+      "added": 1795720066,
+      "updated": 1795474750
+    },
+    "pt-nx": {
+      "added": 1795720066,
+      "updated": 1794426840
+    },
+    "pure-nx": {
+      "added": 1795720066,
+      "updated": 1794519220
+    },
+    "pvs_nx": {
+      "added": 1795720066,
+      "updated": 1788347779
+    },
+    "pvz-portable": {
+      "added": 1795720066,
+      "updated": 1783041387
+    },
+    "pvz2_nx": {
+      "added": 1795720066,
+      "updated": 1787748549
+    },
+    "pvz2rf_nx": {
+      "added": 1795720066,
+      "updated": 1796216253
+    },
+    "pvz_fusion_en_nx": {
+      "added": 1795720066,
+      "updated": 1787439373
+    },
+    "pvz_touch_nx": {
+      "added": 1795720066,
+      "updated": 1790850078
+    },
+    "pvzdlc_nx": {
+      "added": 1795720066,
+      "updated": 1795477445
+    },
+    "quake2-nx-modern": {
+      "added": 1795720066,
+      "updated": 1788265269
+    },
+    "quakespasm-nx-modern": {
+      "added": 1795720066,
+      "updated": 1788530113
+    },
+    "ra2-engine-switch": {
+      "added": 1795720066,
+      "updated": 1794381822
+    },
+    "racewave46-switch": {
+      "added": 1795720066,
+      "updated": 1790029424
+    },
+    "raging-blast-2-switch": {
+      "added": 1795720066,
+      "updated": 1793613373
+    },
+    "rampagere": {
+      "added": 1795720066,
+      "updated": 1794399235
+    },
+    "rayman_nx": {
+      "added": 1795720066,
+      "updated": 1791376590
+    },
+    "realdrift_nx": {
+      "added": 1795720066,
+      "updated": 1793790148
+    },
+    "reblue": {
+      "added": 1795720066,
+      "updated": 1794742749
+    },
+    "reblue-switch2": {
+      "added": 1795917771,
+      "updated": 1795617579
+    },
+    "rechan-switch": {
+      "added": 1795720066,
+      "updated": 1788187818
+    },
+    "redriver2-switch": {
+      "added": 1795720066,
+      "updated": 1780881004
+    },
+    "reflex909-2ship2harkinian-switch": {
+      "added": 1795720066,
+      "updated": 1797056212
+    },
+    "rehatched-nx": {
+      "added": 1795720066,
+      "updated": 1794856405
+    },
+    "renut-nx": {
+      "added": 1795720066,
+      "updated": 1795525295
+    },
+    "reoblivion": {
+      "added": 1796335985,
+      "updated": 1795212088
+    },
+    "resident-code-veronica-nx-port": {
+      "added": 1795720066,
+      "updated": 1794841684
+    },
+    "revolt_nx": {
+      "added": 1795720066,
+      "updated": 1789887747
+    },
+    "ristar_nx": {
+      "added": 1795720066,
+      "updated": 1794923757
+    },
+    "rondo-nx": {
+      "added": 1795720066,
+      "updated": 1794458364
+    },
+    "rr6-nx": {
+      "added": 1795720066,
+      "updated": 1796202832
+    },
+    "rs64-nx": {
+      "added": 1795720066,
+      "updated": 1795119178
+    },
+    "rvgl-for-switch": {
+      "added": 1795720066,
+      "updated": 1771693427
+    },
+    "s4ep1-nx": {
+      "added": 1795720066,
+      "updated": 1795227931
+    },
+    "s4ep2-nx": {
+      "added": 1795720066,
+      "updated": 1786452444
+    },
+    "s4ep2-xbla-nx": {
+      "added": 1795720066,
+      "updated": 1795409083
+    },
+    "sa2-nx": {
+      "added": 1795720066,
+      "updated": 1795511276
+    },
+    "safehouse": {
+      "added": 1795720066,
+      "updated": 1796257387
+    },
+    "samurai-ii-android-nx": {
+      "added": 1795720066,
+      "updated": 1795246469
+    },
+    "sasrt-nx": {
+      "added": 1795720066,
+      "updated": 1795476308
+    },
+    "sc5p2-nx": {
+      "added": 1795720066,
+      "updated": 1792325719
+    },
+    "scct-nx": {
+      "added": 1795720066,
+      "updated": 1796850619
+    },
+    "scda-nx": {
+      "added": 1795720066,
+      "updated": 1793832163
+    },
+    "scpt-nx": {
+      "added": 1795720066,
+      "updated": 1796666268
+    },
+    "scudrace-nx": {
+      "added": 1795720066,
+      "updated": 1794383605
+    },
+    "sd2-nx": {
+      "added": 1795720066,
+      "updated": 1793807311
+    },
+    "sega-vr-disasm": {
+      "added": 1795720066,
+      "updated": 1790947408
+    },
+    "segasonic-nx": {
+      "added": 1795720066,
+      "updated": 1791700755
+    },
+    "sfa-nx": {
+      "added": 1795720066,
+      "updated": 1796324039
+    },
+    "sh2-nx": {
+      "added": 1795720066,
+      "updated": 1794252768
+    },
+    "sh3-nx": {
+      "added": 1795720066,
+      "updated": 1792680860
+    },
+    "sh4-nx": {
+      "added": 1795720066,
+      "updated": 1791765961
+    },
+    "shadow-nx": {
+      "added": 1795720066,
+      "updated": 1795147136
+    },
+    "shank1-nx": {
+      "added": 1795720066,
+      "updated": 1794644116
+    },
+    "shank2-nx": {
+      "added": 1795720066,
+      "updated": 1794644114
+    },
+    "shaolinmonks-nx": {
+      "added": 1795720066,
+      "updated": 1795437311
+    },
+    "sheepdogwolf-nx": {
+      "added": 1795720066,
+      "updated": 1792655426
+    },
+    "sheroes-nx": {
+      "added": 1795720066,
+      "updated": 1794692318
+    },
+    "shh-nx-port": {
+      "added": 1795720066,
+      "updated": 1794606982
+    },
+    "shipwright-switch": {
+      "added": 1795720066,
+      "updated": 1796654363
+    },
+    "silent-hill-decomp-nx": {
+      "added": 1795720066,
+      "updated": 1792881558
+    },
+    "silent-hill-downpour-switch": {
+      "added": 1795720066,
+      "updated": 1793017839
+    },
+    "silent-hill-hd-collection-nx": {
+      "added": 1795720066,
+      "updated": 1793377386
+    },
+    "simpsons-nx-modern": {
+      "added": 1795720066,
+      "updated": 1795183123
+    },
+    "simpsons-port": {
+      "added": 1795720066,
+      "updated": 1797100664
+    },
+    "sims3-nx": {
+      "added": 1795720066,
+      "updated": 1794859910
+    },
+    "singularity-nx": {
+      "added": 1795720066,
+      "updated": 1795361322
+    },
+    "skate3rust": {
+      "added": 1795725288,
+      "updated": 1793390141
+    },
+    "sleeping_dogs-nx": {
+      "added": 1796335985,
+      "updated": 1796215818
+    },
+    "slither_nx": {
+      "added": 1795720066,
+      "updated": 1788119854
+    },
+    "sm127_nx": {
+      "added": 1795720066,
+      "updated": 1789371090
+    },
+    "sm63redux_nx": {
+      "added": 1795720066,
+      "updated": 1789465185
+    },
+    "sm64ex-alo-s2": {
+      "added": 1795917771,
+      "updated": 1794614559
+    },
+    "smashhit_nx": {
+      "added": 1795720066,
+      "updated": 1792456777
+    },
+    "smk2_nx": {
+      "added": 1795720066,
+      "updated": 1789040573
+    },
+    "snowboardkids2-recomp-switch": {
+      "added": 1795720066,
+      "updated": 1796943008
+    },
+    "sonadvance-nx": {
+      "added": 1795720066,
+      "updated": 1795239952
+    },
+    "sonic-r-nx-modern": {
+      "added": 1795720066,
+      "updated": 1789610108
+    },
+    "sonic-riders-recomp": {
+      "added": 1795720066,
+      "updated": 1797058982
+    },
+    "sonic_advance2_nx": {
+      "added": 1795720066,
+      "updated": 1789555980
+    },
+    "sonic_allstars_nx": {
+      "added": 1795720066,
+      "updated": 1790849234
+    },
+    "sonic_r_nx": {
+      "added": 1795720066,
+      "updated": 1789465190
+    },
+    "sonic_runners_adventure_nx": {
+      "added": 1795720066,
+      "updated": 1787093275
+    },
+    "sonic_the_fighters_nx": {
+      "added": 1795720066,
+      "updated": 1791555292
+    },
+    "sonicadventurere-nx": {
+      "added": 1795720066,
+      "updated": 1795673991
+    },
+    "sonicboomdash_nx": {
+      "added": 1795720066,
+      "updated": 1790038638
+    },
+    "sonicdash_nx": {
+      "added": 1795720066,
+      "updated": 1790080101
+    },
+    "sonicdreamteam-nx": {
+      "added": 1795720066,
+      "updated": 1795184361
+    },
+    "sonicjump_nx": {
+      "added": 1795720066,
+      "updated": 1787038141
+    },
+    "sonicjumpfever_nx": {
+      "added": 1795720066,
+      "updated": 1791496816
+    },
+    "sorx_nx": {
+      "added": 1795720066,
+      "updated": 1786699259
+    },
+    "sotn_nx": {
+      "added": 1795720066,
+      "updated": 1796321534
+    },
+    "soulcalibur2-nx": {
+      "added": 1795720066,
+      "updated": 1795205838
+    },
+    "spacecadetpinball-nx": {
+      "added": 1795720066,
+      "updated": 1791046206
+    },
+    "spacehulk-nx": {
+      "added": 1795720066,
+      "updated": 1793972817
+    },
+    "spaghettikart": {
+      "added": 1795720066,
+      "updated": 1771986364
+    },
+    "spiderman2-2004-nx": {
+      "added": 1795720066,
+      "updated": 1796445101
+    },
+    "spiderman_total_mayhem_nx": {
+      "added": 1795720066,
+      "updated": 1791131619
+    },
+    "spm-nx": {
+      "added": 1795720066,
+      "updated": 1796865593
+    },
+    "spongebob_movie-switch": {
+      "added": 1795720066
+    },
+    "ssasr-nx": {
+      "added": 1795915861,
+      "updated": 1796191407
+    },
+    "starcraft64-nx": {
+      "added": 1795720066,
+      "updated": 1792338564
+    },
+    "starfox-enhanced": {
+      "added": 1795720066,
+      "updated": 1793559956
+    },
+    "stevenrpg_nx": {
+      "added": 1795720066,
+      "updated": 1793347387
+    },
+    "stonestory_nx": {
+      "added": 1795720066,
+      "updated": 1792250361
+    },
+    "street-nx": {
+      "added": 1795720066,
+      "updated": 1793236432
+    },
+    "street2-nx": {
+      "added": 1795720066,
+      "updated": 1794233119
+    },
+    "strikers": {
+      "added": 1795720066,
+      "updated": 1794233574
+    },
+    "sts2_nx": {
+      "added": 1795720066,
+      "updated": 1787718822
+    },
+    "stt16bit_nx": {
+      "added": 1795720066,
+      "updated": 1782752889
+    },
+    "stupid-zombies-nx": {
+      "added": 1795720066,
+      "updated": 1794404899
+    },
+    "subwaysurfers_nx": {
+      "added": 1795720066,
+      "updated": 1793738082
+    },
+    "super-mario-bros.-remastered-switch": {
+      "added": 1795720066,
+      "updated": 1785264563
+    },
+    "super-mario-world-remastered-plus-switch": {
+      "added": 1795720066,
+      "updated": 1788310524
+    },
+    "supermarioallstars-nx": {
+      "added": 1795720066,
+      "updated": 1795281017
+    },
+    "supermariowar-nx": {
+      "added": 1795720066,
+      "updated": 1792678185
+    },
+    "swi-nx": {
+      "added": 1795720066,
+      "updated": 1783541461
+    },
+    "switchwaker": {
+      "added": 1795720066,
+      "updated": 1793114886
+    },
+    "switchwakerhd": {
+      "added": 1795720066,
+      "updated": 1794503986
+    },
+    "swordigo_nx": {
+      "added": 1795720066,
+      "updated": 1796321447
+    },
+    "tasm2_nx": {
+      "added": 1795720066,
+      "updated": 1791271637
+    },
+    "tdkr_nx": {
+      "added": 1795720066,
+      "updated": 1791495259
+    },
+    "teenyfigure_nx": {
+      "added": 1795720066,
+      "updated": 1793447316
+    },
+    "teenytitans_nx": {
+      "added": 1795720066,
+      "updated": 1793447076
+    },
+    "tekken3-nx": {
+      "added": 1795720066,
+      "updated": 1795456775
+    },
+    "tekken6-nx": {
+      "added": 1796335985,
+      "updated": 1795832661
+    },
+    "terraria": {
+      "added": 1795726472,
+      "updated": 1793861122
+    },
+    "tf2_nx": {
+      "added": 1795720066,
+      "updated": 1796321485
+    },
+    "th06-switch": {
+      "added": 1795720066,
+      "updated": 1790761680
+    },
+    "th07-switch": {
+      "added": 1795720066,
+      "updated": 1790761694
+    },
+    "th075-switch": {
+      "added": 1795720066,
+      "updated": 1792223117
+    },
+    "th08-switch": {
+      "added": 1795720066,
+      "updated": 1790761697
+    },
+    "th09-switch": {
+      "added": 1795720066,
+      "updated": 1790762726
+    },
+    "th10-switch": {
+      "added": 1795720066,
+      "updated": 1794777941
+    },
+    "th11-switch": {
+      "added": 1795720066,
+      "updated": 1790762719
+    },
+    "th12-switch": {
+      "added": 1795720066,
+      "updated": 1792916940
+    },
+    "th15-switch": {
+      "added": 1795720066,
+      "updated": 1791922202
+    },
+    "the-legend-of-zelda-a-link-to-the-past-alek-s-ultimate-nx-editi": {
+      "added": 1795720066,
+      "updated": 1792267171
+    },
+    "the-legend-of-zelda-link-s-awakening-dx-hd-alek-s-ultimate-nx-e": {
+      "added": 1795720066,
+      "updated": 1792172100
+    },
+    "the-legend-of-zelda-the-minish-cap-alek-s-ultimate-nx-edition": {
+      "added": 1795720066,
+      "updated": 1795801664
+    },
+    "the-legend-of-zelda-twilight-princess-alek-s-ultimate-nx-editio": {
+      "added": 1795720066,
+      "updated": 1796354966
+    },
+    "the-oracles-project-nx": {
+      "added": 1795720066,
+      "updated": 1793263929
+    },
+    "the-simpsons-game-nx": {
+      "added": 1795720066,
+      "updated": 1791310316
+    },
+    "the-simpsons-hit-and-run": {
+      "added": 1795720066,
+      "updated": 1793188996
+    },
+    "the-simpsons-hit-and-run-switch2": {
+      "added": 1795917771,
+      "updated": 1795247236
+    },
+    "the_executive_nx": {
+      "added": 1795720066,
+      "updated": 1788436034
+    },
+    "thorhax-starcraft64-nx": {
+      "added": 1795720066,
+      "updated": 1793852901
+    },
+    "thwww-switch": {
+      "added": 1795720066,
+      "updated": 1791370600
+    },
+    "timeshift-nx": {
+      "added": 1795720066,
+      "updated": 1796643017
+    },
+    "titansouls-nx": {
+      "added": 1795720066,
+      "updated": 1795222822
+    },
+    "tmc": {
+      "added": 1795720066,
+      "updated": 1780549413
+    },
+    "tmnt-port": {
+      "added": 1795720066,
+      "updated": 1796947137
+    },
+    "tmodloader": {
+      "added": 1795726472,
+      "updated": 1793861122
+    },
+    "torchlight-nx": {
+      "added": 1795720066,
+      "updated": 1795031115
+    },
+    "torchlight-rekindled": {
+      "added": 1795720066,
+      "updated": 1796715330
+    },
+    "totalpartykill_nx": {
+      "added": 1795720066,
+      "updated": 1789717350
+    },
+    "triaevum": {
+      "added": 1795720066,
+      "updated": 1797014357
+    },
+    "tte_nx": {
+      "added": 1795720066,
+      "updated": 1785887964
+    },
+    "tw2de_nx": {
+      "added": 1795720066,
+      "updated": 1795178581
+    },
+    "undertale-yellow-nx": {
+      "added": 1795720066,
+      "updated": 1788106057
+    },
+    "unleashedrecomp-nx": {
+      "added": 1795720066,
+      "updated": 1790928568
+    },
+    "unleashedrecomp-nx2": {
+      "added": 1795917771,
+      "updated": 1794777484
+    },
+    "usf4-nx": {
+      "added": 1795720066,
+      "updated": 1792928533
+    },
+    "usm_switch": {
+      "added": 1795720066,
+      "updated": 1794770036
+    },
+    "uzdoom-nx2": {
+      "added": 1795917771,
+      "updated": 1795462211
+    },
+    "vcmi_nx": {
+      "added": 1795720066,
+      "updated": 1783322655
+    },
+    "vcsnx": {
+      "added": 1795720066,
+      "updated": 1792312921
+    },
+    "vf2-nx-modern": {
+      "added": 1795720066,
+      "updated": 1791630538
+    },
+    "virtual-on-nx": {
+      "added": 1795720066,
+      "updated": 1791620887
+    },
+    "vln_nx": {
+      "added": 1795720066,
+      "updated": 1793738075
+    },
+    "vovochka": {
+      "added": 1795720066,
+      "updated": 1789561992
+    },
+    "vpl_nx": {
+      "added": 1795720066,
+      "updated": 1784990373
+    },
+    "war1gus-nx-modern": {
+      "added": 1795720066,
+      "updated": 1789387243
+    },
+    "wargus-nx-modern": {
+      "added": 1795720066,
+      "updated": 1788963356
+    },
+    "wipeout-rewrite-nintendo-switch-homebrew": {
+      "added": 1795720066
+    },
+    "wmw2_nx": {
+      "added": 1795720066,
+      "updated": 1790250729
+    },
+    "wmw_nx": {
+      "added": 1795720066,
+      "updated": 1790237585
+    },
+    "wolf4sdl-nx-modern": {
+      "added": 1795720066,
+      "updated": 1788876859
+    },
+    "woodyre": {
+      "added": 1795720066,
+      "updated": 1793910857
+    },
+    "wotw-nx": {
+      "added": 1795720066,
+      "updated": 1793644776
+    },
+    "xash3d-fwgs": {
+      "added": 1795720066,
+      "updated": 1796876597
+    },
+    "xash3d-fwgs-switch2": {
+      "added": 1795917771,
+      "updated": 1795092465
+    },
+    "xmow-nx": {
+      "added": 1795720066,
+      "updated": 1796143167
+    },
+    "xstarbound-switch2": {
+      "added": 1795917771,
+      "updated": 1796250808
+    },
+    "ys1x_nx": {
+      "added": 1795720066,
+      "updated": 1785347271
+    },
+    "yttd-nx": {
+      "added": 1795720066,
+      "updated": 1797160089
+    },
+    "zelda-la-dx-hd-updated": {
+      "added": 1795720066,
+      "updated": 1777156598
+    },
+    "zelda3t": {
+      "added": 1795720066
+    },
+    "zeldaolb-new-engine": {
+      "added": 1795720066,
+      "updated": 1787680448
+    },
+    "zeldaroth-new-engine": {
+      "added": 1795720066,
+      "updated": 1787679658
+    },
+    "zomboid-switch": {
+      "added": 1795720066,
+      "updated": 1793282900
+    },
+    "zombotron_nx": {
+      "added": 1795915861,
+      "updated": 1786912636
+    },
+    "zookeeperdx_nx": {
+      "added": 1795720066,
+      "updated": 1790124709
+    },
+    "zuma-nx": {
+      "added": 1795720066,
+      "updated": 1795581284
+    },
+    "zumasrevenge-nx": {
+      "added": 1795720066,
+      "updated": 1795591202
+    }
   }
 }

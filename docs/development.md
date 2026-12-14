@@ -131,7 +131,7 @@ store/ports.json                   every listed port (added from "Add a port" is
 store/schema/ports.schema.json     one ports.json entry
 store/schema/portzone.schema.json  one install file (guide: docs/portzone-json.md)
 store/ports/<id>.json              each port's install file, in the portzone.json format
-store/manifests.json               generated: every install file and the SteamGridDB fallback icons; do not edit
+store/manifests.json               generated: every install file, the SteamGridDB fallback icons and each port's dates; do not edit
 store/sphaira.json                 generated for Sphaira; do not edit
 store/art.json                     which SteamGridDB game each port is (written by the build; reviewable by hand)
 store/scripts/build_store.py       checks the store, writes the generated files and art.json
@@ -143,6 +143,10 @@ store/scripts/build_store.py       checks the store, writes the generated files 
   merged fix reaches players within minutes. A port's own repository is never read for it. A port with no install
   file is installed by hand from its release files, with its README beside it. Release lists come from the GitHub API
   when a port's page opens, and at start for the ports PortZone installed.
+  `manifests.json`'s `"dates"` (port id -> `added`, `updated`, Unix time) feed Browse's "Recently added" and "Recently
+  updated" sorts. `added` is when a build first saw the port (kept from the previous `manifests.json`, so it isn't
+  rewritten); `updated` is the publication time of the port's newest stable release (any release when none is
+  stable), read with the other release checks by `--installs-out` and kept as it was when GitHub doesn't answer.
 - **Sphaira** reads `store/sphaira.json` as a store source:
   `https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/sphaira.json`. It has every port whose
   install Sphaira can do.

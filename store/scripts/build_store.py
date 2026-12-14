@@ -5,8 +5,9 @@ The store keeps every port's install file itself: ports/<id>.json (a portzone.js
 docs/portzone-json.md), beside its ports.json entry. Ports without one are manual installs.
 
   manifests.json  every port's install file, so PortZone reads one file at start
-                  instead of one per port, and "art": fallback icons from
-                  SteamGridDB for ports with no icon of their own
+                  instead of one per port; "art": fallback icons from SteamGridDB for
+                  ports with no icon of their own; "dates": when each port was added to
+                  the store and when its newest release came out (Unix time, for sorting)
   sphaira.json    Sphaira's store format: the ports whose install Sphaira can do
   art.json        which SteamGridDB game each port is (reviewable; see CONTRIBUTING.md)
 
@@ -14,8 +15,9 @@ docs/portzone-json.md), beside its ports.json entry. Ports without one are manua
   build_store.py --check             check only (pull requests); no SteamGridDB or GitHub lookups
   build_store.py --review-out MD     also write the ports whose game is unsure to MD
                                      (empty when there are none; not written without the key)
-  build_store.py --installs-out MD   also check each install against its port's newest release
-                                     and write the ones that no longer match to MD (empty when none)
+  build_store.py --installs-out MD   also read every port's releases: check each install against its port's
+                                     newest release and write the ones that no longer match to MD (empty when
+                                     none), and refresh "dates" (without it they are kept as they were)
 
 Icons are looked up with the SteamGridDB API key in SGDB_API_KEY; without it the lookups are
 skipped and art.json is used as it is. Releases are read with the GitHub API, with GITHUB_TOKEN
@@ -33,6 +35,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -102,6 +105,36 @@ def github_releases(repo, token):
         return f"GitHub answered {e.code}"
     except (OSError, json.JSONDecodeError) as e:
         return str(e)
+
+
+def repo_of(port):
+    """The port's GitHub repository, owner/name."""
+    return port["url"].removeprefix("https://github.com/")
+
+
+def release_time(releases):
+    """Unix time the newest stable release came out (the newest of all when none is stable); None when `releases` is
+    what github_releases returns for a failure, or empty."""
+    if not isinstance(releases, list) or not releases:
+        return None
+    newest = next((r for r in releases if not r.get("prerelease")), releases[0])
+    published = newest.get("published_at")
+    return int(datetime.fromisoformat(published.replace("Z", "+00:00")).timestamp()) if published else None
+
+
+def port_dates(ports, previous, releases_by_repo, now):
+    """manifests.json's "dates": port id -> {"added", "updated"}, Unix time. "added" is when a build first saw the port,
+    kept from `previous` (the dates in the manifests.json being replaced); "updated" is its newest release's, or the
+    previous one when the releases were not read."""
+    dates = {}
+    for port in ports:
+        before = previous.get(port["id"], {})
+        entry = {"added": before.get("added", now)}
+        updated = release_time(releases_by_repo.get(repo_of(port))) or before.get("updated")
+        if updated:
+            entry["updated"] = updated
+        dates[port["id"]] = entry
+    return dict(sorted(dates.items()))
 
 
 # A release file built for the Switch, by its name: "-Switch.zip", "foo_nx.nro", "bar-nx2.zip".
@@ -716,8 +749,22 @@ def main():
     print(f"SteamGridDB icons: {art_summary(index['ports'], own_icon, art)}")
     icons = art_icons(index["ports"], own_icon, art)
 
-    if write_if_changed(MANIFESTS, {"format": 1, "manifests": dict(sorted(manifests.items())), "art": icons}):
-        print(f"wrote {MANIFESTS.name}: {len(manifests)} ports, {len(icons)} fallback icons")
+    token = os.environ.get("GITHUB_TOKEN")
+    releases_by_repo = {}  # owner/name -> github_releases(); only read for --installs-out
+    if args.installs_out:
+        repos = sorted({repo_of(port) for port in index["ports"]})
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            releases_by_repo = dict(zip(repos, pool.map(lambda repo: github_releases(repo, token), repos)))
+    try:
+        previous = json.loads(MANIFESTS.read_text()).get("dates", {}) if MANIFESTS.exists() else {}
+    except json.JSONDecodeError:
+        previous = {}
+    dates = port_dates(index["ports"], previous, releases_by_repo, int(time.time()))
+
+    if write_if_changed(MANIFESTS, {"format": 1, "manifests": dict(sorted(manifests.items())), "art": icons,
+                                    "dates": dates}):
+        print(f"wrote {MANIFESTS.name}: {len(manifests)} ports, {len(icons)} fallback icons, "
+              f"{sum('updated' in d for d in dates.values())} release dates")
     if write_if_changed(SPHAIRA, {"packages": packages}):
         print(f"wrote {SPHAIRA.name}: {len(packages)} of {len(index['ports'])} ports")
     if write_if_changed(ART, dict(sorted(art.items()))):
@@ -726,14 +773,10 @@ def main():
         args.review_out.write_text(review_markdown(index["ports"], own_icon, art))
         print(f"wrote {args.review_out}")
     if args.installs_out:
-        token = os.environ.get("GITHUB_TOKEN")
         by_id = {port["id"]: port for port in index["ports"]}
         checked = [pid for pid, entry in manifests.items() if entry["portzone"].get("install", {}).get("steps")]
-        with ThreadPoolExecutor(max_workers=8) as pool:
-            releases = list(pool.map(
-                lambda pid: github_releases(by_id[pid]["url"].removeprefix("https://github.com/"), token), checked))
-        problems = {pid: problem for pid, found in zip(checked, releases)
-                    if (problem := install_problem(manifests[pid]["portzone"], found))}
+        problems = {pid: problem for pid in checked
+                    if (problem := install_problem(manifests[pid]["portzone"], releases_by_repo[repo_of(by_id[pid])]))}
         for pid, problem in sorted(problems.items()):
             print(f"{pid}: {problem}")
         args.installs_out.write_text(installs_markdown(problems, by_id))
