@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstdint>
 #include <optional>
 #include <string>
 #include <vector>
@@ -27,6 +28,8 @@ struct Port
     nlohmann::json manifestJson; // the install file as read, to tell when the store's copy has changed
     std::string manifestError;   // an install file that exists but cannot be used
     std::string storeIcon;       // a SteamGridDB icon the store matched to a port without one (manifests.json "art")
+    int64_t added   = 0;         // Unix time the store listed the port (manifests.json "dates"); 0 when unknown
+    int64_t updated = 0;         // Unix time of the port's newest release; 0 when unknown
 
     Section section() const;
     const std::string& description() const;

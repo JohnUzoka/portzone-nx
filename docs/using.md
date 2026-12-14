@@ -101,6 +101,14 @@ When two ports want the same file, or two files fit one game (two `.3ds` dumps),
   back from a game's page tries again, at most every two minutes; a game's page that finds an update also marks it.
 - **Test builds**: a game whose repository has prereleases gets a **Test builds** switch on its page. On, Install,
   Update and the check use the newest release, prereleases included.
+- **Favorites, seen and sorting**: a game's page has a **Favorite** switch. Favorites show a **Favorite** tag on their
+  card (an accent-coloured title on a grid tile), and the Filter and view menu's **Favorites** switch lists only them.
+  A game whose page you have opened shows a muted **Seen** tag (a muted title on a grid tile). **Sort** also offers
+  **Recently updated** (the date of a port's newest release) and **Recently added** (when the store listed it); ports
+  with no date come last.
+- **Filters are kept**: kind, system, console and Favorites stay as you left them, separately for Browse and Installed
+  (the search is not kept). **Reset**, beside Search while anything is filtered, clears them and the search.
+  Favorites, seen games, filters and the sort are kept in `config/portzone/settings.json`.
 - **The console's date**: downloads need it right. A date in the past (a reboot can reset it to January when the
   console can't reach Nintendo's time servers) makes every website's certificate look not yet valid, so the store,
   icons and updates fail. Browse and Installed then show a red banner with the console's date: set today's date in

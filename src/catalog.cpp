@@ -4,6 +4,7 @@
 #include <fstream>
 #include <map>
 #include <sstream>
+#include <tuple>
 
 #include <borealis/core/assets.hpp>
 #include <borealis/core/i18n.hpp>
@@ -219,6 +220,7 @@ Catalog::Loaded Catalog::fetch()
     // Every port's install file, in one file beside ports.json; without it every port is a manual install.
     std::map<std::string, json> manifests;             // id -> its install file (a portzone.json)
     std::map<std::string, std::string> storeIcons;     // id -> the store's SteamGridDB icon ("art")
+    std::map<std::string, std::pair<int64_t, int64_t>> storeDates; // id -> (added, updated), Unix time
     std::string indexText, indexError;
     Source indexSource = result.source;
     if (readStoreFile(storeLocation("manifests.json"), "manifests.json", indexText, indexSource, indexError))
@@ -233,6 +235,16 @@ Catalog::Loaded Catalog::fetch()
                 for (const auto& [id, icon] : art->items())
                     if (icon.is_string() && icon.get<std::string>().rfind("https://", 0) == 0)
                         storeIcons[id] = icon.get<std::string>();
+            if (const auto dates = index.find("dates"); dates != index.end() && dates->is_object())
+                for (const auto& [id, entry] : dates->items())
+                {
+                    const auto time = [&entry](const char* key) -> int64_t {
+                        const auto found = entry.find(key);
+                        return found != entry.end() && found->is_number_integer() ? found->get<int64_t>() : 0;
+                    };
+                    if (entry.is_object())
+                        storeDates[id] = { time("added"), time("updated") };
+                }
         }
         catch (const std::exception& e)
         {
@@ -250,6 +262,8 @@ Catalog::Loaded Catalog::fetch()
         port.info  = entries[i];
         if (const auto icon = storeIcons.find(port.info.id); icon != storeIcons.end())
             port.storeIcon = icon->second;
+        if (const auto dates = storeDates.find(port.info.id); dates != storeDates.end())
+            std::tie(port.added, port.updated) = dates->second;
         const fs::path draft = config().draftsDir.empty() ? fs::path() : config().draftsDir / (port.info.id + ".json");
         std::string draftText;
         if (!draft.empty() && readFile(draft, draftText))
