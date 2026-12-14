@@ -30,10 +30,21 @@ namespace
 
     std::string sortName(int order)
     {
-        if (order == 1)
+        switch (order)
+        {
+        case 1:
             return "portzone/browse/sort_name_za"_i18n;
-        return order == 2 ? "portzone/browse/sort_system"_i18n : "portzone/browse/sort_name_az"_i18n;
+        case 2:
+            return "portzone/browse/sort_system"_i18n;
+        case 3:
+            return "portzone/browse/sort_updated"_i18n;
+        case 4:
+            return "portzone/browse/sort_added"_i18n;
+        default:
+            return "portzone/browse/sort_name_az"_i18n;
+        }
     }
+    constexpr int SORT_COUNT = 5;
 
     bool matches(const Port& port, int filter)
     {
@@ -94,6 +105,12 @@ namespace
         return true;
     }
 
+    // 2 for a favorite, 1 for a port the player opened, 0 otherwise.
+    int markOf(const std::string& id)
+    {
+        return settings().favorites.count(id) ? 2 : settings().seen.count(id) ? 1 : 0;
+    }
+
 } // namespace
 
 BrowseView::BrowseView(bool installedOnly)
@@ -102,6 +119,15 @@ BrowseView::BrowseView(bool installedOnly)
 {
     setGrow(1);
     liveViews().insert(this);
+    const ListFilters& saved = installedOnly ? settings().installedFilters : settings().browseFilters;
+    filter                   = saved.kind >= 0 && saved.kind < FILTER_COUNT ? saved.kind : 0;
+    systemFilter             = saved.system;
+    consoleFilter            = saved.console;
+    favoritesOnly            = saved.favorites;
+    if (!systemFilter.empty() && !Catalog::get().ports.empty() &&
+        std::none_of(Catalog::get().ports.begin(), Catalog::get().ports.end(),
+            [this](const Port& port) { return port.originalPlatform() == systemFilter; }))
+        systemFilter.clear(); // a system the store no longer lists
     auto* frame = new brls::ScrollingFrame();
     frame->setGrow(1);
     // Each press moves to the next port and scrolls it into view. borealis' default ("natural") scrolls only while
@@ -125,6 +151,9 @@ BrowseView::BrowseView(bool installedOnly)
     summary->setGrow(1);
     summary->setShrink(1);
     toolbar->addView(summary);
+    resetButton = button("portzone/browse/reset"_i18n, [this] { resetFilters(); });
+    resetButton->setCornerRadius(20);
+    toolbar->addView(resetButton);
     searchButton = button("portzone/browse/search"_i18n, [this] { openSearch(); });
     searchButton->setCornerRadius(20);
     toolbar->addView(searchButton);
@@ -267,6 +296,8 @@ void BrowseView::willAppear(bool resetState)
                     readStates(0);
             });
     }
+    else if (favoritesOnly && wanted() != shown)
+        apply(); // a game's page unstarred one
     else
         readStates(0);
 }
@@ -276,16 +307,19 @@ void BrowseView::apply()
     std::string text = installedOnly ? "portzone/browse/installed"_i18n : "portzone/browse/all_ports"_i18n;
     if (filter != 0)
         text = installedOnly ? text + "  ·  " + filterName(filter) : filterName(filter);
-    text += "  ·  " + (systemFilter.empty() ? "portzone/browse/every_system"_i18n :
-                                              brls::getStr("portzone/browse/from_system", systemFilter));
+    if (!systemFilter.empty())
+        text += "  ·  " + brls::getStr("portzone/browse/from_system", systemFilter);
     if (!consoleFilter.empty())
         text += "  ·  " + brls::getStr("portzone/browse/for_console", consoleName(consoleFilter));
+    if (favoritesOnly)
+        text += "  ·  " + "portzone/browse/favorites"_i18n;
     text += "  ·  " + sortName(settings().sortOrder);
     summary->setText(text);
     searchButton->setText(search.empty() ? "portzone/browse/search"_i18n : brls::getStr("portzone/browse/search_quoted", search));
     searchButton->setStyle(search.empty() ? &brls::BUTTONSTYLE_BORDERED : &brls::BUTTONSTYLE_PRIMARY);
-    filtersButton->setStyle(filter != 0 || !systemFilter.empty() || !consoleFilter.empty() ? &brls::BUTTONSTYLE_PRIMARY :
-                                                                                            &brls::BUTTONSTYLE_BORDERED);
+    filtersButton->setStyle(filter != 0 || !systemFilter.empty() || !consoleFilter.empty() || favoritesOnly ?
+            &brls::BUTTONSTYLE_PRIMARY : &brls::BUTTONSTYLE_BORDERED);
+    resetButton->setVisibility(filtered() ? brls::Visibility::VISIBLE : brls::Visibility::GONE);
     rebuild(list, filtersButton, [this](brls::Box*) { fillList(); });
 }
 
@@ -297,20 +331,47 @@ void BrowseView::openSearch()
     }, "portzone/browse/search_title"_i18n, "portzone/browse/search_hint"_i18n, 40, search);
 }
 
+bool BrowseView::filtered() const
+{
+    return filter != 0 || !systemFilter.empty() || !consoleFilter.empty() || favoritesOnly || !search.empty();
+}
+
+void BrowseView::saveFilters() const
+{
+    ListFilters& saved = installedOnly ? settings().installedFilters : settings().browseFilters;
+    saved.kind         = filter;
+    saved.system       = systemFilter;
+    saved.console      = consoleFilter;
+    saved.favorites    = favoritesOnly;
+    saveSettings();
+}
+
+void BrowseView::resetFilters()
+{
+    filter = 0;
+    systemFilter.clear();
+    consoleFilter.clear();
+    favoritesOnly = false;
+    search.clear();
+    saveFilters();
+    apply();
+    brls::Application::giveFocus(filtersButton);
+}
+
 void BrowseView::openFilters()
 {
-    const bool filtered = filter != 0 || !systemFilter.empty() || !consoleFilter.empty() || !search.empty();
     std::vector<std::string> items = {
         brls::getStr("portzone/browse/menu_kind", filterName(filter)),
         brls::getStr("portzone/browse/menu_system", systemFilter.empty() ? "portzone/browse/all"_i18n : systemFilter),
         brls::getStr("portzone/browse/menu_console", consoleFilter.empty() ? "portzone/browse/all"_i18n : consoleName(consoleFilter)),
+        brls::getStr("portzone/browse/menu_favorites",
+            favoritesOnly ? "portzone/common/on"_i18n : "portzone/common/off"_i18n),
         brls::getStr("portzone/browse/menu_sort", sortName(settings().sortOrder)),
         brls::getStr("portzone/browse/menu_view",
             settings().gridView ? "portzone/browse/view_grid"_i18n : "portzone/browse/view_cards"_i18n),
     };
-    if (filtered)
+    if (filtered())
         items.push_back("portzone/browse/show_everything"_i18n);
-
     // Each choice opens its own list once this one has closed.
     auto* menu = new brls::Dropdown("portzone/browse/filter_and_view"_i18n, items, [](int) {}, 0, [this](int chosen) {
         if (chosen == 0)
@@ -320,17 +381,17 @@ void BrowseView::openFilters()
         else if (chosen == 2)
             chooseConsole();
         else if (chosen == 3)
-            chooseSort();
-        else if (chosen == 4)
-            chooseView();
-        else if (chosen == 5)
         {
-            filter = 0;
-            systemFilter.clear();
-            consoleFilter.clear();
-            search.clear();
+            favoritesOnly = !favoritesOnly;
+            saveFilters();
             apply();
         }
+        else if (chosen == 4)
+            chooseSort();
+        else if (chosen == 5)
+            chooseView();
+        else if (chosen == 6)
+            resetFilters();
     });
     brls::Application::pushActivity(new brls::Activity(menu));
 }
@@ -356,6 +417,7 @@ void BrowseView::chooseConsole()
             if (chosen < 0 || chosen >= int(consoles.size()))
                 return;
             consoleFilter = consoles[size_t(chosen)];
+            saveFilters();
             apply();
         });
     brls::Application::pushActivity(new brls::Activity(dropdown));
@@ -375,6 +437,7 @@ void BrowseView::chooseKind()
         if (chosen < 0 || chosen >= FILTER_COUNT)
             return;
         filter = chosen;
+        saveFilters();
         apply();
     });
     brls::Application::pushActivity(new brls::Activity(dropdown));
@@ -401,6 +464,7 @@ void BrowseView::chooseSystem()
         if (chosen < 0 || chosen >= int(systems.size()))
             return;
         systemFilter = systems[size_t(chosen)];
+        saveFilters();
         apply();
     });
     brls::Application::pushActivity(new brls::Activity(dropdown));
@@ -408,9 +472,10 @@ void BrowseView::chooseSystem()
 
 void BrowseView::chooseSort()
 {
-    auto* dropdown = new brls::Dropdown("portzone/browse/sort"_i18n, { sortName(0), sortName(1), sortName(2) }, [](int) {},
+    auto* dropdown = new brls::Dropdown("portzone/browse/sort"_i18n,
+        { sortName(0), sortName(1), sortName(2), sortName(3), sortName(4) }, [](int) {},
         settings().sortOrder, [this](int chosen) {
-            if (chosen < 0 || chosen > 2)
+            if (chosen < 0 || chosen >= SORT_COUNT)
                 return;
             settings().sortOrder = chosen;
             saveSettings();
@@ -443,7 +508,7 @@ std::vector<std::string> BrowseView::wanted() const
     std::vector<const Port*> ports;
     for (const auto& port : Catalog::get().ports)
         if (matches(port, filter) && (systemFilter.empty() || port.originalPlatform() == systemFilter) &&
-            runsOnConsole(port, consoleFilter) &&
+            runsOnConsole(port, consoleFilter) && (!favoritesOnly || settings().favorites.count(port.info.id)) &&
             (!installedOnly || installed.count(port.info.id)) && searched(port, query))
             ports.push_back(&port);
     if (settings().sortOrder == 1)
@@ -454,6 +519,14 @@ std::vector<std::string> BrowseView::wanted() const
             const std::string& y = b->originalPlatform();
             return x.empty() != y.empty() ? y.empty() : lower(x) < lower(y); // ports with no system last
         });
+    else if (settings().sortOrder == 3 || settings().sortOrder == 4)
+    {
+        // Newest first; ports with no date last; the catalog's A-Z order decides between equal dates.
+        const bool updated = settings().sortOrder == 3;
+        std::stable_sort(ports.begin(), ports.end(), [updated](const Port* a, const Port* b) {
+            return updated ? a->updated > b->updated : a->added > b->added;
+        });
+    }
     std::vector<std::string> ids;
     for (const Port* port : ports)
         ids.push_back(port->info.id);
@@ -470,8 +543,10 @@ void BrowseView::fillList()
 
     if (shown.empty())
     {
-        std::string message = installedOnly && search.empty() && filter == 0 && systemFilter.empty() && consoleFilter.empty() ?
-            "portzone/browse/nothing_installed"_i18n : "portzone/browse/no_match"_i18n;
+        const bool plain = search.empty() && filter == 0 && systemFilter.empty() && consoleFilter.empty();
+        std::string message = plain && favoritesOnly ? "portzone/browse/no_favorites"_i18n :
+            installedOnly && plain                   ? "portzone/browse/nothing_installed"_i18n :
+                                                       "portzone/browse/no_match"_i18n;
         if (!search.empty())
             message = brls::getStr("portzone/browse/no_match_search", search);
         list->addView(textRow(message, 20, mutedColor()));
@@ -627,6 +702,11 @@ PortRow::PortRow(const Port& port)
     text->addView(description);
     addView(text);
 
+    markSlot = new brls::Box(brls::Axis::ROW);
+    markSlot->setShrink(0);
+    addView(markSlot);
+    showMark(port.info.id);
+
     statusSlot = new brls::Box(brls::Axis::ROW);
     statusSlot->setShrink(0);
     addView(statusSlot);
@@ -640,8 +720,24 @@ PortRow::PortRow(const Port& port)
 
 PortRow::~PortRow() { *alive = false; }
 
+void PortRow::showMark(const std::string& id)
+{
+    const int mark = markOf(id);
+    if (!markChanges(mark))
+        return;
+    markSlot->clearViews();
+    if (mark)
+    {
+        auto* pillView = pill(mark == 2 ? "portzone/browse/favorite"_i18n : "portzone/browse/seen"_i18n,
+            mark == 2 ? accentColor() : mutedColor());
+        pillView->setMarginRight(8);
+        markSlot->addView(pillView);
+    }
+}
+
 void PortRow::showState(const Port& port, const PortState& state)
 {
+    showMark(port.info.id);
     const std::string tag  = portupdates::pending(port.info.id);
     const std::string text = tag.empty() ? stateSummary(port, state) : brls::getStr("portzone/browse/update_tag", tag);
     const NVGcolor color   = tag.empty() ? stateColor(stateGood(port, state), state.installed) : accentColor();
@@ -666,13 +762,14 @@ PortTile::PortTile(const Port& port, float width)
     addView(remoteIcon(port.iconUrl(), port.info.title, port.info.id, iconSize, alive));
 
     // Two lines at most (a longer title ends in "…"), the same height on every tile so rows line up.
-    auto* title = label(fitLines(port.info.title, width - 24, 16, 2), 16);
+    title = label(fitLines(port.info.title, width - 24, 16, 2), 16);
     title->setHorizontalAlign(brls::HorizontalAlign::CENTER);
     title->setVerticalAlign(brls::VerticalAlign::TOP);
     title->setWidth(width - 24);
     title->setHeight(46);
     title->setMarginTop(10);
     addView(title);
+    showMark(port.info.id);
 
     status = label("", 14, mutedColor());
     status->setSingleLine(true);
@@ -690,8 +787,16 @@ PortTile::PortTile(const Port& port, float width)
 
 PortTile::~PortTile() { *alive = false; }
 
+void PortTile::showMark(const std::string& id)
+{
+    const int mark = markOf(id);
+    if (markChanges(mark))
+        title->setTextColor(mark == 2 ? accentColor() : mark == 1 ? mutedColor() : textColor());
+}
+
 void PortTile::showState(const Port& port, const PortState& state)
 {
+    showMark(port.info.id);
     const std::string tag  = portupdates::pending(port.info.id);
     const std::string text = tag.empty() ? stateShort(port, state) : brls::getStr("portzone/browse/update_tag", tag);
     const NVGcolor color   = tag.empty() ? stateColor(stateGood(port, state), state.installed) : accentColor();

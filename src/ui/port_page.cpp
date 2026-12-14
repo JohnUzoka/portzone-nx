@@ -190,6 +190,8 @@ namespace
 PortActivity::PortActivity(std::string id)
     : id(std::move(id))
 {
+    if (settings().seen.insert(this->id).second)
+        saveSettings();
 }
 
 PortActivity::~PortActivity() { *alive = false; }
@@ -510,10 +512,16 @@ void PortActivity::fillStatus(brls::Box* box)
     if (!(p.manifest && p.manifest->gameData))
         actions->addView(button("portzone/port/send_files"_i18n,
             [this] { brls::Application::pushActivity(new TransferActivity(id)); }));
-    if (!actions->getChildren().empty())
-        box->addView(actions);
-    else
-        delete actions;
+    actions->addView(button(brls::getStr("portzone/port/favorite",
+                                settings().favorites.count(id) ? "portzone/common/on"_i18n : "portzone/common/off"_i18n),
+        [this] {
+            auto& chosen = settings().favorites;
+            if (!chosen.erase(id))
+                chosen.insert(id);
+            saveSettings();
+            refresh();
+        }));
+    box->addView(actions);
 
     progress = label("", 18, accentColor());
     progress->setMarginTop(8);

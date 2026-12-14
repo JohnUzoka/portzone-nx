@@ -42,8 +42,18 @@ class PortCard
         return true;
     }
 
+    // Whether the mark (0 none, 1 seen, 2 favorite) differs from the one shown, remembering it.
+    bool markChanges(int mark)
+    {
+        if (mark == markShown)
+            return false;
+        markShown = mark;
+        return true;
+    }
+
   private:
     std::string shownText;
+    int markShown = 0;
     NVGcolor shownColor{};
 };
 
@@ -70,6 +80,9 @@ class BrowseView : public brls::Box
     std::vector<std::string> wanted() const; // the ports the filters and search let through, in order
     void openFilters();
     void openSearch();
+    bool filtered() const;   // any filter or search is set
+    void resetFilters();     // every filter and the search back to "everything"
+    void saveFilters() const; // the filters (not the search) into settings.json
     void chooseKind();
     void chooseSystem();
     void chooseConsole();
@@ -81,9 +94,11 @@ class BrowseView : public brls::Box
     std::string systemFilter; // "" for every system
     std::string consoleFilter; // "" for every console, else "switch" or "switch2" (a port's runs_on)
     std::string search;       // "" shows every port
+    bool favoritesOnly = false; // only the ports the player starred
     brls::Box* banner           = nullptr; // "PortZone vX is available", installed games with updates
     brls::Label* summary        = nullptr;
     brls::Button* searchButton  = nullptr;
+    brls::Button* resetButton   = nullptr;
     brls::Button* filtersButton = nullptr;
     brls::Box* list             = nullptr;
     // The ports the filters and search let through, in order. Views are built a page at a time: reaching the last
@@ -109,7 +124,9 @@ class PortRow : public CulledBox, public PortCard
     void showState(const Port& port, const PortState& state) override;
 
   private:
-    brls::Box* statusSlot = nullptr;
+    void showMark(const std::string& id); // a "Favorite" or "Seen" pill, by what the player did with the port
+    brls::Box* markSlot     = nullptr;
+    brls::Box* statusSlot   = nullptr;
     AliveFlag alive       = std::make_shared<bool>(true);
 };
 
@@ -122,6 +139,8 @@ class PortTile : public brls::Box, public PortCard
     void showState(const Port& port, const PortState& state) override;
 
   private:
+    void showMark(const std::string& id); // the title in the accent colour (favorite) or muted (seen)
+    brls::Label* title  = nullptr;
     brls::Label* status = nullptr;
     AliveFlag alive     = std::make_shared<bool>(true);
 };
