@@ -3096,6 +3096,16 @@
       }
     },
     {
+      "id": "nplus-nx",
+      "url": "https://github.com/JediSolar1/N_PLUS-NX",
+      "title": "N+",
+      "author": "JediSolar1",
+      "description": "N+ (Xbox Live Arcade), statically recompiled with ReXGlue and drawn with deko3d. Needs your own copy of the Xbox 360 game (no title update), converted on a PC.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "nsmbw-nx",
       "url": "https://github.com/timschneeb/nsmbw-nx",
       "title": "New Super Mario Bros. Wii (timschneeb)",
