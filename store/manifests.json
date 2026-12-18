@@ -4195,6 +4195,86 @@
         ]
       }
     },
+    "cv64-nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Castlevania 64 (N64, USA v1.0), statically recompiled with N64Recomp and drawn with GLideN64 on Switch. Needs your own ROM.",
+        "icon": "switch/icon.jpg",
+        "platform": {
+          "original": "N64",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/cv64recomp/cv64recomp.nro",
+          "steps": [
+            {
+              "asset": ".zip",
+              "unzip": "sdmc:/"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Press Minus and Plus together for the NX Options menu (resolution, aspect ratio, frame rate, clock profile, controls).",
+            "The first time each effect appears the game can stutter while its shader compiles; compiled shaders are saved to the SD card."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/cv64recomp",
+          "inputs": [
+            {
+              "id": "rom",
+              "label": "Castlevania (USA) v1.0 ROM, SHA-1 989a28782ed6b0bc489a1bbbd7bec355d8f2707e; Rev 2 and other regions are not supported",
+              "options": [
+                {
+                  "label": "ROM (.z64)",
+                  "files": [
+                    {
+                      "path": "*.z64"
+                    }
+                  ]
+                },
+                {
+                  "label": "ROM (.n64)",
+                  "files": [
+                    {
+                      "path": "*.n64"
+                    }
+                  ]
+                },
+                {
+                  "label": "ROM (.v64)",
+                  "files": [
+                    {
+                      "path": "*.v64"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generated": [
+            {
+              "path": "nx_options.txt",
+              "note": "Settings from the NX Options menu"
+            },
+            {
+              "path": "cv64recomp.log",
+              "note": "A log of each run; include it with bug reports"
+            }
+          ]
+        },
+        "steps": [
+          "Copy your Castlevania (USA) v1.0 ROM (a file ending in .z64, .n64 or .v64) into switch/cv64recomp/.",
+          "Start cv64recomp.nro with full memory (hold R while starting an installed game), not from the Album."
+        ]
+      }
+    },
     "cvhd-recomp": {
       "source": "store draft",
       "portzone": {
@@ -12226,6 +12306,152 @@
         ]
       }
     },
+    "mua-nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Marvel: Ultimate Alliance (Gold Edition, Xbox 360), statically recompiled with ReXGlue and drawn with Renut on deko3d: 30 FPS at stock clocks in most of the game. Needs your own Xbox 360 disc, made into a package on a PC.",
+        "platform": {
+          "original": "Xbox 360",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/mua-nx/mua-nx.nro"
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "A Sphaira forwarder gives the game four CPU cores from its second start; title takeover runs it on three.",
+            "Press + and - together in game for the port menu (shadow lights, FPS counter, button layout, remapping)."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/mua-nx",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "Files made by the mua-nx installer from your Xbox 360 disc",
+              "options": [
+                {
+                  "label": "mua-nx.zip, extracted",
+                  "files": [
+                    {
+                      "path": "mua-nx.nro",
+                      "note": "The game"
+                    },
+                    {
+                      "path": "deko3d_glsl.bin",
+                      "note": "Shaders made from your game files"
+                    },
+                    {
+                      "path": "game_root/",
+                      "note": "The files of your disc"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "The installer page reads your disc image (.iso) or extracted disc in the browser, makes the game's shaders from it and saves mua-nx.zip (about 6 GB). Nothing is uploaded.",
+            "tool": {
+              "name": "mua-nx installer",
+              "url": "https://furrylilmanchild.github.io/mua-nx-installer/"
+            }
+          },
+          "generated": [
+            {
+              "path": "mua.toml",
+              "note": "Settings, written at the first start"
+            }
+          ]
+        },
+        "steps": [
+          "On a PC, open https://furrylilmanchild.github.io/mua-nx-installer/ in Chrome or Edge.",
+          "Choose your Marvel: Ultimate Alliance (Gold Edition) disc image (.iso) or the folder it was extracted to, then make the package.",
+          "Extract mua-nx.zip to the root of the SD card. It makes switch/mua-nx/.",
+          "Start mua-nx.nro from a Sphaira forwarder or with full memory (hold R while starting an installed game), not from the Album.",
+          "To update, take the release's mua-nx-<version>-update.zip and extract it over switch/mua-nx/. It holds only mua-nx.nro and mua.toml; the new mua.toml resets the port menu's options, so copy only the .nro to keep yours."
+        ]
+      }
+    },
+    "mua2-nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Marvel: Ultimate Alliance 2 (Xbox 360), statically recompiled with ReXGlue and drawn with Renut on deko3d: 30 FPS in menus and fights. Needs your own Xbox 360 disc, made into a package on a PC.",
+        "platform": {
+          "original": "Xbox 360",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/mua2-nx/mua2-nx.nro"
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "A Sphaira forwarder gives the game four CPU cores from its second start; title takeover runs it on three.",
+            "Every start prepares the game's shaders for a few seconds.",
+            "Only a small part of the game has been played on this port so far."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/mua2-nx",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "Files made by the mua2-nx installer from your Xbox 360 disc",
+              "options": [
+                {
+                  "label": "mua2-nx.zip, extracted",
+                  "files": [
+                    {
+                      "path": "mua2-nx.nro",
+                      "note": "The game"
+                    },
+                    {
+                      "path": "deko3d_glsl.bin",
+                      "note": "Shaders made from your game files"
+                    },
+                    {
+                      "path": "game_root/",
+                      "note": "The files of your disc"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "The installer page reads your disc image (.iso) or extracted disc in the browser, makes the game's shaders from it and saves mua2-nx.zip (about 7 GB). Nothing is uploaded.",
+            "tool": {
+              "name": "mua2-nx installer",
+              "url": "https://furrylilmanchild.github.io/mua2-nx-installer/"
+            }
+          },
+          "generated": [
+            {
+              "path": "mua2.toml",
+              "note": "Settings, written at the first start"
+            }
+          ]
+        },
+        "steps": [
+          "On a PC, open https://furrylilmanchild.github.io/mua2-nx-installer/ in Chrome or Edge.",
+          "Choose your Marvel: Ultimate Alliance 2 disc image (.iso) or the folder it was extracted to, then make the package. If you own the DLC (Juggernaut, More Awesome Characters), add its Xbox 360 packages in the DLC step; it is optional.",
+          "Extract mua2-nx.zip to the root of the SD card. It makes switch/mua2-nx/.",
+          "Start mua2-nx.nro from a Sphaira forwarder or with full memory (hold R while starting an installed game), not from the Album."
+        ]
+      }
+    },
     "mulmash_nx": {
       "source": "store draft",
       "portzone": {
@@ -14385,6 +14611,120 @@
         ]
       }
     },
+    "pds-nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Panzer Dragoon Saga for Switch, built on the Yaba Sanshiro Sega Saturn emulator and playing from your own discs. Needs your own Saturn BIOS and all four discs.",
+        "icon": "switch/icon.jpg",
+        "platform": {
+          "original": "Saturn",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/pds-nx/pds-nx.nro",
+          "steps": [
+            {
+              "asset": ".zip",
+              "unzip": "sdmc:/"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Tap Minus in game for the menu: save states, disc changes, video, performance and button remapping.",
+            "The app raises the CPU clock to 1785 MHz while it plays and restores it on exit."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/pds-nx",
+          "inputs": [
+            {
+              "id": "bios",
+              "label": "Your Sega Saturn BIOS",
+              "options": [
+                {
+                  "label": "saturn_bios.bin",
+                  "files": [
+                    {
+                      "path": "saturn_bios.bin"
+                    }
+                  ]
+                },
+                {
+                  "label": "sega_101.bin",
+                  "files": [
+                    {
+                      "path": "sega_101.bin"
+                    }
+                  ]
+                },
+                {
+                  "label": "mpr-17933.bin",
+                  "files": [
+                    {
+                      "path": "mpr-17933.bin"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "discs",
+              "label": "All four Panzer Dragoon Saga discs (US MK-81307, European or Japanese GS-9076), matched by \"Disc 1\" to \"Disc 4\" in their file names",
+              "options": [
+                {
+                  "label": "Cue sheets and tracks",
+                  "files": [
+                    {
+                      "path": "discs/*.cue"
+                    },
+                    {
+                      "path": "discs/*.bin"
+                    }
+                  ]
+                },
+                {
+                  "label": "CHD images",
+                  "files": [
+                    {
+                      "path": "discs/*.chd"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generated": [
+            {
+              "path": "config.ini",
+              "note": "Settings"
+            },
+            {
+              "path": "saves/",
+              "note": "In-game saves"
+            },
+            {
+              "path": "states/",
+              "note": "Save states"
+            },
+            {
+              "path": "pds-nx.log",
+              "note": "A log of the last run"
+            }
+          ]
+        },
+        "steps": [
+          "Copy your Sega Saturn BIOS into switch/pds-nx/ as saturn_bios.bin (sega_101.bin or mpr-17933.bin also work).",
+          "Copy all four discs into switch/pds-nx/discs/: each .cue with its .bin tracks, or one .chd per disc, with \"Disc 1\" to \"Disc 4\" in the file names.",
+          "Start pds-nx.nro with full memory (hold R while starting an installed game); it does not start from the Album."
+        ]
+      }
+    },
     "peggle1-nx": {
       "source": "store draft",
       "portzone": {
@@ -15357,6 +15697,94 @@
           "Give it your Sonic Dream Team 1.10.1 for macOS (the .app, or a .zip of it) and your Project_Dream.exe. It writes SD_CARD/switch/projectdream_nx/ with sdt.apk and projectdream_nx.nro (about 6 GB free needed while it works).",
           "Copy the switch folder in SD_CARD to the root of the SD card (about 2.5 GB).",
           "Hold R while launching any installed game, then start Sonic Dream Team from the Homebrew Menu."
+        ]
+      }
+    },
+    "psoplus-nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Phantasy Star Online Episode I & II Plus (GameCube, USA, revision 2), statically recompiled and run natively on Switch, with offline play and online play on the Schtserv community server. Needs your own disc image.",
+        "icon": "setup/icon_256.jpg",
+        "platform": {
+          "original": "GameCube",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/psoplus/psoplus.nro",
+          "steps": [
+            {
+              "asset": ".zip",
+              "unzip": "sdmc:/switch"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "The first start converts an .rvz or .wia to an .iso once, which needs 1.4 GB of free space on the SD card and takes a few minutes.",
+            "Hold Minus for half a second for the port menu (CPU clock, FPS counter and more)."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/psoplus",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "Phantasy Star Online Episode I & II Plus, USA, revision 2 (game ID GPOE8P), a full untrimmed dump; CISO, NKit, GCZ and trimmed images are not read",
+              "options": [
+                {
+                  "label": "Disc image (.iso)",
+                  "files": [
+                    {
+                      "path": "*.iso"
+                    }
+                  ]
+                },
+                {
+                  "label": "Disc image (.gcm)",
+                  "files": [
+                    {
+                      "path": "*.gcm"
+                    }
+                  ]
+                },
+                {
+                  "label": "Dolphin image (.rvz)",
+                  "files": [
+                    {
+                      "path": "*.rvz"
+                    }
+                  ]
+                },
+                {
+                  "label": "Dolphin image (.wia)",
+                  "files": [
+                    {
+                      "path": "*.wia"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generated": [
+            {
+              "path": "saves/",
+              "note": "The memory card file, card_a.raw, made at the first start"
+            },
+            {
+              "path": "*.iso.part",
+              "note": "A conversion in progress; deleted if it is interrupted"
+            }
+          ]
+        },
+        "steps": [
+          "Copy your PSO Episode I & II Plus (USA, revision 2, GPOE8P) disc image into switch/psoplus/: a full .iso or .gcm, or a Dolphin .rvz or .wia.",
+          "Start psoplus.nro with full memory (hold R while starting an installed game), not from the Album."
         ]
       }
     },
@@ -23846,6 +24274,8 @@
     "mrot4-dkc1recomp-nx": "https://cdn2.steamgriddb.com/icon/c99e2f08597bf03c96de0e8348a1e041.png",
     "mspacmanmazemadnessrecomp": "https://cdn2.steamgriddb.com/icon/dbd0e9e3b2741c1ae10ab2ec12169e7d.png",
     "msr-nx": "https://cdn2.steamgriddb.com/icon/a3ab4ff8fa4deed2e3bae3a5077675f0.png",
+    "mua-nx": "https://cdn2.steamgriddb.com/icon/68fc61f6fd79afe9607a3ec58f2e6ad1.png",
+    "mua2-nx": "https://cdn2.steamgriddb.com/icon/0fc6fa2bc6dbadbce4612c58b42a7395.png",
     "mvp-nx": "https://cdn2.steamgriddb.com/icon/6753aa5dd1f979351e5cb7f6db6c7b5b.png",
     "mw2nx": "https://cdn2.steamgriddb.com/icon/665eaec789085e82f89b03c310430355.png",
     "mw3-nx": "https://cdn2.steamgriddb.com/icon/1ccfe2c0b2410701a7ea1f4f3d3e046c.png",
@@ -24415,6 +24845,10 @@
       "added": 1795720066,
       "updated": 1792711759
     },
+    "cv64-nx": {
+      "added": 1797626537,
+      "updated": 1793113643
+    },
     "cvhd-recomp": {
       "added": 1795720066,
       "updated": 1796846803
@@ -24589,7 +25023,7 @@
     },
     "dxview": {
       "added": 1795725288,
-      "updated": 1793892436
+      "updated": 1797622456
     },
     "earntodie2_nx": {
       "added": 1795720066,
@@ -25185,6 +25619,14 @@
       "added": 1795720066,
       "updated": 1794451561
     },
+    "mua-nx": {
+      "added": 1797626537,
+      "updated": 1797469402
+    },
+    "mua2-nx": {
+      "added": 1797626537,
+      "updated": 1797539900
+    },
     "mulmash_nx": {
       "added": 1795720066,
       "updated": 1788440558
@@ -25417,6 +25859,10 @@
       "added": 1795720066,
       "updated": 1790301673
     },
+    "pds-nx": {
+      "added": 1797626537,
+      "updated": 1793112591
+    },
     "peggle1-nx": {
       "added": 1795720066,
       "updated": 1795581035
@@ -25488,6 +25934,10 @@
     "projectdream_nx": {
       "added": 1795720066,
       "updated": 1795474750
+    },
+    "psoplus-nx": {
+      "added": 1797626537,
+      "updated": 1796155595
     },
     "pt-nx": {
       "added": 1795720066,
@@ -25659,7 +26109,7 @@
     },
     "scpt-nx": {
       "added": 1795720066,
-      "updated": 1796666268
+      "updated": 1797594491
     },
     "scudrace-nx": {
       "added": 1795720066,
