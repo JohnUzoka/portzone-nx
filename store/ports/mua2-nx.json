@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Marvel: Ultimate Alliance 2 (Xbox 360), statically recompiled with ReXGlue and drawn with Renut on deko3d: 30 FPS in menus and fights. Needs your own Xbox 360 disc, made into a package on a PC.",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/mua2-nx/mua2-nx.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A Sphaira forwarder gives the game four CPU cores from its second start; title takeover runs it on three.",
+      "Every start prepares the game's shaders for a few seconds.",
+      "Only a small part of the game has been played on this port so far."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/mua2-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the mua2-nx installer from your Xbox 360 disc",
+        "options": [
+          {
+            "label": "mua2-nx.zip, extracted",
+            "files": [
+              {
+                "path": "mua2-nx.nro",
+                "note": "The game"
+              },
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your game files"
+              },
+              {
+                "path": "game_root/",
+                "note": "The files of your disc"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page reads your disc image (.iso) or extracted disc in the browser, makes the game's shaders from it and saves mua2-nx.zip (about 7 GB). Nothing is uploaded.",
+      "tool": {
+        "name": "mua2-nx installer",
+        "url": "https://furrylilmanchild.github.io/mua2-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "mua2.toml",
+        "note": "Settings, written at the first start"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://furrylilmanchild.github.io/mua2-nx-installer/ in Chrome or Edge.",
+    "Choose your Marvel: Ultimate Alliance 2 disc image (.iso) or the folder it was extracted to, then make the package. If you own the DLC (Juggernaut, More Awesome Characters), add its Xbox 360 packages in the DLC step; it is optional.",
+    "Extract mua2-nx.zip to the root of the SD card. It makes switch/mua2-nx/.",
+    "Start mua2-nx.nro from a Sphaira forwarder or with full memory (hold R while starting an installed game), not from the Album."
+  ]
+}

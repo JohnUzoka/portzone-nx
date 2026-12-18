@@ -1,0 +1,111 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Panzer Dragoon Saga for Switch, built on the Yaba Sanshiro Sega Saturn emulator and playing from your own discs. Needs your own Saturn BIOS and all four discs.",
+  "icon": "switch/icon.jpg",
+  "platform": {
+    "original": "Saturn",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/pds-nx/pds-nx.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Tap Minus in game for the menu: save states, disc changes, video, performance and button remapping.",
+      "The app raises the CPU clock to 1785 MHz while it plays and restores it on exit."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/pds-nx",
+    "inputs": [
+      {
+        "id": "bios",
+        "label": "Your Sega Saturn BIOS",
+        "options": [
+          {
+            "label": "saturn_bios.bin",
+            "files": [
+              {
+                "path": "saturn_bios.bin"
+              }
+            ]
+          },
+          {
+            "label": "sega_101.bin",
+            "files": [
+              {
+                "path": "sega_101.bin"
+              }
+            ]
+          },
+          {
+            "label": "mpr-17933.bin",
+            "files": [
+              {
+                "path": "mpr-17933.bin"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "discs",
+        "label": "All four Panzer Dragoon Saga discs (US MK-81307, European or Japanese GS-9076), matched by \"Disc 1\" to \"Disc 4\" in their file names",
+        "options": [
+          {
+            "label": "Cue sheets and tracks",
+            "files": [
+              {
+                "path": "discs/*.cue"
+              },
+              {
+                "path": "discs/*.bin"
+              }
+            ]
+          },
+          {
+            "label": "CHD images",
+            "files": [
+              {
+                "path": "discs/*.chd"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "config.ini",
+        "note": "Settings"
+      },
+      {
+        "path": "saves/",
+        "note": "In-game saves"
+      },
+      {
+        "path": "states/",
+        "note": "Save states"
+      },
+      {
+        "path": "pds-nx.log",
+        "note": "A log of the last run"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your Sega Saturn BIOS into switch/pds-nx/ as saturn_bios.bin (sega_101.bin or mpr-17933.bin also work).",
+    "Copy all four discs into switch/pds-nx/discs/: each .cue with its .bin tracks, or one .chd per disc, with \"Disc 1\" to \"Disc 4\" in the file names.",
+    "Start pds-nx.nro with full memory (hold R while starting an installed game); it does not start from the Album."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Phantasy Star Online Episode I & II Plus (GameCube, USA, revision 2), statically recompiled and run natively on Switch, with offline play and online play on the Schtserv community server. Needs your own disc image.",
+  "icon": "setup/icon_256.jpg",
+  "platform": {
+    "original": "GameCube",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/psoplus/psoplus.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/switch"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "The first start converts an .rvz or .wia to an .iso once, which needs 1.4 GB of free space on the SD card and takes a few minutes.",
+      "Hold Minus for half a second for the port menu (CPU clock, FPS counter and more)."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/psoplus",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Phantasy Star Online Episode I & II Plus, USA, revision 2 (game ID GPOE8P), a full untrimmed dump; CISO, NKit, GCZ and trimmed images are not read",
+        "options": [
+          {
+            "label": "Disc image (.iso)",
+            "files": [
+              {
+                "path": "*.iso"
+              }
+            ]
+          },
+          {
+            "label": "Disc image (.gcm)",
+            "files": [
+              {
+                "path": "*.gcm"
+              }
+            ]
+          },
+          {
+            "label": "Dolphin image (.rvz)",
+            "files": [
+              {
+                "path": "*.rvz"
+              }
+            ]
+          },
+          {
+            "label": "Dolphin image (.wia)",
+            "files": [
+              {
+                "path": "*.wia"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "saves/",
+        "note": "The memory card file, card_a.raw, made at the first start"
+      },
+      {
+        "path": "*.iso.part",
+        "note": "A conversion in progress; deleted if it is interrupted"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your PSO Episode I & II Plus (USA, revision 2, GPOE8P) disc image into switch/psoplus/: a full .iso or .gcm, or a Dolphin .rvz or .wia.",
+    "Start psoplus.nro with full memory (hold R while starting an installed game), not from the Album."
+  ]
+}

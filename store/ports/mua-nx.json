@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Marvel: Ultimate Alliance (Gold Edition, Xbox 360), statically recompiled with ReXGlue and drawn with Renut on deko3d: 30 FPS at stock clocks in most of the game. Needs your own Xbox 360 disc, made into a package on a PC.",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/mua-nx/mua-nx.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A Sphaira forwarder gives the game four CPU cores from its second start; title takeover runs it on three.",
+      "Press + and - together in game for the port menu (shadow lights, FPS counter, button layout, remapping)."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/mua-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the mua-nx installer from your Xbox 360 disc",
+        "options": [
+          {
+            "label": "mua-nx.zip, extracted",
+            "files": [
+              {
+                "path": "mua-nx.nro",
+                "note": "The game"
+              },
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your game files"
+              },
+              {
+                "path": "game_root/",
+                "note": "The files of your disc"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page reads your disc image (.iso) or extracted disc in the browser, makes the game's shaders from it and saves mua-nx.zip (about 6 GB). Nothing is uploaded.",
+      "tool": {
+        "name": "mua-nx installer",
+        "url": "https://furrylilmanchild.github.io/mua-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "mua.toml",
+        "note": "Settings, written at the first start"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://furrylilmanchild.github.io/mua-nx-installer/ in Chrome or Edge.",
+    "Choose your Marvel: Ultimate Alliance (Gold Edition) disc image (.iso) or the folder it was extracted to, then make the package.",
+    "Extract mua-nx.zip to the root of the SD card. It makes switch/mua-nx/.",
+    "Start mua-nx.nro from a Sphaira forwarder or with full memory (hold R while starting an installed game), not from the Album.",
+    "To update, take the release's mua-nx-<version>-update.zip and extract it over switch/mua-nx/. It holds only mua-nx.nro and mua.toml; the new mua.toml resets the port menu's options, so copy only the .nro to keep yours."
+  ]
+}

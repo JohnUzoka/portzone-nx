@@ -913,6 +913,16 @@
       }
     },
     {
+      "id": "cv64-nx",
+      "url": "https://github.com/FurryLilManChild/cv64-nx",
+      "title": "Castlevania 64",
+      "author": "FurryLilManChild",
+      "description": "Castlevania 64, the N64 version, statically recompiled and drawn with GLideN64. Needs your own USA v1.0 ROM.",
+      "platform": {
+        "original": "N64"
+      }
+    },
+    {
       "id": "cvhd-recomp",
       "url": "https://github.com/rashevskyv/cvhd-recomp",
       "title": "Castlevania: Harmony of Despair",
@@ -2889,6 +2899,26 @@
       }
     },
     {
+      "id": "mua-nx",
+      "url": "https://github.com/FurryLilManChild/MUA-nx",
+      "title": "Marvel: Ultimate Alliance",
+      "author": "FurryLilManChild",
+      "description": "Marvel: Ultimate Alliance (Gold Edition, Xbox 360), statically recompiled and drawn with Renut on deko3d at 30 FPS. Needs your own Xbox 360 disc, made into a package by the web installer.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
+      "id": "mua2-nx",
+      "url": "https://github.com/FurryLilManChild/MUA2-nx",
+      "title": "Marvel: Ultimate Alliance 2",
+      "author": "FurryLilManChild",
+      "description": "Marvel: Ultimate Alliance 2 (Xbox 360), statically recompiled and drawn with Renut on deko3d at 30 FPS. Needs your own Xbox 360 disc, made into a package by the web installer.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "mulmash_nx",
       "url": "https://github.com/ChanseyIsTheBest/mulmash_nx",
       "title": "MUL.MASH.TAB.BA.GAL.GAL",
@@ -3469,6 +3499,16 @@
       }
     },
     {
+      "id": "pds-nx",
+      "url": "https://github.com/FurryLilManChild/pds-nx",
+      "title": "Panzer Dragoon Saga",
+      "author": "FurryLilManChild",
+      "description": "Panzer Dragoon Saga, built on the Yaba Sanshiro Sega Saturn emulator, with an in-game menu for save states and disc changes. Needs your own Saturn BIOS and all four discs.",
+      "platform": {
+        "original": "Saturn"
+      }
+    },
+    {
       "id": "peggle1-nx",
       "url": "https://github.com/ChanseyIsTheBest/peggle1-nx",
       "title": "Peggle",
@@ -3649,6 +3689,16 @@
       "description": "Sonic Dream Team (aks796), the Android version, ported to Switch. Needs your own copy of the Android game (its APK and data); its README says which files.",
       "platform": {
         "original": "Mobile"
+      }
+    },
+    {
+      "id": "psoplus-nx",
+      "url": "https://github.com/FurryLilManChild/PSOPlus-nx",
+      "title": "Phantasy Star Online Episode I & II Plus",
+      "author": "FurryLilManChild",
+      "description": "Phantasy Star Online Episode I & II Plus, the GameCube version, statically recompiled to run natively on Switch, with offline and online play. Needs your own disc image of the USA revision 2 game.",
+      "platform": {
+        "original": "GameCube"
       }
     },
     {
