@@ -1046,6 +1046,19 @@
       "icon": "https://github.com/cutarev.png?size=256"
     },
     {
+      "name": "cv64-nx",
+      "title": "Castlevania 64",
+      "author": "FurryLilManChild",
+      "description": "Castlevania 64 (N64, USA v1.0), statically recompiled with N64Recomp and drawn with GLideN64 on Switch. Needs your own ROM.",
+      "details": "Castlevania 64 (N64, USA v1.0), statically recompiled with N64Recomp and drawn with GLideN64 on Switch. Needs your own ROM.\n\nInstall\n1. Copy your Castlevania (USA) v1.0 ROM (a file ending in .z64, .n64 or .v64) into switch/cv64recomp/.\n2. Start cv64recomp.nro with full memory (hold R while starting an installed game), not from the Album.\n\nYour files, in switch/cv64recomp/\n- Castlevania (USA) v1.0 ROM, SHA-1 989a28782ed6b0bc489a1bbbd7bec355d8f2707e; Rev 2 and other regions are not supported (required), one of:\n  - ROM (.z64): *.z64\n  - ROM (.n64): *.n64\n  - ROM (.v64): *.v64\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- Press Minus and Plus together for the NX Options menu (resolution, aspect ratio, frame rate, clock profile, controls).\n- The first time each effect appears the game can stutter while its shader compiles; compiled shaders are saved to the SD card.",
+      "url": "https://github.com/FurryLilManChild/cv64-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/",
+      "marker": "sdmc:/switch/cv64recomp/cv64recomp.nro",
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/cv64-nx/HEAD/switch/icon.jpg"
+    },
+    {
       "name": "cvhd-recomp",
       "title": "Castlevania: Harmony of Despair",
       "author": "rashevskyv",
@@ -3529,6 +3542,19 @@
       "icon": "https://raw.githubusercontent.com/ChanseyIsTheBest/pcl_nx/HEAD/icon.jpg"
     },
     {
+      "name": "pds-nx",
+      "title": "Panzer Dragoon Saga",
+      "author": "FurryLilManChild",
+      "description": "Panzer Dragoon Saga for Switch, built on the Yaba Sanshiro Sega Saturn emulator and playing from your own discs. Needs your own Saturn BIOS and all four discs.",
+      "details": "Panzer Dragoon Saga for Switch, built on the Yaba Sanshiro Sega Saturn emulator and playing from your own discs. Needs your own Saturn BIOS and all four discs.\n\nInstall\n1. Copy your Sega Saturn BIOS into switch/pds-nx/ as saturn_bios.bin (sega_101.bin or mpr-17933.bin also work).\n2. Copy all four discs into switch/pds-nx/discs/: each .cue with its .bin tracks, or one .chd per disc, with \"Disc 1\" to \"Disc 4\" in the file names.\n3. Start pds-nx.nro with full memory (hold R while starting an installed game); it does not start from the Album.\n\nYour files, in switch/pds-nx/\n- Your Sega Saturn BIOS (required), one of:\n  - saturn_bios.bin: saturn_bios.bin\n  - sega_101.bin: sega_101.bin\n  - mpr-17933.bin: mpr-17933.bin\n- All four Panzer Dragoon Saga discs (US MK-81307, European or Japanese GS-9076), matched by \"Disc 1\" to \"Disc 4\" in their file names (required), one of:\n  - Cue sheets and tracks: discs/*.cue, discs/*.bin\n  - CHD images: discs/*.chd\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- Tap Minus in game for the menu: save states, disc changes, video, performance and button remapping.\n- The app raises the CPU clock to 1785 MHz while it plays and restores it on exit.",
+      "url": "https://github.com/FurryLilManChild/pds-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/",
+      "marker": "sdmc:/switch/pds-nx/pds-nx.nro",
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/pds-nx/HEAD/switch/icon.jpg"
+    },
+    {
       "name": "peggle1-nx",
       "title": "Peggle",
       "author": "ChanseyIsTheBest",
@@ -3724,6 +3750,19 @@
       "target": "sdmc:/",
       "marker": "sdmc:/switch/projectdream_nx/projectdream_nx.nro",
       "icon": "https://github.com/aks796.png?size=256"
+    },
+    {
+      "name": "psoplus-nx",
+      "title": "Phantasy Star Online Episode I & II Plus",
+      "author": "FurryLilManChild",
+      "description": "Phantasy Star Online Episode I & II Plus (GameCube, USA, revision 2), statically recompiled and run natively on Switch, with offline play and online play on the Schtserv community server. Needs your own disc image.",
+      "details": "Phantasy Star Online Episode I & II Plus (GameCube, USA, revision 2), statically recompiled and run natively on Switch, with offline play and online play on the Schtserv community server. Needs your own disc image.\n\nInstall\n1. Copy your PSO Episode I & II Plus (USA, revision 2, GPOE8P) disc image into switch/psoplus/: a full .iso or .gcm, or a Dolphin .rvz or .wia.\n2. Start psoplus.nro with full memory (hold R while starting an installed game), not from the Album.\n\nYour files, in switch/psoplus/\n- Phantasy Star Online Episode I & II Plus, USA, revision 2 (game ID GPOE8P), a full untrimmed dump; CISO, NKit, GCZ and trimmed images are not read (required), one of:\n  - Disc image (.iso): *.iso\n  - Disc image (.gcm): *.gcm\n  - Dolphin image (.rvz): *.rvz\n  - Dolphin image (.wia): *.wia\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- The first start converts an .rvz or .wia to an .iso once, which needs 1.4 GB of free space on the SD card and takes a few minutes.\n- Hold Minus for half a second for the port menu (CPU clock, FPS counter and more).",
+      "url": "https://github.com/FurryLilManChild/PSOPlus-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/switch",
+      "marker": "sdmc:/switch/psoplus/psoplus.nro",
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/PSOPlus-nx/HEAD/setup/icon_256.jpg"
     },
     {
       "name": "pt-nx",

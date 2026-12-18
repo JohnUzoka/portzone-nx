@@ -1966,6 +1966,20 @@
     "icon": "https://cdn2.steamgriddb.com/icon/a3ab4ff8fa4deed2e3bae3a5077675f0.png",
     "candidates": []
   },
+  "mua-nx": {
+    "status": "auto",
+    "game": 10313,
+    "name": "Marvel: Ultimate Alliance",
+    "icon": "https://cdn2.steamgriddb.com/icon/68fc61f6fd79afe9607a3ec58f2e6ad1.png",
+    "candidates": []
+  },
+  "mua2-nx": {
+    "status": "auto",
+    "game": 10314,
+    "name": "Marvel: Ultimate Alliance 2",
+    "icon": "https://cdn2.steamgriddb.com/icon/0fc6fa2bc6dbadbce4612c58b42a7395.png",
+    "candidates": []
+  },
   "mulmash_nx": {
     "status": "none",
     "game": null,
