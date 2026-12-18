@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Castlevania 64 (N64, USA v1.0), statically recompiled with N64Recomp and drawn with GLideN64 on Switch. Needs your own ROM.",
+  "icon": "switch/icon.jpg",
+  "platform": {
+    "original": "N64",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/cv64recomp/cv64recomp.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Press Minus and Plus together for the NX Options menu (resolution, aspect ratio, frame rate, clock profile, controls).",
+      "The first time each effect appears the game can stutter while its shader compiles; compiled shaders are saved to the SD card."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/cv64recomp",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "Castlevania (USA) v1.0 ROM, SHA-1 989a28782ed6b0bc489a1bbbd7bec355d8f2707e; Rev 2 and other regions are not supported",
+        "options": [
+          {
+            "label": "ROM (.z64)",
+            "files": [
+              {
+                "path": "*.z64"
+              }
+            ]
+          },
+          {
+            "label": "ROM (.n64)",
+            "files": [
+              {
+                "path": "*.n64"
+              }
+            ]
+          },
+          {
+            "label": "ROM (.v64)",
+            "files": [
+              {
+                "path": "*.v64"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "nx_options.txt",
+        "note": "Settings from the NX Options menu"
+      },
+      {
+        "path": "cv64recomp.log",
+        "note": "A log of each run; include it with bug reports"
+      }
+    ]
+  },
+  "steps": [
+    "Copy your Castlevania (USA) v1.0 ROM (a file ending in .z64, .n64 or .v64) into switch/cv64recomp/.",
+    "Start cv64recomp.nro with full memory (hold R while starting an installed game), not from the Album."
+  ]
+}
