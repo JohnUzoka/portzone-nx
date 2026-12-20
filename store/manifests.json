@@ -7645,7 +7645,7 @@
           "binary": "sdmc:/switch/gta4nx/gta4nx.nro",
           "steps": [
             {
-              "asset": "GTA4NX-Performance-v75.zip",
+              "asset": ".Master.Edition.zip",
               "unzip": "sdmc:/"
             }
           ]
@@ -16608,7 +16608,7 @@
           "binary": "sdmc:/switch/rampagere/rampage.nro",
           "steps": [
             {
-              "asset": "-switch-v1.2.8.zip",
+              "asset": "-switch-v1.2.9.zip",
               "unzip": "sdmc:/"
             }
           ]
@@ -22253,7 +22253,7 @@
           "binary": "sdmc:/switch/tmnt/TMNT.nro",
           "steps": [
             {
-              "asset": "tmnt-switch.zip",
+              "asset": "tmnt-switch-arm64.zip",
               "unzip": "sdmc:/",
               "from": "tmnt-switch/sd/"
             }
