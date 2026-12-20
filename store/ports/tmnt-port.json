@@ -6,7 +6,7 @@
   "platform": { "original": "Arcade", "runs_on": ["switch"] },
   "install": {
     "binary": "sdmc:/switch/tmnt/TMNT.nro",
-    "steps": [{ "asset": "tmnt-switch.zip", "unzip": "sdmc:/", "from": "tmnt-switch/sd/" }]
+    "steps": [{ "asset": "tmnt-switch-arm64.zip", "unzip": "sdmc:/", "from": "tmnt-switch/sd/" }]
   },
   "launch": {
     "notes": ["TMNT Arcade.nro, in the same folder, is the arcade game: minus puts a coin in."]

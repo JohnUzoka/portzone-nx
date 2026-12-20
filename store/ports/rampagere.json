@@ -11,7 +11,7 @@
     "binary": "sdmc:/switch/rampagere/rampage.nro",
     "steps": [
       {
-        "asset": "-switch-v1.2.8.zip",
+        "asset": "-switch-v1.2.9.zip",
         "unzip": "sdmc:/"
       }
     ]
