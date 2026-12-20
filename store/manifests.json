@@ -19877,6 +19877,117 @@
         ]
       }
     },
+    "spacemarine-nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Warhammer 40,000: Space Marine (Xbox 360, title update 4), statically recompiled with ReXGlue and drawn with deko3d, with a built-in installer for the update and the Exterminatus DLC. Needs your own Xbox 360 game and title update 4.",
+        "icon": "tools/switch/icon/icon.jpg",
+        "platform": {
+          "original": "Xbox 360",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/spacemarine-nx/spacemarine-nx.nro",
+          "steps": [
+            {
+              "asset": ".zip",
+              "unzip": "sdmc:/"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "A forwarder must be set to a 39-bit address space. From a Sphaira forwarder the game runs on four CPU cores from its second launch; title takeover runs it on three.",
+            "Hold + and - for 400 ms for the settings and graphics menu.",
+            "The first start unpacks the title update and any DLC you copied in, before the game begins."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/spacemarine-nx",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "Warhammer 40,000: Space Marine for Xbox 360 (USA, Europe), title ID 5451082C, media ID 2122F82E, default.xex 0.0.0.3, extracted from your disc",
+              "options": [
+                {
+                  "label": "Your game folder",
+                  "files": [
+                    {
+                      "path": "game/",
+                      "note": "Your extracted game: default.xex, data/ and the rest",
+                      "markers": [
+                        "default.xex"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "update",
+              "label": "Title update 4 (0.0.4.3), as the STFS package or the extracted patch",
+              "options": [
+                {
+                  "label": "STFS package",
+                  "files": [
+                    {
+                      "path": "update/tu00000003_00000000",
+                      "note": "Title update 4"
+                    }
+                  ]
+                },
+                {
+                  "label": "Extracted patch",
+                  "files": [
+                    {
+                      "path": "update/default.xexp",
+                      "note": "Title update 4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dlc",
+              "label": "The Exterminatus DLC, as its Xbox 360 package",
+              "required": false,
+              "options": [
+                {
+                  "label": "STFS package",
+                  "files": [
+                    {
+                      "path": "dlc/7C978B825C62D7D9CA0369D568AF3DA0654C897E54",
+                      "note": "Exterminatus"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generated": [
+            {
+              "path": "spacemarine-nx.toml",
+              "note": "Settings, shipped in the release and saved by the in-game menu"
+            },
+            {
+              "path": "deko3d_shaders_f77247.bin",
+              "note": "The precompiled shader cache that comes with the release"
+            }
+          ]
+        },
+        "steps": [
+          "Copy your Xbox 360 Space Marine game files (the folder with default.xex and data) into switch/spacemarine-nx/game/.",
+          "Copy title update 4 into switch/spacemarine-nx/update/: the STFS package tu00000003_00000000, or the extracted default.xexp.",
+          "Optional: copy the Exterminatus DLC package into switch/spacemarine-nx/dlc/.",
+          "Make a Sphaira forwarder for spacemarine-nx.nro with the 39-bit address space on, and start it twice: the first start writes its four-core setting, the second runs on four cores. Or start the .nro with full memory (hold R while starting an installed game); it does not start from the Album."
+        ]
+      }
+    },
     "spaghettikart": {
       "source": "store draft",
       "portzone": {
@@ -25110,7 +25221,7 @@
     },
     "fnxf_xiii": {
       "added": 1795720066,
-      "updated": 1795187838
+      "updated": 1797707996
     },
     "freespace2_nx": {
       "added": 1795720066,
@@ -25677,7 +25788,7 @@
     },
     "nfsmw-nx": {
       "added": 1795720066,
-      "updated": 1790538511
+      "updated": 1797706203
     },
     "nfsmw-nx-switch2": {
       "added": 1795917771,
@@ -25905,7 +26016,7 @@
     },
     "pokemon-fulldex": {
       "added": 1795720066,
-      "updated": 1797324339
+      "updated": 1797679817
     },
     "pokersmash-nx": {
       "added": 1795915861,
@@ -26089,7 +26200,7 @@
     },
     "samurai-ii-android-nx": {
       "added": 1795720066,
-      "updated": 1795246469
+      "updated": 1797700675
     },
     "sasrt-nx": {
       "added": 1795720066,
@@ -26249,7 +26360,7 @@
     },
     "sonic-riders-recomp": {
       "added": 1795720066,
-      "updated": 1797656402
+      "updated": 1797707956
     },
     "sonic_advance2_nx": {
       "added": 1795720066,
@@ -26314,6 +26425,10 @@
     "spacehulk-nx": {
       "added": 1795720066,
       "updated": 1793972817
+    },
+    "spacemarine-nx": {
+      "added": 1797728944,
+      "updated": 1797655878
     },
     "spaghettikart": {
       "added": 1795720066,
@@ -26568,7 +26683,7 @@
     },
     "tw2de_nx": {
       "added": 1795720066,
-      "updated": 1795178581
+      "updated": 1797716994
     },
     "undertale-yellow-nx": {
       "added": 1795720066,
@@ -26655,7 +26770,7 @@
     },
     "xash3d-fwgs": {
       "added": 1795720066,
-      "updated": 1797552159
+      "updated": 1797704478
     },
     "xash3d-fwgs-switch2": {
       "added": 1795917771,
