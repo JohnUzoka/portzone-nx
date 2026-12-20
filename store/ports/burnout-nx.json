@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Burnout Revenge, the Xbox 360 version, statically recompiled with ReXGlue and drawn with deko3d. Needs your own Xbox 360 disc image or extracted disc of the USA release (no title update), converted on a PC by the web installer.",
+  "icon": "tools/switch/icon/burnout_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/burnout-nx/burnout-nx.nro",
+    "steps": [
+      {
+        "asset": "burnout-nx.nro",
+        "copy": "sdmc:/switch/burnout-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space; four cores is recommended.",
+      "The game offers newer GitHub releases of burnout-nx.nro at the main menu.",
+      "Create a player file in game before the menus open the first time."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/burnout-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "The game's files, made by the web installer from your Xbox 360 Burnout Revenge disc (USA, title ID 454107DC, media ID 223759FA, default.xex 0.0.0.4, no title update or DLC)",
+        "options": [
+          {
+            "label": "burnout-nx.zip from the installer, extracted",
+            "files": [
+              {
+                "path": "game_root/",
+                "note": "The game's files, about 3.8 GB, with default.xex at its top"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The installer page reads your disc image (.iso) or extracted disc in the browser, checks default.xex and every file by name and size, and makes the ZIP. Nothing is uploaded.",
+      "tool": {
+        "name": "burnout-nx web installer",
+        "url": "https://jedisolar1.github.io/burnout-nx/"
+      }
+    },
+    "generated": [
+      {
+        "path": "renut.toml",
+        "note": "Settings"
+      },
+      {
+        "path": "logs/",
+        "note": "Diagnostic logs"
+      },
+      {
+        "path": "mods/",
+        "note": "The mods you chose in the installer, and mods.ini, made at the first start"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://jedisolar1.github.io/burnout-nx/ in desktop Chrome, Edge or Firefox.",
+    "Give it your Burnout Revenge USA disc image (.iso) or the folder it was extracted to, choose any mods, and make the ZIP. Other regions, releases and title updates do not work.",
+    "Extract the ZIP to the root of the SD card; it already contains switch/. About 3.9 GB is needed.",
+    "Start burnout-nx.nro with full memory (hold R while starting an installed game), or from a Sphaira forwarder set to a 39-bit address space; not from the Album."
+  ]
+}
