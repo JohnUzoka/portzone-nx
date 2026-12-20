@@ -4842,6 +4842,19 @@
       "icon": "https://github.com/liartes.png?size=256"
     },
     {
+      "name": "spacemarine-nx",
+      "title": "Warhammer 40,000: Space Marine",
+      "author": "BanhMi93P",
+      "description": "Warhammer 40,000: Space Marine (Xbox 360, title update 4), statically recompiled with ReXGlue and drawn with deko3d, with a built-in installer for the update and the Exterminatus DLC. Needs your own Xbox 360 game and title update 4.",
+      "details": "Warhammer 40,000: Space Marine (Xbox 360, title update 4), statically recompiled with ReXGlue and drawn with deko3d, with a built-in installer for the update and the Exterminatus DLC. Needs your own Xbox 360 game and title update 4.\n\nInstall\n1. Copy your Xbox 360 Space Marine game files (the folder with default.xex and data) into switch/spacemarine-nx/game/.\n2. Copy title update 4 into switch/spacemarine-nx/update/: the STFS package tu00000003_00000000, or the extracted default.xexp.\n3. Optional: copy the Exterminatus DLC package into switch/spacemarine-nx/dlc/.\n4. Make a Sphaira forwarder for spacemarine-nx.nro with the 39-bit address space on, and start it twice: the first start writes its four-core setting, the second runs on four cores. Or start the .nro with full memory (hold R while starting an installed game); it does not start from the Album.\n\nYour files, in switch/spacemarine-nx/\n- Warhammer 40,000: Space Marine for Xbox 360 (USA, Europe), title ID 5451082C, media ID 2122F82E, default.xex 0.0.0.3, extracted from your disc (required): game/ (Your extracted game: default.xex, data/ and the rest)\n- Title update 4 (0.0.4.3), as the STFS package or the extracted patch (required), one of:\n  - STFS package: update/tu00000003_00000000 (Title update 4)\n  - Extracted patch: update/default.xexp (Title update 4)\n- The Exterminatus DLC, as its Xbox 360 package (optional): dlc/7C978B825C62D7D9CA0369D568AF3DA0654C897E54 (Exterminatus)\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- A forwarder must be set to a 39-bit address space. From a Sphaira forwarder the game runs on four CPU cores from its second launch; title takeover runs it on three.\n- Hold + and - for 400 ms for the settings and graphics menu.\n- The first start unpacks the title update and any DLC you copied in, before the game begins.",
+      "url": "https://github.com/BanhMi93P/spacemarine-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/",
+      "marker": "sdmc:/switch/spacemarine-nx/spacemarine-nx.nro",
+      "icon": "https://raw.githubusercontent.com/BanhMi93P/spacemarine-nx/HEAD/tools/switch/icon/icon.jpg"
+    },
+    {
       "name": "spaghettikart",
       "title": "Mario Kart 64",
       "author": "HarbourMasters",
