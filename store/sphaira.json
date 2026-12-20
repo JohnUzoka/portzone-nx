@@ -630,6 +630,19 @@
       "icon": "https://raw.githubusercontent.com/ChanseyIsTheBest/burgershop_nx/HEAD/icon.jpg"
     },
     {
+      "name": "burnout-nx",
+      "title": "Burnout Revenge",
+      "author": "JediSolar1",
+      "description": "Burnout Revenge, the Xbox 360 version, statically recompiled with ReXGlue and drawn with deko3d. Needs your own Xbox 360 disc image or extracted disc of the USA release (no title update), converted on a PC by the web installer.",
+      "details": "Burnout Revenge, the Xbox 360 version, statically recompiled with ReXGlue and drawn with deko3d. Needs your own Xbox 360 disc image or extracted disc of the USA release (no title update), converted on a PC by the web installer.\n\nInstall\n1. On a PC, open https://jedisolar1.github.io/burnout-nx/ in desktop Chrome, Edge or Firefox.\n2. Give it your Burnout Revenge USA disc image (.iso) or the folder it was extracted to, choose any mods, and make the ZIP. Other regions, releases and title updates do not work.\n3. Extract the ZIP to the root of the SD card; it already contains switch/. About 3.9 GB is needed.\n4. Start burnout-nx.nro with full memory (hold R while starting an installed game), or from a Sphaira forwarder set to a 39-bit address space; not from the Album.\n\nYour files, in switch/burnout-nx/\n- The game's files, made by the web installer from your Xbox 360 Burnout Revenge disc (USA, title ID 454107DC, media ID 223759FA, default.xex 0.0.0.4, no title update or DLC) (required): game_root/ (The game's files, about 3.8 GB, with default.xex at its top)\n\nOn a PC, with burnout-nx web installer (https://jedisolar1.github.io/burnout-nx/): The installer page reads your disc image (.iso) or extracted disc in the browser, checks default.xex and every file by name and size, and makes the ZIP. Nothing is uploaded.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- A forwarder must be set to a 39-bit address space; four cores is recommended.\n- The game offers newer GitHub releases of burnout-nx.nro at the main menu.\n- Create a player file in game before the menus open the first time.",
+      "url": "https://github.com/JediSolar1/burnout-nx",
+      "release": "latest",
+      "asset": "burnout-nx.nro",
+      "target": "sdmc:/switch/burnout-nx",
+      "marker": "sdmc:/switch/burnout-nx/burnout-nx.nro",
+      "icon": "https://raw.githubusercontent.com/JediSolar1/burnout-nx/HEAD/tools/switch/icon/burnout_icon.jpg"
+    },
+    {
       "name": "burnout3-sw",
       "title": "Burnout 3: Takedown",
       "author": "antoxa2584x",
