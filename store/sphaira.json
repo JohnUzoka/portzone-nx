@@ -1851,7 +1851,7 @@
       "details": "Grand Theft Auto IV, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.\n\nInstall\n1. Hold R while starting any installed game to open the Homebrew Menu with full memory, then start the port.\n2. Copy your extracted disc's game files to sdmc:/switch/gta4nx/install/gta4_disc/ and Title Update 8 to sdmc:/switch/gta4nx/install/.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
       "url": "https://github.com/kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
       "release": "latest",
-      "asset": "GTA4NX-Performance-v75.zip",
+      "asset": ".Master.Edition.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/gta4nx/gta4nx.nro",
       "icon": "https://github.com/kabba536.png?size=256"
@@ -3956,7 +3956,7 @@
       "details": "Rampage: Total Destruction, the PlayStation 2 version, ported to Switch. Needs your own copy of the PlayStation 2 game; its README says which files.\n\nInstall\n1. Start it with full memory: hold R while starting an installed game, then open it in the homebrew menu.\n2. Put your game files where the port's README says (shown below).\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
       "url": "https://github.com/jjmhalew/RampageRE",
       "release": "latest",
-      "asset": "-switch-v1.2.8.zip",
+      "asset": "-switch-v1.2.9.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/rampagere/rampage.nro",
       "icon": "https://github.com/jjmhalew.png?size=256"
@@ -5465,7 +5465,7 @@
       "details": "Konami's 1989 Teenage Mutant Ninja Turtles arcade game, decompiled to C: TMNT, the console version with Splinter Way's modes, and TMNT Arcade as it was, for up to four players. Needs your own MAME ROM set, tmnt.zip (World 4 Players).\n\nInstall\n1. Copy your own tmnt.zip (MAME's Teenage Mutant Ninja Turtles, World 4 Players) to switch/tmnt/ on the SD card.\n2. Start TMNT.nro or TMNT Arcade.nro from the Homebrew Menu.\n\nYour files, in switch/tmnt/\n- MAME's ROM set of Teenage Mutant Ninja Turtles, World 4 Players, version X (required): tmnt.zip\n\nOn the Switch: The first start takes the graphics and sounds out of tmnt.zip (some seconds, the screen black); both games use them after that.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- TMNT Arcade.nro, in the same folder, is the arcade game: minus puts a coin in.",
       "url": "https://github.com/cheviman/tmnt-port",
       "release": "latest",
-      "asset": "tmnt-switch.zip",
+      "asset": "tmnt-switch-arm64.zip",
       "target": "sdmc:/",
       "stripPrefix": "tmnt-switch/sd/",
       "marker": "sdmc:/switch/tmnt/TMNT.nro",
