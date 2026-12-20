@@ -4650,6 +4650,16 @@
       }
     },
     {
+      "id": "spacemarine-nx",
+      "url": "https://github.com/BanhMi93P/spacemarine-nx",
+      "title": "Warhammer 40,000: Space Marine",
+      "author": "BanhMi93P",
+      "description": "Warhammer 40,000: Space Marine (Xbox 360, title update 4), statically recompiled and drawn with deko3d. Needs your own Xbox 360 game and title update 4; the Exterminatus DLC is optional.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "spaghettikart",
       "url": "https://github.com/HarbourMasters/SpaghettiKart",
       "title": "Mario Kart 64",
