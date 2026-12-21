@@ -1621,6 +1621,20 @@
       "icon": "https://github.com/NaGaa95.png?size=256"
     },
     {
+      "name": "fh1-nx",
+      "title": "Forza Horizon",
+      "author": "KazekiKitten",
+      "description": "Forza Horizon (Xbox 360), statically recompiled with Pinyon Shift and drawn with deko3d: free roam and races with sound, and the Forza Live suite behind a setting. Not an emulator. Needs your own Xbox 360 USA disc (serial MS-2505, title ID 4D5309C9), prepared on a PC.",
+      "details": "Forza Horizon (Xbox 360), statically recompiled with Pinyon Shift and drawn with deko3d: free roam and races with sound, and the Forza Live suite behind a setting. Not an emulator. Needs your own Xbox 360 USA disc (serial MS-2505, title ID 4D5309C9), prepared on a PC.\n\nInstall\n1. On a PC, open https://kazekikitten.github.io/fh1-nx-installer/ and give it your disc's ISO or extracted folder; it makes fh1-nx.zip with fh1-nx/game_root/.\n2. Extract that zip into switch/ on the SD card, or drop your game_root folder on PortZone's upload page.\n3. Press Install for the program and the shader files of the newest release.\n4. Start fh1nx.nro with a title override (hold R while starting an installed game) or a forwarder set to a 39-bit address space.\n\nYour files, in switch/fh1-nx/\n- Your Xbox 360 USA disc's files (serial MS-2505, title ID 4D5309C9); other editions are not supported (required): game_root/ (Those files as they are on the disc)\n\nOn a PC, with fh1-nx installer page (https://kazekikitten.github.io/fh1-nx-installer/): The installer page reads your disc (ISO or extracted folder) in the browser and gives back fh1-nx.zip with fh1-nx/game_root/; nothing is uploaded. The program and its shaders come from the release, never from the page.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- A forwarder must be set to a 39-bit address space: that is also what gives the game its four CPU cores.\n- The .nro only works with the shader files of its own release; the Install button takes the release's zip, which keeps them together.\n- About 24-26 FPS at stock clocks; an overclock (CPU 1785, GPU 768, memory 1600 MHz) gets closer to the 30 FPS target.",
+      "url": "https://github.com/KazekiKitten/fh1-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/switch/fh1-nx",
+      "stripPrefix": "*/",
+      "marker": "sdmc:/switch/fh1-nx/fh1nx.nro",
+      "icon": "https://raw.githubusercontent.com/KazekiKitten/fh1-nx/HEAD/app/icon.jpg"
+    },
+    {
       "name": "fheroes2",
       "title": "Heroes of Might & Magic II",
       "author": "ihhub",
