@@ -6528,93 +6528,6 @@
         ]
       }
     },
-    "fh1-nx": {
-      "source": "store draft",
-      "portzone": {
-        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
-        "format": 1,
-        "description": "Forza Horizon (Xbox 360), statically recompiled with Pinyon Shift and drawn with deko3d: free roam and races with sound, and the Forza Live suite behind a setting. Not an emulator. Needs your own Xbox 360 USA disc (serial MS-2505, title ID 4D5309C9), prepared on a PC.",
-        "icon": "app/icon.jpg",
-        "platform": {
-          "original": "Xbox 360",
-          "runs_on": [
-            "switch"
-          ]
-        },
-        "install": {
-          "binary": "sdmc:/switch/fh1-nx/fh1nx.nro",
-          "steps": [
-            {
-              "asset": ".zip",
-              "unzip": "sdmc:/switch/fh1-nx",
-              "from": "*/"
-            }
-          ]
-        },
-        "launch": {
-          "full_memory": true,
-          "notes": [
-            "A forwarder must be set to a 39-bit address space: that is also what gives the game its four CPU cores.",
-            "The .nro only works with the shader files of its own release; the Install button takes the release's zip, which keeps them together.",
-            "About 24-26 FPS at stock clocks; an overclock (CPU 1785, GPU 768, memory 1600 MHz) gets closer to the 30 FPS target."
-          ]
-        },
-        "game_data": {
-          "dir": "sdmc:/switch/fh1-nx",
-          "inputs": [
-            {
-              "id": "game",
-              "label": "Your Xbox 360 USA disc's files (serial MS-2505, title ID 4D5309C9); other editions are not supported",
-              "options": [
-                {
-                  "label": "game_root/, from the installer page or copied by hand from the disc",
-                  "files": [
-                    {
-                      "path": "game_root/",
-                      "markers": [
-                        "default.xex",
-                        "SpeechFacade_default.xex",
-                        "XMediaFacade_default.xex",
-                        "media/"
-                      ],
-                      "note": "Those files as they are on the disc"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "prepare": {
-            "where": "pc",
-            "summary": "The installer page reads your disc (ISO or extracted folder) in the browser and gives back fh1-nx.zip with fh1-nx/game_root/; nothing is uploaded. The program and its shaders come from the release, never from the page.",
-            "tool": {
-              "name": "fh1-nx installer page",
-              "url": "https://kazekikitten.github.io/fh1-nx-installer/"
-            }
-          },
-          "generated": [
-            {
-              "path": "fh1nx.toml",
-              "note": "Settings: the release ships one and the game writes its own at the first start; installing again replaces it, so copy any changes you want to keep"
-            },
-            {
-              "path": "logs/",
-              "note": "fh1nx_NNN.log for each run, while log_to_file is on"
-            },
-            {
-              "path": "cache/",
-              "note": "The shader and file indexes the release ships with"
-            }
-          ]
-        },
-        "steps": [
-          "On a PC, open https://kazekikitten.github.io/fh1-nx-installer/ and give it your disc's ISO or extracted folder; it makes fh1-nx.zip with fh1-nx/game_root/.",
-          "Extract that zip into switch/ on the SD card, or drop your game_root folder on PortZone's upload page.",
-          "Press Install for the program and the shader files of the newest release.",
-          "Start fh1nx.nro with a title override (hold R while starting an installed game) or a forwarder set to a 39-bit address space."
-        ]
-      }
-    },
     "fheroes2": {
       "source": "store draft",
       "portzone": {
@@ -25366,10 +25279,6 @@
       "added": 1795720066,
       "updated": 1795145385
     },
-    "fh1-nx": {
-      "added": 1797870095,
-      "updated": 1797838892
-    },
     "fheroes2": {
       "added": 1795720066,
       "updated": 1794170736
@@ -25975,7 +25884,7 @@
     },
     "nfsu2-sw": {
       "added": 1795720066,
-      "updated": 1792334640
+      "updated": 1797882594
     },
     "nfsuc-sw": {
       "added": 1795720066,
@@ -26099,7 +26008,7 @@
     },
     "outrunners-port": {
       "added": 1795720066,
-      "updated": 1797811831
+      "updated": 1797875688
     },
     "pacman-nx": {
       "added": 1795720066,
