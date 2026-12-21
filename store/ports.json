@@ -1543,6 +1543,16 @@
       }
     },
     {
+      "id": "fh1-nx",
+      "url": "https://github.com/KazekiKitten/fh1-nx",
+      "title": "Forza Horizon",
+      "author": "KazekiKitten",
+      "description": "Forza Horizon, the Xbox 360 version, statically recompiled with Pinyon Shift and drawn with deko3d, with free roam, races and the Forza Live suite behind a setting. Needs your own Xbox 360 USA disc (serial MS-2505, title ID 4D5309C9), prepared on a PC.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "fheroes2",
       "url": "https://github.com/ihhub/fheroes2",
       "title": "Heroes of Might & Magic II",
