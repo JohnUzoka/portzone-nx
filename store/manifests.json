@@ -81,6 +81,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -266,6 +267,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -620,6 +622,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -878,6 +881,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -2083,6 +2087,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "docs/images/banner.png",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -2401,6 +2406,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "docs/images/banner.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -3202,6 +3208,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -3545,6 +3552,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -3772,6 +3780,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -3965,6 +3974,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -4415,6 +4425,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "banner.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -5342,6 +5353,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "banner.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -5900,6 +5912,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "docs/assets/banner-1280x640.png",
         "platform": {
           "original": "PlayStation",
           "runs_on": [
@@ -6489,6 +6502,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -6518,6 +6532,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -6602,6 +6617,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -6627,6 +6643,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -7155,6 +7172,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -7243,6 +7261,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Gears of War (Xbox 360, title update 5), statically recompiled with ReXGlue and drawn with deko3d: 30 FPS at stock clocks. Needs your own Xbox 360 copy and title update 5, made into a package on a PC.",
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -7546,6 +7565,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Gizmoduck, the fan game's Android build (Godot 4) run natively through a wrapper that loads its engine library. Needs your own Gizmoduck-1.1.8-android.apk from the developer's itch.io page.",
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -7639,6 +7659,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "docs/images/banner.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -10019,6 +10040,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -10048,6 +10070,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -10850,6 +10873,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Labyrinth 2, its 32-bit Android build run natively through a wrapper, with the iPad game's menus and level packs, local two-player play and motion controls. Needs your own Labyrinth 2 1.29 APK.",
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -10949,6 +10973,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "PlayStation",
           "runs_on": [
@@ -11068,6 +11093,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -11097,6 +11123,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -11126,6 +11153,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -11429,6 +11457,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "assets/steam/hero.png",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -11458,6 +11487,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "assets/steam/hero.png",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -11977,6 +12007,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -12003,6 +12034,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -12659,6 +12691,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "MiiBumm's Mega Item Mod for NSMB Mario vs. Luigi, its Android build run natively through a loader drawn with deko3d, with 4-player split-screen Local Play and online rooms shared with PC. Nothing else needed.",
+        "icon": "loader/mmim_nx.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -12693,6 +12726,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Mega Man X Regenesis, the free Godot fan game's Android version (1.01.0) run on Switch through a wrapper that loads the game's own engine. Needs the game's Android APK, version 1.01.0.",
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -13412,6 +13446,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "docs/images/banner.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -13742,6 +13777,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -14868,6 +14904,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -15691,6 +15728,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -15808,6 +15846,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "The DS and GBA Pokémon games (Black 2 to Diamond, Emerald to FireRed, and their ROM hacks) on one widescreen picture at 60 FPS, run on the built-in melonDS and mGBA cores, with a launcher, a companion and cheats. Needs your own DS or GBA ROMs.",
+        "banner": "docs/screenshots/banner.png",
         "icon": "docs/fulldex-icon.png",
         "platform": {
           "original": "DS",
@@ -16369,6 +16408,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "switch/assets/cover.jpg",
         "platform": {
           "original": "PlayStation 4",
           "runs_on": [
@@ -16398,6 +16438,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "banner.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -17148,6 +17189,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -17874,6 +17916,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -18773,6 +18816,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "res/banner.png",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -20349,6 +20393,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -20635,6 +20680,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21151,6 +21197,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21180,6 +21227,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "stupidzombies.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21209,6 +21257,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21543,6 +21592,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21598,6 +21648,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "The Dark Knight Rises (Gameloft), the Android version (1.1.6) run on Switch through an android32 wrapper. Needs your own Android APK and its data files.",
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21752,6 +21803,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "installer/assets/hero_banner.jpg",
         "platform": {
           "original": "PlayStation",
           "runs_on": [
@@ -22004,6 +22056,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -22029,6 +22082,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -22054,6 +22108,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -22079,6 +22134,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -22453,6 +22509,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "docs/assets/banner.png",
         "platform": {
           "original": "Game Boy Color",
           "runs_on": [
@@ -22657,6 +22714,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -23482,6 +23540,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Ultimate Spider-Man (2005), the PC version statically recompiled to run natively on Switch, with an overlay for graphics, controls and performance. Needs your own PC copy: USM.exe and its Data folder.",
+        "banner": "site/img/banner.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -23619,6 +23678,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "assets/readme/banner.png",
         "platform": {
           "original": "PSP",
           "runs_on": [
@@ -23783,6 +23843,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "meta/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [

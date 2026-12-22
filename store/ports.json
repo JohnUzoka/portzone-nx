@@ -3025,6 +3025,7 @@
       "title": "Call of Duty: Modern Warfare 3 (MW3NX)",
       "author": "dxmxlxtxxn",
       "description": "Call of Duty: Modern Warfare 3, the Xbox 360 version, statically recompiled to run natively on Switch as one installed title, with Campaign, Special Ops and Multiplayer over System Link. Needs your own Xbox 360 disc (USA) dumped to an ISO plus its Title Update 24, prepared on a PC, and installs as an .nsp with an NSP installer.",
+      "banner": "https://raw.githubusercontent.com/dxmxlxtxxn/mw3nx/HEAD/docs/banner.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -4142,6 +4143,7 @@
       "title": "Samurai II: Vengeance",
       "author": "Zumoly",
       "description": "Samurai II: Vengeance, the Android version, ported to Switch. Needs your own copy of the Android game (its APK and data); its README says which files.",
+      "icon": "https://raw.githubusercontent.com/Zumoly/samurai-ii-android-nx/HEAD/icon.jpg",
       "platform": {
         "original": "Mobile"
       }
@@ -4542,6 +4544,7 @@
       "title": "Sonic Riders",
       "author": "teclilla18",
       "description": "Sonic Riders, the GameCube version, ported to Switch. Needs your own copy of the GameCube game; its README says which files.",
+      "banner": "https://raw.githubusercontent.com/teclilla18/sonic-riders-recomp/HEAD/docs/images/v0.9.0/super-sonic-banner.jpg",
       "platform": {
         "original": "GameCube",
         "runs_on": [
@@ -5256,6 +5259,7 @@
       "title": "Timeshift",
       "author": "Vasin228",
       "description": "Timeshift, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "banner": "https://raw.githubusercontent.com/Vasin228/timeshift-nx/HEAD/assets/banner.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -5663,6 +5667,7 @@
       "title": "The Legend of Zelda: Time To Triumph",
       "author": "worthis",
       "description": "The Legend of Zelda: Time To Triumph, the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/worthis/Zelda3T/HEAD/icon.jpg",
       "platform": {
         "original": "PC"
       }
