@@ -1266,6 +1266,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/b7d0858d41a6c29b873e4aba411e6d04.png",
     "candidates": []
   },
+  "gtav-nx": {
+    "status": "auto",
+    "game": 3674,
+    "name": "Grand Theft Auto V",
+    "icon": "https://cdn2.steamgriddb.com/icon/61c2bdccde74c93ef80c2f0077c07d77.png",
+    "candidates": []
+  },
   "guardian-heroes-recomp-public": {
     "status": "auto",
     "game": 37759,
