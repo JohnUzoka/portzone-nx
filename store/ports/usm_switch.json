@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Ultimate Spider-Man (2005), the PC version statically recompiled to run natively on Switch, with an overlay for graphics, controls and performance. Needs your own PC copy: USM.exe and its Data folder.",
+  "banner": "site/img/banner.jpg",
   "platform": { "original": "PC", "runs_on": ["switch"] },
   "install": {
     "binary": "sdmc:/switch/usm/usm_switch.nro",
