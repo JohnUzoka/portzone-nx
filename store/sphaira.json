@@ -433,7 +433,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/BattleShipNX/BattleShip.nro",
-      "icon": "https://github.com/KawaiiBunga.png?size=256"
+      "icon": "https://raw.githubusercontent.com/KawaiiBunga/BattleShipNX/HEAD/assets/icon.png"
     },
     {
       "name": "bejeweled3-nx",
@@ -3398,7 +3398,7 @@
       "asset": "OpenRCT2-Switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/openrct2/openrct2.nro",
-      "icon": "https://github.com/Wander-Eule.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Wander-Eule/OpenRCT2-Switch/HEAD/resources/logo/icon_x1024.png"
     },
     {
       "name": "operation-darkness-nx",
@@ -4984,7 +4984,7 @@
       "target": "sdmc:/switch",
       "stripPrefix": "dist/StarFoxEnhanced-switch/switch/",
       "marker": "sdmc:/switch/StarFoxEnhanced/StarFoxEnhanced.nro",
-      "icon": "https://github.com/kandowontu2.png?size=256",
+      "icon": "https://raw.githubusercontent.com/kandowontu2/starfox-enhanced/HEAD/platform/ps5/sce_sys/icon0.png",
       "banner_url": "https://raw.githubusercontent.com/kandowontu2/starfox-enhanced/HEAD/platform/ps5/sce_sys/captures/title_screen_f000108.png"
     },
     {

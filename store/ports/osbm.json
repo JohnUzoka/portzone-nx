@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Starbound on OpenStarbound Mobile, the OpenStarbound engine with its own launcher, controller support and inventory and action wheels; multiplayer and small mods work. Needs packed.pak from your own Starbound PC install.",
+  "icon": "source/client/ios/Assets.xcassets/AppIcon.appiconset/Icon-Light-1024.png",
   "platform": { "original": "PC", "runs_on": ["switch"] },
   "install": {
     "binary": "sdmc:/switch/oSBM.nro",
