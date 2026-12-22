@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Skate 3 Rust Engine, a Rust and Bevy skating game built from years of Skate 3 reverse-engineering research, ported to Switch with bevy-horizon, with in-game updates. Needs your own Skate 3 Xbox 360 disc, set up by the PC version.",
+  "icon": "docs/images/skating-crab-switch.jpg",
   "platform": {
     "original": "Xbox 360",
     "runs_on": [

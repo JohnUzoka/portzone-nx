@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "TriAevum, the Ocarina of Time 3D recompilation, on Switch with gyro aiming, touch controls and in-game updates. Needs your own decrypted cartridge dump.",
+  "banner": "docs/images/alpha2-title.png",
   "icon": "res/switch/icon.jpg",
   "platform": {
     "original": "3DS",

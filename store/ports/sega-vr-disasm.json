@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Virtua Racing Deluxe (32X) from a full disassembly optimised with camera interpolation, as a standalone build with widescreen, cheats and an in-game settings overlay. Needs your own Virtua Racing Deluxe (USA) ROM.",
+  "icon": "platforms/switch/icon.png",
   "platform": {
     "original": "32X",
     "runs_on": [

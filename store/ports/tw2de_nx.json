@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "The Witcher 2: Definitive Edition (Xbox 360), statically recompiled with ReXGlue and drawn with deko3d, with a settings menu for resolution, anti-aliasing and FSR. Needs your own Xbox 360 discs and title update 1.",
+  "icon": "app/icon/icon.png",
   "platform": {
     "original": "Xbox 360",
     "runs_on": [

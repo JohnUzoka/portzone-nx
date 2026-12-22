@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "The Legend of Zelda: Twilight Princess from Twilit Realm's Dusklight, drawn with deko3d, with gyro aiming, a mod browser and a randomizer: 30 FPS at stock clocks. Needs your own GameCube or Wii disc image.",
+  "icon": "platforms/switch/icon.jpg",
   "platform": {
     "original": "GameCube",
     "runs_on": [

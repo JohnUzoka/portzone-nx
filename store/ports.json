@@ -173,6 +173,8 @@
       "title": "Alice: Madness Returns",
       "author": "adumah",
       "description": "Alice: Madness Returns, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/adumah/alice-nx/HEAD/app/switch/icon.jpg",
+      "banner": "https://raw.githubusercontent.com/adumah/alice-nx/HEAD/docs/screenshots/london.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -391,6 +393,7 @@
       "title": "Ben 10: Protector of Earth",
       "author": "LaLemniscata",
       "description": "Ben 10: Protector of Earth, the PSP version, ported to Switch. Needs your own copy of the PSP game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/LaLemniscata/ben10-nx/HEAD/src/rt/switch/icon/icon.jpg",
       "platform": {
         "original": "PSP"
       }
@@ -518,6 +521,7 @@
       "title": "Dragon Ball Z: Budokai 3 HD (ramonDias07)",
       "author": "ramonDias07",
       "description": "Dragon Ball Z: Budokai 3 HD (ramonDias07), the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "banner": "https://raw.githubusercontent.com/ramonDias07/Budokai3-nx/HEAD/docs/screenshots/combate.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -628,6 +632,7 @@
       "title": "Shadow of the Colossus",
       "author": "lemasterxar5",
       "description": "Shadow of the Colossus, the PlayStation 2 version, ported to Switch. Needs your own copy of the PlayStation 2 game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/lemasterxar5/celosia-nx/HEAD/tools/switch/icon/icon.jpg",
       "platform": {
         "original": "PlayStation 2"
       }
@@ -1185,6 +1190,7 @@
       "title": "Donkey Kong Country 3 (souldbminerr)",
       "author": "souldbminerr",
       "description": "Donkey Kong Country 3 (souldbminerr), the SNES version, ported to Switch. Needs your own copy of the SNES game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/souldbminerr/DKC3Recomp-NX/HEAD/assets/switch/icon.jpg",
       "platform": {
         "original": "SNES",
         "runs_on": [
@@ -1198,6 +1204,7 @@
       "title": "DmC: Devil May Cry",
       "author": "BanhMi93P",
       "description": "DmC: Devil May Cry, the Xbox 360 version, statically recompiled to run natively on Switch. Needs your own Xbox 360 game files and its Title Update 1 package.",
+      "icon": "https://raw.githubusercontent.com/BanhMi93P/dmc_devil-nx/HEAD/app/icon/dmc_devil_icon.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -1288,6 +1295,7 @@
       "title": "Dead Space 2",
       "author": "VasilkovND",
       "description": "Dead Space 2, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/VasilkovND/ds2-nx/HEAD/deadspace2/res/icon.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -1338,6 +1346,7 @@
       "title": "Dishonored (VibePorter)",
       "author": "VibePorter",
       "description": "Dishonored (VibePorter), the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/VibePorter/Dunwall/HEAD/app/icon_dishonored.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -1599,6 +1608,7 @@
       "title": "Flatout 2",
       "author": "antoxa2584x",
       "description": "Flatout 2, the Xbox version, ported to Switch. Needs your own copy of the Xbox game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/antoxa2584x/flatout2-sw/HEAD/assets/icon.jpg",
       "platform": {
         "original": "Xbox"
       }
@@ -1735,6 +1745,7 @@
       "title": "Guitar Hero III: Legends of Rock",
       "author": "guillermedev75",
       "description": "Guitar Hero III: Legends of Rock, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/guillermedev75/gh3-nx/HEAD/switch/icon.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -2079,6 +2090,7 @@
       "title": "Need for Speed II: SE Need for Speed III: Hot Pursuit",
       "author": "PalindromicBreadLoaf",
       "description": "Need for Speed II: SE Need for Speed III: Hot Pursuit, the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/PalindromicBreadLoaf/HotPursuitNX/HEAD/assets/icons/nfs2se.jpg",
       "platform": {
         "original": "PC"
       }
@@ -2169,6 +2181,7 @@
       "title": "Jak and Daxter Trilogy",
       "author": "fildicio",
       "description": "Jak and Daxter Trilogy, the PlayStation 2 version, ported to Switch. Needs your own copy of the PlayStation 2 game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/fildicio/jak-project-switch/HEAD/game/switch/gk-logo-jak2.jpg",
       "platform": {
         "original": "PlayStation 2"
       }
@@ -2412,6 +2425,7 @@
       "title": "Mass Effect 2",
       "author": "VibePorter",
       "description": "Mass Effect 2, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/VibePorter/Lazarus/HEAD/app/icon_me2.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -2505,6 +2519,8 @@
       "title": "Lost Planet 3",
       "author": "ramonDias07",
       "description": "Lost Planet 3 (Xbox 360), statically recompiled to run natively on Switch. Needs your own Xbox 360 disc image (.iso, no title update), converted with a Windows PC tool.",
+      "icon": "https://raw.githubusercontent.com/ramonDias07/LP3-nx/HEAD/tools/switch/icon/lp3_icon.jpg",
+      "banner": "https://raw.githubusercontent.com/ramonDias07/LP3-nx/HEAD/docs/screenshots/lp3-gameplay-4.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -2648,6 +2664,7 @@
       "title": "Marble Blast Collection",
       "author": "ChanseyIsTheBest",
       "description": "Marble Blast Collection, the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/ChanseyIsTheBest/MBHaxe-Switch/HEAD/icon.jpg",
       "platform": {
         "original": "PC"
       }
@@ -2795,6 +2812,7 @@
       "title": "Monster High: New Ghoul in School",
       "author": "adumah",
       "description": "Monster High: New Ghoul in School, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/adumah/mhnwis-nx/HEAD/app/switch/icon.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -2925,6 +2943,7 @@
       "title": "Metroid Prime Origins",
       "author": "bshurikan",
       "description": "Metroid Prime Origins, the Android version, ported to Switch. Needs your own copy of the Android game (its APK and data); its README says which files.",
+      "icon": "https://raw.githubusercontent.com/bshurikan/mpo_nx/HEAD/docs/assets/icon.png",
       "platform": {
         "original": "Mobile"
       }
@@ -2945,6 +2964,7 @@
       "title": "Ms. PacMan Maze Madness",
       "author": "adumah",
       "description": "Ms. PacMan Maze Madness, the PlayStation version, ported to Switch. Needs your own copy of the PlayStation game; its README says which files.",
+      "banner": "https://raw.githubusercontent.com/adumah/MsPacManMazeMadnessRecomp/HEAD/assets/logo.png",
       "platform": {
         "original": "PlayStation"
       }
@@ -3005,6 +3025,7 @@
       "title": "Call of Duty: Modern Warfare 2",
       "author": "kyokoxdev",
       "description": "Call of Duty: Modern Warfare 2, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "banner": "https://raw.githubusercontent.com/kyokoxdev/mw2nx/HEAD/docs/logoo.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -3076,6 +3097,7 @@
       "title": "Need for Speed: Carbon (Kaays)",
       "author": "Kaays",
       "description": "Need for Speed: Carbon (Kaays), the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/Kaays/nfscarbon-nx/HEAD/tools/switch/icon/nfscarbon_icon.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -3213,6 +3235,7 @@
       "title": "New Super Mario Bros. Wii (schuler-ph)",
       "author": "schuler-ph",
       "description": "New Super Mario Bros. Wii (schuler-ph), the Wii version, ported to Switch. Needs your own copy of the Wii game; its README says which files.",
+      "banner": "https://raw.githubusercontent.com/schuler-ph/nsmbw-switch/HEAD/docs/screenshots/windows-lan-couch-toggle.png",
       "platform": {
         "original": "Wii"
       }
@@ -3446,6 +3469,8 @@
       "title": "Outrunners",
       "author": "cheviman",
       "description": "Outrunners, the Arcade version, ported to Switch. Needs your own copy of the Arcade game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/cheviman/outrunners-port/HEAD/ports/switch/icon.jpg",
+      "banner": "https://raw.githubusercontent.com/cheviman/outrunners-port/HEAD/docs/screenshots/two_players.png",
       "platform": {
         "original": "Arcade"
       }
@@ -3629,6 +3654,7 @@
       "title": "Project Gotham Racing 3",
       "author": "ChanseyIsTheBest",
       "description": "Project Gotham Racing 3 (Xbox 360), statically recompiled to run natively on Switch, with Geometry Wars: Retro Evolved. Needs your own PAL Xbox 360 disc and Title Update #5, converted on a PC.",
+      "icon": "https://raw.githubusercontent.com/ChanseyIsTheBest/pgr3-nx/HEAD/tools/switch/icon/pgr3_icon.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -4424,6 +4450,7 @@
       "title": "Singularity",
       "author": "panalexeu",
       "description": "Singularity, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/panalexeu/singularity-nx/HEAD/switch/icon.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -4441,6 +4468,7 @@
       "title": "Sleeping Dogs",
       "author": "BanhMi93P",
       "description": "Sleeping Dogs, the Xbox 360 version, statically recompiled to run natively on Switch. Needs your own Xbox 360 game files and its Title Update 1 package.",
+      "icon": "https://raw.githubusercontent.com/BanhMi93P/sleeping-dogs-nx/HEAD/tools/switch/icon/sleeping_dogs_icon.jpg",
       "platform": {
         "original": "Xbox 360"
       }
@@ -4544,6 +4572,7 @@
       "title": "Sonic Riders",
       "author": "teclilla18",
       "description": "Sonic Riders, the GameCube version, ported to Switch. Needs your own copy of the GameCube game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/teclilla18/sonic-riders-recomp/HEAD/setup/icon_256.jpg",
       "banner": "https://raw.githubusercontent.com/teclilla18/sonic-riders-recomp/HEAD/docs/images/v0.9.0/super-sonic-banner.jpg",
       "platform": {
         "original": "GameCube",
@@ -4739,6 +4768,8 @@
       "title": "Spider-Man 2",
       "author": "SantiBros",
       "description": "Spider-Man 2, the Xbox version, ported to Switch. Needs your own copy of the Xbox game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/SantiBros/SpiderMan2-2004-NX/HEAD/switch/icon.jpg",
+      "banner": "https://raw.githubusercontent.com/SantiBros/SpiderMan2-2004-NX/HEAD/docs/images/screenshots/title.jpg",
       "platform": {
         "original": "Xbox"
       }
@@ -4769,6 +4800,7 @@
       "title": "The SpongeBob SquarePants Movie",
       "author": "csskillbad",
       "description": "The SpongeBob SquarePants Movie, the GameCube version, ported to Switch. Needs your own copy of the GameCube game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/csskillbad/Spongebob_movie-switch/HEAD/tools/switch/icon.jpg",
       "platform": {
         "original": "GameCube"
       }
@@ -5259,6 +5291,7 @@
       "title": "Timeshift",
       "author": "Vasin228",
       "description": "Timeshift, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/Vasin228/timeshift-nx/HEAD/upstream/sa2-nx/app/icon.jpg",
       "banner": "https://raw.githubusercontent.com/Vasin228/timeshift-nx/HEAD/assets/banner.jpg",
       "platform": {
         "original": "Xbox 360"
@@ -5531,6 +5564,7 @@
       "title": "WipEout",
       "author": "emuman100",
       "description": "WipEout, the PlayStation version, ported to Switch. Needs your own copy of the PlayStation game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/emuman100/wipeout-rewrite-nintendo-switch-homebrew/HEAD/icon.jpg",
       "platform": {
         "original": "PlayStation"
       }
@@ -5551,6 +5585,7 @@
       "title": "Where's My Water",
       "author": "ChanseyIsTheBest",
       "description": "Where's My Water, the Android version, ported to Switch. Needs your own copy of the Android game (its APK and data); its README says which files.",
+      "icon": "https://raw.githubusercontent.com/ChanseyIsTheBest/wmw_nx/HEAD/icon.jpg",
       "platform": {
         "original": "Mobile"
       }
@@ -5591,6 +5626,7 @@
       "title": "Half Life",
       "author": "FWGS",
       "description": "Half Life, the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.",
+      "icon": "https://raw.githubusercontent.com/FWGS/xash3d-fwgs/HEAD/engine/platform/nswitch/icon.jpg",
       "platform": {
         "original": "PC"
       }

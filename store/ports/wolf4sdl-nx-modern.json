@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Wolfenstein 3D on Wolf4SDL with SDL2, dual-analog controls and the shareware episode built in. The full game needs the .wl6 files from your own copy.",
+  "icon": "icon.jpg",
   "platform": {
     "original": "PC",
     "runs_on": [

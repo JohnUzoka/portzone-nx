@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Mortal Kombat: Shaolin Monks (Xbox) from OpenShao, OAleex's static recompilation, compiled for the Switch and drawn with Vulkan through NVK. Needs your own USA/Europe Xbox disc image or its extracted files.",
+  "icon": "res/icon.jpg",
   "platform": {
     "original": "Xbox",
     "runs_on": [

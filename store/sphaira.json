@@ -11,7 +11,7 @@
       "asset": "pyrogenesis.nro",
       "target": "sdmc:/switch/0ad-switch",
       "marker": "sdmc:/switch/0ad-switch/pyrogenesis.nro",
-      "icon": "https://github.com/souldbminerr.png?size=256"
+      "icon": "https://raw.githubusercontent.com/souldbminerr/0ad-switch/HEAD/0ad-src/build/switch/icon.jpg"
     },
     {
       "name": "2ship2harkinian-switch",
@@ -24,7 +24,7 @@
       "asset": "-nx.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/2Ship-Keiichi-Alfa-NX/2ship.nro",
-      "icon": "https://github.com/YoshiCrystal9.png?size=256"
+      "icon": "https://raw.githubusercontent.com/YoshiCrystal9/2ship2harkinian-Switch/HEAD/mm/switch/2s2hIcon.png"
     },
     {
       "name": "a5_nx",
@@ -50,7 +50,7 @@
       "asset": "a6_nx.nro",
       "target": "sdmc:/switch/a6_nx",
       "marker": "sdmc:/switch/a6_nx/a6_nx.nro",
-      "icon": "https://github.com/7UNC46.png?size=256"
+      "icon": "https://raw.githubusercontent.com/7UNC46/a6_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "a7_nx",
@@ -63,7 +63,7 @@
       "asset": "a7_nx.nro",
       "target": "sdmc:/switch/a7_nx",
       "marker": "sdmc:/switch/a7_nx/a7_nx.nro",
-      "icon": "https://github.com/7UNC46.png?size=256"
+      "icon": "https://raw.githubusercontent.com/7UNC46/a7_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "a8retry_nx",
@@ -90,7 +90,7 @@
       "asset": "abc_nx.nro",
       "target": "sdmc:/switch/abc",
       "marker": "sdmc:/switch/abc/abc_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/abc_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/abc_nx/HEAD/extras/banner.png"
     },
     {
@@ -145,7 +145,7 @@
       "asset": "abstarwars2_nx.nro",
       "target": "sdmc:/switch/abstarwars2",
       "marker": "sdmc:/switch/abstarwars2/abstarwars2_nx.nro",
-      "icon": "https://github.com/markaurel13.png?size=256"
+      "icon": "https://raw.githubusercontent.com/markaurel13/abstarwars2_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "abyssal_nx",
@@ -171,7 +171,7 @@
       "asset": "animalcrossing-gcnx.nro",
       "target": "sdmc:/switch/AnimalCrossing-gcNX",
       "marker": "sdmc:/switch/AnimalCrossing-gcNX/AnimalCrossing-gcNX.nro",
-      "icon": "https://github.com/digdat0.png?size=256"
+      "icon": "https://raw.githubusercontent.com/digdat0/ACGC-Switch-Port/HEAD/switch/icon.jpg"
     },
     {
       "name": "acpc_nx",
@@ -184,7 +184,7 @@
       "asset": "acpc_nx.nro",
       "target": "sdmc:/switch/acpc_nx",
       "marker": "sdmc:/switch/acpc_nx/acpc_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/acpc_nx/HEAD/icon.jpg"
     },
     {
       "name": "angrybirds2_nx",
@@ -197,7 +197,7 @@
       "asset": "angrybird2_nx.nro",
       "target": "sdmc:/switch/angrybird2_nx",
       "marker": "sdmc:/switch/angrybird2_nx/angrybird2_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/angrybirds2_nx/HEAD/icon.jpg"
     },
     {
       "name": "angrybirdsas_nx",
@@ -210,7 +210,7 @@
       "asset": "angrybirdas_nx.nro",
       "target": "sdmc:/switch/angrybirdas_nx",
       "marker": "sdmc:/switch/angrybirdas_nx/angrybirdas_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/angrybirdsas_nx/HEAD/icon.jpg"
     },
     {
       "name": "angrybirdsclassic_nx",
@@ -236,7 +236,7 @@
       "asset": "angrybirdsjourney_nx.nro",
       "target": "sdmc:/switch/angrybirdsjourney_nx",
       "marker": "sdmc:/switch/angrybirdsjourney_nx/angrybirdsjourney_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/angrybirdsjourney_nx/HEAD/icon.jpg"
     },
     {
       "name": "aom_nx",
@@ -249,7 +249,7 @@
       "asset": "aom_nx.nro",
       "target": "sdmc:/switch/aom",
       "marker": "sdmc:/switch/aom/aom_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/aom_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/aom_nx/HEAD/extras/banner.png"
     },
     {
@@ -263,7 +263,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/assassinscreed_nx/assassinscreed_nx.nro",
-      "icon": "https://github.com/iqbalriz.png?size=256"
+      "icon": "https://raw.githubusercontent.com/iqbalriz/assassinscreed_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "asura-nx",
@@ -289,7 +289,7 @@
       "asset": "-modern-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/atomic-bomberman/atomic-bomberman.nro",
-      "icon": "https://github.com/rashevskyv.png?size=256"
+      "icon": "https://raw.githubusercontent.com/rashevskyv/atomic-bomberman/HEAD/packaging/macos/icon-1024.png"
     },
     {
       "name": "avp-gold-nx-modern",
@@ -329,7 +329,7 @@
       "target": "sdmc:/",
       "stripPrefix": "*/",
       "marker": "sdmc:/switch/babel-recomp/babel-recomp.nro",
-      "icon": "https://github.com/mrOt4.png?size=256"
+      "icon": "https://raw.githubusercontent.com/mrOt4/babel-recomp/HEAD/res/icon_256.jpg"
     },
     {
       "name": "badpiggies_nx",
@@ -407,7 +407,7 @@
       "asset": "battleblock_theater.zip",
       "target": "sdmc:/switch/battleblock_theater",
       "marker": "sdmc:/switch/battleblock_theater/battleblock_theater.nro",
-      "icon": "https://github.com/andresarevalo1.png?size=256"
+      "icon": "https://raw.githubusercontent.com/andresarevalo1/BattleBlockRecomp-NX/HEAD/src/game/switch/icon.jpg"
     },
     {
       "name": "battleship-switch",
@@ -420,7 +420,7 @@
       "asset": "BattleShip-Switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/BattleShip/BattleShip.nro",
-      "icon": "https://github.com/delsonazevedo.png?size=256"
+      "icon": "https://raw.githubusercontent.com/delsonazevedo/BattleShip-Switch/HEAD/assets/icon.png"
     },
     {
       "name": "battleshipnx",
@@ -459,7 +459,7 @@
       "asset": "black.nro",
       "target": "sdmc:/switch/black",
       "marker": "sdmc:/switch/black/black.nro",
-      "icon": "https://github.com/gerisson1996.png?size=256"
+      "icon": "https://raw.githubusercontent.com/gerisson1996/BLACK-NX-PORT/HEAD/switch/icon.jpg"
     },
     {
       "name": "bloons_pop_nx",
@@ -498,7 +498,7 @@
       "asset": "-switch-pgo-nro.zip",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/bo2zm/bo2zm.nro",
-      "icon": "https://github.com/AlvaroEPena.png?size=256",
+      "icon": "https://raw.githubusercontent.com/AlvaroEPena/bo2-360-nx/HEAD/docs/images/icon.png",
       "banner_url": "https://raw.githubusercontent.com/AlvaroEPena/bo2-360-nx/HEAD/docs/images/banner.png"
     },
     {
@@ -578,7 +578,7 @@
       "asset": "bse_rebombed_nx.zip",
       "target": "sdmc:/switch/bse_rebombed_nx",
       "marker": "sdmc:/switch/bse_rebombed_nx/bse_rebombed_nx.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/bse_rebombed_nx/HEAD/resources/icon.jpg"
     },
     {
       "name": "btd5_nx",
@@ -656,7 +656,7 @@
       "asset": "b3x.zip",
       "target": "sdmc:/switch/b3x",
       "marker": "sdmc:/switch/b3x/b3x.nro",
-      "icon": "https://github.com/antoxa2584x.png?size=256"
+      "icon": "https://raw.githubusercontent.com/antoxa2584x/burnout3-sw/HEAD/assets/icon.jpg"
     },
     {
       "name": "bustershiddentreasure-nx",
@@ -669,7 +669,7 @@
       "asset": "BustersHiddenTreasure_nx.nro",
       "target": "sdmc:/switch/BustersHiddenTreasure_nx",
       "marker": "sdmc:/switch/BustersHiddenTreasure_nx/BustersHiddenTreasure_nx.nro",
-      "icon": "https://github.com/simplePsyduck.png?size=256"
+      "icon": "https://raw.githubusercontent.com/simplePsyduck/BustersHiddenTreasure-NX/HEAD/switch/icon.jpg"
     },
     {
       "name": "cannonball-nx-modern",
@@ -682,7 +682,8 @@
       "asset": "cannonball_switch_build.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/Cannonball_Switch/Cannonball_Switch.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Cannonball-NX-Modern/HEAD/switchdata/icon0.jpg",
+      "banner_url": "https://raw.githubusercontent.com/Thorhax/Cannonball-NX-Modern/HEAD/screenshots/Cannonball_vita_1.jpg"
     },
     {
       "name": "cardwars_nx",
@@ -721,7 +722,8 @@
       "asset": "ChaotixRecompiled.nro",
       "target": "sdmc:/switch/chaotix",
       "marker": "sdmc:/switch/chaotix/ChaotixRecompiled.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/ChaotixRecompiled/HEAD/platforms/switch/icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/Thorhax/ChaotixRecompiled/HEAD/docs/images/issue-77-title-16x9.png"
     },
     {
       "name": "clayjamclassic_nx",
@@ -760,7 +762,7 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/codx/codx.nro",
-      "icon": "https://github.com/FurryLilManChild.png?size=256"
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/cod-nx/HEAD/switch/icon.jpg"
     },
     {
       "name": "codboz-nx",
@@ -786,7 +788,7 @@
       "asset": "coi_nx.nro",
       "target": "sdmc:/switch/coi",
       "marker": "sdmc:/switch/coi/coi_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/coi_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/coi_nx/HEAD/extras/banner.png"
     },
     {
@@ -800,7 +802,7 @@
       "asset": "coldfear.nro",
       "target": "sdmc:/switch/coldfear",
       "marker": "sdmc:/switch/coldfear/coldfear.nro",
-      "icon": "https://github.com/gerisson1996.png?size=256"
+      "icon": "https://raw.githubusercontent.com/gerisson1996/COLD-FEAR-NX-PORT/HEAD/artwork/coldfear-icon-256.jpg"
     },
     {
       "name": "colorsheep_nx",
@@ -878,7 +880,7 @@
       "asset": "costumequest_nx.nro",
       "target": "sdmc:/switch/costumequest_nx",
       "marker": "sdmc:/switch/costumequest_nx/costumequest_nx.nro",
-      "icon": "https://github.com/iqbalriz.png?size=256"
+      "icon": "https://raw.githubusercontent.com/iqbalriz/costumequest_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "cr3_nx",
@@ -891,7 +893,7 @@
       "asset": "chaosring3_nx.nro",
       "target": "sdmc:/switch/chaosring3",
       "marker": "sdmc:/switch/chaosring3/chaosring3_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/cr3_nx/HEAD/icon.jpg"
     },
     {
       "name": "crazytaxy_nx",
@@ -904,7 +906,7 @@
       "asset": "crazytaxi_nx.nro",
       "target": "sdmc:/switch/crazytaxi",
       "marker": "sdmc:/switch/crazytaxi/crazytaxi_nx.nro",
-      "icon": "https://github.com/delsonazevedo.png?size=256"
+      "icon": "https://raw.githubusercontent.com/delsonazevedo/crazytaxy_nx/HEAD/icon.jpg"
     },
     {
       "name": "css_nx",
@@ -917,7 +919,7 @@
       "asset": "css_nx.nro",
       "target": "sdmc:/switch/css_nx",
       "marker": "sdmc:/switch/css_nx/css_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/css_nx/HEAD/icon.jpg"
     },
     {
       "name": "ct2-nx",
@@ -930,7 +932,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/crazytaxi2/crazytaxi2.nro",
-      "icon": "https://github.com/FurryLilManChild.png?size=256"
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/CT2-nx/HEAD/switch/icon.jpg"
     },
     {
       "name": "ct3-nx",
@@ -943,7 +945,7 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/ct3/ct3.nro",
-      "icon": "https://github.com/FurryLilManChild.png?size=256"
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/CT3-nx/HEAD/switch/icon.jpg"
     },
     {
       "name": "ct_nx",
@@ -956,7 +958,7 @@
       "asset": "ct_nx.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/ct/ct_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/ct_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/ct_nx/HEAD/extras/banner.png"
     },
     {
@@ -970,7 +972,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/crazytaxi/crazytaxi.nro",
-      "icon": "https://github.com/FurryLilManChild.png?size=256"
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/CTDC-nx/HEAD/switch/icon.jpg"
     },
     {
       "name": "ctr2_nx",
@@ -983,7 +985,7 @@
       "asset": "ctr2_nx.nro",
       "target": "sdmc:/switch/ctr2_nx",
       "marker": "sdmc:/switch/ctr2_nx/ctr2_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/ctr2_nx/HEAD/icon.jpg"
     },
     {
       "name": "ctr_experiments_nx",
@@ -996,7 +998,7 @@
       "asset": "ctr_experiments_nx.nro",
       "target": "sdmc:/switch/ctr_experiments_nx",
       "marker": "sdmc:/switch/ctr_experiments_nx/ctr_experiments_nx.nro",
-      "icon": "https://github.com/1timewire1.png?size=256"
+      "icon": "https://raw.githubusercontent.com/1timewire1/ctr_experiments_nx/HEAD/icon.jpg"
     },
     {
       "name": "ctr_magic_nx",
@@ -1009,7 +1011,7 @@
       "asset": "ctr_magic_nx.nro",
       "target": "sdmc:/switch/ctr_magic_nx",
       "marker": "sdmc:/switch/ctr_magic_nx/ctr_magic_nx.nro",
-      "icon": "https://github.com/1timewire1.png?size=256"
+      "icon": "https://raw.githubusercontent.com/1timewire1/ctr_magic_nx/HEAD/icon.jpg"
     },
     {
       "name": "ctr_nx",
@@ -1022,7 +1024,7 @@
       "asset": "ctr_nx.nro",
       "target": "sdmc:/switch/ctr_nx",
       "marker": "sdmc:/switch/ctr_nx/ctr_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/ctr_nx/HEAD/icon.jpg"
     },
     {
       "name": "ctr_timetravel_nx",
@@ -1035,7 +1037,7 @@
       "asset": "ctr_timetravel_nx.nro",
       "target": "sdmc:/switch/ctr_timetravel_nx",
       "marker": "sdmc:/switch/ctr_timetravel_nx/ctr_timetravel_nx.nro",
-      "icon": "https://github.com/1timewire1.png?size=256"
+      "icon": "https://raw.githubusercontent.com/1timewire1/ctr_timetravel_nx/HEAD/icon.jpg"
     },
     {
       "name": "culdcept-nx",
@@ -1127,7 +1129,7 @@
       "asset": "dantheman_nx.nro",
       "target": "sdmc:/switch/dantheman_nx",
       "marker": "sdmc:/switch/dantheman_nx/dantheman_nx.nro",
-      "icon": "https://github.com/hazevauks.png?size=256"
+      "icon": "https://raw.githubusercontent.com/hazevauks/dantheman_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "datadefense_nx",
@@ -1167,7 +1169,7 @@
       "target": "sdmc:/switch/dcr_sea_nx",
       "stripPrefix": "dcr_sea_nx/",
       "marker": "sdmc:/switch/dcr_sea_nx/dcr_sea_nx.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/dcr_sea_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "deadpool-nx",
@@ -1193,7 +1195,7 @@
       "asset": "deadspace_nx.nro",
       "target": "sdmc:/switch/deadspace_nx",
       "marker": "sdmc:/switch/deadspace_nx/deadspace_nx.nro",
-      "icon": "https://github.com/hazevauks.png?size=256"
+      "icon": "https://raw.githubusercontent.com/hazevauks/deadspace_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "descent1-nx-modern",
@@ -1206,7 +1208,7 @@
       "asset": "d1x-switch_v0.58.6.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/descent1/d1x-switch.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Descent1-NX-Modern/HEAD/icon.jpg"
     },
     {
       "name": "descent2-nx-modern",
@@ -1219,7 +1221,7 @@
       "asset": "d2x-switch_v0.58.6.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/descent2/d2x-switch.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Descent2-NX-Modern/HEAD/icon.jpg"
     },
     {
       "name": "dethrace-switch-fw21",
@@ -1258,7 +1260,7 @@
       "asset": "devilutionx_switch_build.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/devilutionx/devilutionx.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/DevilutionX-NX-Modern/HEAD/Packaging/switch/icon.jpg"
     },
     {
       "name": "dishonored-nx",
@@ -1271,7 +1273,7 @@
       "asset": "dishonored.nro",
       "target": "sdmc:/switch/dishonored-nx",
       "marker": "sdmc:/switch/dishonored-nx/dishonored.nro",
-      "icon": "https://github.com/cznn999.png?size=256",
+      "icon": "https://raw.githubusercontent.com/cznn999/dishonored-nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/cznn999/dishonored-nx/HEAD/banner.jpg"
     },
     {
@@ -1285,7 +1287,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/dk64recomp/dk64recomp.nro",
-      "icon": "https://github.com/Trinalord777.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Trinalord777/DK64Recomp-NX/HEAD/switch/icon.jpg"
     },
     {
       "name": "dkc1recomp-nx",
@@ -1298,7 +1300,7 @@
       "asset": "dkc1.nro",
       "target": "sdmc:/switch/dkc1",
       "marker": "sdmc:/switch/dkc1/dkc1.nro",
-      "icon": "https://github.com/souldbminerr.png?size=256"
+      "icon": "https://raw.githubusercontent.com/souldbminerr/DKC1Recomp-NX/HEAD/assets/switch/icon.jpg"
     },
     {
       "name": "dkc2recomp-switch",
@@ -1351,7 +1353,7 @@
       "asset": "downhill-revived.nro",
       "target": "sdmc:/switch/downhill-revived",
       "marker": "sdmc:/switch/downhill-revived/downhill-revived.nro",
-      "icon": "https://github.com/marmota94.png?size=256"
+      "icon": "https://raw.githubusercontent.com/marmota94/downhill-revived/HEAD/port/nx/icon.jpg"
     },
     {
       "name": "drally_s",
@@ -1364,7 +1366,7 @@
       "asset": "drally.nro",
       "target": "sdmc:/switch/dRally",
       "marker": "sdmc:/switch/dRally/dRally.nro",
-      "icon": "https://github.com/VLPLAY-Games.png?size=256"
+      "icon": "https://raw.githubusercontent.com/VLPLAY-Games/dRally_S/HEAD/assets/switch/icon.jpg"
     },
     {
       "name": "drmariomania_nx",
@@ -1377,7 +1379,7 @@
       "asset": "drmario.nro",
       "target": "sdmc:/switch/drmariomania_nx",
       "marker": "sdmc:/switch/drmariomania_nx/drmario.nro",
-      "icon": "https://github.com/delsonazevedo.png?size=256"
+      "icon": "https://raw.githubusercontent.com/delsonazevedo/drmariomania_nx/HEAD/icon.jpg"
     },
     {
       "name": "ducktales-nx",
@@ -1390,7 +1392,7 @@
       "asset": "ducktales_nx.nro",
       "target": "sdmc:/switch/ducktales_nx",
       "marker": "sdmc:/switch/ducktales_nx/ducktales_nx.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Ducktales-NX/HEAD/launcher/icon.jpg"
     },
     {
       "name": "dukedashington_nx",
@@ -1416,7 +1418,7 @@
       "asset": "dusklight.nro",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/dusklight.nro",
-      "icon": "https://github.com/HayatoG.png?size=256"
+      "icon": "https://raw.githubusercontent.com/HayatoG/dusklight/HEAD/platforms/switch/icon.jpg"
     },
     {
       "name": "dusklight-nx",
@@ -1429,7 +1431,7 @@
       "asset": "dusklight.nro",
       "target": "sdmc:/switch/dusklight-nx",
       "marker": "sdmc:/switch/dusklight-nx/dusklight.nro",
-      "icon": "https://github.com/souldbminerr.png?size=256"
+      "icon": "https://raw.githubusercontent.com/souldbminerr/dusklight-nx/HEAD/platforms/switch/icon.jpg"
     },
     {
       "name": "dw3-switch",
@@ -1442,7 +1444,7 @@
       "asset": "dw3-switch.nro",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/dw3-switch.nro",
-      "icon": "https://github.com/Larbaco.png?size=256",
+      "icon": "https://raw.githubusercontent.com/Larbaco/dw3-switch/HEAD/platforms/switch/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/Larbaco/dw3-switch/HEAD/docs/assets/banner-1280x640.png"
     },
     {
@@ -1469,7 +1471,7 @@
       "asset": "earntodie2_nx.nro",
       "target": "sdmc:/switch/earntodie2_nx",
       "marker": "sdmc:/switch/earntodie2_nx/earntodie2_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/earntodie2_nx/HEAD/icon.jpg"
     },
     {
       "name": "evil_within-nx",
@@ -1495,7 +1497,8 @@
       "asset": "fzero_recomp.nro",
       "target": "sdmc:/switch/fzero",
       "marker": "sdmc:/switch/fzero/fzero_recomp.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/F-Zero-NX-Modern/HEAD/assets/switch_icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/Thorhax/F-Zero-NX-Modern/HEAD/assets/screenshots/mute-city-i-start.png"
     },
     {
       "name": "fallout-ce-switch",
@@ -1508,7 +1511,7 @@
       "asset": "fallout-ce.nro",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/fallout-ce.nro",
-      "icon": "https://github.com/ryandeering.png?size=256"
+      "icon": "https://raw.githubusercontent.com/ryandeering/fallout-ce-switch/HEAD/assets/icon.jpg"
     },
     {
       "name": "fallout2-ce-switch",
@@ -1521,7 +1524,7 @@
       "asset": "fallout2-ce.nro",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/fallout2-ce.nro",
-      "icon": "https://github.com/ryandeering.png?size=256"
+      "icon": "https://raw.githubusercontent.com/ryandeering/fallout2-ce-switch/HEAD/assets/icon.jpg"
     },
     {
       "name": "fear-nx",
@@ -1534,7 +1537,7 @@
       "asset": "fear_nx.nro",
       "target": "sdmc:/switch/fear-nx",
       "marker": "sdmc:/switch/fear-nx/fear_nx.nro",
-      "icon": "https://github.com/infriker.png?size=256"
+      "icon": "https://raw.githubusercontent.com/infriker/fear-nx/HEAD/installer/icon.jpg"
     },
     {
       "name": "feedingfrenzy-nx",
@@ -1573,7 +1576,7 @@
       "asset": "ff3_3d_nx.nro",
       "target": "sdmc:/switch/ff3_3d",
       "marker": "sdmc:/switch/ff3_3d/ff3_3d_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/ff3_3d_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/ff3_3d_nx/HEAD/extras/banner.png"
     },
     {
@@ -1587,7 +1590,7 @@
       "asset": "ff4_3d_nx.nro",
       "target": "sdmc:/switch/ff4_3d",
       "marker": "sdmc:/switch/ff4_3d/ff4_3d_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/ff4_3d_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/ff4_3d_nx/HEAD/extras/banner.png"
     },
     {
@@ -1601,7 +1604,8 @@
       "asset": "ff4_nx.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/ff4/ff4.nro",
-      "icon": "https://github.com/GlitchedDeveloper.png?size=256"
+      "icon": "https://raw.githubusercontent.com/GlitchedDeveloper/ff4_nx/HEAD/icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/GlitchedDeveloper/ff4_nx/HEAD/assets/screenshot.png"
     },
     {
       "name": "ff4tay_nx",
@@ -1614,7 +1618,7 @@
       "asset": "ff4tay_nx.nro",
       "target": "sdmc:/switch/ff4tay",
       "marker": "sdmc:/switch/ff4tay/ff4tay_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/ff4tay_nx/HEAD/icon.jpg"
     },
     {
       "name": "ffd2_nx",
@@ -1666,7 +1670,7 @@
       "asset": "fiestarun_nx.nro",
       "target": "sdmc:/switch/fiestarun_nx",
       "marker": "sdmc:/switch/fiestarun_nx/fiestarun_nx.nro",
-      "icon": "https://github.com/iqbalriz.png?size=256"
+      "icon": "https://raw.githubusercontent.com/iqbalriz/fiestarun_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "flappy_bird_nx",
@@ -1679,7 +1683,7 @@
       "asset": "flappy_bird_nx.nro",
       "target": "sdmc:/switch/flappy_bird_nx",
       "marker": "sdmc:/switch/flappy_bird_nx/flappy_bird_nx.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/flappy_bird_nx/HEAD/icon.jpg"
     },
     {
       "name": "flappybirdsfamily_nx",
@@ -1693,7 +1697,7 @@
       "target": "sdmc:/switch/flappybirdsfamily_nx",
       "stripPrefix": "flappybirdsfamily_nx/",
       "marker": "sdmc:/switch/flappybirdsfamily_nx/flappybirdsfamily_nx.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/flappybirdsfamily_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "fnxf_xiii",
@@ -1720,7 +1724,7 @@
       "asset": "freespace2.nro",
       "target": "sdmc:/switch/freespace2_nx",
       "marker": "sdmc:/switch/freespace2_nx/freespace2.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/freespace2_nx/HEAD/switch/icon.jpg"
     },
     {
       "name": "fruitninjaclassic_nx",
@@ -1772,7 +1776,7 @@
       "asset": "gdash_nx.nro",
       "target": "sdmc:/switch/gdash_nx",
       "marker": "sdmc:/switch/gdash_nx/gdash_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/gdash_nx/HEAD/icon.jpg"
     },
     {
       "name": "gen1recomp",
@@ -1850,7 +1854,7 @@
       "asset": "goldenballoon.nro",
       "target": "sdmc:/switch/goldenballoon",
       "marker": "sdmc:/switch/goldenballoon/goldenballoon.nro",
-      "icon": "https://github.com/boraeskicioglu.png?size=256"
+      "icon": "https://raw.githubusercontent.com/boraeskicioglu/goldenballoon_nx/HEAD/switch/icon.jpg"
     },
     {
       "name": "gow-collection-nx",
@@ -1889,7 +1893,7 @@
       "asset": "granny2_nx.nro",
       "target": "sdmc:/switch/granny2_nx",
       "marker": "sdmc:/switch/granny2_nx/granny2_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/granny2_nx/HEAD/icon.jpg"
     },
     {
       "name": "granny3_nx",
@@ -1902,7 +1906,7 @@
       "asset": "granny3_nx.nro",
       "target": "sdmc:/switch/granny3_nx",
       "marker": "sdmc:/switch/granny3_nx/granny3_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/granny3_nx/HEAD/icon.jpg"
     },
     {
       "name": "granny_nx",
@@ -1915,7 +1919,7 @@
       "asset": "granny_nx.nro",
       "target": "sdmc:/switch/granny_nx",
       "marker": "sdmc:/switch/granny_nx/granny_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/granny_nx/HEAD/icon.jpg"
     },
     {
       "name": "gta3-nx",
@@ -1928,7 +1932,8 @@
       "asset": "gta3.nro",
       "target": "sdmc:/switch/gta3",
       "marker": "sdmc:/switch/gta3/gta3.nro",
-      "icon": "https://github.com/mariob0y.png?size=256"
+      "icon": "https://raw.githubusercontent.com/mariob0y/gta3-nx/HEAD/icon.png",
+      "banner_url": "https://raw.githubusercontent.com/mariob0y/gta3-nx/HEAD/screenshots/1.jpg"
     },
     {
       "name": "gtactw_nx",
@@ -1941,7 +1946,7 @@
       "asset": "gtactw_nx.nro",
       "target": "sdmc:/switch/gtactw",
       "marker": "sdmc:/switch/gtactw/gtactw_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/gtactw_nx/HEAD/icon.jpg"
     },
     {
       "name": "gtalcs_nx",
@@ -1954,7 +1959,7 @@
       "asset": "gtalcs_nx.nro",
       "target": "sdmc:/switch/gtalcs",
       "marker": "sdmc:/switch/gtalcs/gtalcs_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/gtalcs_nx/HEAD/icon.jpg"
     },
     {
       "name": "gtasa_nx",
@@ -1967,7 +1972,7 @@
       "asset": "gtasa_nx.nro",
       "target": "sdmc:/switch/gtasa",
       "marker": "sdmc:/switch/gtasa/gtasa_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/gtasa_nx/HEAD/icon.jpg"
     },
     {
       "name": "guardian-heroes-recomp-public",
@@ -2032,7 +2037,7 @@
       "asset": "halo-switch-release.zip",
       "target": "sdmc:/switch/halo",
       "marker": "sdmc:/switch/halo/halo.nro",
-      "icon": "https://github.com/thelinkin3000.png?size=256"
+      "icon": "https://raw.githubusercontent.com/thelinkin3000/halo-ce-universal/HEAD/port/switch/art/icon.jpg"
     },
     {
       "name": "haloce-nx",
@@ -2045,7 +2050,7 @@
       "asset": "halo-switch-release.zip",
       "target": "sdmc:/haloce-nx",
       "marker": "sdmc:/haloce-nx/halo.nro",
-      "icon": "https://github.com/nx-mod.png?size=256",
+      "icon": "https://raw.githubusercontent.com/nx-mod/haloce-nx/HEAD/port/switch/art/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/nx-mod/haloce-nx/HEAD/docs/images/switch-online.jpg"
     },
     {
@@ -2072,7 +2077,7 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/hcu/hcu.nro",
-      "icon": "https://github.com/rashevskyv.png?size=256"
+      "icon": "https://raw.githubusercontent.com/rashevskyv/hard-corps-uprising-recompiled/HEAD/packaging/icons/app-icon-256.png"
     },
     {
       "name": "hcr_nx",
@@ -2085,7 +2090,7 @@
       "asset": "hcr_nx.nro",
       "target": "sdmc:/switch/hcr_nx",
       "marker": "sdmc:/switch/hcr_nx/hcr_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/HCR_NX/HEAD/icon.jpg"
     },
     {
       "name": "heartstar_nx",
@@ -2150,7 +2155,7 @@
       "asset": "hl2_nx.nro",
       "target": "sdmc:/switch/hl2_nx",
       "marker": "sdmc:/switch/hl2_nx/hl2_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/hl2_nx/HEAD/icon.jpg"
     },
     {
       "name": "hmd_nx",
@@ -2163,7 +2168,7 @@
       "asset": "hmd_nx.nro",
       "target": "sdmc:/switch/hmd_nx",
       "marker": "sdmc:/switch/hmd_nx/hmd_nx.nro",
-      "icon": "https://github.com/boraeskicioglu.png?size=256"
+      "icon": "https://raw.githubusercontent.com/boraeskicioglu/hmd_nx/HEAD/icon.jpg"
     },
     {
       "name": "horizon",
@@ -2189,7 +2194,7 @@
       "asset": "harrypotter2.nro",
       "target": "sdmc:/switch/hp2",
       "marker": "sdmc:/switch/hp2/HarryPotter2.nro",
-      "icon": "https://github.com/the-deshpande.png?size=256"
+      "icon": "https://raw.githubusercontent.com/the-deshpande/hp2_switch/HEAD/Build/Switch/icon.jpg"
     },
     {
       "name": "iceage2-sw",
@@ -2229,7 +2234,7 @@
       "target": "sdmc:/switch/infinityblade_nx",
       "stripPrefix": "infinityblade_nx 2/",
       "marker": "sdmc:/switch/infinityblade_nx/infinityblade_nx.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/infinityblade_nx/HEAD/resources/icon.jpg"
     },
     {
       "name": "insaniquarium_nx",
@@ -2282,7 +2287,7 @@
       "target": "sdmc:/switch",
       "stripPrefix": "JSR_NX_Release_GitHub/switch/",
       "marker": "sdmc:/switch/jsr_nx/jsr_nx.nro",
-      "icon": "https://github.com/lemasterxar5.png?size=256"
+      "icon": "https://raw.githubusercontent.com/lemasterxar5/jet-set-radio-nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "jetpackjoyride_nx",
@@ -2295,7 +2300,7 @@
       "asset": "jetpackjoyride_nx.nro",
       "target": "sdmc:/switch/jetpackjoyride_nx",
       "marker": "sdmc:/switch/jetpackjoyride_nx/jetpackjoyride_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/jetpackjoyride_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/jetpackjoyride_nx/HEAD/extras/banner.png"
     },
     {
@@ -2309,7 +2314,7 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/jsrf-unleashed/jsrf-unleashed.nro",
-      "icon": "https://github.com/Eladerino.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Eladerino/JetSetRadioFuture-Unleashed-NX/HEAD/port/switch/icon.jpg"
     },
     {
       "name": "kameo-nx",
@@ -2374,7 +2379,7 @@
       "asset": "khux_nx.nro",
       "target": "sdmc:/switch/khux_nx",
       "marker": "sdmc:/switch/khux_nx/khux_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/KHUx_nx/HEAD/icon.jpg"
     },
     {
       "name": "killer-instinct-2-nx-modern",
@@ -2387,7 +2392,7 @@
       "asset": "Killer-Instinct-2-Switch-v1.0.0.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/kinst2/kinst2.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Killer-Instinct-2-NX-Modern/HEAD/switch-package/switch/kinst2/ki2-icon.jpg"
     },
     {
       "name": "killer-instinct-nx-modern",
@@ -2400,7 +2405,7 @@
       "asset": "Killer-Instinct-Switch-v1.1.1.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/kinst/kinst.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Killer-Instinct-NX-Modern/HEAD/switch-package/switch/kinst/ki-newicon.jpg"
     },
     {
       "name": "killerbean_nx",
@@ -2440,7 +2445,8 @@
       "asset": "lainnx_nro.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/LainNX/LainNX.nro",
-      "icon": "https://raw.githubusercontent.com/amydevs/lainNX/HEAD/icon.jpg"
+      "icon": "https://raw.githubusercontent.com/amydevs/lainNX/HEAD/icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/amydevs/lainNX/HEAD/screenshots/nx.png"
     },
     {
       "name": "laracroftgo_nx",
@@ -2466,7 +2472,7 @@
       "asset": "layton2_nx.nro",
       "target": "sdmc:/switch/layton2",
       "marker": "sdmc:/switch/layton2/layton2_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/layton2_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/layton2_nx/HEAD/extras/banner.png"
     },
     {
@@ -2480,7 +2486,7 @@
       "asset": "layton3_nx.nro",
       "target": "sdmc:/switch/layton3",
       "marker": "sdmc:/switch/layton3/layton3_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/layton3_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/layton3_nx/HEAD/extras/banner.png"
     },
     {
@@ -2494,7 +2500,7 @@
       "asset": "layton_nx.nro",
       "target": "sdmc:/switch/layton",
       "marker": "sdmc:/switch/layton/layton_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/layton_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/layton_nx/HEAD/extras/banner.png"
     },
     {
@@ -2508,7 +2514,7 @@
       "asset": "laytonbmr_nx.nro",
       "target": "sdmc:/switch/laytonbmr_nx",
       "marker": "sdmc:/switch/laytonbmr_nx/laytonbmr_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/laytonbmr_nx/HEAD/icon.jpg"
     },
     {
       "name": "lbbg_nx",
@@ -2521,7 +2527,7 @@
       "asset": "lbbg_nx.nro",
       "target": "sdmc:/switch/lbbg_nx",
       "marker": "sdmc:/switch/lbbg_nx/lbbg_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/lbbg_nx/HEAD/icon.jpg"
     },
     {
       "name": "legacyofdockness",
@@ -2534,7 +2540,7 @@
       "asset": "lodrecomp.nro",
       "target": "sdmc:/switch/lodrecomp",
       "marker": "sdmc:/switch/lodrecomp/LodRecomp.nro",
-      "icon": "https://github.com/PalindromicBreadLoaf.png?size=256"
+      "icon": "https://raw.githubusercontent.com/PalindromicBreadLoaf/LegacyOfDockness/HEAD/src/platform/switch/icon.jpg"
     },
     {
       "name": "legobatman-recomp",
@@ -2547,7 +2553,7 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/legobatman/legobatman.nro",
-      "icon": "https://github.com/surblazer.png?size=256"
+      "icon": "https://raw.githubusercontent.com/surblazer/legobatman-recomp/HEAD/legobatman/icon.jpg"
     },
     {
       "name": "lnsor_nx",
@@ -2560,7 +2566,7 @@
       "asset": "lnsor_nx.nro",
       "target": "sdmc:/switch/lnsor",
       "marker": "sdmc:/switch/lnsor/lnsor_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/lnsor_nx/HEAD/icon.jpg"
     },
     {
       "name": "los1-nx",
@@ -2586,7 +2592,7 @@
       "asset": ".zip",
       "target": "sdmc:/switch/LostOdysseyRecomp",
       "marker": "sdmc:/switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
-      "icon": "https://github.com/Ad0ky.png?size=256",
+      "icon": "https://raw.githubusercontent.com/Ad0ky/LostOdysseyRecomp/HEAD/packaging/switch/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/Ad0ky/LostOdysseyRecomp/HEAD/assets/steam/hero.png"
     },
     {
@@ -2600,7 +2606,7 @@
       "asset": "lswtcs_nx.nro",
       "target": "sdmc:/switch/lswtcs",
       "marker": "sdmc:/switch/lswtcs/lswtcs_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/lswtcs_nx/HEAD/icon.jpg"
     },
     {
       "name": "lswtfa_nx",
@@ -2613,7 +2619,7 @@
       "asset": "lswtfa_nx.nro",
       "target": "sdmc:/switch/lswtfa",
       "marker": "sdmc:/switch/lswtfa/lswtfa_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/lswtfa_nx/HEAD/icon.jpg"
     },
     {
       "name": "luanti-nx",
@@ -2640,7 +2646,7 @@
       "target": "sdmc:/switch/lummm",
       "stripPrefix": "lummm_nx/",
       "marker": "sdmc:/switch/lummm/lummm_nx.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/lummm_nx/HEAD/lummm_nx/icon.jpg"
     },
     {
       "name": "madagascar-nx-port",
@@ -2653,7 +2659,7 @@
       "asset": "madagascar.nro",
       "target": "sdmc:/switch/madagascar",
       "marker": "sdmc:/switch/madagascar/madagascar.nro",
-      "icon": "https://github.com/gerisson1996.png?size=256"
+      "icon": "https://raw.githubusercontent.com/gerisson1996/MADAGASCAR-NX-PORT/HEAD/artwork/madagascar-icon.jpg"
     },
     {
       "name": "magicalquesttrilogy-nx",
@@ -2666,7 +2672,7 @@
       "asset": "magicalquest_nx.nro",
       "target": "sdmc:/switch/MagicalQuest_nx",
       "marker": "sdmc:/switch/MagicalQuest_nx/MagicalQuest_nx.nro",
-      "icon": "https://github.com/simplePsyduck.png?size=256"
+      "icon": "https://raw.githubusercontent.com/simplePsyduck/MagicalQuestTrilogy-NX/HEAD/switch/icon.jpg"
     },
     {
       "name": "manhunt1_nx",
@@ -2705,7 +2711,7 @@
       "asset": "Mari0.nro",
       "target": "sdmc:/switch/mari0-switch",
       "marker": "sdmc:/switch/mari0-switch/Mari0.nro",
-      "icon": "https://github.com/delsonazevedo.png?size=256"
+      "icon": "https://raw.githubusercontent.com/delsonazevedo/mari0-switch/HEAD/_DO_NOT_INCLUDE/switch_icon.jpg"
     },
     {
       "name": "mari0_ae_nx",
@@ -2718,7 +2724,7 @@
       "asset": "mari0_ae_nx.nro",
       "target": "sdmc:/switch/mari0_ae",
       "marker": "sdmc:/switch/mari0_ae/mari0_ae_nx.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/mari0_ae_nx/HEAD/graphics/switch_icon.jpg"
     },
     {
       "name": "masseffect-nx",
@@ -2731,7 +2737,7 @@
       "asset": "-starter.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/masseffect-nx/masseffect-nx.nro",
-      "icon": "https://github.com/nebadasSwifty.png?size=256"
+      "icon": "https://raw.githubusercontent.com/nebadasSwifty/masseffect-nx/HEAD/extras/icon.jpg"
     },
     {
       "name": "max_nx_v2.1.131",
@@ -2744,7 +2750,7 @@
       "asset": "max_nx.nro",
       "target": "sdmc:/switch/maxpayne",
       "marker": "sdmc:/switch/maxpayne/max_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/max_nx_v2.1.131/HEAD/icon.jpg"
     },
     {
       "name": "mc3_nx",
@@ -2757,7 +2763,7 @@
       "asset": "mc3_nx.nro",
       "target": "sdmc:/switch/mc3_nx",
       "marker": "sdmc:/switch/mc3_nx/mc3_nx.nro",
-      "icon": "https://github.com/Kaays.png?size=256",
+      "icon": "https://raw.githubusercontent.com/Kaays/mc3_nx/HEAD/launcher/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/Kaays/mc3_nx/HEAD/extras/banner.jpg"
     },
     {
@@ -2771,7 +2777,7 @@
       "asset": "mc4_nx.nro",
       "target": "sdmc:/switch/mc4_nx",
       "marker": "sdmc:/switch/mc4_nx/mc4_nx.nro",
-      "icon": "https://github.com/Kaays.png?size=256",
+      "icon": "https://raw.githubusercontent.com/Kaays/mc4_nx/HEAD/launcher/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/Kaays/mc4_nx/HEAD/extras/banner.jpg"
     },
     {
@@ -2798,7 +2804,8 @@
       "asset": "mcosu.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/McOsu/McEngine.nro",
-      "icon": "https://github.com/McKay42.png?size=256"
+      "icon": "https://raw.githubusercontent.com/McKay42/McOsu-NX/HEAD/icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/McKay42/McOsu-NX/HEAD/screenshots/screen2.png"
     },
     {
       "name": "medabots-nx",
@@ -2811,7 +2818,7 @@
       "asset": "medabots_nx.nro",
       "target": "sdmc:/switch/medabots_nx",
       "marker": "sdmc:/switch/medabots_nx/medabots_nx.nro",
-      "icon": "https://github.com/Niecks90.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Niecks90/medabots-nx/HEAD/switch/icon.png"
     },
     {
       "name": "mega-man-w-switch-homebrew",
@@ -2837,7 +2844,7 @@
       "asset": "MegaMan64Recompiled.nro",
       "target": "sdmc:/switch/MegaMan64Recompiled",
       "marker": "sdmc:/switch/MegaMan64Recompiled/MegaMan64Recompiled.nro",
-      "icon": "https://github.com/adumah.png?size=256"
+      "icon": "https://raw.githubusercontent.com/adumah/MegaMan64Recomp-NX/HEAD/switch/icon.jpg"
     },
     {
       "name": "megamanx-nx",
@@ -2850,7 +2857,7 @@
       "asset": "MegaManX-NX.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/MegaManX/MegaManX.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/MegaManX-NX/HEAD/switch/icon.jpg"
     },
     {
       "name": "melee-nx",
@@ -2863,7 +2870,7 @@
       "asset": "melee-nx.nro",
       "target": "sdmc:/switch/melee-nx",
       "marker": "sdmc:/switch/melee-nx/melee-nx.nro",
-      "icon": "https://github.com/KawaiiBunga.png?size=256"
+      "icon": "https://raw.githubusercontent.com/KawaiiBunga/Melee-NX/HEAD/switch/icon.jpg"
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -2876,7 +2883,7 @@
       "asset": "mzmnx.nro",
       "target": "sdmc:/switch/mzm",
       "marker": "sdmc:/switch/mzm/mzmnx.nro",
-      "icon": "https://github.com/JJTapiaXX.png?size=256"
+      "icon": "https://raw.githubusercontent.com/JJTapiaXX/Metroid-Zero-Mission-NX/HEAD/platform/switch/assets/icon.jpg"
     },
     {
       "name": "mgr-nx-deko",
@@ -2889,7 +2896,7 @@
       "asset": "mgr.nro",
       "target": "sdmc:/switch/mgr-nx-deko",
       "marker": "sdmc:/switch/mgr-nx-deko/mgr.nro",
-      "icon": "https://github.com/tuancapoo.png?size=256"
+      "icon": "https://raw.githubusercontent.com/tuancapoo/mgr-nx-deko/HEAD/app/icon_mgr.jpg"
     },
     {
       "name": "mickeyanddonaldcollection-nx",
@@ -2902,7 +2909,7 @@
       "asset": "MickeyDonald_nx.nro",
       "target": "sdmc:/switch/MickeyDonald_nx",
       "marker": "sdmc:/switch/MickeyDonald_nx/MickeyDonald_nx.nro",
-      "icon": "https://github.com/simplePsyduck.png?size=256"
+      "icon": "https://raw.githubusercontent.com/simplePsyduck/MickeyAndDonaldCollection-NX/HEAD/switch/icon.jpg"
     },
     {
       "name": "minecraft-switch",
@@ -2915,7 +2922,7 @@
       "asset": "mc.nro",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/mc.nro",
-      "icon": "https://github.com/etonedemid.png?size=256"
+      "icon": "https://raw.githubusercontent.com/etonedemid/minecraft-switch/HEAD/icon.jpeg"
     },
     {
       "name": "mkdd-nx",
@@ -2928,7 +2935,7 @@
       "asset": "MKDD-NX.nro",
       "target": "sdmc:/switch/MKDD-NX",
       "marker": "sdmc:/switch/MKDD-NX/MKDD-NX.nro",
-      "icon": "https://github.com/digdat0.png?size=256"
+      "icon": "https://raw.githubusercontent.com/digdat0/mkdd-nx/HEAD/switch/icon.jpg"
     },
     {
       "name": "mksc-nx",
@@ -2941,7 +2948,7 @@
       "asset": "mksc_nx.nro",
       "target": "sdmc:/switch/mksc_nx",
       "marker": "sdmc:/switch/mksc_nx/mksc_nx.nro",
-      "icon": "https://github.com/Niecks90.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Niecks90/mksc-nx/HEAD/switch/icon.png"
     },
     {
       "name": "mmim_nx",
@@ -2967,7 +2974,7 @@
       "asset": "mmxregenesis_nx.nro",
       "target": "sdmc:/switch/mmxregenesis_nx",
       "marker": "sdmc:/switch/mmxregenesis_nx/mmxregenesis_nx.nro",
-      "icon": "https://github.com/StevensND.png?size=256",
+      "icon": "https://raw.githubusercontent.com/StevensND/mmxregenesis_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/StevensND/mmxregenesis_nx/HEAD/extras/banner.png"
     },
     {
@@ -2981,7 +2988,7 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/mp2-nx/mp2-nx.nro",
-      "icon": "https://github.com/FurryLilManChild.png?size=256"
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/MP2-nx/HEAD/switch/res/icon.jpg"
     },
     {
       "name": "mph-nx",
@@ -2994,7 +3001,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/mph-nx/mph-nx.nro",
-      "icon": "https://github.com/FurryLilManChild.png?size=256"
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/MPH-nx/HEAD/switch/assets/icon.jpg"
     },
     {
       "name": "mrot4-dkc1recomp-nx",
@@ -3007,7 +3014,7 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/dkc1/dkc1.nro",
-      "icon": "https://github.com/mrOt4.png?size=256"
+      "icon": "https://raw.githubusercontent.com/mrOt4/DKC1Recomp-NX/HEAD/assets/switch/icon.jpg"
     },
     {
       "name": "msr-nx",
@@ -3020,7 +3027,7 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/msr/msr.nro",
-      "icon": "https://github.com/FurryLilManChild.png?size=256"
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/MSR-nx/HEAD/runtime/switch/res/icon.jpg"
     },
     {
       "name": "mulmash_nx",
@@ -3059,7 +3066,7 @@
       "asset": "naruto.nro",
       "target": "sdmc:/switch/naruto-rise-of-a-ninja-nx",
       "marker": "sdmc:/switch/naruto-rise-of-a-ninja-nx/naruto.nro",
-      "icon": "https://github.com/malinkin-s.png?size=256"
+      "icon": "https://raw.githubusercontent.com/malinkin-s/naruto-rise-of-a-ninja-nx/HEAD/app/icon.jpg"
     },
     {
       "name": "nbajam_nx",
@@ -3072,7 +3079,7 @@
       "asset": "nbajam.nro",
       "target": "sdmc:/switch/nbajam_nx",
       "marker": "sdmc:/switch/nbajam_nx/nbajam.nro",
-      "icon": "https://github.com/delsonazevedo.png?size=256"
+      "icon": "https://raw.githubusercontent.com/delsonazevedo/nbajam_nx/HEAD/icon.jpg"
     },
     {
       "name": "nearchuckle_nx",
@@ -3098,7 +3105,8 @@
       "asset": "nfscarbon-1.1.0.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/nfscarbon/nfscarbon.nro",
-      "icon": "https://github.com/zofo007.png?size=256"
+      "icon": "https://github.com/zofo007.png?size=256",
+      "banner_url": "https://raw.githubusercontent.com/zofo007/NFS-Carbon-NX/HEAD/docs/screenshots/collectors-canyon-race-night-43fps.jpg"
     },
     {
       "name": "nfshp2_switch_port",
@@ -3111,7 +3119,7 @@
       "asset": "NFSHP2-Switch.nro",
       "target": "sdmc:/switch/NFSHP2-Switch",
       "marker": "sdmc:/switch/NFSHP2-Switch/NFSHP2-Switch.nro",
-      "icon": "https://github.com/HDErick.png?size=256"
+      "icon": "https://raw.githubusercontent.com/HDErick/NFSHP2_Switch_Port/HEAD/icon.png"
     },
     {
       "name": "nfsmostwanted2012-android-switch",
@@ -3124,7 +3132,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/NFSMostWanted2012/NFSMostWanted2012-0.3.2.nro",
-      "icon": "https://github.com/SantiBros.png?size=256",
+      "icon": "https://raw.githubusercontent.com/SantiBros/NFSMostWanted2012-Android-Switch/HEAD/res/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/SantiBros/NFSMostWanted2012-Android-Switch/HEAD/docs/images/banner.jpg"
     },
     {
@@ -3138,7 +3146,8 @@
       "asset": "nfsu1x.zip",
       "target": "sdmc:/switch/nfsu1x",
       "marker": "sdmc:/switch/nfsu1x/nfsu1x.nro",
-      "icon": "https://github.com/antoxa2584x.png?size=256"
+      "icon": "https://raw.githubusercontent.com/antoxa2584x/nfsu1-sw/HEAD/assets/icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/antoxa2584x/nfsu1-sw/HEAD/assets/nfsu2_logo.png"
     },
     {
       "name": "nfsu2-sw",
@@ -3151,7 +3160,7 @@
       "asset": "nfsu2x.zip",
       "target": "sdmc:/switch/nfsu2x",
       "marker": "sdmc:/switch/nfsu2x/nfsu2x.nro",
-      "icon": "https://github.com/antoxa2584x.png?size=256"
+      "icon": "https://raw.githubusercontent.com/antoxa2584x/nfsu2-sw/HEAD/assets/icon.jpg"
     },
     {
       "name": "nfsuc-sw",
@@ -3164,7 +3173,7 @@
       "asset": "nfscx.zip",
       "target": "sdmc:/switch/nfscx",
       "marker": "sdmc:/switch/nfscx/nfscx.nro",
-      "icon": "https://github.com/antoxa2584x.png?size=256"
+      "icon": "https://raw.githubusercontent.com/antoxa2584x/nfsuc-sw/HEAD/assets/icon.jpg"
     },
     {
       "name": "nights-nx",
@@ -3216,7 +3225,7 @@
       "asset": "nsmbw-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/nsmbw/launcher.nro",
-      "icon": "https://github.com/timschneeb.png?size=256"
+      "icon": "https://raw.githubusercontent.com/timschneeb/nsmbw-nx/HEAD/runtime/src/platform/switch/newersmbw-fallingleaf_icon.png"
     },
     {
       "name": "nx-diffuser",
@@ -3230,7 +3239,8 @@
       "target": "sdmc:/switch/G-Diffuser",
       "stripPrefix": "*/",
       "marker": "sdmc:/switch/G-Diffuser/G-Diffuser.nro",
-      "icon": "https://github.com/PalindromicBreadLoaf.png?size=256"
+      "icon": "https://raw.githubusercontent.com/PalindromicBreadLoaf/NX-Diffuser/HEAD/assets/branding/gdiffuser-switch-icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/PalindromicBreadLoaf/NX-Diffuser/HEAD/assets/branding/gdiffuser-logo-menu.png"
     },
     {
       "name": "nx-vvvvvv--recomp",
@@ -3243,7 +3253,7 @@
       "asset": "NX-VVVVVV.nro",
       "target": "sdmc:/switch/NX-VVVVVV--recomp",
       "marker": "sdmc:/switch/NX-VVVVVV--recomp/NX-VVVVVV.nro",
-      "icon": "https://github.com/auggeythecat.png?size=256"
+      "icon": "https://raw.githubusercontent.com/auggeythecat/NX-VVVVVV--recomp/HEAD/desktop_version/icon.jpg"
     },
     {
       "name": "nx-yumenikki",
@@ -3256,7 +3266,8 @@
       "asset": "_standalone.nro",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/_standalone.nro",
-      "icon": "https://github.com/Electr0Whale.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Electr0Whale/nx-yumenikki/HEAD/work/iconfinal.png",
+      "banner_url": "https://raw.githubusercontent.com/Electr0Whale/nx-yumenikki/HEAD/work/bezel/preview_handheld_with_game.png"
     },
     {
       "name": "nzportable",
@@ -3282,7 +3293,7 @@
       "asset": "-switch-v0.7.1.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/openaok/OpenAoK.nro",
-      "icon": "https://github.com/Zaydme.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Zaydme/openaok/HEAD/switch/icon.jpg"
     },
     {
       "name": "openblack",
@@ -3295,7 +3306,7 @@
       "asset": "openblack.nro",
       "target": "sdmc:/switch/openblack",
       "marker": "sdmc:/switch/openblack/openblack.nro",
-      "icon": "https://github.com/gitgarage.png?size=256"
+      "icon": "https://raw.githubusercontent.com/gitgarage/openblack/HEAD/assets/resource/icon/openblack-256x256.png"
     },
     {
       "name": "openblops-nx",
@@ -3308,7 +3319,7 @@
       "asset": "OpenBLOPS-NX.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/OpenBLOPS-NX/OpenBLOPS-NX.nro",
-      "icon": "https://github.com/HDErick.png?size=256"
+      "icon": "https://raw.githubusercontent.com/HDErick/OpenBLOPS-NX/HEAD/src/tracy/icon/icon.png"
     },
     {
       "name": "opence-nx",
@@ -3321,7 +3332,7 @@
       "asset": "opence.nro",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/OpenCE.nro",
-      "icon": "https://github.com/seamusduncmcgrath.png?size=256"
+      "icon": "https://raw.githubusercontent.com/seamusduncmcgrath/OpenCE-nx/HEAD/port/switch/icon.jpg"
     },
     {
       "name": "openmohaa_nx",
@@ -3374,7 +3385,7 @@
       "asset": "openomf-switch-v0.8.7.zip",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/openomf/openomf.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/OpenOMF-NX-Modern/HEAD/icon.jpg"
     },
     {
       "name": "openrct2-switch",
@@ -3413,7 +3424,7 @@
       "asset": "oracles.nro",
       "target": "sdmc:/switch/oracles",
       "marker": "sdmc:/switch/oracles/oracles.nro",
-      "icon": "https://github.com/toniisound.png?size=256"
+      "icon": "https://raw.githubusercontent.com/toniisound/oracles-nx/HEAD/packaging/switch/icon.jpg"
     },
     {
       "name": "osmos_nx",
@@ -3439,7 +3450,7 @@
       "asset": "OutRun2006-Switch-0.9.zip",
       "target": "sdmc:/switch/outrun2",
       "marker": "sdmc:/switch/outrun2/OutRun2006-NX.nro",
-      "icon": "https://github.com/r4dius.png?size=256"
+      "icon": "https://raw.githubusercontent.com/r4dius/outrun2-decomp/HEAD/switch/icon.jpg"
     },
     {
       "name": "pacman-nx",
@@ -3478,7 +3489,7 @@
       "asset": "pizzeria_nx.nro",
       "target": "sdmc:/switch/pizzeria_nx",
       "marker": "sdmc:/switch/pizzeria_nx/pizzeria_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/papapizzatg_nx/HEAD/icon.jpg"
     },
     {
       "name": "papasburgeria_nx",
@@ -3491,7 +3502,7 @@
       "asset": "papasburgeria_nx.nro",
       "target": "sdmc:/switch/papasburgeria_nx",
       "marker": "sdmc:/switch/papasburgeria_nx/papasburgeria_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/papasburgeria_nx/HEAD/icon.jpg"
     },
     {
       "name": "papascluckeria_nx",
@@ -3517,7 +3528,7 @@
       "asset": "papaspaleteria_nx.nro",
       "target": "sdmc:/switch/papaspaleteria_nx",
       "marker": "sdmc:/switch/papaspaleteria_nx/papaspaleteria_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/papaspaleteria_nx/HEAD/icon.jpg"
     },
     {
       "name": "paperboat-nx",
@@ -3530,7 +3541,7 @@
       "asset": ".zip",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/paperboat/paperboat.nro",
-      "icon": "https://github.com/CypherNoodle.png?size=256"
+      "icon": "https://raw.githubusercontent.com/CypherNoodle/PaperBoat-nx/HEAD/switch-icon.png"
     },
     {
       "name": "paperboat-nx-modern",
@@ -3544,7 +3555,7 @@
       "target": "sdmc:/switch",
       "stripPrefix": "switch/",
       "marker": "sdmc:/switch/paperboat/paperboat.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/PaperBoat-NX-Modern/HEAD/icon.jpg"
     },
     {
       "name": "papersplease_nx",
@@ -3570,7 +3581,7 @@
       "asset": "partyboard-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/partyboard/partyboard.nro",
-      "icon": "https://github.com/Yirr777.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Yirr777/PartyBoard-NX/HEAD/platforms/switch/icon.jpg"
     },
     {
       "name": "pcl_nx",
@@ -3649,7 +3660,7 @@
       "asset": "pewdiepie_nx.nro",
       "target": "sdmc:/switch/pewdiepie_nx",
       "marker": "sdmc:/switch/pewdiepie_nx/pewdiepie_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/PewDiePie_NX/HEAD/icon.jpg"
     },
     {
       "name": "phigros_nx",
@@ -3701,7 +3712,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/PokeMMO/PokeMMO.nro",
-      "icon": "https://github.com/Petit-Prince-dev.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Petit-Prince-dev/PokeMMO-NX/HEAD/native/icon.jpg"
     },
     {
       "name": "pokemon-fulldex",
@@ -3754,7 +3765,7 @@
       "asset": "pou_nx.nro",
       "target": "sdmc:/switch/pou_nx",
       "marker": "sdmc:/switch/pou_nx/pou_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/pou_nx/HEAD/icon.jpg"
     },
     {
       "name": "project-dam-nx",
@@ -3768,7 +3779,8 @@
       "target": "sdmc:/switch",
       "stripPrefix": "*/switch/",
       "marker": "sdmc:/switch/project-dam/project-dam.nro",
-      "icon": "https://github.com/christphe.png?size=256"
+      "icon": "https://raw.githubusercontent.com/christphe/project-dam-nx-old/HEAD/port/switch/icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/christphe/project-dam-nx-old/HEAD/docs/img/shots/shot-16.jpg"
     },
     {
       "name": "project8-sw",
@@ -3781,7 +3793,7 @@
       "asset": "project8-sw.nro",
       "target": "sdmc:/switch/project8-sw",
       "marker": "sdmc:/switch/project8-sw/project8-sw.nro",
-      "icon": "https://github.com/R-drg.png?size=256"
+      "icon": "https://raw.githubusercontent.com/R-drg/project8-sw/HEAD/src/game/switch/icon.jpg"
     },
     {
       "name": "projectdream_nx",
@@ -3820,7 +3832,7 @@
       "asset": "pt-nx.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/pt.nro",
-      "icon": "https://github.com/r4lix.png?size=256",
+      "icon": "https://raw.githubusercontent.com/r4lix/pt-nx/HEAD/switch/assets/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/r4lix/pt-nx/HEAD/switch/assets/cover.jpg"
     },
     {
@@ -3834,7 +3846,7 @@
       "asset": "pure.nro",
       "target": "sdmc:/switch/pure-nx",
       "marker": "sdmc:/switch/pure-nx/pure.nro",
-      "icon": "https://github.com/cznn999.png?size=256",
+      "icon": "https://raw.githubusercontent.com/cznn999/pure-nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/cznn999/pure-nx/HEAD/banner.jpg"
     },
     {
@@ -3861,7 +3873,7 @@
       "asset": "pvz-portable.nro",
       "target": "sdmc:/switch/PvZPortable",
       "marker": "sdmc:/switch/PvZPortable/pvz-portable.nro",
-      "icon": "https://github.com/HayatoG.png?size=256"
+      "icon": "https://raw.githubusercontent.com/HayatoG/PvZ-Portable/HEAD/icon-switch.jpg"
     },
     {
       "name": "pvz2_nx",
@@ -3874,7 +3886,7 @@
       "asset": "pvz2_nx.nro",
       "target": "sdmc:/switch/pvz2_nx",
       "marker": "sdmc:/switch/pvz2_nx/pvz2_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/PVZ2_NX/HEAD/icon.jpg"
     },
     {
       "name": "pvz2rf_nx",
@@ -3887,7 +3899,7 @@
       "asset": "pvz2_rf_nx.nro",
       "target": "sdmc:/switch/pvz2_rf_nx",
       "marker": "sdmc:/switch/pvz2_rf_nx/pvz2_rf_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/PVZ2RF_NX/HEAD/icon.jpg"
     },
     {
       "name": "pvz_fusion_en_nx",
@@ -3914,7 +3926,8 @@
       "target": "sdmc:/switch/pvz_touch_nx",
       "stripPrefix": "pvz_touch_nx/",
       "marker": "sdmc:/switch/pvz_touch_nx/pvz_touch_nx.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/pvz_touch_nx/HEAD/icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/aks796/pvz_touch_nx/HEAD/logo.png"
     },
     {
       "name": "pvzdlc_nx",
@@ -3928,7 +3941,7 @@
       "target": "sdmc:/switch",
       "stripPrefix": "switch/",
       "marker": "sdmc:/switch/pvzdlc/pvzdlc.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/pvzdlc_nx/HEAD/recomp/nx/icon.jpg"
     },
     {
       "name": "quake2-nx-modern",
@@ -3941,7 +3954,7 @@
       "asset": "nxquake2_build.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/nxquake2/nxquake2.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Quake2-NX-Modern/HEAD/icon.jpg"
     },
     {
       "name": "quakespasm-nx-modern",
@@ -3954,7 +3967,7 @@
       "asset": "quakespasmnx_build.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/quakespasm/quakespasmnx.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Quakespasm-NX-Modern/HEAD/quakespasm/icon.jpg"
     },
     {
       "name": "ra2-engine-switch",
@@ -3967,7 +3980,7 @@
       "asset": "ra2engine-switch-v1.4.3.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/ra2engine/ra2engine.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/ra2-engine-switch/HEAD/switch/icon.jpg"
     },
     {
       "name": "racewave46-switch",
@@ -3993,7 +4006,7 @@
       "asset": "-switch-v1.2.9.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/rampagere/rampage.nro",
-      "icon": "https://github.com/jjmhalew.png?size=256"
+      "icon": "https://raw.githubusercontent.com/jjmhalew/RampageRE/HEAD/res/switch_icon.jpg"
     },
     {
       "name": "rayman_nx",
@@ -4006,7 +4019,7 @@
       "asset": "rayman_nx.nro",
       "target": "sdmc:/switch/rayman_nx",
       "marker": "sdmc:/switch/rayman_nx/rayman_nx.nro",
-      "icon": "https://github.com/iqbalriz.png?size=256"
+      "icon": "https://raw.githubusercontent.com/iqbalriz/rayman_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "realdrift_nx",
@@ -4033,7 +4046,7 @@
       "asset": ".zip",
       "target": "sdmc:/switch/reblue",
       "marker": "sdmc:/switch/reblue/reblue.nro",
-      "icon": "https://github.com/Ad0ky.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Ad0ky/reblue/HEAD/res/switch/icon.jpg"
     },
     {
       "name": "rechan-switch",
@@ -4046,7 +4059,7 @@
       "asset": "rechan-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/rechan/rechan.nro",
-      "icon": "https://github.com/CostelaCNX.png?size=256"
+      "icon": "https://raw.githubusercontent.com/CostelaCNX/ReChan-Switch/HEAD/switch/rechan/icon.jpg"
     },
     {
       "name": "redriver2-switch",
@@ -4059,7 +4072,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/redriver2/REDRIVER2.nro",
-      "icon": "https://github.com/jamyaro.png?size=256"
+      "icon": "https://raw.githubusercontent.com/jamyaro/REDRIVER2-switch/HEAD/switch/icon.jpg"
     },
     {
       "name": "reflex909-2ship2harkinian-switch",
@@ -4073,7 +4086,7 @@
       "target": "sdmc:/switch/2s2h",
       "stripPrefix": "2ship-switch/",
       "marker": "sdmc:/switch/2s2h/2ship.nro",
-      "icon": "https://github.com/reflex909.png?size=256"
+      "icon": "https://raw.githubusercontent.com/reflex909/2ship2harkinian-Switch/HEAD/mm/switch/2s2hIcon.png"
     },
     {
       "name": "rehatched-nx",
@@ -4087,7 +4100,8 @@
       "target": "sdmc:/",
       "stripPrefix": "rehatched_switch_release/",
       "marker": "sdmc:/switch/rehatched-nx/rehatched-nx.nro",
-      "icon": "https://github.com/slicey64.png?size=256"
+      "icon": "https://github.com/slicey64.png?size=256",
+      "banner_url": "https://raw.githubusercontent.com/slicey64/rehatched-nx/HEAD/sample/title.png"
     },
     {
       "name": "renut-nx",
@@ -4113,7 +4127,7 @@
       "asset": "recvx.nro",
       "target": "sdmc:/switch/recvx",
       "marker": "sdmc:/switch/recvx/recvx.nro",
-      "icon": "https://github.com/gerisson1996.png?size=256"
+      "icon": "https://raw.githubusercontent.com/gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT/HEAD/pc/switch/icon.jpg"
     },
     {
       "name": "revolt_nx",
@@ -4139,7 +4153,7 @@
       "asset": "Ristar_nx.nro",
       "target": "sdmc:/switch/Ristar_nx",
       "marker": "sdmc:/switch/Ristar_nx/Ristar_nx.nro",
-      "icon": "https://github.com/simplePsyduck.png?size=256"
+      "icon": "https://raw.githubusercontent.com/simplePsyduck/Ristar_nx/HEAD/switch/icon.jpg"
     },
     {
       "name": "rondo-nx",
@@ -4152,7 +4166,7 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/rondo-nx/rondo-nx.nro",
-      "icon": "https://github.com/FurryLilManChild.png?size=256"
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/rondo-nx/HEAD/platforms/switch/res/icon.jpg"
     },
     {
       "name": "rr6-nx",
@@ -4178,7 +4192,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/rs64recomp/rs64recomp.nro",
-      "icon": "https://github.com/FurryLilManChild.png?size=256"
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/rs64-nx/HEAD/switch/icon.jpg"
     },
     {
       "name": "rvgl-for-switch",
@@ -4191,7 +4205,8 @@
       "asset": ".zip",
       "target": "sdmc:/switch/rvgl",
       "marker": "sdmc:/switch/rvgl/rvgl.nro",
-      "icon": "https://github.com/BirdSentinel.png?size=256"
+      "icon": "https://github.com/BirdSentinel.png?size=256",
+      "banner_url": "https://raw.githubusercontent.com/BirdSentinel/rvgl-for-switch/HEAD/rvgl_switch.jpg"
     },
     {
       "name": "s4ep1-nx",
@@ -4217,7 +4232,7 @@
       "asset": "s4ep2_nx.nro",
       "target": "sdmc:/switch/s4ep2",
       "marker": "sdmc:/switch/s4ep2/s4ep2_nx.nro",
-      "icon": "https://github.com/boraeskicioglu.png?size=256",
+      "icon": "https://raw.githubusercontent.com/boraeskicioglu/s4ep2-nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/boraeskicioglu/s4ep2-nx/HEAD/extras/banner.png"
     },
     {
@@ -4283,7 +4298,7 @@
       "asset": "sc5p2.nro",
       "target": "sdmc:/switch/sc5p2-nx",
       "marker": "sdmc:/switch/sc5p2-nx/sc5p2.nro",
-      "icon": "https://github.com/BiroGrafx.png?size=256"
+      "icon": "https://raw.githubusercontent.com/BiroGrafx/sc5p2-nx/HEAD/app_sc5p2/icon.jpg"
     },
     {
       "name": "scudrace-nx",
@@ -4296,7 +4311,7 @@
       "asset": "scudrace-nx.nro",
       "target": "sdmc:/switch/scudrace-nx",
       "marker": "sdmc:/switch/scudrace-nx/scudrace-nx.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/scudrace-nx/HEAD/app/icon.jpg"
     },
     {
       "name": "sd2-nx",
@@ -4309,7 +4324,7 @@
       "asset": ".zip",
       "target": "sdmc:/switch/sd2_nx",
       "marker": "sdmc:/switch/sd2_nx/sd2_nx.nro",
-      "icon": "https://github.com/LaLemniscata.png?size=256"
+      "icon": "https://raw.githubusercontent.com/LaLemniscata/sd2-nx/HEAD/icon.jpg"
     },
     {
       "name": "sega-vr-disasm",
@@ -4322,7 +4337,7 @@
       "asset": "VirtuaRacingDeluxe-v1.0.0-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/virtuaracing32x/VirtuaRacingDeluxe.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/sega-vr-disasm/HEAD/platforms/switch/icon.png"
     },
     {
       "name": "segasonic-nx",
@@ -4335,7 +4350,7 @@
       "asset": "sonic.nro",
       "target": "sdmc:/switch/sonic",
       "marker": "sdmc:/switch/sonic/sonic.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/SegaSonic-NX/HEAD/platform/switch/icon.jpg"
     },
     {
       "name": "sfa-nx",
@@ -4413,7 +4428,7 @@
       "asset": "shank1.nro",
       "target": "sdmc:/switch/shank1-nx",
       "marker": "sdmc:/switch/shank1-nx/shank1.nro",
-      "icon": "https://github.com/zhtipu.png?size=256"
+      "icon": "https://raw.githubusercontent.com/zhtipu/shank1-nx/HEAD/port/assets/icon.jpg"
     },
     {
       "name": "shank2-nx",
@@ -4426,7 +4441,7 @@
       "asset": "shank2.nro",
       "target": "sdmc:/switch/shank2-nx",
       "marker": "sdmc:/switch/shank2-nx/shank2.nro",
-      "icon": "https://github.com/zhtipu.png?size=256"
+      "icon": "https://raw.githubusercontent.com/zhtipu/shank2-nx/HEAD/port/assets/icon.jpg"
     },
     {
       "name": "shaolinmonks-nx",
@@ -4439,7 +4454,7 @@
       "asset": "shaolinmonks.nro",
       "target": "sdmc:/switch/shaolinmonks",
       "marker": "sdmc:/switch/shaolinmonks/shaolinmonks.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/ShaolinMonks-NX/HEAD/res/icon.jpg"
     },
     {
       "name": "sheepdogwolf-nx",
@@ -4452,7 +4467,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/sheepdogwolf/sheepdogwolf.nro",
-      "icon": "https://github.com/adumah.png?size=256",
+      "icon": "https://raw.githubusercontent.com/adumah/SheepDogWolf-NX/HEAD/res/switch/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/adumah/SheepDogWolf-NX/HEAD/res/banner.png"
     },
     {
@@ -4466,7 +4481,7 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/sheroes/sheroes.nro",
-      "icon": "https://github.com/FurryLilManChild.png?size=256"
+      "icon": "https://raw.githubusercontent.com/FurryLilManChild/sheroes-nx/HEAD/switch/icon.jpg"
     },
     {
       "name": "shh-nx-port",
@@ -4492,7 +4507,7 @@
       "asset": "soh-nx.zip",
       "target": "sdmc:/switch/soh",
       "marker": "sdmc:/switch/soh/soh.nro",
-      "icon": "https://github.com/timschneeb.png?size=256"
+      "icon": "https://raw.githubusercontent.com/timschneeb/Shipwright-Switch/HEAD/soh/icon.jpg"
     },
     {
       "name": "silent-hill-decomp-nx",
@@ -4519,7 +4534,7 @@
       "target": "sdmc:/switch",
       "stripPrefix": "*/switch/",
       "marker": "sdmc:/switch/shd-nx/shd.nro",
-      "icon": "https://github.com/fungalspores.png?size=256"
+      "icon": "https://raw.githubusercontent.com/fungalspores/silent-hill-downpour-switch/HEAD/rex-start/icon.jpg"
     },
     {
       "name": "silent-hill-hd-collection-nx",
@@ -4545,7 +4560,7 @@
       "asset": "Simpsons-NX-Modern-v1.2.0.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/simpsons-arcade/simpsons.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Simpsons-NX-Modern/HEAD/switch-package/switch/simpsons-arcade/simpsons-icon.jpg"
     },
     {
       "name": "simpsons-port",
@@ -4559,7 +4574,7 @@
       "target": "sdmc:/",
       "stripPrefix": "simpsons-switch/sd/",
       "marker": "sdmc:/switch/simpsons-arcade/simpsons.nro",
-      "icon": "https://github.com/cheviman.png?size=256"
+      "icon": "https://raw.githubusercontent.com/cheviman/simpsons-port/HEAD/ports/switch/icon.jpg"
     },
     {
       "name": "sims3-nx",
@@ -4572,7 +4587,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/Sims3/sims3.nro",
-      "icon": "https://github.com/Zumoly.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Zumoly/sims3-nx/HEAD/app/icon.jpg"
     },
     {
       "name": "skate3rust",
@@ -4585,7 +4600,7 @@
       "asset": "skate3rust.nro",
       "target": "sdmc:/switch/skate3rust",
       "marker": "sdmc:/switch/skate3rust/skate3rust.nro",
-      "icon": "https://github.com/JohnUzoka.png?size=256"
+      "icon": "https://raw.githubusercontent.com/JohnUzoka/skate-3-rust-engine-nx/HEAD/docs/images/skating-crab-switch.jpg"
     },
     {
       "name": "slither_nx",
@@ -4598,7 +4613,7 @@
       "asset": "slither_nx.nro",
       "target": "sdmc:/switch/slither_nx",
       "marker": "sdmc:/switch/slither_nx/slither_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/slither_nx/HEAD/icon.jpg"
     },
     {
       "name": "sm127_nx",
@@ -4612,7 +4627,7 @@
       "target": "sdmc:/switch/sm127",
       "stripPrefix": "sm127_nx/",
       "marker": "sdmc:/switch/sm127/sm127_nx.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/sm127_nx/HEAD/icon.jpg"
     },
     {
       "name": "sm63redux_nx",
@@ -4626,7 +4641,7 @@
       "target": "sdmc:/switch/sm63redux_nx",
       "stripPrefix": "sm63redux_nx/",
       "marker": "sdmc:/switch/sm63redux_nx/sm63redux_nx.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/sm63redux_nx/HEAD/icon.jpg"
     },
     {
       "name": "smashhit_nx",
@@ -4639,7 +4654,7 @@
       "asset": "smashhit_nx.nro",
       "target": "sdmc:/switch/smashhit_nx",
       "marker": "sdmc:/switch/smashhit_nx/smashhit_nx.nro",
-      "icon": "https://github.com/hazevauks.png?size=256"
+      "icon": "https://raw.githubusercontent.com/hazevauks/smashhit_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "smk2_nx",
@@ -4665,7 +4680,8 @@
       "asset": "snowboardkids2-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/snowboardkids2-recompiled/snowboardkids2-recompiled.nro",
-      "icon": "https://github.com/D35P4C1T0.png?size=256"
+      "icon": "https://raw.githubusercontent.com/D35P4C1T0/snowboardkids2-recomp-switch/HEAD/icons/switch.jpg",
+      "banner_url": "https://raw.githubusercontent.com/D35P4C1T0/snowboardkids2-recomp-switch/HEAD/assets/logo.png"
     },
     {
       "name": "sonadvance-nx",
@@ -4691,7 +4707,7 @@
       "asset": "sonicr.nro",
       "target": "sdmc:/switch/sonicr",
       "marker": "sdmc:/switch/sonicr/sonicr.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Sonic-R-NX-Modern/HEAD/source/switch/icon.jpg"
     },
     {
       "name": "sonic_allstars_nx",
@@ -4705,7 +4721,7 @@
       "target": "sdmc:/switch/sonic_allstars_nx",
       "stripPrefix": "sonic_allstars_nx/",
       "marker": "sdmc:/switch/sonic_allstars_nx/sonic_allstars_nx.nro",
-      "icon": "https://github.com/aks796.png?size=256"
+      "icon": "https://raw.githubusercontent.com/aks796/sonic_allstars_nx/HEAD/icon.jpg"
     },
     {
       "name": "sonic_r_nx",
@@ -4718,7 +4734,7 @@
       "asset": "sonicr.nro",
       "target": "sdmc:/switch/sonic-r",
       "marker": "sdmc:/switch/sonic-r/sonicr.nro",
-      "icon": "https://github.com/boraeskicioglu.png?size=256"
+      "icon": "https://raw.githubusercontent.com/boraeskicioglu/sonic_r_nx/HEAD/source/sdl/icon.jpg"
     },
     {
       "name": "sonic_runners_adventure_nx",
@@ -4731,7 +4747,7 @@
       "asset": "sonic_runners_nx.nro",
       "target": "sdmc:/switch/sonic_runners_nx",
       "marker": "sdmc:/switch/sonic_runners_nx/sonic_runners_nx.nro",
-      "icon": "https://github.com/boraeskicioglu.png?size=256"
+      "icon": "https://raw.githubusercontent.com/boraeskicioglu/sonic_runners_adventure_nx/HEAD/icon.jpg"
     },
     {
       "name": "sonic_the_fighters_nx",
@@ -4744,7 +4760,7 @@
       "asset": "sonic_fighters_nx.nro",
       "target": "sdmc:/switch/sonic_fighters_nx",
       "marker": "sdmc:/switch/sonic_fighters_nx/sonic_fighters_nx.nro",
-      "icon": "https://github.com/boraeskicioglu.png?size=256"
+      "icon": "https://raw.githubusercontent.com/boraeskicioglu/sonic_the_fighters_nx/HEAD/icon.jpg"
     },
     {
       "name": "sonicadventurere-nx",
@@ -4835,7 +4851,7 @@
       "asset": "sorx.nro",
       "target": "sdmc:/switch/sorx_nx",
       "marker": "sdmc:/switch/sorx_nx/sorx.nro",
-      "icon": "https://github.com/delsonazevedo.png?size=256"
+      "icon": "https://raw.githubusercontent.com/delsonazevedo/sorx_nx/HEAD/icon.jpg"
     },
     {
       "name": "sotn_nx",
@@ -4848,7 +4864,7 @@
       "asset": "sotn.nro",
       "target": "sdmc:/switch/sotn",
       "marker": "sdmc:/switch/sotn/sotn.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/sotn_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/sotn_nx/HEAD/extras/banner.png"
     },
     {
@@ -4862,7 +4878,7 @@
       "asset": "soulcalibur2.nro",
       "target": "sdmc:/switch/soulcalibur2",
       "marker": "sdmc:/switch/soulcalibur2/soulcalibur2.nro",
-      "icon": "https://github.com/markaurel13.png?size=256"
+      "icon": "https://raw.githubusercontent.com/markaurel13/soulcalibur2-nx/HEAD/switch/assets/icon.jpg"
     },
     {
       "name": "spacecadetpinball-nx",
@@ -4968,7 +4984,8 @@
       "target": "sdmc:/switch",
       "stripPrefix": "dist/StarFoxEnhanced-switch/switch/",
       "marker": "sdmc:/switch/StarFoxEnhanced/StarFoxEnhanced.nro",
-      "icon": "https://github.com/kandowontu2.png?size=256"
+      "icon": "https://github.com/kandowontu2.png?size=256",
+      "banner_url": "https://raw.githubusercontent.com/kandowontu2/starfox-enhanced/HEAD/platform/ps5/sce_sys/captures/title_screen_f000108.png"
     },
     {
       "name": "stevenrpg_nx",
@@ -4981,7 +4998,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/stevenrpg_nx/stevenrpg_nx.nro",
-      "icon": "https://github.com/iqbalriz.png?size=256"
+      "icon": "https://raw.githubusercontent.com/iqbalriz/stevenrpg_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "stonestory_nx",
@@ -4994,7 +5011,7 @@
       "asset": "stonestory_nx.nro",
       "target": "sdmc:/switch/stonestory_nx",
       "marker": "sdmc:/switch/stonestory_nx/stonestory_nx.nro",
-      "icon": "https://github.com/xflipperkast.png?size=256"
+      "icon": "https://raw.githubusercontent.com/xflipperkast/stonestory_nx/HEAD/icon.jpg"
     },
     {
       "name": "street2-nx",
@@ -5046,7 +5063,7 @@
       "asset": "stt16bit_nx.zip",
       "target": "sdmc:/switch/stt16bit_nx",
       "marker": "sdmc:/switch/stt16bit_nx/stt16bit_nx.nro",
-      "icon": "https://github.com/boraeskicioglu.png?size=256",
+      "icon": "https://raw.githubusercontent.com/boraeskicioglu/stt16bit_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/boraeskicioglu/stt16bit_nx/HEAD/extras/banner.png"
     },
     {
@@ -5073,7 +5090,7 @@
       "asset": "subwaysurfers_nx.nro",
       "target": "sdmc:/switch/subwaysurfers_nx",
       "marker": "sdmc:/switch/subwaysurfers_nx/subwaysurfers_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256",
+      "icon": "https://raw.githubusercontent.com/NaGaa95/subwaysurfers_nx/HEAD/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/NaGaa95/subwaysurfers_nx/HEAD/extras/banner.png"
     },
     {
@@ -5087,7 +5104,7 @@
       "asset": "smbr.nro",
       "target": "sdmc:/switch/smbr_nx",
       "marker": "sdmc:/switch/smbr_nx/smbr.nro",
-      "icon": "https://github.com/delsonazevedo.png?size=256"
+      "icon": "https://raw.githubusercontent.com/delsonazevedo/Super-Mario-Bros.-Remastered-Switch/HEAD/icon.jpg"
     },
     {
       "name": "super-mario-world-remastered-plus-switch",
@@ -5100,7 +5117,7 @@
       "asset": "smwr.nro",
       "target": "sdmc:/switch/smwr_nx",
       "marker": "sdmc:/switch/smwr_nx/smwr.nro",
-      "icon": "https://github.com/delsonazevedo.png?size=256"
+      "icon": "https://raw.githubusercontent.com/delsonazevedo/Super-Mario-World-Remastered-Plus-Switch/HEAD/icon.jpg"
     },
     {
       "name": "supermarioallstars-nx",
@@ -5113,7 +5130,7 @@
       "asset": "SuperMarioAllStars.nro",
       "target": "sdmc:/switch/SuperMarioAllStars-NX",
       "marker": "sdmc:/switch/SuperMarioAllStars-NX/SuperMarioAllStars.nro",
-      "icon": "https://github.com/simplePsyduck.png?size=256"
+      "icon": "https://raw.githubusercontent.com/simplePsyduck/SuperMarioAllStars-NX/HEAD/switch/icon.jpg"
     },
     {
       "name": "supermariowar-nx",
@@ -5126,7 +5143,8 @@
       "asset": "smw.nro",
       "target": "sdmc:/switch/supermariowar",
       "marker": "sdmc:/switch/supermariowar/smw.nro",
-      "icon": "https://github.com/brendongl.png?size=256"
+      "icon": "https://raw.githubusercontent.com/brendongl/supermariowar-nx/HEAD/platform/switch/icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/brendongl/supermariowar-nx/HEAD/docs/switch/screenshot-ice-shelf.jpg"
     },
     {
       "name": "swi-nx",
@@ -5139,7 +5157,7 @@
       "asset": "stickwithit_nx.nro",
       "target": "sdmc:/switch/stickwithit",
       "marker": "sdmc:/switch/stickwithit/stickwithit_nx.nro",
-      "icon": "https://github.com/souldbminerr.png?size=256"
+      "icon": "https://raw.githubusercontent.com/souldbminerr/swi-nx/HEAD/icon.jpg"
     },
     {
       "name": "switchwaker",
@@ -5178,7 +5196,7 @@
       "asset": "tasm2_nx.nro",
       "target": "sdmc:/switch/tasm2_nx",
       "marker": "sdmc:/switch/tasm2_nx/tasm2_nx.nro",
-      "icon": "https://github.com/boraeskicioglu.png?size=256"
+      "icon": "https://raw.githubusercontent.com/boraeskicioglu/tasm2_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "tdkr_nx",
@@ -5205,7 +5223,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/teenyfigure_nx/teenyfigure_nx.nro",
-      "icon": "https://github.com/iqbalriz.png?size=256"
+      "icon": "https://raw.githubusercontent.com/iqbalriz/teenyfigure_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "teenytitans_nx",
@@ -5218,7 +5236,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/teenytitans_nx/teenytitans_nx.nro",
-      "icon": "https://github.com/iqbalriz.png?size=256"
+      "icon": "https://raw.githubusercontent.com/iqbalriz/teenytitans_nx/HEAD/launcher/icon.jpg"
     },
     {
       "name": "tekken3-nx",
@@ -5231,7 +5249,7 @@
       "asset": "tekken3_nx.nro",
       "target": "sdmc:/switch/tekken3",
       "marker": "sdmc:/switch/tekken3/tekken3_nx.nro",
-      "icon": "https://github.com/markaurel13.png?size=256",
+      "icon": "https://raw.githubusercontent.com/markaurel13/tekken3-nx/HEAD/assets/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/markaurel13/tekken3-nx/HEAD/installer/assets/hero_banner.jpg"
     },
     {
@@ -5245,7 +5263,7 @@
       "asset": "tf2_nx.nro",
       "target": "sdmc:/switch/tf2_nx",
       "marker": "sdmc:/switch/tf2_nx/tf2_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/tf2_nx/HEAD/icon.jpg"
     },
     {
       "name": "th06-switch",
@@ -5258,7 +5276,7 @@
       "asset": "touhou6.nro",
       "target": "sdmc:/switch/touhou/touhou6",
       "marker": "sdmc:/switch/touhou/touhou6/touhou6.nro",
-      "icon": "https://github.com/saekaze.png?size=256"
+      "icon": "https://raw.githubusercontent.com/saekaze/th06-switch/HEAD/icon.jpg"
     },
     {
       "name": "th07-switch",
@@ -5271,7 +5289,7 @@
       "asset": "touhou7.nro",
       "target": "sdmc:/switch/touhou/touhou7",
       "marker": "sdmc:/switch/touhou/touhou7/touhou7.nro",
-      "icon": "https://github.com/saekaze.png?size=256"
+      "icon": "https://raw.githubusercontent.com/saekaze/th07-switch/HEAD/platform/switch/icon.jpg"
     },
     {
       "name": "th075-switch",
@@ -5284,7 +5302,7 @@
       "asset": "touhou075.nro",
       "target": "sdmc:/switch/touhou/touhou075",
       "marker": "sdmc:/switch/touhou/touhou075/touhou075.nro",
-      "icon": "https://github.com/saekaze.png?size=256"
+      "icon": "https://raw.githubusercontent.com/saekaze/th075-switch/HEAD/platform/switch/icon.jpg"
     },
     {
       "name": "th08-switch",
@@ -5297,7 +5315,7 @@
       "asset": "touhou8.nro",
       "target": "sdmc:/switch/touhou/touhou8",
       "marker": "sdmc:/switch/touhou/touhou8/touhou8.nro",
-      "icon": "https://github.com/saekaze.png?size=256"
+      "icon": "https://raw.githubusercontent.com/saekaze/th08-switch/HEAD/platform/switch/icon.jpg"
     },
     {
       "name": "th09-switch",
@@ -5310,7 +5328,7 @@
       "asset": "touhou9.nro",
       "target": "sdmc:/switch/touhou/touhou9",
       "marker": "sdmc:/switch/touhou/touhou9/touhou9.nro",
-      "icon": "https://github.com/saekaze.png?size=256"
+      "icon": "https://raw.githubusercontent.com/saekaze/th09-switch/HEAD/platform/switch/icon.jpg"
     },
     {
       "name": "th10-switch",
@@ -5375,7 +5393,7 @@
       "asset": "Zelda3-ALEKS-NX.nro",
       "target": "sdmc:/switch/Zelda3",
       "marker": "sdmc:/switch/Zelda3/Zelda3-ALEKS-NX.nro",
-      "icon": "https://github.com/Alexgg1014.png?size=256",
+      "icon": "https://raw.githubusercontent.com/Alexgg1014/The-Legend-of-Zelda-A-Link-To-The-Past-Alek-s-Ultimate-NX-Edition/HEAD/src/platform/switch/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/Alexgg1014/The-Legend-of-Zelda-A-Link-To-The-Past-Alek-s-Ultimate-NX-Edition/HEAD/docs/screenshots/hero-widescreen.jpg"
     },
     {
@@ -5389,7 +5407,7 @@
       "asset": "ProjectZ.Switch.nro",
       "target": "sdmc:/switch/zelda-ladxhd",
       "marker": "sdmc:/switch/zelda-ladxhd/ProjectZ.Switch.nro",
-      "icon": "https://github.com/Alexgg1014.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Alexgg1014/The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition/HEAD/source/ProjectZ.Switch/Icon.jpg"
     },
     {
       "name": "the-legend-of-zelda-the-minish-cap-alek-s-ultimate-nx-edition",
@@ -5417,7 +5435,7 @@
       "target": "sdmc:/switch",
       "stripPrefix": "switch/",
       "marker": "sdmc:/switch/dusklight-aleks/dusklight.nro",
-      "icon": "https://github.com/Alexgg1014.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition/HEAD/platforms/switch/icon.jpg"
     },
     {
       "name": "the-oracles-project-nx",
@@ -5430,7 +5448,7 @@
       "asset": "the-oracles-project-nx.nro",
       "target": "sdmc:/switch/the-oracles-project-nx",
       "marker": "sdmc:/switch/the-oracles-project-nx/the-oracles-project-nx.nro",
-      "icon": "https://github.com/toniisound.png?size=256",
+      "icon": "https://raw.githubusercontent.com/toniisound/The-Oracles-Project-NX/HEAD/launcher/switch/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/toniisound/The-Oracles-Project-NX/HEAD/docs/assets/banner.png"
     },
     {
@@ -5444,7 +5462,7 @@
       "asset": "the_simpsons_game.nro",
       "target": "sdmc:/switch/the_simpsons_game",
       "marker": "sdmc:/switch/the_simpsons_game/the_simpsons_game.nro",
-      "icon": "https://github.com/R-drg.png?size=256"
+      "icon": "https://raw.githubusercontent.com/R-drg/the-simpsons-game-nx/HEAD/src/game/switch/icon.jpg"
     },
     {
       "name": "the-simpsons-hit-and-run",
@@ -5496,7 +5514,7 @@
       "asset": "titansouls_nx.nro",
       "target": "sdmc:/switch/titansouls_nx",
       "marker": "sdmc:/switch/titansouls_nx/titansouls_nx.nro",
-      "icon": "https://github.com/siiiimooooon.png?size=256"
+      "icon": "https://raw.githubusercontent.com/siiiimooooon/TitanSouls-nx/HEAD/port/launcher/icon.jpg"
     },
     {
       "name": "tmnt-port",
@@ -5523,7 +5541,7 @@
       "asset": ".zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/torchlight/torchlight.nro",
-      "icon": "https://github.com/liartes.png?size=256"
+      "icon": "https://raw.githubusercontent.com/liartes/torchlight-nx/HEAD/nro-icon.png"
     },
     {
       "name": "torchlight-rekindled",
@@ -5536,7 +5554,8 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/torchlight/torchlight.nro",
-      "icon": "https://github.com/GreenSwampDweller.png?size=256"
+      "icon": "https://raw.githubusercontent.com/GreenSwampDweller/torchlight-rekindled/HEAD/src/logo_icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/GreenSwampDweller/torchlight-rekindled/HEAD/switch.jpg"
     },
     {
       "name": "totalpartykill_nx",
@@ -5562,7 +5581,8 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/oot3dre/oot3d_native_game.nro",
-      "icon": "https://raw.githubusercontent.com/JohnUzoka/TriAevum-Switch/HEAD/res/switch/icon.jpg"
+      "icon": "https://raw.githubusercontent.com/JohnUzoka/TriAevum-Switch/HEAD/res/switch/icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/JohnUzoka/TriAevum-Switch/HEAD/docs/images/alpha2-title.png"
     },
     {
       "name": "tte_nx",
@@ -5589,7 +5609,7 @@
       "target": "sdmc:/switch",
       "stripPrefix": "switch/",
       "marker": "sdmc:/switch/tw2de_nx/tw2de_nx_o3_lto.nro",
-      "icon": "https://github.com/recomp-nx.png?size=256"
+      "icon": "https://raw.githubusercontent.com/recomp-nx/tw2de_nx/HEAD/app/icon/icon.png"
     },
     {
       "name": "unleashedrecomp-nx",
@@ -5615,7 +5635,7 @@
       "asset": "usf4.nro",
       "target": "sdmc:/switch/usf4-nx",
       "marker": "sdmc:/switch/usf4-nx/usf4.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/usf4-nx/HEAD/app/icon.jpg"
     },
     {
       "name": "usm_switch",
@@ -5628,7 +5648,7 @@
       "asset": "usm_switch.nro",
       "target": "sdmc:/switch/usm",
       "marker": "sdmc:/switch/usm/usm_switch.nro",
-      "icon": "https://github.com/the-deshpande.png?size=256",
+      "icon": "https://raw.githubusercontent.com/the-deshpande/usm_switch/HEAD/switch/icon.jpg",
       "banner_url": "https://raw.githubusercontent.com/the-deshpande/usm_switch/HEAD/site/img/banner.jpg"
     },
     {
@@ -5695,7 +5715,7 @@
       "asset": "vln_nx.nro",
       "target": "sdmc:/switch/vln_nx",
       "marker": "sdmc:/switch/vln_nx/vln_nx.nro",
-      "icon": "https://github.com/NaGaa95.png?size=256"
+      "icon": "https://raw.githubusercontent.com/NaGaa95/vln_nx/HEAD/icon.jpg"
     },
     {
       "name": "vovochka",
@@ -5721,7 +5741,7 @@
       "asset": "vpl.nro",
       "target": "sdmc:/switch/vpl",
       "marker": "sdmc:/switch/vpl/vpl.nro",
-      "icon": "https://github.com/delsonazevedo.png?size=256"
+      "icon": "https://raw.githubusercontent.com/delsonazevedo/vpl_nx/HEAD/icon.jpg"
     },
     {
       "name": "war1gus-nx-modern",
@@ -5734,7 +5754,7 @@
       "asset": "war1gus.nro",
       "target": "sdmc:/switch/war1gus",
       "marker": "sdmc:/switch/war1gus/war1gus.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/War1gus-NX-Modern/HEAD/switch_icon.png"
     },
     {
       "name": "wargus-nx-modern",
@@ -5747,7 +5767,7 @@
       "asset": "wargus.nro",
       "target": "sdmc:/switch/wargus",
       "marker": "sdmc:/switch/wargus/wargus.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Wargus-NX-Modern/HEAD/switch_icon.png"
     },
     {
       "name": "watchdogs-nx",
@@ -5786,7 +5806,7 @@
       "asset": "wolf4sdl_switch_release.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/wolf4sdl/Wolf4SDL.nro",
-      "icon": "https://github.com/Thorhax.png?size=256"
+      "icon": "https://raw.githubusercontent.com/Thorhax/Wolf4SDL-NX-Modern/HEAD/icon.jpg"
     },
     {
       "name": "woodyre",
@@ -5799,7 +5819,7 @@
       "asset": "-switch.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/woodyre/woodyre.nro",
-      "icon": "https://github.com/jjmhalew.png?size=256"
+      "icon": "https://raw.githubusercontent.com/jjmhalew/WoodyRE/HEAD/res/switch_icon.jpg"
     },
     {
       "name": "xmow-nx",
@@ -5812,7 +5832,8 @@
       "asset": "xmow-nx-v1.1.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/XMOW/XMOW.nro",
-      "icon": "https://github.com/ramonDias07.png?size=256"
+      "icon": "https://github.com/ramonDias07.png?size=256",
+      "banner_url": "https://raw.githubusercontent.com/ramonDias07/XMOW-nx/HEAD/docs/screenshots/titulo-0.1.27.jpg"
     },
     {
       "name": "ys1x_nx",
@@ -5825,7 +5846,7 @@
       "asset": "ys1x_nx.nro",
       "target": "sdmc:/switch/ys1x",
       "marker": "sdmc:/switch/ys1x/ys1x_nx.nro",
-      "icon": "https://github.com/DI4VOLO-dev.png?size=256"
+      "icon": "https://raw.githubusercontent.com/DI4VOLO-dev/ys1x_nx/HEAD/ys1x_nx/icon.jpg"
     },
     {
       "name": "yttd-nx",
@@ -5851,7 +5872,7 @@
       "asset": "zelda-ladxhd.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/zelda-ladxhd/ProjectZ.Switch.nro",
-      "icon": "https://github.com/delsonazevedo.png?size=256"
+      "icon": "https://raw.githubusercontent.com/delsonazevedo/Zelda-LA-DX-HD-Updated/HEAD/icon/linux/Icon.png"
     },
     {
       "name": "zeldaolb-new-engine",
