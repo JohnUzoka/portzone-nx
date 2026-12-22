@@ -1448,6 +1448,7 @@
       "title": "FarCry 4",
       "author": "Steammaker212",
       "description": "FarCry 4, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.",
+      "banner": "https://raw.githubusercontent.com/Steammaker212/FC4-NX/HEAD/docs/art/shot-village.jpg",
       "platform": {
         "original": "Xbox 360"
       }
