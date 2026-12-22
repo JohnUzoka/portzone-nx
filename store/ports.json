@@ -1879,6 +1879,16 @@
       }
     },
     {
+      "id": "gtav-nx",
+      "url": "https://github.com/LoLrD/gtav-nx",
+      "title": "Grand Theft Auto V",
+      "author": "LoLrD",
+      "description": "Grand Theft Auto V, the Xbox 360 version, statically recompiled to run natively on Switch. Not finished: it holds 30 FPS in calm scenes and can crash. Needs your own Xbox 360 install and play discs and Title Update 27, built into the port on a PC.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "guardian-heroes-recomp-public",
       "url": "https://github.com/rashevskyv/guardian-heroes-recomp-public",
       "title": "Guardian Heroes",
