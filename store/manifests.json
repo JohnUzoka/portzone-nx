@@ -1743,6 +1743,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/icon.png",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -14588,6 +14589,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "resources/logo/icon_x1024.png",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -14669,6 +14671,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Starbound on OpenStarbound Mobile, the OpenStarbound engine with its own launcher, controller support and inventory and action wheels; multiplayer and small mods work. Needs packed.pak from your own Starbound PC install.",
+        "icon": "source/client/ios/Assets.xcassets/AppIcon.appiconset/Icon-Light-1024.png",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -16243,6 +16246,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Sega Rally Championship (1995 arcade), built from MAME's sources, in full 16:9 with mods, replays, a best-lap ghost and a Discord leaderboard. Needs your own arcade files made for MAME 0.289.",
+        "icon": "assets/port0r-rally-vr-icon.png",
         "platform": {
           "original": "Arcade",
           "runs_on": [
@@ -21074,6 +21078,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Star Fox (SNES) as a native C++/SDL3 port of UltraStarFox, with the original game and Star Fox EX, high frame rates, widescreen and optional visual effects. Needs your own Star Fox or Starwing ROM, converted on a PC.",
+        "icon": "platform/ps5/sce_sys/icon0.png",
         "banner": "platform/ps5/sce_sys/captures/title_screen_f000108.png",
         "platform": {
           "original": "SNES",
@@ -25213,7 +25218,6 @@
     "aodx-recomp": "https://cdn2.steamgriddb.com/icon/bb9866cabf57950faff6a0f8c26c9e0c.png",
     "asura-nx": "https://cdn2.steamgriddb.com/icon/d1247a8f91c70206c37031f7f979d8a8.png",
     "avp-gold-nx-modern": "https://cdn2.steamgriddb.com/icon/cf13d0708d43d18fdba8f98bfc6ab42b.png",
-    "battleshipnx": "https://cdn2.steamgriddb.com/icon/9b698eb3105bd82528f23d0c92dedfc0.png",
     "bo2-requiem-nx": "https://cdn2.steamgriddb.com/icon/2865b46663e6d9a9170acda5132157d0.png",
     "bs_joyride_nx": "https://cdn2.steamgriddb.com/icon/887d5ebd12e5986bba47c292fdbc4da3.png",
     "budokai3-nx": "https://cdn2.steamgriddb.com/icon/4a11038add672bf5edd3c9e50057ad9e.png",
@@ -25282,10 +25286,8 @@
     "openmohaa_nx": "https://cdn2.steamgriddb.com/icon/4ff13f308d4d08fd629e43249fcf45ef.png",
     "openmw": "https://cdn2.steamgriddb.com/icon/4a3fd911279cd8bc597fa13222ef83be.png",
     "openmw-nx": "https://cdn2.steamgriddb.com/icon/4a3fd911279cd8bc597fa13222ef83be.png",
-    "openrct2-switch": "https://cdn2.steamgriddb.com/icon/8399d4c401449d90d696f9be3cbdda2c.png",
     "opentrickynx": "https://cdn2.steamgriddb.com/icon/2be8328f41144106f7144802f2367487.png",
     "operation-darkness-nx": "https://cdn2.steamgriddb.com/icon/34164328c04dabc126f4fe82bbb2d5e6.png",
-    "osbm": "https://cdn2.steamgriddb.com/grid/d778132dac0481009b6e952e81d16be8.png",
     "osmos_nx": "https://cdn2.steamgriddb.com/icon/bab04bacca859af6549e224654b1363d.png",
     "ounce-dash": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
     "perfect_dark-switch2": "https://cdn2.steamgriddb.com/icon/e1053e26abd1df9918c6d29040fa6e60.png",
@@ -25315,7 +25317,6 @@
     "spacehulk-nx": "https://cdn2.steamgriddb.com/icon/96bea0e5355eadb91d7fb6f11f60fb85.png",
     "spm-nx": "https://cdn2.steamgriddb.com/icon/84e2d85ac232c681a641da1ec663888c.png",
     "starcraft64-nx": "https://cdn2.steamgriddb.com/grid/fee79fbfc607384445488460f044cca6.jpg",
-    "starfox-enhanced": "https://cdn2.steamgriddb.com/icon/6c19e0a6da12dc02239312f151072ddd.png",
     "street-nx": "https://cdn2.steamgriddb.com/icon/df377690b48e84274927475ca824125a.png",
     "street2-nx": "https://cdn2.steamgriddb.com/icon/c8c8a8553190135d484c12e7af6e3594.png",
     "switchwakerhd": "https://cdn2.steamgriddb.com/icon/633d3e4465305c51928ead14a4c1ece9.png",
