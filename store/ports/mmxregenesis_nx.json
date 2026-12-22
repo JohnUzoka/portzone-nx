@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Mega Man X Regenesis, the free Godot fan game's Android version (1.01.0) run on Switch through a wrapper that loads the game's own engine. Needs the game's Android APK, version 1.01.0.",
+  "icon": "icon.jpg",
   "banner": "extras/banner.png",
   "platform": {
     "original": "Mobile",

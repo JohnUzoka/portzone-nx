@@ -2,6 +2,8 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "OutRun on Cannonball, djyt's enhanced engine for Sega's arcade racer, at 60 FPS with widescreen. Needs your own OutRun Revision B arcade ROMs, extracted.",
+  "icon": "switchdata/icon0.jpg",
+  "banner": "screenshots/Cannonball_vita_1.jpg",
   "platform": {
     "original": "Arcade",
     "runs_on": [

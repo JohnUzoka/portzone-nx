@@ -6,6 +6,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "0ad-src/build/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -31,6 +32,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "mm/switch/2s2hIcon.png",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -56,6 +58,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "mm/switch/2s2hIcon.png",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -108,6 +111,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -135,6 +139,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -267,6 +272,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -593,6 +599,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -652,6 +659,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "GameCube",
           "runs_on": [
@@ -681,6 +689,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -710,6 +719,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -739,6 +749,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -852,6 +863,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -881,6 +893,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -911,6 +924,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -965,6 +979,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "packaging/macos/icon-1024.png",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -1234,6 +1249,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "res/icon_256.jpg",
         "platform": {
           "original": "SNES",
           "runs_on": [
@@ -1671,6 +1687,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "src/game/switch/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -1700,6 +1717,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/icon.png",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -1838,6 +1856,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -2057,6 +2076,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icons/nx-icon.jpg",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -2087,6 +2107,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "docs/images/icon.png",
         "banner": "docs/images/banner.png",
         "platform": {
           "original": "Xbox 360",
@@ -2522,6 +2543,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "BombSquad Explodinary (Rebombed) by the Square Hair Team, its ARM64 Android build run natively through a wrapper. Needs the Android build from the team's Game Jolt page.",
+        "icon": "resources/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -2956,6 +2978,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -2985,6 +3008,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "Genesis",
           "runs_on": [
@@ -3015,6 +3039,8 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "OutRun on Cannonball, djyt's enhanced engine for Sega's arcade racer, at 60 FPS with widescreen. Needs your own OutRun Revision B arcade ROMs, extracted.",
+        "icon": "switchdata/icon0.jpg",
+        "banner": "screenshots/Cannonball_vita_1.jpg",
         "platform": {
           "original": "Arcade",
           "runs_on": [
@@ -3260,6 +3286,8 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Knuckles' Chaotix, the 32X game statically recompiled into native code from YuutaTsubasa's Chaotix Recompiled, with true widescreen in levels. Needs your own ROM of Knuckles' Chaotix (Japan, USA).",
+        "icon": "platforms/switch/icon.jpg",
+        "banner": "docs/images/issue-77-title-16x9.png",
         "platform": {
           "original": "32X",
           "runs_on": [
@@ -3495,6 +3523,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -3552,6 +3581,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -3582,6 +3612,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "artwork/coldfear-icon-256.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -3806,6 +3837,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -3833,6 +3865,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -3862,6 +3895,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -3891,6 +3925,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -3920,6 +3955,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "Dreamcast",
           "runs_on": [
@@ -3949,6 +3985,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -3974,6 +4011,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -4004,6 +4042,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "Dreamcast",
           "runs_on": [
@@ -4036,6 +4075,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -4065,6 +4105,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -4094,6 +4135,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -4123,6 +4165,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -4152,6 +4195,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -4567,6 +4611,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -4741,6 +4786,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Disney Crossy Road, the 32-bit Android build of the Southeast Asia edition run natively through a wrapper, with local multiplayer for up to 4 and the DuckTales theme. Needs your own Disney Crossy Road SEA 1.5.4 APK.",
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -4862,6 +4908,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -4887,6 +4934,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -4925,6 +4973,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Descent, the DXX-Rebirth source port (D1X-Rebirth 0.58.6), with dual-stick controls and built-in MIDI music. Needs the game data from your own PC copy (Steam, GOG or CD).",
+        "icon": "icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -4983,6 +5032,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Descent II, the DXX-Rebirth source port (D2X-Rebirth 0.58.6), with dual-stick controls and built-in MIDI music. Needs the game data from your own PC copy (Steam, GOG or CD).",
+        "icon": "icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -5252,6 +5302,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Diablo and its Hellfire expansion on DevilutionX, the source port with engine improvements and bug fixes. Needs DIABDAT.MPQ from your own CD or GOG copy; Hellfire needs its four MPQ files too.",
+        "icon": "Packaging/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -5328,6 +5379,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "Packaging/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -5353,6 +5405,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "banner.jpg",
         "platform": {
           "original": "Xbox 360",
@@ -5383,6 +5436,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -5412,6 +5466,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/switch/icon.jpg",
         "platform": {
           "original": "SNES",
           "runs_on": [
@@ -5437,6 +5492,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/switch/icon.jpg",
         "platform": {
           "original": "SNES",
           "runs_on": [
@@ -5539,6 +5595,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "port/nx/icon.jpg",
         "platform": {
           "original": "PlayStation 2",
           "runs_on": [
@@ -5568,6 +5625,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -5593,6 +5651,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -5620,6 +5679,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "app/resources/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -5659,6 +5719,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "DuckTales: Remastered, the 32-bit Android build run natively on the android32 runtime, at 60 FPS. Needs your own Android APK (version 1.0.2) and its OBB.",
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -5836,6 +5897,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platforms/switch/icon.jpg",
         "platform": {
           "original": "GameCube",
           "runs_on": [
@@ -5862,6 +5924,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platforms/switch/icon.jpg",
         "platform": {
           "original": "GameCube",
           "runs_on": [
@@ -5912,6 +5975,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platforms/switch/icon.jpg",
         "banner": "docs/assets/banner-1280x640.png",
         "platform": {
           "original": "PlayStation",
@@ -6012,6 +6076,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -6165,6 +6230,8 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "F-Zero (SNES) statically recompiled to C and run natively at 60 FPS, with widescreen Mode 7. Needs your own F-Zero (USA) ROM.",
+        "icon": "assets/switch_icon.jpg",
+        "banner": "assets/screenshots/mute-city-i-start.png",
         "platform": {
           "original": "SNES",
           "runs_on": [
@@ -6262,6 +6329,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -6287,6 +6355,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -6313,6 +6382,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "installer/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -6502,6 +6572,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -6532,6 +6603,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -6562,6 +6634,8 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
+        "banner": "assets/screenshot.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -6588,6 +6662,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -6752,6 +6827,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -6782,6 +6858,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Flappy Bird rewritten in C++ and SDL2 from FlappyRecreator's Java recreation, with weather, a day/night cycle and a local leaderboard. Nothing else needed.",
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -6812,6 +6889,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Flappy Birds Family, its 32-bit Android build run natively through a wrapper, with a local leaderboard. Needs your own Flappy Birds Family 1.0.4 (or 1.0) APK.",
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -6893,6 +6971,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "port/switch2/fnv_fast/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -6979,6 +7058,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -7202,6 +7282,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -7231,6 +7312,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -7725,6 +7807,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -7808,6 +7891,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -7837,6 +7921,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -7866,6 +7951,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -7895,6 +7981,8 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.png",
+        "banner": "screenshots/1.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -7920,6 +8008,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -7949,6 +8038,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -7978,6 +8068,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -8550,6 +8641,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "port/switch/art/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -8580,6 +8672,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Halo: Combat Evolved from the decompilation, drawn with deko3d, with online play through OpenCE. Needs your own Xbox disc image.",
+        "icon": "port/switch/art/icon.jpg",
         "banner": "docs/images/switch-online.jpg",
         "platform": {
           "original": "Xbox",
@@ -8776,6 +8869,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "packaging/icons/app-icon-256.png",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -8801,6 +8895,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -9154,6 +9249,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -9183,6 +9279,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -9355,6 +9452,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "Build/Switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -9508,6 +9606,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Infinity Blade, its ARM64 Android (Unreal Engine 3) build run natively through a wrapper. Needs files from your own Infinity Blade 1.0.10 for Android.",
+        "icon": "resources/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -9875,6 +9974,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "game/switch/gk-logo-jak2.jpg",
         "platform": {
           "original": "PlayStation 2",
           "runs_on": [
@@ -9970,6 +10070,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Jet Set Radio, the Android version (1.0.7) run natively on Switch through an android32 wrapper, at 60 FPS. Needs your own Android APK and OBB of version 1.0.7.",
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -10040,6 +10141,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -10070,6 +10172,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -10100,6 +10203,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "port/switch/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -10224,6 +10328,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Mario Kart Wii statically recompiled with WiiCompiled and KartPad, built on your PC from your disc into a launcher that also plays Retro Rewind. Needs your own Mario Kart Wii disc: PAL (RMCP01), first revision.",
+        "icon": "launcher/assets/icon.jpg",
         "platform": {
           "original": "Wii",
           "runs_on": [
@@ -10577,6 +10682,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -10607,6 +10713,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Killer Instinct 2, the arcade game on a standalone build of MAME 0.289 that boots straight into it, with the hard disk image preloaded into RAM. Needs your own MAME kinst2.zip and compressed kinst2.chd.",
+        "icon": "switch-package/switch/kinst2/ki2-icon.jpg",
         "platform": {
           "original": "Arcade",
           "runs_on": [
@@ -10681,6 +10788,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Killer Instinct, the arcade game on a standalone build of MAME 0.289 that boots straight into it, with the hard disk image preloaded into RAM. Needs your own MAME kinst.zip and compressed kinst.chd.",
+        "icon": "switch-package/switch/kinst/ki-newicon.jpg",
         "platform": {
           "original": "Arcade",
           "runs_on": [
@@ -10973,6 +11081,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "screenshots/nx.png",
         "icon": "icon.jpg",
         "platform": {
           "original": "PlayStation",
@@ -11093,6 +11202,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -11123,6 +11233,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -11153,6 +11264,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -11183,6 +11295,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -11212,6 +11325,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -11241,6 +11355,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "src/platform/switch/icon.jpg",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -11269,6 +11384,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "legobatman/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -11299,6 +11415,8 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Luigi's Mansion (GameCube), statically recompiled from main.dol and drawn with deko3d: 30 FPS at stock clocks. Needs your own GameCube disc (USA, PAL or both), made into a package on a PC.",
+        "icon": "platforms/switch/icon.jpg",
+        "banner": "platforms/switch/fondo_carga.jpg",
         "platform": {
           "original": "GameCube",
           "runs_on": [
@@ -11403,6 +11521,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -11457,6 +11576,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "packaging/switch/icon.jpg",
         "banner": "assets/steam/hero.png",
         "platform": {
           "original": "Xbox 360",
@@ -11487,6 +11607,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "packaging/switch/icon.jpg",
         "banner": "assets/steam/hero.png",
         "platform": {
           "original": "Xbox 360",
@@ -11518,6 +11639,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -11547,6 +11669,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -11576,6 +11699,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -11634,6 +11758,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Level UP: Mario's Minigames Mayhem, its ARM64 Android (Unity) build run natively through a wrapper. Needs the Android version from the game's itch.io page.",
+        "icon": "lummm_nx/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -11739,6 +11864,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "artwork/madagascar-icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -11768,6 +11894,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "SNES",
           "runs_on": [
@@ -11894,6 +12021,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "_DO_NOT_INCLUDE/switch_icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -11921,6 +12049,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Mari0: Alesan99's Entities on LÖVE (love-nx), with controller and touch support, the level editor and mappack downloads. Nothing else needed.",
+        "icon": "graphics/switch_icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -11953,6 +12082,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "extras/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -11978,6 +12108,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -12007,6 +12138,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "banner": "extras/banner.jpg",
         "platform": {
           "original": "Mobile",
@@ -12034,6 +12166,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "banner": "extras/banner.jpg",
         "platform": {
           "original": "Mobile",
@@ -12085,6 +12218,8 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
+        "banner": "screenshots/screen2.png",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -12114,6 +12249,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.png",
         "platform": {
           "original": "Game Boy Advance",
           "runs_on": [
@@ -12169,6 +12305,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -12199,6 +12336,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Mega Man X (SNES) from mstan's Mega Man X Recompiled, a static recompilation to C, at 60 FPS with widescreen, playable Zero, co-op and mods. Needs your own Mega Man X (USA) (Rev 1) ROM.",
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "SNES",
           "runs_on": [
@@ -12278,6 +12416,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "GameCube",
           "runs_on": [
@@ -12306,6 +12445,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch2/launcher/art/icon.jpg",
         "platform": {
           "original": "GameCube",
           "runs_on": [
@@ -12331,6 +12471,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/assets/icon.jpg",
         "platform": {
           "original": "Game Boy Advance",
           "runs_on": [
@@ -12357,6 +12498,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "app/icon_mgr.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -12386,6 +12528,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "Genesis",
           "runs_on": [
@@ -12415,6 +12558,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpeg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -12440,6 +12584,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "resources/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -12474,6 +12619,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Mortal Kombat Komplete Edition (Xbox 360) statically recompiled with the ReXGlue SDK and drawn with deko3d. Needs your own Xbox 360 disc as a plain .iso, converted on a PC by the web installer.",
+        "icon": "app/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -12556,6 +12702,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "GameCube",
           "runs_on": [
@@ -12586,6 +12733,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Mario Kart DS, built from its decompilation as a native Switch game in widescreen, with up to four players on one console and optional CTGP Nitro mods. Needs your own European Mario Kart DS ROM dump (AMCP).",
+        "banner": "docs/screenshots/vanilla-widescreen-race.jpg",
         "platform": {
           "original": "DS",
           "runs_on": [
@@ -12661,6 +12809,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.png",
         "platform": {
           "original": "Game Boy Advance",
           "runs_on": [
@@ -12726,6 +12875,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Mega Man X Regenesis, the free Godot fan game's Android version (1.01.0) run on Switch through a wrapper that loads the game's own engine. Needs the game's Android APK, version 1.01.0.",
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -12813,6 +12963,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/res/icon.jpg",
         "platform": {
           "original": "GameCube",
           "runs_on": [
@@ -12842,6 +12993,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/assets/icon.jpg",
         "platform": {
           "original": "DS",
           "runs_on": [
@@ -12867,6 +13019,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/switch/icon.jpg",
         "platform": {
           "original": "SNES",
           "runs_on": [
@@ -12892,6 +13045,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "runtime/switch/res/icon.jpg",
         "platform": {
           "original": "3DS",
           "runs_on": [
@@ -12922,6 +13076,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Marvel: Ultimate Alliance (Gold Edition, Xbox 360), statically recompiled with ReXGlue and drawn with Renut on deko3d: 30 FPS at stock clocks in most of the game. Needs your own Xbox 360 disc, made into a package on a PC.",
+        "icon": "tools/switch/icon/mua_icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -12995,6 +13150,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Marvel: Ultimate Alliance 2 (Xbox 360), statically recompiled with ReXGlue and drawn with Renut on deko3d: 30 FPS in menus and fights. Needs your own Xbox 360 disc, made into a package on a PC.",
+        "icon": "tools/switch/icon/mua2_icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -13136,6 +13292,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "installer/cover.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -13204,6 +13361,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "app/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -13236,6 +13394,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -13290,6 +13449,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "docs/screenshots/collectors-canyon-race-night-43fps.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -13320,6 +13480,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Need for Speed: Hot Pursuit 2, the PS2 version decompiled and ported natively to Switch, at 720p (1080p on Switch 2). Needs your own PS2 disc: the PAL version 1.00 (SLES-50731).",
+        "icon": "icon.png",
         "switch2": {
           "install": {
             "binary": "sdmc:/switch/NFSHP2-Switch2/NFSHP2-Switch2.nro",
@@ -13446,6 +13607,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "res/icon.jpg",
         "banner": "docs/images/banner.jpg",
         "platform": {
           "original": "Mobile",
@@ -13577,6 +13739,8 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/icon.jpg",
+        "banner": "assets/nfsu2_logo.png",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -13607,6 +13771,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Need for Speed: Underground 2 (Xbox), statically recompiled to C with xboxrecomp and drawn with Vulkan on NVK, in 16:9 with two-player split screen. Needs your own USA Xbox disc, extracted.",
+        "icon": "assets/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -13674,6 +13839,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -13878,6 +14044,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "runtime/src/platform/switch/newersmbw-fallingleaf_icon.png",
         "platform": {
           "original": "Wii",
           "runs_on": [
@@ -13903,6 +14070,8 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/branding/gdiffuser-switch-icon.jpg",
+        "banner": "assets/branding/gdiffuser-logo-menu.png",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -13929,6 +14098,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "desktop_version/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -13954,6 +14124,8 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "work/iconfinal.png",
+        "banner": "work/bezel/preview_handheld_with_game.png",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -14015,6 +14187,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -14043,6 +14216,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/resource/icon/openblack-256x256.png",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -14073,6 +14247,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Call of Duty: Black Ops (2010) through OpenBLOPS, ported to Switch with Campaign, Zombies and Multiplayer. Needs your own PC copy, its zones converted on a PC.",
+        "icon": "src/tracy/icon/icon.png",
         "switch2": {
           "install": {
             "binary": "sdmc:/switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
@@ -14240,6 +14415,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "port/switch/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -14351,6 +14527,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "One Must Fall: 2097 on OpenOMF, the open-source remake of the engine, with the game's freeware resource files included in the release.",
+        "icon": "icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -14376,6 +14553,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -14464,6 +14642,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "packaging/switch/icon.jpg",
         "platform": {
           "original": "Game Boy Color",
           "runs_on": [
@@ -14630,6 +14809,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/sts2-icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -14656,6 +14836,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -14850,6 +15031,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -14875,6 +15057,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -14934,6 +15117,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -14962,6 +15146,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch-icon.png",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -14988,6 +15173,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Paper Mario (N64) on PaperBoat, Harbour Masters' native port built from the decompilation, with a port menu for settings, enhancements and cheats. Needs your own Paper Mario (USA) ROM.",
+        "icon": "icon.jpg",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -15131,6 +15317,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platforms/switch/icon.jpg",
         "platform": {
           "original": "GameCube",
           "runs_on": [
@@ -15627,6 +15814,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -15816,6 +16004,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "native/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -16156,6 +16345,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -16181,6 +16371,8 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "port/switch/icon.jpg",
+        "banner": "docs/img/shots/shot-16.jpg",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -16212,6 +16404,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "src/game/switch/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -16408,6 +16601,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/assets/icon.jpg",
         "banner": "switch/assets/cover.jpg",
         "platform": {
           "original": "PlayStation 4",
@@ -16438,6 +16632,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "banner.jpg",
         "platform": {
           "original": "Xbox 360",
@@ -16530,6 +16725,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon-switch.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -16559,6 +16755,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -16588,6 +16785,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -16685,6 +16883,8 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Plants vs. Zombies TV Touch (the console edition on Android, with the Touch mod), its 32-bit Android build run natively through a wrapper, with Xbox 360 style controls, co-op and versus, and English text. Needs your own PvZ TV Touch 1.1.5 APK.",
+        "icon": "icon.jpg",
+        "banner": "logo.png",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -16773,6 +16973,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Plants vs. Zombies: DLC Edition v2.7.2, the fan expansion, statically recompiled from its x86 exe and drawn with deko3d, in widescreen with controller play and versus. Needs your own Plants vs. Zombies GOTY exe and the DLC team's DLC Edition v2.7.2 patch.",
+        "icon": "recomp/nx/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -16862,6 +17063,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Quake II on Yamagi Quake II (NXQuake2), with all renderers, the official mission packs' game code and gyro aiming. Needs the pak files from your own PC copy.",
+        "icon": "icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -16924,6 +17126,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Quake on QuakespasmNX, the Switch port of the Quakespasm source port, with OGG and MP3 music, mods and gyro aiming. Needs pak0.pak and pak1.pak from your own copy, or the shareware pak0.pak.",
+        "icon": "quakespasm/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -17025,6 +17228,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Command & Conquer: Red Alert 2 - Yuri's Revenge on RA2 Engine, an open-source engine written from scratch: campaigns, skirmish and LAN play. Needs every .mix and .csf file from your own Yuri's Revenge install.",
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -17135,6 +17339,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "res/switch_icon.jpg",
         "platform": {
           "original": "PlayStation 2",
           "runs_on": [
@@ -17164,6 +17369,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -17216,6 +17422,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "res/switch/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -17245,6 +17452,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "res/switch/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -17274,6 +17482,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/rechan/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -17303,6 +17512,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -17328,6 +17538,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "mm/switch/2s2hIcon.png",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -17354,6 +17565,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "sample/title.png",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -17573,6 +17785,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "pc/switch/icon.jpg",
         "platform": {
           "original": "PlayStation 2",
           "runs_on": [
@@ -17676,6 +17889,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "Genesis",
           "runs_on": [
@@ -17704,6 +17918,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platforms/switch/res/icon.jpg",
         "platform": {
           "original": "PC Engine",
           "runs_on": [
@@ -17833,6 +18048,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -17862,6 +18078,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "rvgl_switch.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -17916,6 +18133,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -18212,6 +18430,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "app_sc5p2/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -18242,6 +18461,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Scud Race, wanszai's Xbox 360 build of Sega's Model 3 racer statically recompiled with the ReXGlue SDK and drawn with deko3d. Needs ScudRace-X360.zip from wanszai's release 0.0.17 and your own Scud Race ROM set.",
+        "icon": "app/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -18351,6 +18571,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -18384,6 +18605,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Virtua Racing Deluxe (32X) from a full disassembly optimised with camera interpolation, as a standalone build with widescreen, cheats and an in-game settings overlay. Needs your own Virtua Racing Deluxe (USA) ROM.",
+        "icon": "platforms/switch/icon.png",
         "platform": {
           "original": "32X",
           "runs_on": [
@@ -18465,6 +18687,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "SegaSonic the Hedgehog (Sega System 32 arcade) as a standalone port, its hardware emulated after MAME and checked against it frame by frame, at 60 FPS for up to three players. Needs your own MAME sonic.zip.",
+        "icon": "platform/switch/icon.jpg",
         "platform": {
           "original": "Arcade",
           "runs_on": [
@@ -18667,6 +18890,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "port/assets/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -18696,6 +18920,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "port/assets/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -18726,6 +18951,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Mortal Kombat: Shaolin Monks (Xbox) from OpenShao, OAleex's static recompilation, compiled for the Switch and drawn with Vulkan through NVK. Needs your own USA/Europe Xbox disc image or its extracted files.",
+        "icon": "res/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -18816,6 +19042,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "res/switch/icon.jpg",
         "banner": "res/banner.png",
         "platform": {
           "original": "PC",
@@ -18846,6 +19073,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -18904,6 +19132,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "soh/icon.jpg",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -18958,6 +19187,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "rex-start/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -19018,6 +19248,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "The Simpsons (Konami, 1991 arcade) on a standalone build of MAME 0.289 that boots straight into it, with four players. Needs your own MAME simpsons.zip.",
+        "icon": "switch-package/switch/simpsons-arcade/simpsons-icon.jpg",
         "platform": {
           "original": "Arcade",
           "runs_on": [
@@ -19085,6 +19316,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Konami's 1991 The Simpsons arcade game, decompiled to C: Mr. Plow Edition, made for playing at home, and the Arcade Game as it was, for up to four players. Needs your own MAME ROM set, simpsons.zip (4 Players World, set 1).",
+        "icon": "ports/switch/icon.jpg",
         "platform": {
           "original": "Arcade",
           "runs_on": [
@@ -19157,6 +19389,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "app/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -19187,6 +19420,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Skate 3 Rust Engine, a Rust and Bevy skating game built from years of Skate 3 reverse-engineering research, ported to Switch with bevy-horizon, with in-game updates. Needs your own Skate 3 Xbox 360 disc, set up by the PC version.",
+        "icon": "docs/images/skating-crab-switch.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -19275,6 +19509,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -19305,6 +19540,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Super Mario 127 v0.9.1, the Godot 3.6 Android build from the game's public source run natively through a wrapper. The release includes the APK; nothing else needed.",
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -19385,6 +19621,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Super Mario 63 Redux, its ARM64 Android (Godot 3.5) build run natively through a wrapper. Needs the Android APK, free on the Redux Team's itch.io page.",
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -19466,6 +19703,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/logo.jpg",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -19492,6 +19730,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -19588,6 +19827,8 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icons/switch.jpg",
+        "banner": "assets/logo.png",
         "platform": {
           "original": "N64",
           "runs_on": [
@@ -19643,6 +19884,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Sonic R, the 1998 PC release decompiled to portable C (jnmartin84's sonic-r), at 60 FPS in widescreen. Needs the data folders from your own PC copy.",
+        "icon": "source/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -19737,6 +19979,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/icon.jpg",
         "platform": {
           "original": "Game Boy Advance",
           "runs_on": [
@@ -19764,6 +20007,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Sonic & SEGA All-Stars Racing, its 32-bit Android build run natively through a wrapper, with console-style buttons, 60 FPS and two-player split screen. Needs your own Android 1.0.1 APK and its expansion file.",
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -19845,6 +20089,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "source/sdl/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -19871,6 +20116,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -19900,6 +20146,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Arcade",
           "runs_on": [
@@ -20364,6 +20611,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -20393,6 +20641,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -20423,6 +20672,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/assets/icon.jpg",
         "platform": {
           "original": "Xbox",
           "runs_on": [
@@ -20824,6 +21074,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Star Fox (SNES) as a native C++/SDL3 port of UltraStarFox, with the original game and Star Fox EX, high frame rates, widescreen and optional visual effects. Needs your own Star Fox or Starwing ROM, converted on a PC.",
+        "banner": "platform/ps5/sce_sys/captures/title_screen_f000108.png",
         "platform": {
           "original": "SNES",
           "runs_on": [
@@ -20896,6 +21147,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -20921,6 +21173,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21197,6 +21450,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -21257,6 +21511,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "banner": "extras/banner.png",
         "platform": {
           "original": "Mobile",
@@ -21287,6 +21542,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21317,6 +21573,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21346,6 +21603,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "switch/icon.jpg",
         "platform": {
           "original": "SNES",
           "runs_on": [
@@ -21372,6 +21630,8 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/icon.jpg",
+        "banner": "docs/switch/screenshot-ice-shelf.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -21400,6 +21660,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21622,6 +21883,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21753,6 +22015,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21778,6 +22041,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21803,6 +22067,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "assets/icon.jpg",
         "banner": "installer/assets/hero_banner.jpg",
         "platform": {
           "original": "PlayStation",
@@ -21902,6 +22167,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -21931,6 +22197,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -21956,6 +22223,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -21981,6 +22249,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -22006,6 +22275,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -22031,6 +22301,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platform/switch/icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -22162,6 +22433,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "The Legend of Zelda: A Link to the Past from the zelda3 reimplementation, with native widescreen, a companion screen, save states and RetroAchievements. Needs your own USA SNES ROM.",
+        "icon": "src/platform/switch/icon.jpg",
         "banner": "docs/screenshots/hero-widescreen.jpg",
         "platform": {
           "original": "SNES",
@@ -22249,6 +22521,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Link's Awakening DX HD, bighead's PC remake (ladxhd_updated), on Switch at 60 FPS handheld with Flip Grip and a touch companion panel; patches your copy on the console. Needs your own Link's Awakening DX HD v1.0.0 (PC).",
+        "icon": "source/ProjectZ.Switch/Icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -22392,6 +22665,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "The Legend of Zelda: Twilight Princess from Twilit Realm's Dusklight, drawn with deko3d, with gyro aiming, a mod browser and a randomizer: 30 FPS at stock clocks. Needs your own GameCube or Wii disc image.",
+        "icon": "platforms/switch/icon.jpg",
         "platform": {
           "original": "GameCube",
           "runs_on": [
@@ -22509,6 +22783,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "launcher/switch/icon.jpg",
         "banner": "docs/assets/banner.png",
         "platform": {
           "original": "Game Boy Color",
@@ -22535,6 +22810,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "src/game/switch/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -22740,6 +23016,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "port/launcher/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -22765,6 +23042,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "platforms/switch/icon.jpg",
         "platform": {
           "original": "Game Boy Advance",
           "runs_on": [
@@ -22926,6 +23204,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "nro-icon.png",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -22955,6 +23234,8 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "src/logo_icon.jpg",
+        "banner": "switch.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -23047,6 +23328,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "TriAevum, the Ocarina of Time 3D recompilation, on Switch with gyro aiming, touch controls and in-game updates. Needs your own decrypted cartridge dump.",
+        "banner": "docs/images/alpha2-title.png",
         "icon": "res/switch/icon.jpg",
         "platform": {
           "original": "3DS",
@@ -23266,6 +23548,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "The Witcher 2: Definitive Edition (Xbox 360), statically recompiled with ReXGlue and drawn with deko3d, with a settings menu for resolution, anti-aliasing and FSR. Needs your own Xbox 360 discs and title update 1.",
+        "icon": "app/icon/icon.png",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -23437,6 +23720,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "UnleashedRecomp/res/switch_icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -23463,6 +23747,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Ultra Street Fighter IV (Xbox 360) statically recompiled with the ReXGlue SDK and drawn with deko3d. Needs your own Xbox 360 disc as a plain .iso, converted on a PC by the web installer.",
+        "icon": "app/icon.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -23540,6 +23825,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Ultimate Spider-Man (2005), the PC version statically recompiled to run natively on Switch, with an overlay for graphics, controls and performance. Needs your own PC copy: USM.exe and its Data folder.",
+        "icon": "switch/icon.jpg",
         "banner": "site/img/banner.jpg",
         "platform": {
           "original": "PC",
@@ -23814,6 +24100,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -23869,6 +24156,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -23899,6 +24187,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Warcraft: Orcs & Humans on War1gus and the Stratagus engine, with the campaigns and maps built in. Needs the graphics and sounds extracted on a PC from your own CD, floppy or GOG copy.",
+        "icon": "switch_icon.png",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -24000,6 +24289,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Warcraft II on Wargus and the Stratagus engine 3.3.2, with controller and touch controls. Needs the data extracted on a PC by Wargus 3.3.2 from your own CD or GOG copy of Warcraft II.",
+        "icon": "switch_icon.png",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -24256,6 +24546,7 @@
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
         "description": "Wolfenstein 3D on Wolf4SDL with SDL2, dual-analog controls and the shareware episode built in. The full game needs the .wl6 files from your own copy.",
+        "icon": "icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -24326,6 +24617,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "res/switch_icon.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -24380,6 +24672,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "docs/screenshots/titulo-0.1.27.jpg",
         "platform": {
           "original": "Xbox 360",
           "runs_on": [
@@ -24405,6 +24698,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "banner": "doc/images/preview_s2.jpg",
         "platform": {
           "original": "PC",
           "runs_on": [
@@ -24431,6 +24725,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "ys1x_nx/icon.jpg",
         "platform": {
           "original": "Mobile",
           "runs_on": [
@@ -24489,6 +24784,7 @@
       "portzone": {
         "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
         "format": 1,
+        "icon": "icon/linux/Icon.png",
         "platform": {
           "original": "Game Boy Color",
           "runs_on": [
@@ -24913,433 +25209,133 @@
     }
   },
   "art": {
-    "0ad-switch": "https://cdn2.steamgriddb.com/icon/bf15fc6473a38b79c0a233e9c6581775.png",
-    "2ship2harkinian-switch": "https://cdn2.steamgriddb.com/icon/4e0928de075538c593fbdabb0c5ef2c3.png",
-    "2ship2harkinian-switch2": "https://cdn2.steamgriddb.com/icon/4e0928de075538c593fbdabb0c5ef2c3.png",
-    "a6_nx": "https://cdn2.steamgriddb.com/icon/66abd1e4544beed37b65e72639d88850.png",
-    "a7_nx": "https://cdn2.steamgriddb.com/icon/4bf2689c42aae35e6924a432e435e0b1.png",
-    "abc_nx": "https://cdn2.steamgriddb.com/icon/99744e96bcea04110a996d685f6c64db.png",
     "abreloaded_nx-switch2": "https://cdn2.steamgriddb.com/icon/f449d27f42a9b2a25b247ac15989090f.png",
-    "abstarwars2_nx": "https://cdn2.steamgriddb.com/icon/852d2ac57963b14a847a5871b710f4c9.png",
-    "acgc-switch-port": "https://cdn2.steamgriddb.com/icon/63d9e8a72c3a2f029c635f9b194839d2.png",
-    "acpc_nx": "https://cdn2.steamgriddb.com/icon/cb6e99dc32f0a791b9cf73b03a739277.png",
-    "alice-nx": "https://cdn2.steamgriddb.com/icon/e113bb92c69391dd39e2488f9f588382.png",
-    "angrybirds2_nx": "https://cdn2.steamgriddb.com/icon/4aecfbe5d21e3f7912bf8eb29124423a.png",
-    "angrybirdsas_nx": "https://cdn2.steamgriddb.com/icon/305ec2f907e0fcbb74f06fef40c9a4ac.png",
-    "angrybirdsjourney_nx": "https://cdn2.steamgriddb.com/icon/52a8ed6a81c88856e206aa74759a4103.png",
     "aodx-recomp": "https://cdn2.steamgriddb.com/icon/bb9866cabf57950faff6a0f8c26c9e0c.png",
-    "aom_nx": "https://cdn2.steamgriddb.com/icon/8b6cc3ee5ec407721ce3bf5ff4c0f56b.png",
-    "assassinscreed_nx": "https://cdn2.steamgriddb.com/icon/fbee8f6dd617eca0baab9df7c3a8cec0.png",
     "asura-nx": "https://cdn2.steamgriddb.com/icon/d1247a8f91c70206c37031f7f979d8a8.png",
-    "atomic-bomberman": "https://cdn2.steamgriddb.com/icon/6d1c762d9c16395a7e258d098091ee00.png",
     "avp-gold-nx-modern": "https://cdn2.steamgriddb.com/icon/cf13d0708d43d18fdba8f98bfc6ab42b.png",
-    "babel-recomp": "https://cdn2.steamgriddb.com/icon/c44cc3a1dafb37ba0bec93b81ee3796a.png",
-    "battleblockrecomp-nx": "https://cdn2.steamgriddb.com/icon/cc6259186164ddfe838f0de7b64a922b.png",
-    "battleship-switch": "https://cdn2.steamgriddb.com/icon/9b698eb3105bd82528f23d0c92dedfc0.png",
     "battleshipnx": "https://cdn2.steamgriddb.com/icon/9b698eb3105bd82528f23d0c92dedfc0.png",
-    "ben10-nx": "https://cdn2.steamgriddb.com/icon/56a1bc911bbb44092f2f187055385981.png",
-    "black-nx-port": "https://cdn2.steamgriddb.com/icon/57da02ce4f173fd8330aefd607b8eb47.png",
-    "bm64switch": "https://cdn2.steamgriddb.com/icon/5ed9236975b0287bb5caee9935a8d64c.png",
-    "bo2-360-nx": "https://cdn2.steamgriddb.com/icon/2865b46663e6d9a9170acda5132157d0.png",
     "bo2-requiem-nx": "https://cdn2.steamgriddb.com/icon/2865b46663e6d9a9170acda5132157d0.png",
     "bs_joyride_nx": "https://cdn2.steamgriddb.com/icon/887d5ebd12e5986bba47c292fdbc4da3.png",
-    "bse_rebombed_nx": "https://cdn2.steamgriddb.com/icon/887d5ebd12e5986bba47c292fdbc4da3.png",
     "budokai3-nx": "https://cdn2.steamgriddb.com/icon/4a11038add672bf5edd3c9e50057ad9e.png",
     "buffy-nx": "https://cdn2.steamgriddb.com/icon/31d754e8615621112f3956fae2707df8.png",
-    "burnout3-sw": "https://cdn2.steamgriddb.com/icon/8cbd005a556ccd4211ce43f309bc0eac.png",
-    "bustershiddentreasure-nx": "https://cdn2.steamgriddb.com/icon/e273345925b06f7a3d2aba558d8345f6.png",
-    "cannonball-nx-modern": "https://cdn2.steamgriddb.com/icon/5898493fbdf4a44a24084021b2215f85.png",
     "castleminerz-nx": "https://cdn2.steamgriddb.com/icon/6557f189e081a505c3cf7ccb1aa50f88.png",
     "cbfd-switch": "https://cdn2.steamgriddb.com/icon/98f52fe87356d1586f874c989af7b237.png",
-    "celosia-nx": "https://cdn2.steamgriddb.com/icon/c13ce2ce7cd12830d03b9d996bc05388.png",
-    "chaotixrecompiled": "https://cdn2.steamgriddb.com/icon/26c79831bb09706f44a4e975518b1997.png",
     "circleshootapp": "https://cdn2.steamgriddb.com/icon/7ca99cfffb24341fd92c5739647210d8.png",
     "cod-boz-arm64-nx": "https://cdn2.steamgriddb.com/icon/d9d4f495e875a2e075a1a4a6e1b9770f.png",
-    "cod-nx": "https://cdn2.steamgriddb.com/icon/cdebf2bdf97feb83d4ecdc46f7c4630a.png",
     "codboz-nx": "https://cdn2.steamgriddb.com/icon/d9d4f495e875a2e075a1a4a6e1b9770f.png",
-    "coi_nx": "https://cdn2.steamgriddb.com/icon/8688cb7c76fc1bd40704ac69becb564b.png",
-    "cold-fear-nx-port": "https://cdn2.steamgriddb.com/icon/cb5cc509c06ce1b0d4da2c2411cc0020.png",
     "condemned2bsx360-port-switch": "https://cdn2.steamgriddb.com/icon/52836c76fd8dedb1337663e14148fbf8.png",
     "condemnedcox360-port-switch": "https://cdn2.steamgriddb.com/icon/774ee176179061f842d33ec617d4b50a.png",
     "conker-lr-recomp": "https://cdn2.steamgriddb.com/icon/a95af315af27989279e69ce9aa67a0bb.png",
-    "costumequest_nx": "https://cdn2.steamgriddb.com/icon/65719263bbf5589f8f727d38606c1416.png",
-    "cr3_nx": "https://cdn2.steamgriddb.com/icon/85d5f233371c9a0511187c1e3538dc06.png",
-    "crazytaxy_nx": "https://cdn2.steamgriddb.com/icon/8a7a2a135d4d237e650116bc579d0d08.png",
-    "css_nx": "https://cdn2.steamgriddb.com/icon/25b549aaf19a732387e3144c0e525c42.png",
-    "ct2-nx": "https://cdn2.steamgriddb.com/icon/40d9e99b55270cbfe4b69241cf4c3ed8.png",
-    "ct3-nx": "https://cdn2.steamgriddb.com/icon/41c5616561b681a62bcd64bc673b67cc.png",
-    "ct_nx": "https://cdn2.steamgriddb.com/icon/241dfe5e876da942ca1dc3cd5986e093.png",
-    "ctdc-nx": "https://cdn2.steamgriddb.com/icon/8a7a2a135d4d237e650116bc579d0d08.png",
-    "ctr2_nx": "https://cdn2.steamgriddb.com/icon/0d8f919297a24c7c5223d403735715d7.png",
-    "ctr_experiments_nx": "https://cdn2.steamgriddb.com/icon/6b73214ee66823b12c5fe6a64ab0277f.png",
-    "ctr_magic_nx": "https://cdn2.steamgriddb.com/icon/2a7d653e686f9eede1defe512016aea7.png",
-    "ctr_nx": "https://cdn2.steamgriddb.com/icon/c36b1132ac829ece87dda55d77ac06a4.png",
-    "ctr_timetravel_nx": "https://cdn2.steamgriddb.com/icon/81ef6cd96ab8d7992d5a291b20897ec4.png",
     "cutarev-sh4-nx": "https://cdn2.steamgriddb.com/icon/e64caaff8e5c0399ab73c9fe1e37bd79.png",
     "cvhd-recomp": "https://cdn2.steamgriddb.com/icon/f487c050e3c1f3c31f85b9f818ccc0c2.png",
     "cvrevamped_nx": "https://cdn2.steamgriddb.com/icon/18fd0c19f24e132a9ca0ed7a5ab42b47.png",
     "cznn999-cod-nx": "https://cdn2.steamgriddb.com/icon/6acb084470c0a8bdf431d5427d1f29bc.png",
     "dantes-inferno-nx": "https://cdn2.steamgriddb.com/icon/14913ab14edfe19e53f3f4d73170bede.png",
-    "dantheman_nx": "https://cdn2.steamgriddb.com/icon/76a3839282e3a0d00cfde255d74109df.png",
     "daytona-nx-modern": "https://cdn2.steamgriddb.com/icon/84445f9bf9203c148ad6809c64e170f2.png",
-    "dcr_sea_nx": "https://cdn2.steamgriddb.com/icon/0222de3833afe9f975a00c3daf7ebc8b.png",
     "deadpool-nx": "https://cdn2.steamgriddb.com/icon/ca6f73de60f0dcf1bcc7fb708229a9f2.png",
-    "deadspace_nx": "https://cdn2.steamgriddb.com/icon/01eb7e52b5ec845670f477a41d4c00a3.png",
-    "defjam-sw": "https://cdn2.steamgriddb.com/icon/aef76e4e1d8adbe2fd95e03f6a126b57.png",
-    "descent1-nx-modern": "https://cdn2.steamgriddb.com/icon/f625c0ef85e8e6d96ec0a1bc16c2741d.png",
-    "descent2-nx-modern": "https://cdn2.steamgriddb.com/icon/a66223a9ad8f9a48591cd8067ebf6dee.png",
     "dethrace-switch-fw21": "https://cdn2.steamgriddb.com/icon/2e8c9ec0a94375617e4f142e6156c2b3.png",
-    "devilutionx-nx-modern": "https://cdn2.steamgriddb.com/icon/2e3907cbad887e6a1bea84d450b756db.png",
-    "devilutionx-switch2": "https://cdn2.steamgriddb.com/grid/f32d2f3429b281c6b407409fc81ec057.png",
-    "dishonored-nx": "https://cdn2.steamgriddb.com/icon/bd633866f8a4b9bc454788b71effead2.png",
-    "dk64recomp-nx": "https://cdn2.steamgriddb.com/icon/cfa3cd042a8f3e4fef1c323e4496c7d9.png",
-    "dkc1recomp-nx": "https://cdn2.steamgriddb.com/icon/c99e2f08597bf03c96de0e8348a1e041.png",
-    "dkc2recomp-nx": "https://cdn2.steamgriddb.com/icon/cb2b01a7f6fb5da3ed42be4fcf80e4be.png",
     "dkc2recomp-switch": "https://cdn2.steamgriddb.com/icon/418c7ad085b6351c0722fc254bd6fd93.png",
-    "dkc3recomp-nx": "https://cdn2.steamgriddb.com/icon/418c7ad085b6351c0722fc254bd6fd93.png",
-    "dmc_devil": "https://cdn2.steamgriddb.com/icon/4671aeaf49c792689533b00664a5c3ef.png",
     "doa2u-nx": "https://cdn2.steamgriddb.com/icon/2c11a011210e0b1ccfa7db763c716960.png",
     "doa3-nx": "https://cdn2.steamgriddb.com/icon/8eb6146109901d8476f13b19f5706203.png",
     "docklight": "https://cdn2.steamgriddb.com/icon/d2d5ed7eddb632adc3d91b947834aeac.png",
     "domazinus-racewave46-switch": "https://cdn2.steamgriddb.com/icon/7b6ce75e5d95acc103465e3522f9d2fd.png",
-    "downhill-revived": "https://cdn2.steamgriddb.com/icon/cd5519b7dc0683241a253762230769f0.png",
-    "drally_s": "https://cdn2.steamgriddb.com/icon/ccaf655804f90ae01d0cc9a63a066e9d.png",
-    "drmariomania_nx": "https://cdn2.steamgriddb.com/icon/e36208f5db214779acb90fff4d3f75ca.png",
     "ds1-nx": "https://cdn2.steamgriddb.com/icon/2de71582a218719fe12efcf81a4a3ddc.png",
-    "ds2-nx": "https://cdn2.steamgriddb.com/icon/61b80b3c2e4d6c208f2c634ae5816887.png",
-    "ds2_switch": "https://cdn2.steamgriddb.com/icon/a4f23670e1833f3fdb077ca70bbd5d66.png",
     "ds3-nx": "https://cdn2.steamgriddb.com/icon/50a074e6a8da4662ae0a29edde722179.png",
-    "ducktales-nx": "https://cdn2.steamgriddb.com/icon/7a524160a2539c5fb01154613926881b.png",
-    "dunwall": "https://cdn2.steamgriddb.com/icon/bd633866f8a4b9bc454788b71effead2.png",
-    "dusklight": "https://cdn2.steamgriddb.com/icon/d5f047af6f250b7b437567f9c03e0137.png",
-    "dusklight-nx": "https://cdn2.steamgriddb.com/icon/d5f047af6f250b7b437567f9c03e0137.png",
     "dusklight-switch2": "https://cdn2.steamgriddb.com/icon/d5f047af6f250b7b437567f9c03e0137.png",
-    "dw3-switch": "https://cdn2.steamgriddb.com/icon/cb2b3d6542b6df97c27b5977f3dd471b.png",
-    "earntodie2_nx": "https://cdn2.steamgriddb.com/icon/0398e75c1be48a8f66c9cb1c9e6b2052.png",
-    "f-zero-nx-modern": "https://cdn2.steamgriddb.com/icon/c2e0571e50a35b2719088134251d0aa7.png",
-    "fallout-ce-switch": "https://cdn2.steamgriddb.com/icon/abac2ac20d333c9c3c1a5bc0dbcd221a.png",
-    "fallout2-ce-switch": "https://cdn2.steamgriddb.com/icon/979d472a84804b9f647bc185a877a8b5.png",
     "fc4-nx": "https://cdn2.steamgriddb.com/icon/30d2f1316a7c26f1d83ad66d325336e4.png",
-    "fear-nx": "https://cdn2.steamgriddb.com/icon/6a68d56bc29b2ba7743554740e04153c.png",
-    "ff3_3d_nx": "https://cdn2.steamgriddb.com/icon/1cea629cd21eb8d3e013d04c79b1c32e.png",
-    "ff4_3d_nx": "https://cdn2.steamgriddb.com/icon/bfaf03e3d41e25b94457fadfbc4521eb.png",
-    "ff4_nx": "https://cdn2.steamgriddb.com/icon/bfaf03e3d41e25b94457fadfbc4521eb.png",
-    "ff4tay_nx": "https://cdn2.steamgriddb.com/icon/8379b7910da24c71639dfbbcbfd03bda.png",
     "ffxiii-2-nx": "https://cdn2.steamgriddb.com/icon/642c30b85aab4b8e49e795605bf6f368.png",
-    "fiestarun_nx": "https://cdn2.steamgriddb.com/icon/932db12621be9343f71934895bcd4b06.png",
-    "flappy_bird_nx": "https://cdn2.steamgriddb.com/icon/a6101db109c4529f60805430ce177318.png",
-    "flappybirdsfamily_nx": "https://cdn2.steamgriddb.com/icon/43cf10a7ba626e330e4bacef823450a9.png",
-    "flatout2-sw": "https://cdn2.steamgriddb.com/icon/0633b7bb0014d1e17f52b06010aff548.png",
-    "fnvounce": "https://cdn2.steamgriddb.com/icon/82cec96096d4281b7c95cd7e74623496.png",
-    "freespace2_nx": "https://cdn2.steamgriddb.com/icon/3505514e9f9ba3724fc51cb3278e0e67.png",
-    "gdash_nx": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
-    "gdash_nx-switch2": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
     "gears-nx": "https://cdn2.steamgriddb.com/icon/4b328b4c003fbc5e8db26382f1b39354.png",
     "gears2-nx": "https://cdn2.steamgriddb.com/icon/7fead16006fb29a5d5b15c842fe1757f.png",
-    "gh3-nx": "https://cdn2.steamgriddb.com/icon/37624b36da4d07cf5177e2b6fed5f7a5.png",
     "godfather-nx": "https://cdn2.steamgriddb.com/icon/10002631234370cc43d1ef36d9fd2f5b.png",
     "goemon64recomp-nx": "https://cdn2.steamgriddb.com/icon/5cbd31d6a0809f253c2679d508ecb6c2.png",
-    "goldenballoon_nx": "https://cdn2.steamgriddb.com/icon/a607946dc79f1013740366224ff2b175.png",
     "gow-collection-nx": "https://cdn2.steamgriddb.com/icon/cc73ed6fa658dab4deb142aa5266cff7.png",
     "grand-theft-auto-iv-native-port-nintendo-switch": "https://cdn2.steamgriddb.com/icon/354ae7ebf242e1e1a1207d7dd1316ecb.png",
-    "granny2_nx": "https://cdn2.steamgriddb.com/icon/27669f3f141da48bfe5e6b7aa37c38f9.png",
-    "granny3_nx": "https://cdn2.steamgriddb.com/icon/8ab70731b1553f17c11a3bbc87e0b605.png",
-    "granny_nx": "https://cdn2.steamgriddb.com/icon/fa8dbbcb682699544e4e8f2212115f73.png",
-    "gta3-nx": "https://cdn2.steamgriddb.com/icon/c21bf80ba48558d817fad0add55a284e.png",
-    "gtactw_nx": "https://cdn2.steamgriddb.com/icon/2faee87e8295a785ed8bd638907b5852.png",
-    "gtalcs_nx": "https://cdn2.steamgriddb.com/icon/47570c0e20eec98528284fe7c80c5f13.png",
-    "gtasa_nx": "https://cdn2.steamgriddb.com/icon/b7d0858d41a6c29b873e4aba411e6d04.png",
     "gtav-nx": "https://cdn2.steamgriddb.com/icon/61c2bdccde74c93ef80c2f0077c07d77.png",
     "guardian-heroes-recomp-public": "https://cdn2.steamgriddb.com/icon/e8c3ffce73ea28b5d4874789c5828145.png",
     "guardian-heroes-recomp-switch2": "https://cdn2.steamgriddb.com/icon/e8c3ffce73ea28b5d4874789c5828145.png",
     "gzdoom-nx-2026": "https://cdn2.steamgriddb.com/icon/c98399cf427813fcbe9bd5ad68d18f56.png",
     "gzdoom-nx-modern": "https://cdn2.steamgriddb.com/icon/c98399cf427813fcbe9bd5ad68d18f56.png",
-    "halo-ce-universal": "https://cdn2.steamgriddb.com/icon/045cf83ab0722e782cf72d14e44adf98.png",
-    "haloce-nx": "https://cdn2.steamgriddb.com/icon/045cf83ab0722e782cf72d14e44adf98.png",
-    "hard-corps-uprising-recompiled": "https://cdn2.steamgriddb.com/icon/22ced79030992233449d6c1e0cea47df.png",
-    "hcr_nx": "https://cdn2.steamgriddb.com/icon/e1b06e553b1418a47d9cb81065cd0cfe.png",
-    "hl2_nx": "https://cdn2.steamgriddb.com/icon/ef44470a9aec6c5a2086afebd72c4192.png",
-    "hmd_nx": "https://cdn2.steamgriddb.com/icon/f088f3bceb9b9a61ed624105f9fa9af8.png",
-    "hotpursuitnx": "https://cdn2.steamgriddb.com/icon/d39fd3fd5f8258a07c49d42684cbae63.png",
-    "hp2_switch": "https://cdn2.steamgriddb.com/icon/296add4760393dc63707e407affcbc84.png",
     "iceage2-sw": "https://cdn2.steamgriddb.com/icon/8c05cf5bf084d8a1908738d8f5f6bad7.png",
-    "infinityblade_nx": "https://cdn2.steamgriddb.com/icon/41a4930d64c23bbfd176830081da1f41.png",
     "injustice-nx": "https://cdn2.steamgriddb.com/icon/aa36bdd245b5c05b5e0d19d30131502b.png",
     "isaac-switch-native": "https://cdn2.steamgriddb.com/icon/b790198028e7b75cde4173bc1c825c64.png",
-    "jak-project-switch": "https://cdn2.steamgriddb.com/icon/7278d0d386dcc62e9c1bd86449fd41de.png",
-    "jak-project-switch2": "https://cdn2.steamgriddb.com/icon/7278d0d386dcc62e9c1bd86449fd41de.png",
     "jazz2": "https://cdn2.steamgriddb.com/icon/8a0eb8d491d2ba09e7f6cf8b33eca257.png",
-    "jet-set-radio-nx": "https://cdn2.steamgriddb.com/icon/ed277964a8959e72a0d987e598dfbe72.png",
-    "jetpackjoyride_nx": "https://cdn2.steamgriddb.com/icon/05d8cccb5f47e5072f0a05b5f514941a.png",
-    "jetpackjoyride_nx-switch2": "https://cdn2.steamgriddb.com/icon/05d8cccb5f47e5072f0a05b5f514941a.png",
-    "jetsetradiofuture-unleashed-nx": "https://cdn2.steamgriddb.com/icon/8164d892d7aea8f1875df07f4d82ffd0.png",
-    "kartpadnx": "https://cdn2.steamgriddb.com/icon/e0501dd4a84df989ef1664ea7eb22adb.png",
-    "khux_nx": "https://cdn2.steamgriddb.com/icon/21ffa8e349730e33009ddf85ce35c2a5.png",
-    "killer-instinct-2-nx-modern": "https://cdn2.steamgriddb.com/icon/fae0cf06831c3d5a43008b5ce036f541.png",
-    "killer-instinct-nx-modern": "https://cdn2.steamgriddb.com/icon/41e8693d38aa185bd08f08741a28c831.png",
     "kof2002um-nx": "https://cdn2.steamgriddb.com/icon/4c3419c75074a0734e4d1851aa66eb8b.png",
-    "layton2_nx": "https://cdn2.steamgriddb.com/icon/6db291ac9963003618ca6aa15063c4d6.png",
-    "layton3_nx": "https://cdn2.steamgriddb.com/icon/19649525679258a5920e4dd1f6339d47.png",
-    "layton_nx": "https://cdn2.steamgriddb.com/icon/ea6b2efbdd4255a9f1b3bbc6399b58f4.png",
-    "laytonbmr_nx": "https://cdn2.steamgriddb.com/icon/20c86a628232a67e7bd46f76fba7ce12.png",
-    "lazarus": "https://cdn2.steamgriddb.com/icon/1dc7eb7c735224b4aeec0c6bb0b36d94.png",
-    "lbbg_nx": "https://cdn2.steamgriddb.com/icon/67a00e4d31786c71df7d83c4eba5b3cf.png",
-    "legacyofdockness": "https://cdn2.steamgriddb.com/icon/78b643f95b8a60758e226e7a0555dde3.png",
-    "legobatman-recomp": "https://cdn2.steamgriddb.com/icon/3788a72dbdac59ce36f46baf71ff41ee.png",
-    "lm-nx": "https://cdn2.steamgriddb.com/icon/0d0fd7c6e093f7b804fa0150b875b868.png",
-    "lnsor_nx": "https://cdn2.steamgriddb.com/icon/98770eaf6ff8ad30a23849d7b81b97a1.png",
     "los1-nx": "https://cdn2.steamgriddb.com/icon/5a6a3585884802546d5c8d4d8cbd7739.png",
-    "lostodysseyrecomp": "https://cdn2.steamgriddb.com/icon/26a018f2968dbe32e887d311e62ec83e.png",
-    "lostodysseyrecomp-switch2": "https://cdn2.steamgriddb.com/icon/26a018f2968dbe32e887d311e62ec83e.png",
-    "lp3-nx": "https://cdn2.steamgriddb.com/icon/630b6159ab1a4be8b302739904f8beff.png",
-    "lswtcs_nx": "https://cdn2.steamgriddb.com/icon/ce7715383bc3db796cdd375c1c4d2a13.png",
-    "lswtcs_nx-switch2": "https://cdn2.steamgriddb.com/icon/ce7715383bc3db796cdd375c1c4d2a13.png",
-    "lswtfa_nx": "https://cdn2.steamgriddb.com/icon/e317f8e550a112aa3947547bc7c83fa9.png",
     "luanti-nx": "https://cdn2.steamgriddb.com/icon/fbff3e430b33ac364ed26e294730583f.png",
-    "lummm_nx": "https://cdn2.steamgriddb.com/icon/500043abdba70838b1082b45444ca3d2.png",
-    "madagascar-nx-port": "https://cdn2.steamgriddb.com/icon/7203c5fd9165b5cac35a2e0909331ba1.png",
-    "magicalquesttrilogy-nx": "https://cdn2.steamgriddb.com/icon/9a6c4c567b029936bfb4fb0493e7e728.png",
     "manhunt1_nx": "https://cdn2.steamgriddb.com/icon/61f27770bee91a5dda1b2128f2919291.png",
-    "mari0-switch": "https://cdn2.steamgriddb.com/icon/4801441f041958afaca324c43c40787b.png",
-    "mari0_ae_nx": "https://cdn2.steamgriddb.com/icon/4801441f041958afaca324c43c40787b.png",
-    "masseffect-nx": "https://cdn2.steamgriddb.com/icon/679fb477552c73cd38182cb9c0cb52ac.png",
-    "max_nx_v2.1.131": "https://cdn2.steamgriddb.com/icon/87948c8b4e338f2a7518a1575b6af9d1.png",
-    "mbhaxe-switch": "https://cdn2.steamgriddb.com/icon/a8bd1df9197b78a2423b00a4e575f244.png",
-    "mc3_nx": "https://cdn2.steamgriddb.com/icon/1c866cbb2df9ad14941c2f7d1ee0b027.png",
-    "mc4_nx": "https://cdn2.steamgriddb.com/icon/99ee2d61ce22795acc55825466a1150f.png",
     "mcla-nx": "https://cdn2.steamgriddb.com/icon/fe1ad8d4f5dbb3cb866d0c89beb527a6.png",
-    "mcosu-nx": "https://cdn2.steamgriddb.com/grid/968b56a449fa839704ee6f06083ce215.jpg",
-    "medabots-nx": "https://cdn2.steamgriddb.com/icon/b8c3567ca021e673164cc9f2c10634e2.png",
-    "megaman64recomp-nx": "https://cdn2.steamgriddb.com/icon/850618e22f83f152773d2a3e51168812.png",
-    "megamanx-nx": "https://cdn2.steamgriddb.com/icon/3721e4fa10597f0aa6ab442e95508de1.png",
-    "melee-nx": "https://cdn2.steamgriddb.com/icon/e0688d13958a19e087e123148555e4b4.png",
-    "melee-switch2-port": "https://cdn2.steamgriddb.com/icon/e0688d13958a19e087e123148555e4b4.png",
-    "metroid-zero-mission-nx": "https://cdn2.steamgriddb.com/icon/2c9eda504b57b32348f3437ac07c1fab.png",
-    "mgr-nx-deko": "https://cdn2.steamgriddb.com/icon/ab3dfe49a68e59f742ce0ac8dc72cf63.png",
     "mgstts-nx": "https://cdn2.steamgriddb.com/icon/4b34cc1bf1623b6d6532ed63ff6ae276.png",
-    "mhnwis-nx": "https://cdn2.steamgriddb.com/icon/03df03e90e72f604c91c85a482607965.png",
-    "mickeyanddonaldcollection-nx": "https://cdn2.steamgriddb.com/icon/ac9768a5017d092a06f8b8b1fc28c20c.png",
-    "minecraft-switch": "https://cdn2.steamgriddb.com/icon/4a5b76e7170df685ed8b75c7dacce268.png",
-    "mini-ninjas-nx": "https://cdn2.steamgriddb.com/icon/5f42cb789e6bdbac21808eef0ab77711.png",
-    "mk9-nx": "https://cdn2.steamgriddb.com/icon/f469edbf1a33bef986953ae249e3abdc.png",
-    "mkdd-nx": "https://cdn2.steamgriddb.com/icon/b6084866846db24332059399de7d6b97.png",
     "mkds_re_nx": "https://cdn2.steamgriddb.com/icon/07556022d44dd36bf61f1021b006b0ae.png",
-    "mksc-nx": "https://cdn2.steamgriddb.com/icon/43d0193b623ae62359f03ad342298498.png",
-    "mmxregenesis_nx": "https://cdn2.steamgriddb.com/icon/3721e4fa10597f0aa6ab442e95508de1.png",
-    "mp2-nx": "https://cdn2.steamgriddb.com/icon/a597e50502f5ff68e3e25b9114205d4a.png",
     "mp3-nx": "https://cdn2.steamgriddb.com/icon/f28e9aa59e8ddfda9c8ae024d70df12f.png",
-    "mph-nx": "https://cdn2.steamgriddb.com/icon/73c415581357651d534a25384d9315d3.png",
-    "mpo_nx": "https://cdn2.steamgriddb.com/icon/14a07bc8ee7d825bbe35a2bb5a2d0514.png",
-    "mrot4-dkc1recomp-nx": "https://cdn2.steamgriddb.com/icon/c99e2f08597bf03c96de0e8348a1e041.png",
     "mspacmanmazemadnessrecomp": "https://cdn2.steamgriddb.com/icon/dbd0e9e3b2741c1ae10ab2ec12169e7d.png",
-    "msr-nx": "https://cdn2.steamgriddb.com/icon/a3ab4ff8fa4deed2e3bae3a5077675f0.png",
-    "mua-nx": "https://cdn2.steamgriddb.com/icon/68fc61f6fd79afe9607a3ec58f2e6ad1.png",
-    "mua2-nx": "https://cdn2.steamgriddb.com/icon/0fc6fa2bc6dbadbce4612c58b42a7395.png",
-    "mvp-nx": "https://cdn2.steamgriddb.com/icon/6753aa5dd1f979351e5cb7f6db6c7b5b.png",
     "mw2nx": "https://cdn2.steamgriddb.com/icon/665eaec789085e82f89b03c310430355.png",
     "mw3-nx": "https://cdn2.steamgriddb.com/icon/1ccfe2c0b2410701a7ea1f4f3d3e046c.png",
     "mw3nx": "https://cdn2.steamgriddb.com/icon/1ccfe2c0b2410701a7ea1f4f3d3e046c.png",
-    "naruto-rise-of-a-ninja-nx": "https://cdn2.steamgriddb.com/icon/38ed4039c0b33e2ec51cc4579405d03e.png",
-    "nbajam_nx": "https://cdn2.steamgriddb.com/icon/2469b65df41de51708518ffe8dc9c08b.png",
     "nearchuckle_nx": "https://cdn2.steamgriddb.com/icon/86158a6b3924670a32dad65bbc41bd95.png",
     "nfs-carbon-nx": "https://cdn2.steamgriddb.com/icon/00755a54ea07fa69087afa4ffe9955e7.png",
-    "nfscarbon-nx": "https://cdn2.steamgriddb.com/icon/00755a54ea07fa69087afa4ffe9955e7.png",
-    "nfshp2_switch_port": "https://cdn2.steamgriddb.com/icon/5dd8afda4d4871c47ef248747fa1f71d.png",
-    "nfsmostwanted2012-android-switch": "https://cdn2.steamgriddb.com/icon/3b6fe2dc98ceed6e1608e7cfc662ab11.png",
     "nfsmw-nx": "https://cdn2.steamgriddb.com/icon/85b991ae924d726b0a109024f364c06e.png",
     "nfsmw-nx-switch2": "https://cdn2.steamgriddb.com/icon/85b991ae924d726b0a109024f364c06e.png",
-    "nfsu1-sw": "https://cdn2.steamgriddb.com/icon/82748072a2779538dfc56b11f67cc4bd.png",
-    "nfsu2-sw": "https://cdn2.steamgriddb.com/icon/6cc781cf2633337384a0a72f8c2b6359.png",
-    "nfsuc-sw": "https://cdn2.steamgriddb.com/icon/00755a54ea07fa69087afa4ffe9955e7.png",
     "nier-nx": "https://cdn2.steamgriddb.com/icon/7b9d31aa17b849b238ab79cef0733041.png",
     "night100": "https://cdn2.steamgriddb.com/icon/d54b7c38526426b0db6345a3f0e9aee0.png",
-    "nsmbw-nx": "https://cdn2.steamgriddb.com/icon/1a0a283bfe7c549dee6c638a05200e32.png",
     "nsmbw-switch": "https://cdn2.steamgriddb.com/icon/1a0a283bfe7c549dee6c638a05200e32.png",
-    "nx-diffuser": "https://cdn2.steamgriddb.com/icon/9288e7d7c367bdea1f049b71ddc3a4b5.png",
-    "nx-vvvvvv--recomp": "https://cdn2.steamgriddb.com/icon/a792113bb3e7dbb10067989ea36f38cf.png",
-    "nx-yumenikki": "https://cdn2.steamgriddb.com/icon/b3579acde25b2dab713999fa7f42c914.png",
     "nzportable": "https://cdn2.steamgriddb.com/icon/b7aaa86c38d234cc610036399a71f08a.png",
-    "openaok": "https://cdn2.steamgriddb.com/icon/0424d20160a6a558e5bf86a7bc9b67f0.png",
-    "openblack": "https://cdn2.steamgriddb.com/grid/02826839d3ba0147c556e72553e00785.png",
-    "openblops-nx": "https://cdn2.steamgriddb.com/icon/7fdaf48b6b9b24cfe0823a1277862035.png",
-    "opence-nx": "https://cdn2.steamgriddb.com/icon/045cf83ab0722e782cf72d14e44adf98.png",
     "openmohaa_nx": "https://cdn2.steamgriddb.com/icon/4ff13f308d4d08fd629e43249fcf45ef.png",
     "openmw": "https://cdn2.steamgriddb.com/icon/4a3fd911279cd8bc597fa13222ef83be.png",
     "openmw-nx": "https://cdn2.steamgriddb.com/icon/4a3fd911279cd8bc597fa13222ef83be.png",
-    "openomf-nx-modern": "https://cdn2.steamgriddb.com/icon/9a88fb44cf294c54ad19af25bce161ac.png",
-    "openq4_s": "https://cdn2.steamgriddb.com/icon/e86698eadde4101913eaf1c8ea42c8ce.png",
     "openrct2-switch": "https://cdn2.steamgriddb.com/icon/8399d4c401449d90d696f9be3cbdda2c.png",
     "opentrickynx": "https://cdn2.steamgriddb.com/icon/2be8328f41144106f7144802f2367487.png",
     "operation-darkness-nx": "https://cdn2.steamgriddb.com/icon/34164328c04dabc126f4fe82bbb2d5e6.png",
-    "oracles-nx": "https://cdn2.steamgriddb.com/icon/49d4b2faeb4b7b9e745775793141e2b2.png",
     "osbm": "https://cdn2.steamgriddb.com/grid/d778132dac0481009b6e952e81d16be8.png",
     "osmos_nx": "https://cdn2.steamgriddb.com/icon/bab04bacca859af6549e224654b1363d.png",
     "ounce-dash": "https://cdn2.steamgriddb.com/icon/2949acecb75460b645a0f2dabdb59bc7.png",
-    "ounce-the-spire-2": "https://cdn2.steamgriddb.com/icon/c5a817fec1885ae3782069d1987bc375.png",
-    "outrun2-decomp": "https://cdn2.steamgriddb.com/icon/da9f9e78bb2664610e28d7210404f965.png",
-    "outrunners-port": "https://cdn2.steamgriddb.com/icon/c47a3ba2c793b5b9e21260f903c37d4d.png",
-    "papapizzatg_nx": "https://cdn2.steamgriddb.com/icon/2a5a0ae9dc9f6e54fca5f0f61b0e9b5b.png",
-    "papasburgeria_nx": "https://cdn2.steamgriddb.com/icon/ca529f0fe8b0c42a40d52288a30bd915.png",
-    "papaspaleteria_nx": "https://cdn2.steamgriddb.com/icon/7e58135c7cd8380325bb7ff36b164a03.png",
-    "paperboat-nx": "https://cdn2.steamgriddb.com/icon/6e6d5361da6fb4a2d24b4ef90f224f46.png",
-    "paperboat-nx-modern": "https://cdn2.steamgriddb.com/icon/6e6d5361da6fb4a2d24b4ef90f224f46.png",
-    "partyboard-nx": "https://cdn2.steamgriddb.com/icon/3e60e09c222f206c725385f53d7e567c.png",
     "perfect_dark-switch2": "https://cdn2.steamgriddb.com/icon/e1053e26abd1df9918c6d29040fa6e60.png",
-    "pewdiepie_nx": "https://cdn2.steamgriddb.com/icon/57fb60bd7737412b1e8f63c3447dfc54.png",
-    "pgr3-nx": "https://cdn2.steamgriddb.com/icon/9e2b4dcbb16f06136b8121ba68c237b5.png",
-    "pokemmo-nx": "https://cdn2.steamgriddb.com/icon/ffc58105bf6f8a91aba0fa2d99e6f106.png",
-    "pou_nx": "https://cdn2.steamgriddb.com/icon/56138186020206c2b1d99be41c8dc9b8.png",
-    "project-dam-nx": "https://cdn2.steamgriddb.com/icon/c967fb654df41177901d1f5f135bf9e6.png",
-    "project8-sw": "https://cdn2.steamgriddb.com/icon/c6036a69be21cb660499b75718a3ef24.png",
     "projectdream_nx": "https://cdn2.steamgriddb.com/icon/bfb84f7071c8c1cde8470c81e3ff294e.png",
-    "pt-nx": "https://cdn2.steamgriddb.com/icon/273af6d7e3ac35692d1a605b065cd74f.png",
-    "pure-nx": "https://cdn2.steamgriddb.com/icon/99a1f00c02912c27848c8e62b256bf9f.png",
-    "pvz-portable": "https://cdn2.steamgriddb.com/icon/35c6d8b3f57f2dad9ba614297dccc99c.png",
-    "pvz2_nx": "https://cdn2.steamgriddb.com/icon/7edccc661418aeb5761dbcdc06ad490c.png",
-    "pvz2rf_nx": "https://cdn2.steamgriddb.com/icon/24712d3d099483eab75b632cab4ba7b8.png",
-    "pvz_touch_nx": "https://cdn2.steamgriddb.com/icon/35c6d8b3f57f2dad9ba614297dccc99c.png",
-    "pvzdlc_nx": "https://cdn2.steamgriddb.com/icon/4c67a08b54b0baa20686bbb07fde68b2.png",
-    "quake2-nx-modern": "https://cdn2.steamgriddb.com/icon/436db71e03605b5aea1e08078f29f7f2.png",
-    "quakespasm-nx-modern": "https://cdn2.steamgriddb.com/icon/4cfe33e2fcffb085216defa6daf9a004.png",
-    "ra2-engine-switch": "https://cdn2.steamgriddb.com/icon/7e92c2d12cefa8a8fdded24e28f815c2.png",
     "racewave46-switch": "https://cdn2.steamgriddb.com/icon/7b6ce75e5d95acc103465e3522f9d2fd.png",
     "raging-blast-2-switch": "https://cdn2.steamgriddb.com/icon/e646e2fec7dcbe33111f4481a96523af.png",
-    "rampagere": "https://cdn2.steamgriddb.com/icon/ad59725c2849487f72545fa97298bcad.png",
-    "rayman_nx": "https://cdn2.steamgriddb.com/icon/6b4017c4c626882acb363d25dbb6f3c0.png",
-    "reblue": "https://cdn2.steamgriddb.com/icon/0373773367d222af429a7e5ab573a42d.png",
-    "reblue-switch2": "https://cdn2.steamgriddb.com/icon/0373773367d222af429a7e5ab573a42d.png",
-    "rechan-switch": "https://cdn2.steamgriddb.com/icon/2533522657a530845c07f2496211d415.png",
-    "redriver2-switch": "https://cdn2.steamgriddb.com/icon/68e5aed89d5b0902a3b88078268bc9b8.png",
-    "reflex909-2ship2harkinian-switch": "https://cdn2.steamgriddb.com/icon/4e0928de075538c593fbdabb0c5ef2c3.png",
     "rehatched-nx": "https://cdn2.steamgriddb.com/icon/d576556711ce6a6cf8bb14f698ef66d4.png",
     "reoblivion": "https://cdn2.steamgriddb.com/icon/beb22abb9ec56c0cf7ec7d811dd91a56.png",
-    "resident-code-veronica-nx-port": "https://cdn2.steamgriddb.com/icon/619427579e7b067421f6aa89d4a8990c.png",
-    "ristar_nx": "https://cdn2.steamgriddb.com/icon/f3971ac4ef3eb040dadaeed846ac6b4e.png",
-    "rondo-nx": "https://cdn2.steamgriddb.com/icon/6a1249dfc7679f6c64c937d9c8432874.png",
-    "rs64-nx": "https://cdn2.steamgriddb.com/icon/ce4803f46af6cc63c81bde4fa8996638.png",
     "rvgl-for-switch": "https://cdn2.steamgriddb.com/icon/1896d0eb31d272d3d99a9a8c0d3582fa.png",
     "s4ep1-nx": "https://cdn2.steamgriddb.com/icon/b4fd1d2cb085390fbbadae65e07876a7.png",
-    "s4ep2-nx": "https://cdn2.steamgriddb.com/icon/db0bf8f92d7297807338386a0ef3b3bf.png",
     "s4ep2-xbla-nx": "https://cdn2.steamgriddb.com/icon/db0bf8f92d7297807338386a0ef3b3bf.png",
-    "sc5p2-nx": "https://cdn2.steamgriddb.com/icon/b412347c78ebfd6f45811c790b096b63.png",
     "scct-nx": "https://cdn2.steamgriddb.com/icon/58d0b25a4e5540780489a7cc79718ab3.png",
     "scda-nx": "https://cdn2.steamgriddb.com/icon/da13da195a59fa1aa4d038d3e859f7ec.png",
     "scpt-nx": "https://cdn2.steamgriddb.com/icon/ec9b954aefd15bc4fffe92f5683d1dd2.png",
-    "scudrace-nx": "https://cdn2.steamgriddb.com/icon/5fe965190d817610081f185a5c8b683c.png",
-    "sd2-nx": "https://cdn2.steamgriddb.com/icon/308a4f1079d3c50653dfeca80d85ea6a.png",
-    "sega-vr-disasm": "https://cdn2.steamgriddb.com/icon/8d8298cd3b11abb387c24a80d0d724a2.png",
-    "segasonic-nx": "https://cdn2.steamgriddb.com/icon/845ce31b9cf79c9aad515d0209881a3c.png",
     "sfa-nx": "https://cdn2.steamgriddb.com/icon/4aa7ab0e92d42b052e3e3a008df6d472.png",
     "sh2-nx": "https://cdn2.steamgriddb.com/icon/35f4a8d465e6e1edc05f3d8ab658c551.png",
     "sh3-nx": "https://cdn2.steamgriddb.com/icon/3122a770372bf92238db8973f6044160.png",
     "sh4-nx": "https://cdn2.steamgriddb.com/icon/e64caaff8e5c0399ab73c9fe1e37bd79.png",
     "shadow-nx": "https://cdn2.steamgriddb.com/icon/03d87dbc6854661203c121d7b9cbb940.png",
-    "shank1-nx": "https://cdn2.steamgriddb.com/icon/33ef701c8059391708f1c3ddbe9f1f81.png",
-    "shank2-nx": "https://cdn2.steamgriddb.com/icon/4af5c33a941045a3c21c79705bc23d08.png",
-    "shaolinmonks-nx": "https://cdn2.steamgriddb.com/icon/cd999c9c0d30e10a8fe77e72fe4a518d.png",
-    "sheepdogwolf-nx": "https://cdn2.steamgriddb.com/icon/c2d32d8333661a46d3259350b8471b65.png",
-    "sheroes-nx": "https://cdn2.steamgriddb.com/icon/ad3019b856147c17e82a5bead782d2a8.png",
     "shh-nx-port": "https://cdn2.steamgriddb.com/icon/b05aa5ae598aff32ec94a1156bd7132b.png",
-    "shipwright-switch": "https://cdn2.steamgriddb.com/icon/a896144046a1b5bd6e3e034d00b4f73a.png",
     "silent-hill-decomp-nx": "https://cdn2.steamgriddb.com/icon/4734ba6f3de83d861c3176a6273cac6d.png",
-    "silent-hill-downpour-switch": "https://cdn2.steamgriddb.com/icon/92c0582afa13062e3257b8c3e4c1f85a.png",
     "silent-hill-hd-collection-nx": "https://cdn2.steamgriddb.com/icon/3122a770372bf92238db8973f6044160.png",
-    "simpsons-nx-modern": "https://cdn2.steamgriddb.com/icon/a286be2b8cb6de66943d8025b3fa7e33.png",
-    "simpsons-port": "https://cdn2.steamgriddb.com/icon/a286be2b8cb6de66943d8025b3fa7e33.png",
-    "sims3-nx": "https://cdn2.steamgriddb.com/icon/cd18a8e0f4ac598650630bec7152d9ef.png",
-    "singularity-nx": "https://cdn2.steamgriddb.com/icon/ea415b5f7047769aac77f70df7226a85.png",
-    "skate3rust": "https://cdn2.steamgriddb.com/icon/f8dfa1bc1dfc7fe4bbd53f1aeb099deb.png",
-    "sleeping_dogs-nx": "https://cdn2.steamgriddb.com/icon/d2e353dae1f2806edac299d7874eceb5.png",
-    "slither_nx": "https://cdn2.steamgriddb.com/icon/6106c564e568969d698ddd9c43632195.png",
-    "sm127_nx": "https://cdn2.steamgriddb.com/icon/0f132d56f03842186821ce5d5fd63cb7.png",
-    "sm63redux_nx": "https://cdn2.steamgriddb.com/icon/ba2cec26293a1db3489823447cd00914.png",
-    "sm64ex-alo-s2": "https://cdn2.steamgriddb.com/icon/f2201f5191c4e92cc5af043eebfd0946.png",
-    "smashhit_nx": "https://cdn2.steamgriddb.com/icon/877e78cf1d978ce22dbddfc3d34810a4.png",
-    "snowboardkids2-recomp-switch": "https://cdn2.steamgriddb.com/icon/25780194564b89eb52c5689daa6f3ee9.png",
     "sonadvance-nx": "https://cdn2.steamgriddb.com/icon/016d35fbe2f0f8985bdbc8e5c7175b68.png",
-    "sonic-r-nx-modern": "https://cdn2.steamgriddb.com/icon/5aa69473df6673476b7fbcbdf4455955.png",
-    "sonic-riders-recomp": "https://cdn2.steamgriddb.com/icon/68c20262d2657796f56d2101e46b3e73.png",
-    "sonic_advance2_nx": "https://cdn2.steamgriddb.com/icon/44f95c37a24495521a98b63f0bbf4268.png",
-    "sonic_allstars_nx": "https://cdn2.steamgriddb.com/icon/02c7b9e35b5abe16eff4721993beb0fd.png",
-    "sonic_r_nx": "https://cdn2.steamgriddb.com/icon/5aa69473df6673476b7fbcbdf4455955.png",
-    "sonic_runners_adventure_nx": "https://cdn2.steamgriddb.com/icon/a990d7a6b3327afe16cff8e7bfa58114.png",
-    "sonic_the_fighters_nx": "https://cdn2.steamgriddb.com/icon/e4e2602e040333a9d03277cf9312e1a7.png",
     "sonicadventurere-nx": "https://cdn2.steamgriddb.com/icon/9fd81843ad7f202f26c1a174c7357585.png",
     "sonicdreamteam-nx": "https://cdn2.steamgriddb.com/icon/bfb84f7071c8c1cde8470c81e3ff294e.png",
-    "sorx_nx": "https://cdn2.steamgriddb.com/icon/1a5b64a6198527dbf0e2f0b56c7347c5.png",
-    "sotn_nx": "https://cdn2.steamgriddb.com/icon/e8219d4c93f6c55c6b10fe6bfe997c6c.png",
-    "soulcalibur2-nx": "https://cdn2.steamgriddb.com/icon/26dd0dbc6e3f4c8043749885523d6a25.png",
     "spacecadetpinball-nx": "https://cdn2.steamgriddb.com/icon/f6f262c246bb5fd1b8fae6f6f3169aba.png",
     "spacehulk-nx": "https://cdn2.steamgriddb.com/icon/96bea0e5355eadb91d7fb6f11f60fb85.png",
-    "spiderman2-2004-nx": "https://cdn2.steamgriddb.com/icon/ed00f0fd1389a46a156dbc31a4e07327.png",
     "spm-nx": "https://cdn2.steamgriddb.com/icon/84e2d85ac232c681a641da1ec663888c.png",
-    "spongebob_movie-switch": "https://cdn2.steamgriddb.com/icon/531a377c94fa56202dbb7fd47ae217f5.png",
     "starcraft64-nx": "https://cdn2.steamgriddb.com/grid/fee79fbfc607384445488460f044cca6.jpg",
     "starfox-enhanced": "https://cdn2.steamgriddb.com/icon/6c19e0a6da12dc02239312f151072ddd.png",
-    "stevenrpg_nx": "https://cdn2.steamgriddb.com/icon/bef3c6e0d3b86a587cca64bc4f01d4e2.png",
-    "stonestory_nx": "https://cdn2.steamgriddb.com/icon/9a685331c941016861f528b434a33461.png",
     "street-nx": "https://cdn2.steamgriddb.com/icon/df377690b48e84274927475ca824125a.png",
     "street2-nx": "https://cdn2.steamgriddb.com/icon/c8c8a8553190135d484c12e7af6e3594.png",
-    "stt16bit_nx": "https://cdn2.steamgriddb.com/icon/a1231cf8c00e5608fc395813fe56afc3.png",
-    "subwaysurfers_nx": "https://cdn2.steamgriddb.com/icon/45b4f8abe6c172cab391e43e1e0e6611.png",
-    "super-mario-bros.-remastered-switch": "https://cdn2.steamgriddb.com/icon/a621efaaba2ded5a8727db161094fe88.png",
-    "super-mario-world-remastered-plus-switch": "https://cdn2.steamgriddb.com/icon/40f2165a405edf2145b3840fa4bd1c75.png",
-    "supermarioallstars-nx": "https://cdn2.steamgriddb.com/icon/51c9d0385c088de752dfb41cfa835a37.png",
-    "supermariowar-nx": "https://cdn2.steamgriddb.com/icon/4f3fcf17644bb65a1732f02d6f10034a.png",
-    "swi-nx": "https://cdn2.steamgriddb.com/icon/477f17b0a7663c043ff67c8bec71963c.png",
     "switchwakerhd": "https://cdn2.steamgriddb.com/icon/633d3e4465305c51928ead14a4c1ece9.png",
-    "tasm2_nx": "https://cdn2.steamgriddb.com/icon/00eaecedf2482f81ff5877de3d923dea.png",
-    "teenyfigure_nx": "https://cdn2.steamgriddb.com/icon/35675fd71a153bf3baab29b904e525c8.png",
-    "teenytitans_nx": "https://cdn2.steamgriddb.com/icon/00650747d878eecae4d468a880de38b2.png",
-    "tekken3-nx": "https://cdn2.steamgriddb.com/icon/07ac249c38dbc96a98836118f6b5ae57.png",
     "tekken6-nx": "https://cdn2.steamgriddb.com/icon/649c73a98a5b1f897c05b5f18593354d.png",
     "terraria": "https://cdn2.steamgriddb.com/icon/912b92ae7dbedd0344a6580a7b90efc6.png",
-    "tf2_nx": "https://cdn2.steamgriddb.com/icon/95a9c1ab8cfc34b99f4a66da707e504f.png",
-    "th06-switch": "https://cdn2.steamgriddb.com/icon/c678aec6e828c899b32a099c14ee882c.png",
-    "th07-switch": "https://cdn2.steamgriddb.com/icon/4a931befa3e4c87d5299e9234272a085.png",
-    "th075-switch": "https://cdn2.steamgriddb.com/icon/bfebf2c52000d2bac1a130520ace5dd7.png",
-    "th08-switch": "https://cdn2.steamgriddb.com/icon/52bac8e8fa521018afe73069bf516f86.png",
-    "th09-switch": "https://cdn2.steamgriddb.com/icon/e7fdeae58bfddf97dba9f1f67abf5921.png",
-    "the-legend-of-zelda-a-link-to-the-past-alek-s-ultimate-nx-editi": "https://cdn2.steamgriddb.com/icon/6bdb3b5d567a727c51d69ea8bf4accde.png",
-    "the-legend-of-zelda-link-s-awakening-dx-hd-alek-s-ultimate-nx-e": "https://cdn2.steamgriddb.com/icon/440924c5948e05070663f88e69e8242b.png",
     "the-legend-of-zelda-the-minish-cap-alek-s-ultimate-nx-edition": "https://cdn2.steamgriddb.com/icon/004e34995df78f6f34f7a819fb426343.png",
-    "the-legend-of-zelda-twilight-princess-alek-s-ultimate-nx-editio": "https://cdn2.steamgriddb.com/icon/d5f047af6f250b7b437567f9c03e0137.png",
-    "the-oracles-project-nx": "https://cdn2.steamgriddb.com/icon/49d4b2faeb4b7b9e745775793141e2b2.png",
-    "the-simpsons-game-nx": "https://cdn2.steamgriddb.com/icon/38862237f701dd26bc89bb7906950b3a.png",
     "the-simpsons-hit-and-run": "https://cdn2.steamgriddb.com/icon/701d804549a4a23d3cae801dac6c2c75.png",
     "the-simpsons-hit-and-run-switch2": "https://cdn2.steamgriddb.com/icon/701d804549a4a23d3cae801dac6c2c75.png",
     "thorhax-starcraft64-nx": "https://cdn2.steamgriddb.com/grid/fee79fbfc607384445488460f044cca6.jpg",
-    "timeshift-nx": "https://cdn2.steamgriddb.com/icon/d9f05e200f453e0039e9854bb1cbd518.png",
-    "titansouls-nx": "https://cdn2.steamgriddb.com/icon/68cc422a92a25b49f1374a2b4820da29.png",
-    "tmc": "https://cdn2.steamgriddb.com/icon/004e34995df78f6f34f7a819fb426343.png",
     "tmodloader": "https://cdn2.steamgriddb.com/icon/11ae7bbc40d97d9fdf8f375606198ebb.png",
-    "torchlight-nx": "https://cdn2.steamgriddb.com/icon/5919cc509bc0234c73ddec244c930964.png",
-    "torchlight-rekindled": "https://cdn2.steamgriddb.com/icon/5919cc509bc0234c73ddec244c930964.png",
-    "tw2de_nx": "https://cdn2.steamgriddb.com/icon/0397758f8990c1b41b81b43ac389ab9f.png",
     "undertale-yellow-nx": "https://cdn2.steamgriddb.com/icon/ad51c2da96522b43ff838bca1f6cdc57.png",
-    "unleashedrecomp-nx2": "https://cdn2.steamgriddb.com/icon/c2e8b74defb073cd8cf4e942136ea164.png",
-    "usf4-nx": "https://cdn2.steamgriddb.com/icon/0937fb5864ed06ffb59ae5f9b5ed67a9.png",
-    "usm_switch": "https://cdn2.steamgriddb.com/icon/d239e36e539c4056681d799900449474.png",
     "uzdoom-nx2": "https://cdn2.steamgriddb.com/icon/c98399cf427813fcbe9bd5ad68d18f56.png",
     "vcsnx": "https://cdn2.steamgriddb.com/icon/1a68e5f4ade56ed1d4bf273e55510750.png",
     "vf2-nx-modern": "https://cdn2.steamgriddb.com/icon/2e4590d7bec6569eda30778eebb69bad.png",
     "virtual-on-nx": "https://cdn2.steamgriddb.com/icon/3cef96dcc9b8035d23f69e30bb19218a.png",
-    "vln_nx": "https://cdn2.steamgriddb.com/grid/2ccba500ed5c6a1de7a368f27e54b1b4.jpg",
-    "vpl_nx": "https://cdn2.steamgriddb.com/icon/ce6f311f2548c0e40fbd9beaaa288d32.png",
-    "war1gus-nx-modern": "https://cdn2.steamgriddb.com/icon/64d3742f8a1795f31142a0f006484817.png",
-    "wargus-nx-modern": "https://cdn2.steamgriddb.com/icon/19eb5bae7646608e27d8ed32f02fad44.png",
-    "wipeout-rewrite-nintendo-switch-homebrew": "https://cdn2.steamgriddb.com/icon/aec851e565646f6835e915293381e20a.png",
-    "wmw_nx": "https://cdn2.steamgriddb.com/icon/dac0df83b3e7d04bf4d3f51de0f83ccd.png",
-    "wolf4sdl-nx-modern": "https://cdn2.steamgriddb.com/icon/ff890f0676c8a7da4fe5f9c3f4df7c0b.png",
-    "woodyre": "https://cdn2.steamgriddb.com/icon/a190da2acb20db0c3b17cf65d576ecb2.png",
     "wotw-nx": "https://cdn2.steamgriddb.com/icon/e6691ec6ea3844262e0470e827774ff0.png",
-    "xash3d-fwgs": "https://cdn2.steamgriddb.com/icon/2b31595206d7115ea2bcdc2a0fcd6757.png",
     "xash3d-fwgs-switch2": "https://cdn2.steamgriddb.com/icon/2b31595206d7115ea2bcdc2a0fcd6757.png",
     "xmow-nx": "https://cdn2.steamgriddb.com/icon/f1d9309c3db996161088c6270466d4a1.png",
     "xstarbound-switch2": "https://cdn2.steamgriddb.com/grid/d778132dac0481009b6e952e81d16be8.png",
-    "ys1x_nx": "https://cdn2.steamgriddb.com/icon/c93f4b099646514b331343beecb76eec.png",
     "yttd-nx": "https://cdn2.steamgriddb.com/icon/6f6d7ea73f8b34354a3ecc69f872abfd.png",
-    "zelda-la-dx-hd-updated": "https://cdn2.steamgriddb.com/icon/440924c5948e05070663f88e69e8242b.png",
     "zomboid-switch": "https://cdn2.steamgriddb.com/icon/30999ce1f0a35aeff9a456e4487f9924.png"
   },
   "dates": {
@@ -27379,7 +27375,7 @@
     },
     "the-legend-of-zelda-the-minish-cap-alek-s-ultimate-nx-edition": {
       "added": 1795720066,
-      "updated": 1795801664
+      "updated": 1797965712
     },
     "the-legend-of-zelda-twilight-princess-alek-s-ultimate-nx-editio": {
       "added": 1795720066,

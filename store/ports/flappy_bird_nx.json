@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Flappy Bird rewritten in C++ and SDL2 from FlappyRecreator's Java recreation, with weather, a day/night cycle and a local leaderboard. Nothing else needed.",
+  "icon": "icon.jpg",
   "platform": {
     "original": "Mobile",
     "runs_on": [

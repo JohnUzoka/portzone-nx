@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Quake on QuakespasmNX, the Switch port of the Quakespasm source port, with OGG and MP3 music, mods and gyro aiming. Needs pak0.pak and pak1.pak from your own copy, or the shareware pak0.pak.",
+  "icon": "quakespasm/icon.jpg",
   "platform": {
     "original": "PC",
     "runs_on": [

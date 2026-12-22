@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "DuckTales: Remastered, the 32-bit Android build run natively on the android32 runtime, at 60 FPS. Needs your own Android APK (version 1.0.2) and its OBB.",
+  "icon": "launcher/icon.jpg",
   "platform": {
     "original": "Mobile",
     "runs_on": [

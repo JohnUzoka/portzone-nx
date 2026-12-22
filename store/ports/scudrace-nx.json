@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Scud Race, wanszai's Xbox 360 build of Sega's Model 3 racer statically recompiled with the ReXGlue SDK and drawn with deko3d. Needs ScudRace-X360.zip from wanszai's release 0.0.17 and your own Scud Race ROM set.",
+  "icon": "app/icon.jpg",
   "platform": {
     "original": "Xbox 360",
     "runs_on": [

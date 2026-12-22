@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Killer Instinct 2, the arcade game on a standalone build of MAME 0.289 that boots straight into it, with the hard disk image preloaded into RAM. Needs your own MAME kinst2.zip and compressed kinst2.chd.",
+  "icon": "switch-package/switch/kinst2/ki2-icon.jpg",
   "platform": {
     "original": "Arcade",
     "runs_on": [

@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Need for Speed: Hot Pursuit 2, the PS2 version decompiled and ported natively to Switch, at 720p (1080p on Switch 2). Needs your own PS2 disc: the PAL version 1.00 (SLES-50731).",
+  "icon": "icon.png",
   "switch2": {
     "install": {
       "binary": "sdmc:/switch/NFSHP2-Switch2/NFSHP2-Switch2.nro",

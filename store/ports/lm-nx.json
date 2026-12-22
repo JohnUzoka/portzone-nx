@@ -2,6 +2,8 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "Luigi's Mansion (GameCube), statically recompiled from main.dol and drawn with deko3d: 30 FPS at stock clocks. Needs your own GameCube disc (USA, PAL or both), made into a package on a PC.",
+  "icon": "platforms/switch/icon.jpg",
+  "banner": "platforms/switch/fondo_carga.jpg",
   "platform": {
     "original": "GameCube",
     "runs_on": [

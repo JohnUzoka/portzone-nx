@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
   "format": 1,
   "description": "One Must Fall: 2097 on OpenOMF, the open-source remake of the engine, with the game's freeware resource files included in the release.",
+  "icon": "icon.jpg",
   "platform": {
     "original": "PC",
     "runs_on": [
