@@ -55,8 +55,13 @@ folder or version.** If something is not written down anywhere, leave it out and
 - **No game data.** Never link to ROMs, disc images, keys, firmware or extracted game files.
 - **No ways around copy protection.** Say which file the player needs, not how to get it past protection: no
   decryption tools or key and firmware dumping guides, and no links to them.
-- **Names are only for naming.** No logos, box art or other artwork you don't have the rights to in `icon` or
-  `banner` (in `ports.json` or in an install file), and nothing that suggests a company endorses the port.
+- **Images are linked, never copied.** `icon` and `banner` (in `ports.json` or in an install file) point at images
+  that already exist: in the port's own repository, or on SteamGridDB for the store's fallback icons. A game's own
+  logo, box art or key art is fine when the port's repository already publishes it; the store keeps no copy of it
+  (PortZone's SD card caches what a player's console downloaded). The one exception is [`store/icons/`](store/icons/),
+  for an icon the port's repository has no image file for: its README lists each file's source and licence. An image
+  must not suggest that a company endorses the port, and the owner of an image can ask for it to be dropped, in an
+  issue.
 - **Fallback icons.** For a port with no icon of its own, the store may show an icon from
   [SteamGridDB](https://www.steamgriddb.com) (community-uploaded, credited in PortZone's About). The store's daily
   build picks it; [`store/art.json`](store/art.json) records which SteamGridDB game each port was matched to, and
