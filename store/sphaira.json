@@ -5779,7 +5779,7 @@
       "details": "X-Men Origins: Wolverine - Uncaged Edition, the Xbox 360 version, ported to Switch. Needs your own copy of the Xbox 360 game; its README says which files.\n\nInstall\n1. Put your game files where the port's README says (shown below).\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.",
       "url": "https://github.com/ramonDias07/XMOW-nx",
       "release": "latest",
-      "asset": "xmow-nx-v1.0.zip",
+      "asset": "xmow-nx-v1.1.zip",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/XMOW/XMOW.nro",
       "icon": "https://github.com/ramonDias07.png?size=256"

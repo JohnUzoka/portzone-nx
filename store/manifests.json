@@ -7981,6 +7981,134 @@
         ]
       }
     },
+    "gtav-nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Grand Theft Auto V (Xbox 360, Title Update 27), statically recompiled with ReXGlue and drawn with the Renut renderer on deko3d. Not finished: about 30 FPS in calm scenes, 20 in chases, and the game can crash. Needs your own Xbox 360 install and play discs and Title Update 27, built into the .nro on a PC.",
+        "platform": {
+          "original": "Xbox 360",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/gtav-nx/gtav-nx.nro"
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Hold R while starting a game to open the full-memory Homebrew Menu, not from the Album.",
+            "Started from its own HOME menu icon the game gets the fourth CPU core, about 10 % faster; the build guide's forwarder command makes that icon.",
+            "Replace gtav-nx.nro and deko3d_shaders.bin together: the cache belongs to its own build, and an older one makes the game stutter."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/gtav-nx",
+          "inputs": [
+            {
+              "id": "build",
+              "label": "Files made by the build from your discs; there is no ready-made .nro",
+              "options": [
+                {
+                  "label": "The build's out/sd/switch/gtav-nx folder",
+                  "files": [
+                    {
+                      "path": "gtav-nx.nro",
+                      "note": "The game, with the recompiled code"
+                    },
+                    {
+                      "path": "deko3d_shaders.bin",
+                      "note": "The shader cache, made with that .nro"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "game",
+              "label": "The Play disc's files with Title Update 27's default.xexp",
+              "options": [
+                {
+                  "label": "Extracted disc in data/game/",
+                  "files": [
+                    {
+                      "path": "data/game/",
+                      "markers": [
+                        "default.xex",
+                        "default.xexp",
+                        "common.rpf"
+                      ],
+                      "note": "The disc's files as they are on the disc, plus default.xexp from the update"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "update",
+              "label": "update.rpf from Title Update 27 (tu00000009_00000000)",
+              "options": [
+                {
+                  "label": "update.rpf",
+                  "files": [
+                    {
+                      "path": "data/update/update.rpf",
+                      "note": "Copy it unchanged: the game checks the whole file"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "install-disc",
+              "label": "The Install disc's four content folders",
+              "options": [
+                {
+                  "label": "The folders 545408A700000000 to 545408A700000003",
+                  "files": [
+                    {
+                      "path": "data/user/0000000000000000/545408A7/00000002/",
+                      "markers": [
+                        "545408A700000000/",
+                        "545408A700000001/",
+                        "545408A700000002/",
+                        "545408A700000003/"
+                      ],
+                      "note": "Each holds one part?.rpf"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "One Docker command on a PC with about 40 GB free and 16 GB of memory takes the game's shaders from your discs and builds the .nro and its shader cache. The first build takes 1 to 3 hours.",
+            "tool": {
+              "name": "gtav-nx build guide",
+              "url": "https://github.com/LoLrD/gtav-nx/blob/main/docs/building-gtav.md"
+            }
+          },
+          "generated": [
+            {
+              "path": "gtav.toml",
+              "note": "Settings, written at the first start"
+            },
+            {
+              "path": "gtav_settings.ini",
+              "note": "The port's pause-menu settings"
+            }
+          ]
+        },
+        "steps": [
+          "On a PC, follow https://github.com/LoLrD/gtav-nx/blob/main/docs/building-gtav.md: put the Play disc, Title Update 27 and the Install disc in a gtav-data folder, then run the Docker build.",
+          "Copy out/sd/switch/gtav-nx/ to the SD card, then gtav-data/game, update and user into switch/gtav-nx/data/, or drop the data folders on PortZone's upload page.",
+          "Hold R while starting a game and open gtav-nx.nro from the Homebrew Menu, or make the HOME menu icon with the guide's forwarder command. Please do not share the built .nro or the icon: they contain the game's code."
+        ]
+      }
+    },
     "guardian-heroes-recomp-public": {
       "source": "store draft",
       "portzone": {
@@ -24201,7 +24329,7 @@
           "binary": "sdmc:/switch/XMOW/XMOW.nro",
           "steps": [
             {
-              "asset": "xmow-nx-v1.0.zip",
+              "asset": "xmow-nx-v1.1.zip",
               "unzip": "sdmc:/"
             }
           ]
@@ -25888,6 +26016,10 @@
       "added": 1795720066,
       "updated": 1793738057
     },
+    "gtav-nx": {
+      "added": 1797951285,
+      "updated": 1797407809
+    },
     "guardian-heroes-recomp-public": {
       "added": 1795720066,
       "updated": 1795708342
@@ -26002,7 +26134,7 @@
     },
     "jak-project-switch": {
       "added": 1795720066,
-      "updated": 1795466570
+      "updated": 1797949545
     },
     "jak-project-switch2": {
       "added": 1795917771,
@@ -26366,7 +26498,7 @@
     },
     "nfsmw-nx": {
       "added": 1795720066,
-      "updated": 1797862757
+      "updated": 1797951230
     },
     "nfsmw-nx-switch2": {
       "added": 1795917771,
@@ -26714,7 +26846,7 @@
     },
     "reflex909-2ship2harkinian-switch": {
       "added": 1795720066,
-      "updated": 1797835544
+      "updated": 1797949130
     },
     "rehatched-nx": {
       "added": 1795720066,
