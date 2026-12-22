@@ -1,0 +1,78 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Halo 2 (original Xbox), translated into a native Switch game: the campaign at 30 FPS, split-screen, widescreen, graphics prepared on a PC. Needs your own USA or Europe Halo 2 disc image and the game's 1.5 update, made into the port on a PC.",
+  "icon": "nx/switch/icon.jpg",
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/h2nx/h2nx.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Hold R while opening any game to reach the Homebrew Menu, and start h2nx there; the Album does not give it enough memory.",
+      "The first start takes seconds when the graphics were prepared on the PC. If that step could not run, a Preparing graphics screen appears once and takes 15 to 25 minutes: keep the Switch plugged in."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/h2nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the h2nx setup from your Halo 2 disc image and its 1.5 update",
+        "options": [
+          {
+            "label": "The setup's output folder h2nx/, copied to switch/",
+            "files": [
+              {
+                "path": "h2nx.nro",
+                "note": "The game, built from your copy"
+              },
+              {
+                "path": "game/",
+                "markers": [
+                  "default.xbe",
+                  "tu15-install.json"
+                ],
+                "note": "Your disc's files with the update applied"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The setup program (Windows) or build.sh (Linux) translates the game from your disc image and its 1.5 update, builds it for the Switch and prepares the graphics, then copies the finished h2nx folder to your SD card, over USB or Wi-Fi if you like. The first run takes 20 to 40 minutes.",
+      "tool": {
+        "name": "h2nx setup",
+        "url": "https://github.com/dukeflywalker/h2nx/releases/latest"
+      }
+    },
+    "generated": [
+      {
+        "path": "SaveData/",
+        "note": "Your saves; copy it somewhere safe now and then"
+      },
+      {
+        "path": "h2nx.log",
+        "note": "A record of the run; h2nx.prev.log is the one before"
+      },
+      {
+        "path": "h2nx env.txt",
+        "note": "Optional settings, one per line"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, download h2nx-setup.exe from the h2nx releases page (on Linux, follow docs/BUILDING.md and run build.sh instead).",
+    "Give it your Halo 2 disc image (.iso, USA or Europe) and Halo 2's 1.5 update (the halo2-recomp Windows zip, or default.xbe and downloader.xbe from an updated Xbox), then pick your SD card, a USB cable or Wi-Fi, and press Install.",
+    "If you copy by hand, put the finished h2nx folder in switch/ on the SD card, so that switch/h2nx/h2nx.nro exists.",
+    "Hold R while opening any game to open the Homebrew Menu, then start h2nx. Please do not share the finished .nro: it contains code from the game."
+  ]
+}

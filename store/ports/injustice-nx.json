@@ -1,0 +1,85 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Injustice: Gods Among Us - Ultimate Edition (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's deko3d renderer. Needs your own Xbox 360 disc (Title ID 57520829), extracted, and a Windows PC to build its shaders.",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/injustice-nx/injustice.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Start it in application mode: hold R while opening an installed game, then choose Injustice. The Album does not give it enough memory.",
+      "Version 0.0.5 still has known bugs: some scenery draws in front of what should cover it, the first seconds stutter, and some debris and characters turn black. Battles is the lightest mode to try first."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/injustice-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "Files made by the setup from your Xbox 360 disc (Ultimate Edition, Title ID 57520829; default.xex of 31,936,512 bytes)",
+        "options": [
+          {
+            "label": "The setup's sd/switch/injustice-nx folder, copied to switch/",
+            "files": [
+              {
+                "path": "injustice.nro",
+                "note": "The game, with the recompiled code"
+              },
+              {
+                "path": "injustice.toml",
+                "note": "Settings"
+              },
+              {
+                "path": "deko3d_glsl.bin",
+                "note": "Shaders made from your copy"
+              },
+              {
+                "path": "deko3d_shaders.bin",
+                "note": "The same shaders, compiled for the Switch's GPU"
+              },
+              {
+                "path": "game/",
+                "markers": [
+                  "default.xex",
+                  "Asset/"
+                ],
+                "note": "A copy of your disc's files, about 7.6 GB"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The release zip holds the setup (setup.bat or setup.py, Windows 10 or 11 and Python 3). It reads the shaders from your extracted disc, builds them and the Switch's shader cache and assembles the sd/switch folder in 7 steps, about half an hour. Give the SD card exFAT: a file is larger than 4 GB.",
+      "tool": {
+        "name": "injustice-nx setup (release zip)",
+        "url": "https://github.com/FelipheStival/injustice-nx/releases/latest"
+      }
+    },
+    "generated": [
+      {
+        "path": "user/",
+        "note": "Your saves"
+      },
+      {
+        "path": "logs/",
+        "note": "Records of each run, for reporting problems"
+      }
+    ]
+  },
+  "steps": [
+    "Extract your Xbox 360 disc (an ISO with extract-xiso, for example) into a folder holding default.xex, Asset, Config, Localization, Movies and Sounds.",
+    "On a Windows PC with Python 3, download the release zip (not Source code) from the injustice-nx releases page, extract it, open setup.bat and drag your game folder onto the window.",
+    "After its 7 steps, copy the sd/switch folder to the root of an exFAT SD card with about 9 GB free.",
+    "Hold R while opening an installed game, then start Injustice from the Homebrew Menu."
+  ]
+}

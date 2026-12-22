@@ -1,0 +1,120 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Evil Within (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's deko3d renderer, with a built-in installer for the title update and DLC. Needs your own Xbox 360 USA disc (Title ID 425307F4), extracted, and its Title Update 5.",
+  "icon": "tools/switch/icon/icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/evil_within-nx/evil_within-nx.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space; it runs on four CPU cores that way. Start it twice: the first start writes the core permissions, the second one uses them. Title takeover (hold R) runs on three cores."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/evil_within-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "The Evil Within (USA) (En,Fr,Es), Xbox 360 retail: Title ID 425307F4, Media ID 32232F34; other editions do not work",
+        "options": [
+          {
+            "label": "Extracted disc in game/",
+            "files": [
+              {
+                "path": "game/",
+                "markers": [
+                  "default.xex",
+                  "base/"
+                ],
+                "note": "The disc's files as they are on the disc"
+              }
+            ]
+          },
+          {
+            "label": "Extracted disc in game_root/",
+            "files": [
+              {
+                "path": "game_root/",
+                "markers": [
+                  "default.xex",
+                  "base/"
+                ],
+                "note": "The disc's files as they are on the disc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "update",
+        "label": "Title Update 5 (Title ID 425307F4), required",
+        "options": [
+          {
+            "label": "The STFS package",
+            "files": [
+              {
+                "path": "update/tu00000001_00000000",
+                "note": "As your Xbox 360 downloaded it; the port unpacks it at its first start"
+              }
+            ]
+          },
+          {
+            "label": "The extracted update",
+            "files": [
+              {
+                "path": "update/Default.xexp",
+                "note": "The update's executable patch"
+              },
+              {
+                "path": "update/patch/",
+                "note": "The update's p1.tpr to p4.tpr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "DLC packages: The Fighting Chance Pack, The Assignment, The Consequence, The Executioner",
+        "required": false,
+        "options": [
+          {
+            "label": "Raw Xbox 360 STFS packages",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "The port installs them at its first start"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "evil_within-nx.toml",
+        "note": "Settings; a new release's zip replaces it, so copy changes you want to keep"
+      }
+    ]
+  },
+  "steps": [
+    "Press Install for the program, its settings and its shader cache.",
+    "Copy your extracted disc into sdmc:/switch/evil_within-nx/game/ and Title Update 5 into sdmc:/switch/evil_within-nx/update/, or drop them on PortZone's upload page.",
+    "Optional: put the DLC packages in sdmc:/switch/evil_within-nx/dlc/.",
+    "In Sphaira, select evil_within-nx.nro, choose Options, Install Forwarder, enable the 39-bit address space and install it to the Home Menu. Start it twice the first time."
+  ]
+}
