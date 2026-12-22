@@ -1403,6 +1403,16 @@
       }
     },
     {
+      "id": "evil_within-nx",
+      "url": "https://github.com/BanhMi93P/evil_within-nx",
+      "title": "The Evil Within",
+      "author": "BanhMi93P",
+      "description": "The Evil Within, the Xbox 360 version, statically recompiled to run natively on Switch, with a built-in installer for its title update and DLC. Needs your own Xbox 360 USA disc and its Title Update 5.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "f-zero-nx-modern",
       "url": "https://github.com/Thorhax/F-Zero-NX-Modern",
       "title": "F-Zero",
@@ -1922,6 +1932,16 @@
       }
     },
     {
+      "id": "h2nx",
+      "url": "https://github.com/dukeflywalker/h2nx",
+      "title": "Halo 2",
+      "author": "dukeflywalker",
+      "description": "Halo 2, the original Xbox version, translated to run natively on Switch, with the campaign, split-screen and widescreen. Needs your own USA or Europe Halo 2 disc image and its 1.5 update, made into the port on a PC.",
+      "platform": {
+        "original": "Xbox"
+      }
+    },
+    {
       "id": "halo-ce-universal",
       "url": "https://github.com/thelinkin3000/halo-ce-universal",
       "title": "Halo: Combat Evolved (thelinkin3000)",
@@ -2090,6 +2110,16 @@
       "description": "Infinity Blade, the Android version, ported to Switch. Needs your own copy of the Android game (its APK and data); its README says which files.",
       "platform": {
         "original": "Mobile"
+      }
+    },
+    {
+      "id": "injustice-nx",
+      "url": "https://github.com/FelipheStival/injustice-nx",
+      "title": "Injustice: Gods Among Us",
+      "author": "FelipheStival",
+      "description": "Injustice: Gods Among Us - Ultimate Edition, the Xbox 360 version, statically recompiled to run natively on Switch. Needs your own Xbox 360 disc, extracted, and a Windows PC to build the shaders.",
+      "platform": {
+        "original": "Xbox 360"
       }
     },
     {
@@ -2806,6 +2836,16 @@
       "description": "Mario Kart: Double Dash!, the GameCube version, ported to Switch. Needs your own copy of the GameCube game; its README says which files.",
       "platform": {
         "original": "GameCube"
+      }
+    },
+    {
+      "id": "mkds_re_nx",
+      "url": "https://github.com/xflipperkast/MKDS_RE_NX",
+      "title": "Mario Kart DS",
+      "author": "xflipperkast",
+      "description": "Mario Kart DS, built from its decompilation to run natively on Switch in widescreen, with up to four players on one console. Needs your own European Mario Kart DS ROM dump.",
+      "platform": {
+        "original": "DS"
       }
     },
     {
@@ -5458,6 +5498,16 @@
       "description": "Warcraft II, the PC version, ported to Switch. Needs your own copy of the PC game; its README says which files.",
       "platform": {
         "original": "PC"
+      }
+    },
+    {
+      "id": "watchdogs-nx",
+      "url": "https://github.com/BanhMi93P/watchdogs-nx",
+      "title": "Watch Dogs",
+      "author": "BanhMi93P",
+      "description": "Watch Dogs, the Xbox 360 version, statically recompiled to run natively on Switch, with Title Update 4 included. Needs your own two Xbox 360 discs, extracted.",
+      "platform": {
+        "original": "Xbox 360"
       }
     },
     {

@@ -1465,6 +1465,19 @@
       "icon": "https://github.com/xflipperkast.png?size=256"
     },
     {
+      "name": "evil_within-nx",
+      "title": "The Evil Within",
+      "author": "BanhMi93P",
+      "description": "The Evil Within (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's deko3d renderer, with a built-in installer for the title update and DLC. Needs your own Xbox 360 USA disc (Title ID 425307F4), extracted, and its Title Update 5.",
+      "details": "The Evil Within (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's deko3d renderer, with a built-in installer for the title update and DLC. Needs your own Xbox 360 USA disc (Title ID 425307F4), extracted, and its Title Update 5.\n\nInstall\n1. Press Install for the program, its settings and its shader cache.\n2. Copy your extracted disc into sdmc:/switch/evil_within-nx/game/ and Title Update 5 into sdmc:/switch/evil_within-nx/update/, or drop them on PortZone's upload page.\n3. Optional: put the DLC packages in sdmc:/switch/evil_within-nx/dlc/.\n4. In Sphaira, select evil_within-nx.nro, choose Options, Install Forwarder, enable the 39-bit address space and install it to the Home Menu. Start it twice the first time.\n\nYour files, in switch/evil_within-nx/\n- The Evil Within (USA) (En,Fr,Es), Xbox 360 retail: Title ID 425307F4, Media ID 32232F34; other editions do not work (required), one of:\n  - Extracted disc in game/: game/ (The disc's files as they are on the disc)\n  - Extracted disc in game_root/: game_root/ (The disc's files as they are on the disc)\n- Title Update 5 (Title ID 425307F4), required (required), one of:\n  - The STFS package: update/tu00000001_00000000 (As your Xbox 360 downloaded it; the port unpacks it at its first start)\n  - The extracted update: update/Default.xexp (The update's executable patch), update/patch/ (The update's p1.tpr to p4.tpr)\n- DLC packages: The Fighting Chance Pack, The Assignment, The Consequence, The Executioner (optional): dlc/ (The port installs them at its first start)\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- A forwarder must be set to a 39-bit address space; it runs on four CPU cores that way. Start it twice: the first start writes the core permissions, the second one uses them. Title takeover (hold R) runs on three cores.",
+      "url": "https://github.com/BanhMi93P/evil_within-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/",
+      "marker": "sdmc:/switch/evil_within-nx/evil_within-nx.nro",
+      "icon": "https://raw.githubusercontent.com/BanhMi93P/evil_within-nx/HEAD/tools/switch/icon/icon.jpg"
+    },
+    {
       "name": "f-zero-nx-modern",
       "title": "F-Zero",
       "author": "Thorhax",
@@ -5705,6 +5718,19 @@
       "target": "sdmc:/switch/wargus",
       "marker": "sdmc:/switch/wargus/wargus.nro",
       "icon": "https://github.com/Thorhax.png?size=256"
+    },
+    {
+      "name": "watchdogs-nx",
+      "title": "Watch Dogs",
+      "author": "BanhMi93P",
+      "description": "Watch Dogs (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's deko3d renderer, with Title Update 4 included. Needs your own two Xbox 360 discs (Title ID 555308B7), extracted.",
+      "details": "Watch Dogs (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's deko3d renderer, with Title Update 4 included. Needs your own two Xbox 360 discs (Title ID 555308B7), extracted.\n\nInstall\n1. Press Install for the program, its shaders and Title Update 4.\n2. Copy your extracted Disc 1 into sdmc:/switch/watchdogs-nx/disc1/ and your extracted Disc 2 into sdmc:/switch/watchdogs-nx/disc2/, or drop them on PortZone's upload page.\n3. Optional: put the DLC packages in sdmc:/switch/watchdogs-nx/dlc/.\n4. In Sphaira, select watchdogs_nx.nro, choose Options, Install Forwarder, enable the 39-bit address space and install it to the Home Menu. Start it twice the first time.\n\nYour files, in switch/watchdogs-nx/\n- Disc 1, the install disc of the retail Xbox 360 release (Title ID 555308B7, Media ID 3547CA94) (required): disc1/ (Disc 1 as it is on the disc)\n- Disc 2, the play disc of the same release (required): disc2/ (Disc 2 as it is on the disc)\n- DLC packages: Bad Blood, Digital Trip Conspiracy, Season Pass, ULC Pack (optional): dlc/ (The port installs them at its first start)\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- A forwarder must be set to a 39-bit address space; it runs on four CPU cores that way. Start it twice: the first start writes the core permissions, the second one uses them. Title takeover (hold R) runs on three cores.\n- The release already holds Title Update 4 in Update/, so no title update is needed.",
+      "url": "https://github.com/BanhMi93P/watchdogs-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/",
+      "marker": "sdmc:/switch/watchdogs-nx/watchdogs_nx.nro",
+      "icon": "https://raw.githubusercontent.com/BanhMi93P/watchdogs-nx/HEAD/tools/switch/icon/watchdogs_icon.jpg"
     },
     {
       "name": "wmw2_nx",

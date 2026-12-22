@@ -1,0 +1,105 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Watch Dogs (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's deko3d renderer, with Title Update 4 included. Needs your own two Xbox 360 discs (Title ID 555308B7), extracted.",
+  "icon": "tools/switch/icon/watchdogs_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/watchdogs-nx/watchdogs_nx.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "A forwarder must be set to a 39-bit address space; it runs on four CPU cores that way. Start it twice: the first start writes the core permissions, the second one uses them. Title takeover (hold R) runs on three cores.",
+      "The release already holds Title Update 4 in Update/, so no title update is needed."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/watchdogs-nx",
+    "inputs": [
+      {
+        "id": "disc1",
+        "label": "Disc 1, the install disc of the retail Xbox 360 release (Title ID 555308B7, Media ID 3547CA94)",
+        "options": [
+          {
+            "label": "The disc's files, extracted",
+            "files": [
+              {
+                "path": "disc1/",
+                "markers": [
+                  "installation1/",
+                  "installation2/",
+                  "default.xex"
+                ],
+                "note": "Disc 1 as it is on the disc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "disc2",
+        "label": "Disc 2, the play disc of the same release",
+        "options": [
+          {
+            "label": "The disc's files, extracted",
+            "files": [
+              {
+                "path": "disc2/",
+                "markers": [
+                  "game.xex",
+                  "default.xex",
+                  "early_loc.xml"
+                ],
+                "note": "Disc 2 as it is on the disc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "DLC packages: Bad Blood, Digital Trip Conspiracy, Season Pass, ULC Pack",
+        "required": false,
+        "options": [
+          {
+            "label": "Raw Xbox 360 STFS packages",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "The port installs them at its first start"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "watchdogs_nx.toml",
+        "note": "Settings; a new release's zip replaces it, so copy changes you want to keep"
+      },
+      {
+        "path": "Update/",
+        "note": "Title Update 4, from the release"
+      }
+    ]
+  },
+  "steps": [
+    "Press Install for the program, its shaders and Title Update 4.",
+    "Copy your extracted Disc 1 into sdmc:/switch/watchdogs-nx/disc1/ and your extracted Disc 2 into sdmc:/switch/watchdogs-nx/disc2/, or drop them on PortZone's upload page.",
+    "Optional: put the DLC packages in sdmc:/switch/watchdogs-nx/dlc/.",
+    "In Sphaira, select watchdogs_nx.nro, choose Options, Install Forwarder, enable the 39-bit address space and install it to the Home Menu. Start it twice the first time."
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Mario Kart DS, built from its decompilation as a native Switch game in widescreen, with up to four players on one console and optional CTGP Nitro mods. Needs your own European Mario Kart DS ROM dump (AMCP).",
+  "platform": {
+    "original": "DS",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/MKDS_RE_NX/MKDS_RE_NX.nro",
+    "steps": [
+      {
+        "asset": ".nro",
+        "copy": "sdmc:/switch/MKDS_RE_NX",
+        "name": "MKDS_RE_NX.nro"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/MKDS_RE_NX",
+    "inputs": [
+      {
+        "id": "rom",
+        "label": "Your European Mario Kart DS ROM dump (AMCP), renamed to mkds.nds",
+        "options": [
+          {
+            "label": "mkds.nds",
+            "files": [
+              {
+                "path": "mkds.nds",
+                "note": "The European ROM; other regions do not work"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mods",
+        "label": "A European CTGP Nitro or other .xdelta patch",
+        "required": false,
+        "options": [
+          {
+            "label": "A patch in Mods/",
+            "files": [
+              {
+                "path": "Mods/",
+                "match": "*.xdelta",
+                "note": "One patch loads at a time; each mod keeps its own save"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "Mods/",
+        "note": "Each mod's save, beside its patch"
+      }
+    ]
+  },
+  "steps": [
+    "Press Install for MKDS_RE_NX.nro.",
+    "Rename your European Mario Kart DS ROM dump to mkds.nds and put it in sdmc:/switch/MKDS_RE_NX/, or drop it on PortZone's upload page. The save, online identity and settings are stored beside it.",
+    "Optional: put a European .xdelta mod patch (CTGP Nitro 1.1.0) in a Mods folder next to mkds.nds.",
+    "Hold R while starting any installed game to open the full-memory Homebrew Menu, then start MKDS_RE_NX."
+  ]
+}
