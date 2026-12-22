@@ -143,8 +143,10 @@ Real install files, each a different kind of port:
 - **`icon`**: square PNG or JPEG, 256x256 or larger, at most 1 MB. Most ports already have one for their `.nro`.
   Without one PortZone shows the store's fallback icon from SteamGridDB, else the owner's GitHub avatar; an install
   file's `icon` always replaces the store's fallback.
-- **`banner`**: 16:9 PNG or JPEG (1280x720), at most 2 MB, across the top of the port's page. A screenshot of the game
-  running on a Switch works well. No logos or box art you don't have the rights to.
+- **`banner`**: PNG or JPEG, 16:9 (1280x720) is best, at most 2 MB, across the top of the port's page; a wider or
+  taller one is cropped from its middle. A screenshot of the game running on a Switch works well, and so does the
+  port's own artwork, even with the game's logo, when its repository already publishes it. It must not suggest that a
+  company endorses the port.
 - **`platform.original`**: what the port was made from, from the schema's list: the system the game came out on
   (`N64`, `3DS`, `Xbox 360`...), `PC`, or `Source` when the game's own source code is the starting point. For a
   system missing from the list, open an issue.
