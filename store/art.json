@@ -1406,6 +1406,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/41a4930d64c23bbfd176830081da1f41.png",
     "candidates": []
   },
+  "injustice-nx": {
+    "status": "auto",
+    "game": 34683,
+    "name": "Injustice: Gods Among Us",
+    "icon": "https://cdn2.steamgriddb.com/icon/aa36bdd245b5c05b5e0d19d30131502b.png",
+    "candidates": []
+  },
   "insaniquarium_nx": {
     "status": "reviewed",
     "game": 5811,
@@ -1894,6 +1901,13 @@
     "game": 36068,
     "name": "Mario Kart: Double Dash!!",
     "icon": "https://cdn2.steamgriddb.com/icon/b6084866846db24332059399de7d6b97.png",
+    "candidates": []
+  },
+  "mkds_re_nx": {
+    "status": "auto",
+    "game": 25624,
+    "name": "Mario Kart DS",
+    "icon": "https://cdn2.steamgriddb.com/icon/07556022d44dd36bf61f1021b006b0ae.png",
     "candidates": []
   },
   "mksc-nx": {
