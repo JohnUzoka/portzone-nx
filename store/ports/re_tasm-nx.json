@@ -1,0 +1,107 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Amazing Spider-Man (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d, with Title Update 2 built in: about 30 FPS indoors and 25 to 30 in the open city at stock clocks. Needs your own Xbox 360 disc (Title ID 415608B5), as an ISO or extracted.",
+  "icon": "docs/icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/re_tasm-nx/re_tasm-nx.nro",
+    "steps": [
+      {
+        "asset": "re_tasm-nx.nro",
+        "copy": "sdmc:/switch/re_tasm-nx"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "It cannot run from the Album. Open the .nro once and press A to install its HOME Menu icon (Sphaira's Install Forwarder works too), then start the game from that icon.",
+      "The game needs all four CPU cores. If the start menu asks for four, start it from its icon once, close it and open it again: the port then writes the icon's main.npdm with four cores. If it still asks, install the icon again, or with Sphaira's CPU cores option at 4.",
+      "Hold A+B+X+Y+L+R in the game for the port menu."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/re_tasm-nx",
+    "inputs": [
+      {
+        "id": "game",
+        "label": "The Amazing Spider-Man, Xbox 360 retail disc, Title ID 415608B5 and the one release it was made from (media ID 63461509); the start menu refuses any other",
+        "options": [
+          {
+            "label": "Extracted disc in game_root/",
+            "files": [
+              {
+                "path": "game_root/",
+                "markers": [
+                  "Default.xex",
+                  "Data/",
+                  "Video/"
+                ],
+                "note": "The disc's files as they are on the disc, about 7 GB"
+              }
+            ]
+          },
+          {
+            "label": "A disc image in game_root/",
+            "files": [
+              {
+                "path": "game_root/",
+                "match": "*.iso",
+                "note": "On a FAT32 card, split the image into parts under 4 GB"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "DLC packages from your own console: Rhino Challenge, Oscorp Search and Destroy Pack, Stan Lee Adventure Pack, Lizard Rampage Pack",
+        "required": false,
+        "options": [
+          {
+            "label": "Raw Xbox 360 packages",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "The start menu checks them"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "path": "userdata/",
+        "note": "Your saves, profile and achievements; back it up"
+      },
+      {
+        "path": "tasm.toml",
+        "note": "Settings; delete it to get the defaults back"
+      },
+      {
+        "path": "deko3d_shaders.bin",
+        "note": "Compiled shaders; keep them when you update"
+      },
+      {
+        "path": "pipeline_list.bin",
+        "note": "Compiled shaders; keep them when you update"
+      },
+      {
+        "path": "logs/",
+        "note": "Records of each run, for reporting problems"
+      }
+    ]
+  },
+  "steps": [
+    "Press Install for re_tasm-nx.nro. For fewer stutters the first time you visit each area, use the web installer instead (https://daitama.github.io/re_tasm-nx-installer/ in Chrome or Edge on a PC): it compiles most shaders ahead of time and makes a re_tasm-nx.zip whose switch/ folder you copy to the SD card root.",
+    "Copy your extracted disc, or its .iso, into sdmc:/switch/re_tasm-nx/game_root/, or drop it on PortZone's upload page. Optional: DLC packages into sdmc:/switch/re_tasm-nx/dlc/.",
+    "Open the .nro once from the Album and press A to install its HOME Menu icon, then start the game from that icon. When every line in the start menu is ticked, press Start."
+  ]
+}

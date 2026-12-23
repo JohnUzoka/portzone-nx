@@ -3950,6 +3950,16 @@
       }
     },
     {
+      "id": "re_tasm-nx",
+      "url": "https://github.com/daitama/re_tasm-nx",
+      "title": "The Amazing Spider-Man",
+      "author": "daitama",
+      "description": "The Amazing Spider-Man, the Xbox 360 version, statically recompiled to run natively on Switch, with Title Update 2 built in. Needs your own Xbox 360 disc, as an ISO or extracted.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "realdrift_nx",
       "url": "https://github.com/dpadninja/realdrift_nx",
       "title": "Real Drift Car Racing",
