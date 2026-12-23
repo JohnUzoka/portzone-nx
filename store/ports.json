@@ -4795,6 +4795,16 @@
       }
     },
     {
+      "id": "splintercell_nx",
+      "url": "https://github.com/iqbalriz/splintercell_nx",
+      "title": "Splinter Cell: Conviction",
+      "author": "iqbalriz",
+      "description": "Splinter Cell: Conviction HD, the Android version, ported to Switch. Needs your own copy of the Android game (its APK and data folder); its README says which files.",
+      "platform": {
+        "original": "Mobile"
+      }
+    },
+    {
       "id": "spm-nx",
       "url": "https://github.com/Eladerino/spm-nx",
       "title": "Super Paper Mario",
