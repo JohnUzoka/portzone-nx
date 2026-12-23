@@ -4960,6 +4960,19 @@
       "icon": "https://raw.githubusercontent.com/boraeskicioglu/spiderman_total_mayhem_nx/HEAD/launcher/icon.jpg"
     },
     {
+      "name": "splintercell_nx",
+      "title": "Splinter Cell: Conviction",
+      "author": "iqbalriz",
+      "description": "Tom Clancy's Splinter Cell Conviction HD (Android, Gameloft 2010), run natively on Switch by a wrapper that loads the game's own 32-bit library: up to 60 FPS, with touch and controller. Needs your own copy of the Android game: its APK and its gameloft/games/SCHP data folder.",
+      "details": "Tom Clancy's Splinter Cell Conviction HD (Android, Gameloft 2010), run natively on Switch by a wrapper that loads the game's own 32-bit library: up to 60 FPS, with touch and controller. Needs your own copy of the Android game: its APK and its gameloft/games/SCHP data folder.\n\nInstall\n1. Press Install. It puts splintercell_nx.nro in switch/splintercell_nx/.\n2. Copy your APK into sdmc:/switch/splintercell_nx/, and your phone's gameloft folder beside it, so that gameloft/games/SCHP/data/ exists, or drop them on PortZone's upload page.\n3. In Sphaira (1.1.3 or newer), open Homebrew, then Splinter Cell Conviction and start it, or choose Install Forwarder there and start the game from its HOME Menu icon.\n\nYour files, in switch/splintercell_nx/\n- The APK of Splinter Cell Conviction HD 3.0.4 (com.gameloft.android.GAND.GloftSCHP.ML), with lib/armeabi/libschp.so inside (required): *.apk (Its name does not matter)\n- The game's data folder from an Android device; the APK alone does not hold the levels, graphics and sounds (required): gameloft/games/SCHP/ (Holds data/ with the .pack files, intro and sound)\n\nLaunch\n- It is a 32-bit program: hbmenu cannot start it (it closes at once), and Sphaira opened from the Album shows Nro32NeedsForwarder. Use Sphaira 1.1.3 or newer opened from its own HOME Menu forwarder, then start the game from its Homebrew list, or install a forwarder for the game itself.\n- Hold + and - together for a second to close the game; it saves first.\n- The first start unpacks the game's library from the APK, a few seconds with a progress bar.",
+      "url": "https://github.com/iqbalriz/splintercell_nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/",
+      "marker": "sdmc:/switch/splintercell_nx/splintercell_nx.nro",
+      "icon": "https://raw.githubusercontent.com/iqbalriz/splintercell_nx/HEAD/launcher/icon.jpg"
+    },
+    {
       "name": "spm-nx",
       "title": "Super Paper Mario",
       "author": "Eladerino",
