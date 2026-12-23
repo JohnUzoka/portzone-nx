@@ -4022,6 +4022,19 @@
       "icon": "https://raw.githubusercontent.com/iqbalriz/rayman_nx/HEAD/launcher/icon.jpg"
     },
     {
+      "name": "re_tasm-nx",
+      "title": "The Amazing Spider-Man",
+      "author": "daitama",
+      "description": "The Amazing Spider-Man (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d, with Title Update 2 built in: about 30 FPS indoors and 25 to 30 in the open city at stock clocks. Needs your own Xbox 360 disc (Title ID 415608B5), as an ISO or extracted.",
+      "details": "The Amazing Spider-Man (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d, with Title Update 2 built in: about 30 FPS indoors and 25 to 30 in the open city at stock clocks. Needs your own Xbox 360 disc (Title ID 415608B5), as an ISO or extracted.\n\nInstall\n1. Press Install for re_tasm-nx.nro. For fewer stutters the first time you visit each area, use the web installer instead (https://daitama.github.io/re_tasm-nx-installer/ in Chrome or Edge on a PC): it compiles most shaders ahead of time and makes a re_tasm-nx.zip whose switch/ folder you copy to the SD card root.\n2. Copy your extracted disc, or its .iso, into sdmc:/switch/re_tasm-nx/game_root/, or drop it on PortZone's upload page. Optional: DLC packages into sdmc:/switch/re_tasm-nx/dlc/.\n3. Open the .nro once from the Album and press A to install its HOME Menu icon, then start the game from that icon. When every line in the start menu is ticked, press Start.\n\nYour files, in switch/re_tasm-nx/\n- The Amazing Spider-Man, Xbox 360 retail disc, Title ID 415608B5 and the one release it was made from (media ID 63461509); the start menu refuses any other (required), one of:\n  - Extracted disc in game_root/: game_root/ (The disc's files as they are on the disc, about 7 GB)\n  - A disc image in game_root/: game_root/*.iso (On a FAT32 card, split the image into parts under 4 GB)\n- DLC packages from your own console: Rhino Challenge, Oscorp Search and Destroy Pack, Stan Lee Adventure Pack, Lizard Rampage Pack (optional): dlc/ (The start menu checks them)\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- It cannot run from the Album. Open the .nro once and press A to install its HOME Menu icon (Sphaira's Install Forwarder works too), then start the game from that icon.\n- The game needs all four CPU cores. If the start menu asks for four, start it from its icon once, close it and open it again: the port then writes the icon's main.npdm with four cores. If it still asks, install the icon again, or with Sphaira's CPU cores option at 4.\n- Hold A+B+X+Y+L+R in the game for the port menu.",
+      "url": "https://github.com/daitama/re_tasm-nx",
+      "release": "latest",
+      "asset": "re_tasm-nx.nro",
+      "target": "sdmc:/switch/re_tasm-nx",
+      "marker": "sdmc:/switch/re_tasm-nx/re_tasm-nx.nro",
+      "icon": "https://raw.githubusercontent.com/daitama/re_tasm-nx/HEAD/docs/icon.jpg"
+    },
+    {
       "name": "realdrift_nx",
       "title": "Real Drift Car Racing",
       "author": "dpadninja",
