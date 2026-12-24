@@ -1108,6 +1108,16 @@
       }
     },
     {
+      "id": "devilmc-nx",
+      "url": "https://github.com/jetstrike94/devilmc-nx",
+      "title": "Devil May Cry 4",
+      "author": "jetstrike94",
+      "description": "Devil May Cry 4, the Xbox 360 version, statically recompiled to run natively on Switch. Needs your own Xbox 360 disc, made into the port on a PC.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "devilutionx",
       "url": "https://github.com/diasurgical/devilutionX",
       "title": "DevilutionX",
