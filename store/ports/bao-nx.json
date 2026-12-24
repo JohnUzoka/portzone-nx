@@ -1,0 +1,120 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Batman: Arkham Origins (Xbox 360, single-player), statically recompiled with ReXGlue and drawn with the Renut renderer on deko3d. A beta: about 30 FPS in lighter scenes and 15 to 25 in the busy city. Needs your own disc 1 and Title Update 4, made into the package on a PC by a web installer.",
+  "icon": "tools/switch/icon/bao_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/bao-nx/bao-nx.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Start it from a Sphaira forwarder with its Address Space set to 39-bit, or through title takeover (hold R while opening an installed game, then choose bao-nx). From the Album the game gets too little memory.",
+      "Press + and - together in the game, or A+B+X+Y+L+R, for the port menu; + closes it.",
+      "A beta: only part of the game has been played on the port, and memory use can grow in a long session, so save often.",
+      "At every start the game prepares its shaders (Preparing shaders: N of M), under a minute."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/bao-nx",
+    "inputs": [
+      {
+        "id": "build",
+        "label": "Files made by the web installer from your game, in its zip",
+        "options": [
+          {
+            "label": "The installer's switch/bao-nx folder",
+            "files": [
+              {
+                "path": "bao-nx.nro",
+                "note": "The game, built from your copy, with its shader files beside it"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "label": "Disc 1 of Batman: Arkham Origins for Xbox 360 (disc 2 is the multiplayer game, which this port does not include)",
+        "options": [
+          {
+            "label": "The disc's files, extracted",
+            "files": [
+              {
+                "path": "game_root/",
+                "markers": [
+                  "SP.xex",
+                  "default.xex",
+                  "BmGame/",
+                  "Textures/"
+                ],
+                "note": "As they are on the disc; the installer knows one release of the game and refuses another"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "update",
+        "label": "Title Update 4, required: the port runs the updated game",
+        "options": [
+          {
+            "label": "The installer's update folder",
+            "files": [
+              {
+                "path": "update/",
+                "note": "Made from the Xbox 360 package or its extracted files"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dlc",
+        "label": "DLC you own: Cold, Cold Heart, Initiation, the challenge and skin packs",
+        "required": false,
+        "options": [
+          {
+            "label": "The installer's dlc folder",
+            "files": [
+              {
+                "path": "dlc/",
+                "note": "Made from the Xbox 360 packages you own"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer checks your disc and update, makes the game's roughly 50,000 shaders in your browser and saves a zip with the whole package. One to several hours depending on the computer; if you close the page it carries on where it was. Nothing is uploaded.",
+      "tool": {
+        "name": "bao-nx web installer",
+        "url": "https://furrylilmanchild.github.io/BAO-NX-Installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "bao-nx.toml",
+        "note": "Settings"
+      },
+      {
+        "path": "logs/",
+        "note": "One log file per start; include it when you report a problem"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC with Chrome or Edge, open https://furrylilmanchild.github.io/BAO-NX-Installer/ and give it your disc 1 (an .iso or the extracted folder), Title Update 4, and your DLC if you have it.",
+    "Let it check your copy and build the package, then save the zip. You need about 9 GB free on the SD card, 12 GB with all the DLC.",
+    "Unzip it to the root of the SD card. It makes switch/bao-nx/ with bao-nx.nro, the shader files, game_root/, update/ and dlc/.",
+    "Make a home-menu forwarder for bao-nx.nro with Sphaira, with Address Space set to 39-bit, and start the game from it."
+  ]
+}

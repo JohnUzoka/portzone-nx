@@ -338,6 +338,16 @@
       }
     },
     {
+      "id": "bao-nx",
+      "url": "https://github.com/FurryLilManChild/BAO-NX",
+      "title": "Batman: Arkham Origins",
+      "author": "FurryLilManChild",
+      "description": "Batman: Arkham Origins, the Xbox 360 version, statically recompiled to run natively on Switch (single-player, beta). Needs your own Xbox 360 disc 1 and Title Update 4, made into the port on a PC.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "battd_nx",
       "url": "https://github.com/ChanseyIsTheBest/battd_nx",
       "title": "Bloons Adventure Time TD",
