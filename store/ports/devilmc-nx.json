@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Devil May Cry 4 (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d: it holds 60 FPS in most scenes in handheld, though only the opening, the tutorial and Missions 1 and 2 have been tested. Needs your own Xbox 360 disc, made into the package on a PC by a web installer.",
+  "icon": "tools/switch/icon/dmc4_icon.jpg",
+  "platform": {
+    "original": "Xbox 360",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/devilmc-nx/devilmc-nx.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Start it from a forwarder made in Sphaira, with a 39-bit address space.",
+      "The port's own menu opens with A + B + X + Y + L + R together: frame rate cap, render height, dynamic resolution, an upscaler (FSR 1), SMAA or FXAA, and frame generation (LSFG, which needs your own copy of Lossless Scaling).",
+      "Tested on a real Switch in handheld at 1280x720: the opening, the tutorial and Missions 1 and 2. Later missions are not tested. The game's 2x MSAA is off."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/devilmc-nx",
+    "inputs": [
+      {
+        "id": "package",
+        "label": "The package the web installer makes from your Xbox 360 disc, about 6.5 GB; there is no ready-made .nro",
+        "options": [
+          {
+            "label": "The installer's switch/devilmc-nx folder",
+            "files": [
+              {
+                "path": "devilmc-nx.nro",
+                "note": "The game, built from your copy; it and the package hold the game, so they are for your own Switch"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "The web installer runs in your browser and uploads nothing: give it your Xbox 360 disc and it makes the shaders and packs the game into a package for switch/devilmc-nx/ on the SD card.",
+      "tool": {
+        "name": "devilmc-nx web installer",
+        "url": "https://jetstrike94.github.io/devilmc-nx-installer/"
+      }
+    },
+    "generated": [
+      {
+        "path": "dmc4.toml",
+        "note": "The port's settings, next to the program"
+      }
+    ]
+  },
+  "steps": [
+    "On a PC, open https://jetstrike94.github.io/devilmc-nx-installer/ and give it your Xbox 360 disc of the game; it makes the shaders and packs the game.",
+    "Put the package in switch/devilmc-nx/ on the SD card, so that switch/devilmc-nx/devilmc-nx.nro exists. It takes about 6.5 GB.",
+    "In Sphaira, select devilmc-nx.nro, choose Install Forwarder with a 39-bit address space, and start the game from its Home menu icon. Do not share devilmc-nx.nro or the package: they hold the game."
+  ]
+}
