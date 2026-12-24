@@ -1382,6 +1382,19 @@
       "icon": "https://raw.githubusercontent.com/delsonazevedo/drmariomania_nx/HEAD/icon.jpg"
     },
     {
+      "name": "ds2-nx-liartes",
+      "title": "Dark Souls II: Scholar of the First Sin (liartes)",
+      "author": "liartes",
+      "description": "Dark Souls II: Scholar of the First Sin (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d, based on MajulaRecomp: a steady 30 FPS in handheld with a RAM overclock. Needs your own two Xbox 360 disc images, extracted on a PC with the project's Python tools.",
+      "details": "Dark Souls II: Scholar of the First Sin (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d, based on MajulaRecomp: a steady 30 FPS in handheld with a RAM overclock. Needs your own two Xbox 360 disc images, extracted on a PC with the project's Python tools.\n\nInstall\n1. Press Install. It puts ds2.nro in switch/ds2-nx/.\n2. On a PC with Python 3, get the repository (Code, Download ZIP) and, in its folder, extract disc 1 with python3 tools/extract_iso.py \"disc 1.iso\" (on Windows, py -3). Copy assets/game_root to sdmc:/switch/ds2-nx/game_root.\n3. Extract disc 2 with python3 tools/extract_iso.py \"disc 2.iso\" -o assets/disc2, then run python3 tools/install_dlc.py on the one file in assets/disc2/content/0000000000000000/FFED2000/FFFFFFFF/. Copy what is in assets/dlc_content (a folder 0000000000000000) to sdmc:/switch/ds2-nx/ds2/.\n4. In Sphaira, select ds2.nro, choose Install Forwarder with a 39-bit address space, and start the game from its Home menu icon.\n\nYour files, in switch/ds2-nx/\n- Disc 1 of Dark Souls II: Scholar of the First Sin for Xbox 360, extracted; the original Dark Souls II (2014) and other platforms do not work (required): game_root/ (Disc 1's files as they are on the disc)\n- The Compatibility Pack from disc 2, with the areas of the three DLCs; the game does not go past its title screen without it (required): ds2/0000000000000000/ (The contents of assets/dlc_content, a folder named 0000000000000000)\n\nOn a PC, with ds2-nx install steps (Python 3 tools) (https://github.com/liartes/ds2-nx#how-to-install): With Python 3 and this repository's tools folder: extract_iso.py takes each disc image apart, and install_dlc.py turns disc 2's Compatibility Pack into the folder the game reads. The first-start check and shader preparation then run on the Switch.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- Start it from a Sphaira forwarder: select ds2.nro, choose Install Forwarder, and make it a 39-bit one (the size of its address space), then start the game from its Home menu icon.\n- At the first start the game checks your files against the discs (about two minutes) and prepares its shaders (about nine) behind a progress bar. Do not turn the console off meanwhile; part of it can come back after an update.\n- It holds 30 FPS in handheld at the stock CPU and GPU clocks (1020 and 460 MHz) with the RAM at 2400 MHz, an overclock (for example with sys-clk-OC) that is your choice. There is no online play.\n- L + Minus shows the trophies (the game's achievements); R + Minus shows the frame rate.",
+      "url": "https://github.com/liartes/ds2-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/",
+      "marker": "sdmc:/switch/ds2-nx/ds2.nro",
+      "icon": "https://raw.githubusercontent.com/liartes/ds2-nx/HEAD/app/icon.jpg"
+    },
+    {
       "name": "ducktales-nx",
       "title": "Ducktales: Remastered",
       "author": "Thorhax",
