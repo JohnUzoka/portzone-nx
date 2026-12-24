@@ -5798,6 +5798,113 @@
         ]
       }
     },
+    "ds2-nx-liartes": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Dark Souls II: Scholar of the First Sin (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d, based on MajulaRecomp: a steady 30 FPS in handheld with a RAM overclock. Needs your own two Xbox 360 disc images, extracted on a PC with the project's Python tools.",
+        "icon": "app/icon.jpg",
+        "platform": {
+          "original": "Xbox 360",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/ds2-nx/ds2.nro",
+          "steps": [
+            {
+              "asset": ".zip",
+              "unzip": "sdmc:/"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Start it from a Sphaira forwarder: select ds2.nro, choose Install Forwarder, and make it a 39-bit one (the size of its address space), then start the game from its Home menu icon.",
+            "At the first start the game checks your files against the discs (about two minutes) and prepares its shaders (about nine) behind a progress bar. Do not turn the console off meanwhile; part of it can come back after an update.",
+            "It holds 30 FPS in handheld at the stock CPU and GPU clocks (1020 and 460 MHz) with the RAM at 2400 MHz, an overclock (for example with sys-clk-OC) that is your choice. There is no online play.",
+            "L + Minus shows the trophies (the game's achievements); R + Minus shows the frame rate."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/ds2-nx",
+          "inputs": [
+            {
+              "id": "disc1",
+              "label": "Disc 1 of Dark Souls II: Scholar of the First Sin for Xbox 360, extracted; the original Dark Souls II (2014) and other platforms do not work",
+              "options": [
+                {
+                  "label": "assets/game_root from the extraction tool",
+                  "files": [
+                    {
+                      "path": "game_root/",
+                      "markers": [
+                        "Default.xex"
+                      ],
+                      "note": "Disc 1's files as they are on the disc"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "compat",
+              "label": "The Compatibility Pack from disc 2, with the areas of the three DLCs; the game does not go past its title screen without it",
+              "options": [
+                {
+                  "label": "assets/dlc_content from the install_dlc tool",
+                  "files": [
+                    {
+                      "path": "ds2/0000000000000000/",
+                      "note": "The contents of assets/dlc_content, a folder named 0000000000000000"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "With Python 3 and this repository's tools folder: extract_iso.py takes each disc image apart, and install_dlc.py turns disc 2's Compatibility Pack into the folder the game reads. The first-start check and shader preparation then run on the Switch.",
+            "tool": {
+              "name": "ds2-nx install steps (Python 3 tools)",
+              "url": "https://github.com/liartes/ds2-nx#how-to-install"
+            }
+          },
+          "generated": [
+            {
+              "path": "ds2.toml",
+              "note": "Your own settings, optional: written at the first start, every line commented out"
+            },
+            {
+              "path": "ds2/",
+              "note": "Also holds your saves and your achievements; back it up"
+            },
+            {
+              "path": "deko3d_shaders.bin",
+              "note": "The prepared shaders, with a few more files beside it"
+            },
+            {
+              "path": "files_checked.txt",
+              "note": "The game files found right; delete it to have the check done again"
+            },
+            {
+              "path": "logs/",
+              "note": "Log files; include the newest one when you report a problem"
+            }
+          ]
+        },
+        "steps": [
+          "Press Install. It puts ds2.nro in switch/ds2-nx/.",
+          "On a PC with Python 3, get the repository (Code, Download ZIP) and, in its folder, extract disc 1 with python3 tools/extract_iso.py \"disc 1.iso\" (on Windows, py -3). Copy assets/game_root to sdmc:/switch/ds2-nx/game_root.",
+          "Extract disc 2 with python3 tools/extract_iso.py \"disc 2.iso\" -o assets/disc2, then run python3 tools/install_dlc.py on the one file in assets/disc2/content/0000000000000000/FFED2000/FFFFFFFF/. Copy what is in assets/dlc_content (a folder 0000000000000000) to sdmc:/switch/ds2-nx/ds2/.",
+          "In Sphaira, select ds2.nro, choose Install Forwarder with a 39-bit address space, and start the game from its Home menu icon."
+        ]
+      }
+    },
     "ds2_switch": {
       "source": "store draft",
       "portzone": {
@@ -26177,6 +26284,10 @@
       "added": 1795720066,
       "updated": 1793125558
     },
+    "ds2-nx-liartes": {
+      "added": 1798086501,
+      "updated": 1796992294
+    },
     "ds2_switch": {
       "added": 1795720066,
       "updated": 1793981726
@@ -27783,7 +27894,7 @@
     },
     "triaevum": {
       "added": 1795720066,
-      "updated": 1797014357
+      "updated": 1798086413
     },
     "tte_nx": {
       "added": 1795720066,
