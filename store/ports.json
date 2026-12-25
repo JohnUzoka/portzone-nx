@@ -1068,6 +1068,16 @@
       }
     },
     {
+      "id": "demons-souls-nx",
+      "url": "https://github.com/liartes/demons-souls-nx",
+      "title": "Demon's Souls",
+      "author": "liartes",
+      "description": "Demon's Souls (2009), the PlayStation 3 version, statically recompiled to run natively on Switch. A pre-release. Needs your own copy of the European disc (BLES00932, version 1.00).",
+      "platform": {
+        "original": "PlayStation 3"
+      }
+    },
+    {
       "id": "descent1-nx-modern",
       "url": "https://github.com/Thorhax/Descent1-NX-Modern",
       "title": "Descent",

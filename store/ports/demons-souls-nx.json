@@ -1,0 +1,110 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Demon's Souls (PlayStation 3, 2009), statically recompiled and drawn on deko3d, based on hazevauks' DemonSoulsNX and the Soulbrandt PC port: 30 FPS in handheld at the console's own clocks, with short drops. A pre-release. Needs your own copy of the European disc (BLES00932, version 1.00); no online play.",
+  "icon": "assets/icon.jpg",
+  "platform": {
+    "original": "PlayStation 3",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "release": {
+    "prerelease": true
+  },
+  "install": {
+    "binary": "sdmc:/switch/demons-souls/demons-souls.nro",
+    "steps": [
+      {
+        "asset": ".zip",
+        "unzip": "sdmc:/"
+      }
+    ]
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Start it from a Sphaira forwarder: select Demon's Souls in the homebrew list, press X, choose Install Forwarder, set CPU Cores to 4 (Advanced) and choose Create Forwarder. Sphaira's default of 3 cores starts the game but runs it slower; if you already made the icon with 3, delete it and make it again. Your saves are not in the icon.",
+      "Start the game from its Home menu icon, not from the homebrew menu: started from there it says \"The game was started as an applet\".",
+      "At the first start the game checks your files (about three minutes) and prepares its shaders (about one), behind a progress bar. Do not turn the console off meanwhile. If something is missing or misplaced, it says what, and where it goes.",
+      "It was tested in handheld mode on a first-model Switch and a Switch Lite, at the clocks the system gives handheld games (1020 MHz CPU, 460 MHz GPU, 1600 MHz RAM): it aims at 30 FPS and holds it most of the time, with short drops when a new part of the level comes in, when many objects break at once or when many enemies are close together. Docked mode has not been tested. A RAM overclock to 2400 MHz (for example with sys-clk-OC) is your choice and makes the drops rarer.",
+      "This is a pre-release: some graphical glitches may remain. Motion blur and depth of field are off by default (settings.txt turns them on). There is no online play.",
+      "The buttons are by position: B is cross, A is circle, Y is square, X is triangle; ZL and ZR are L2 and R2. Every controller plays the one player."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/demons-souls",
+    "inputs": [
+      {
+        "id": "disc",
+        "label": "The game's files from your own copy of the European disc of Demon's Souls for PlayStation 3 (BLES00932, version 1.00): the PS3_GAME folder; the American, Japanese and Asian discs and the PlayStation 5 game do not work",
+        "options": [
+          {
+            "label": "The PS3_GAME folder, into a folder named game",
+            "files": [
+              {
+                "path": "game/PS3_GAME/",
+                "markers": [
+                  "PARAM.SFO",
+                  "USRDIR/"
+                ],
+                "note": "The whole PS3_GAME folder of the disc, as it is"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "eboot",
+        "label": "EBOOT.elf, the game's program decrypted: RPCS3's Utilities > Decrypt PS3 Binaries on PS3_GAME/USRDIR/EBOOT.BIN writes it next to it",
+        "options": [
+          {
+            "label": "EBOOT.elf, next to demons-souls.nro",
+            "files": [
+              {
+                "path": "EBOOT.elf"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "Copy the disc to your computer (a folder with PS3_GAME in it, or a decrypted .iso, which the project's extract_game.py takes apart with Python 3 into a folder named game), then decrypt the game's program with RPCS3 on the same computer. The first-start check and shader preparation run on the Switch.",
+      "tool": {
+        "name": "demons-souls-nx install steps (extract_game.py, RPCS3)",
+        "url": "https://github.com/liartes/demons-souls-nx#how-to-install"
+      }
+    },
+    "generated": [
+      {
+        "path": "gamedata/",
+        "note": "Your saves, the PlayStation 3's own; copy this folder to keep them safe"
+      },
+      {
+        "path": "settings.txt",
+        "note": "Your own settings, optional: written at the first start, every line commented out"
+      },
+      {
+        "path": "shader_cache/",
+        "note": "The prepared shaders"
+      },
+      {
+        "path": "files_checked.txt",
+        "note": "The game files found right; delete it to have the check done again"
+      },
+      {
+        "path": "SD_LOG/",
+        "note": "Log files; attach demonsouls_log.txt (and demonsouls_crash.txt or demonsouls_fatal.txt if the game closed) when you report a problem, never game files"
+      }
+    ]
+  },
+  "steps": [
+    "Press Install. It puts demons-souls.nro and its licenses in switch/demons-souls/ (the release is a pre-release).",
+    "On a PC, copy your own European disc (BLES00932, version 1.00): a folder with PS3_GAME in it, or a decrypted .iso. For an .iso, put tools/extract_game.py from the repository next to it and run it with Python 3 (py -3 on Windows): it writes a folder named game with PS3_GAME in it.",
+    "In RPCS3, choose Utilities > Decrypt PS3 Binaries and pick PS3_GAME/USRDIR/EBOOT.BIN: it writes EBOOT.elf next to it.",
+    "Copy the PS3_GAME folder to sdmc:/switch/demons-souls/game/PS3_GAME, and EBOOT.elf to sdmc:/switch/demons-souls/ next to demons-souls.nro (about 8.5 GB in all; FAT32 is enough).",
+    "In Sphaira, select Demon's Souls, press X, choose Install Forwarder, set CPU Cores to 4 (Advanced) and start the game from its Home menu icon."
+  ]
+}
