@@ -1660,6 +1660,21 @@
       "icon": "https://raw.githubusercontent.com/NaGaa95/ffd_nx/HEAD/icon.jpg"
     },
     {
+      "name": "fh1-nx",
+      "title": "Forza Horizon",
+      "author": "KazekiKitten",
+      "description": "Forza Horizon (Xbox 360), statically recompiled with Pinyon Shift and drawn with deko3d: free roam, races, the paint shop and Title Update 4 (Horizon Rally, the 1000 Club), with Forza Live online. Close to a steady 30 FPS at stock clocks. Not an emulator. Needs your own Xbox 360 USA disc (serial MS-2505, title ID 4D5309C9), prepared on a PC.",
+      "details": "Forza Horizon (Xbox 360), statically recompiled with Pinyon Shift and drawn with deko3d: free roam, races, the paint shop and Title Update 4 (Horizon Rally, the 1000 Club), with Forza Live online. Close to a steady 30 FPS at stock clocks. Not an emulator. Needs your own Xbox 360 USA disc (serial MS-2505, title ID 4D5309C9), prepared on a PC.\n\nInstall\n1. Press Install for the program and its shaders; they go together and must be the ones of the same release.\n2. On a PC, open https://kazekikitten.github.io/fh1-nx-installer/ and give it your disc's ISO or extracted folder (and, optionally, Title Update 4). Extract the zip it makes into switch/ on the SD card, or copy default.xex, SpeechFacade_default.xex, XMediaFacade_default.xex and media from the disc into switch/fh1-nx/game_root/ yourself.\n3. Optional: with Title Update 4's files in switch/fh1-nx/title-update-v4/ the game plays it by itself, with its own saves apart from the base game's. If it does not start twice in a row, the base game starts instead; set fh1_title_update to \"off\" in fh1nx.toml to go back at once.\n4. Start fh1nx.nro with a title override (hold R while starting an installed game) or a forwarder set to a 39-bit address space.\n\nYour files, in switch/fh1-nx/\n- Your Xbox 360 USA disc's files (serial MS-2505, title ID 4D5309C9); other editions are not supported (required): game_root/ (Those files as they are on the disc)\n- Title Update 4, for Horizon Rally and the 1000 Club Expansion Pack; without it you play the base game (optional): title-update-v4/ (The first start with it unpacks the update (about 100 MB, some seconds with a black screen); it keeps its own saves)\n\nOn a PC, with fh1-nx installer page (https://kazekikitten.github.io/fh1-nx-installer/): The installer page reads your disc (ISO or extracted folder), and the Title Update 4 files if you add them, in the browser and gives back a zip with the game files; nothing is uploaded. The program and its shaders come from the release, never from the page.\n\nLaunch\n- Start it with full memory: hold R while starting a game, or use a forwarder. Not from the Album.\n- Start it from a forwarder with a 39-bit address space, or with a title override (hold R while starting a game). Album mode does not give it enough memory.\n- Free roam and ordinary races run at 30 FPS with short dips; the heaviest race starts run at about 27 to 29 at stock clocks. A locked 30 everywhere is still the goal. An overclock (CPU 1785, GPU 768, memory 1600 MHz) helps; the release has not been measured at those clocks.\n- Forza Live online connects to the public server by default. For pure offline play set live_server = \"\" in fh1nx.toml, or choose OFFLINE in SETTINGS > ONLINE > SERVERS.\n- The settings menu opens with L + R + Minus. Reported once and not reproduced: the minimap or the scene can be missing after leaving the paint shop; restarting the game brings it back.",
+      "url": "https://github.com/KazekiKitten/fh1-nx",
+      "release": "latest",
+      "asset": ".zip",
+      "target": "sdmc:/switch/fh1-nx",
+      "stripPrefix": "*/",
+      "marker": "sdmc:/switch/fh1-nx/fh1nx.nro",
+      "icon": "https://raw.githubusercontent.com/KazekiKitten/fh1-nx/HEAD/app/icon.jpg",
+      "banner_url": "https://raw.githubusercontent.com/KazekiKitten/fh1-nx/HEAD/Banner2.png"
+    },
+    {
       "name": "fheroes2",
       "title": "Heroes of Might & Magic II",
       "author": "ihhub",
