@@ -18045,6 +18045,148 @@
         ]
       }
     },
+    "re_tasm2-nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "The Amazing Spider-Man 2 (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d: about 30 FPS indoors and 28 to 30 in the open city at stock clocks, with optional frame generation. Needs your own Xbox 360 disc (Title ID 41560905), as an ISO or extracted.",
+        "icon": "docs/icon.jpg",
+        "platform": {
+          "original": "Xbox 360",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/re_tasm2-nx/re_tasm2-nx.nro",
+          "steps": [
+            {
+              "asset": "re_tasm2-nx.nro",
+              "copy": "sdmc:/switch/re_tasm2-nx"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "It cannot run from the Album. Open the .nro once and press A to install its HOME Menu icon (Sphaira's Install Forwarder works too), then start the game from that icon.",
+            "The game needs all four CPU cores. If the start menu asks for four, start it from its icon once, close it and open it again: the port then writes the icon's main.npdm with four cores. If it still asks, install the icon again from the Album, or with Sphaira and its CPU cores option at 4.",
+            "Hold A+B+X+Y+L+R in the game for the port menu: graphics profiles for handheld and docked, the frame rate cap (30 FPS by default, or Off), controls, and a small FPS counter.",
+            "Tested on a Switch OLED at stock clocks, handheld: interiors about 30 FPS; the open city about 28 to 30 most of the time, with short dips (23 at the lowest in the last measured test). To keep that pace the defaults leave out depth of field, motion blur and ambient occlusion and thin the crowds and traffic to half; the port menu brings each back.",
+            "Frame generation (LSFG) starts off and adds some input delay: set Frame generation (LSFG) to 30 x2 in the port menu. It needs shaders made from your own Lossless Scaling's Lossless.dll by the web installer; without them the menu says so.",
+            "Known: busy city streets can drop below 30 FPS, and a crash in the city was seen once in early testing and not since."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/re_tasm2-nx",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "The Amazing Spider-Man 2, Xbox 360 retail disc, Title ID 41560905 and the one release it was made from (media ID 65642734); the start menu refuses any other. No title update is needed",
+              "options": [
+                {
+                  "label": "Extracted disc in game_root/",
+                  "files": [
+                    {
+                      "path": "game_root/",
+                      "markers": [
+                        "Default.xex",
+                        "Data/",
+                        "Video/"
+                      ],
+                      "note": "The disc's files as they are on the disc, about 7 GB; nxeart gives the menus their pictures"
+                    }
+                  ]
+                },
+                {
+                  "label": "A disc image in game_root/",
+                  "files": [
+                    {
+                      "path": "game_root/",
+                      "match": "*.iso",
+                      "note": "On a FAT32 card, split the image into parts under 4 GB (name.iso.0, name.iso.1, ...)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dlc",
+              "label": "DLC packages from your own console: Electro-Proof Suit, Ends of the Earth Suit, Web Threads Suit Pack",
+              "required": false,
+              "options": [
+                {
+                  "label": "Raw Xbox 360 packages",
+                  "files": [
+                    {
+                      "path": "dlc/",
+                      "note": "The start menu checks them"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lsfg",
+              "label": "Frame generation's shader cache (LSFG), optional; without it the game plays without frame generation",
+              "required": false,
+              "options": [
+                {
+                  "label": "lsfg/Cache/ with its Performance/ and Quality/ folders, from the installer page",
+                  "files": [
+                    {
+                      "path": "lsfg/Cache/",
+                      "markers": [
+                        "Performance/",
+                        "Quality/"
+                      ],
+                      "note": "Made on your PC from your own Lossless.dll; it stays on your PC"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "Optional: the web installer runs in your browser and uploads nothing. It takes your disc (an ISO or the extracted folder), any DLC and, for frame generation, your Lossless.dll, compiles most of the game's shaders on your PC ahead of time so the game stutters much less the first time you visit each area, and gives back a zip whose switch/ folder goes to the SD card's root (about 7 GB with the game's files, 15 to 30 minutes on a fast PC).",
+            "tool": {
+              "name": "re_tasm2-nx web installer",
+              "url": "https://daitama.github.io/re_tasm2-nx-installer/"
+            }
+          },
+          "generated": [
+            {
+              "path": "userdata/",
+              "note": "Your saves, profile and achievements; back it up"
+            },
+            {
+              "path": "tasm2.toml",
+              "note": "Settings; delete it to get the defaults back"
+            },
+            {
+              "path": "deko3d_shaders.bin",
+              "note": "Compiled shaders; keep them when you update"
+            },
+            {
+              "path": "pipeline_list.bin",
+              "note": "Compiled shaders; keep them when you update"
+            },
+            {
+              "path": "logs/",
+              "note": "Records of each run, for reporting problems; if the icon does not install, also forwarder_log.txt and applet_log.txt next to the program"
+            }
+          ]
+        },
+        "steps": [
+          "Press Install for re_tasm2-nx.nro. For fewer stutters the first time you visit each area, use the web installer instead (https://daitama.github.io/re_tasm2-nx-installer/ in Chrome or Edge on a PC): it compiles most shaders ahead of time and makes a re_tasm2-nx.zip whose switch/ folder you copy to the SD card root.",
+          "Copy your extracted disc, or its .iso, into sdmc:/switch/re_tasm2-nx/game_root/, or drop it on PortZone's upload page. Optional: DLC packages into sdmc:/switch/re_tasm2-nx/dlc/.",
+          "Optional, frame generation: also give the web installer your Lossless.dll (from Lossless Scaling); its zip then holds lsfg/Cache/ with the shader cache, which goes in sdmc:/switch/re_tasm2-nx/lsfg/. Then set Frame generation (LSFG) in the port menu.",
+          "Open the .nro once from the Album and press A to install its HOME Menu icon, then start the game from that icon. When every line in the start menu is ticked, press Start."
+        ]
+      }
+    },
     "realdrift_nx": {
       "source": "store draft",
       "portzone": {
@@ -26959,7 +27101,7 @@
     },
     "jak-project-switch": {
       "added": 1795720066,
-      "updated": 1798233795
+      "updated": 1798374203
     },
     "jak-project-switch2": {
       "added": 1795917771,
@@ -27652,6 +27794,10 @@
     "re_tasm-nx": {
       "added": 1798002492,
       "updated": 1798096954
+    },
+    "re_tasm2-nx": {
+      "added": 1798382611,
+      "updated": 1798273772
     },
     "realdrift_nx": {
       "added": 1795720066,
