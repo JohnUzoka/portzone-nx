@@ -3613,6 +3613,129 @@
         ]
       }
     },
+    "clos2-nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Castlevania: Lords of Shadow 2 (Xbox 360), statically recompiled with ReXGlue and drawn with reNut's renderer on deko3d: about 30 FPS in handheld at stock clocks and 720 lines with SMAA. Needs your own Xbox 360 disc and title update 0.0.1.4, prepared on a PC.",
+        "icon": "tools/switch/icon/clos2_icon.jpg",
+        "platform": {
+          "original": "Xbox 360",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/clos2-nx/clos2-nx.nro",
+          "steps": [
+            {
+              "asset": "clos2-nx.nro",
+              "copy": "sdmc:/switch/clos2-nx"
+            }
+          ]
+        },
+        "launch": {
+          "full_memory": true,
+          "notes": [
+            "Start it from a forwarder made in Sphaira, with a 39-bit address space and 4-core mode, then start the game from its Home menu icon.",
+            "Hold L + R + Plus while playing for the port's menu (picture and speed, frame generation, controls); changes are saved to clos2.toml, and deleting that file brings the defaults back.",
+            "Measured in handheld at stock clocks, 720 lines, SMAA on: the opening fights average 29.9 FPS at the 30 FPS cap; the Sciences District, uncapped, 36.8. 60 FPS is not reached at these clocks, and TV mode has not been measured.",
+            "Frame generation (LSFG) is off by default. It only does something with the frame rate cap at 40 or more, or Off (with the default 30 it does nothing), and has only been tried in an emulator. It needs shaders the web installer makes from your own Lossless.dll (Lossless Scaling); the page puts them in config/lsfg/Cache/Deko3D/ on the SD card, shared by every port, which PortZone does not place: copy that folder yourself.",
+            "The package holds the game: it is for your own Switch. Do not share it."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/clos2-nx",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "Files made by the web installer from your Xbox 360 disc (title ID 4B4E084D) and title update 0.0.1.4, which the program does not match without",
+              "options": [
+                {
+                  "label": "The installer's switch/clos2-nx folder",
+                  "files": [
+                    {
+                      "path": "deko3d_glsl.bin",
+                      "note": "The game's shaders, made from your copy; the program carries none"
+                    },
+                    {
+                      "path": "game_root/",
+                      "markers": [
+                        "Default.xex",
+                        "default.xexp",
+                        "Data00.packed",
+                        "Data01.packed",
+                        "English.packed",
+                        "Music.packed"
+                      ],
+                      "note": "The disc's files, packed by the installer, with the title update's default.xexp next to Default.xex"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "shaders",
+              "label": "The installer's prebuilt shaders, optional: with them the first visit to a scene does not stop to compile (about 85 MB)",
+              "required": false,
+              "options": [
+                {
+                  "label": "deko3d_shaders.bin and pipeline_list.bin",
+                  "files": [
+                    {
+                      "path": "deko3d_shaders.bin"
+                    },
+                    {
+                      "path": "pipeline_list.bin"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dlc",
+              "label": "DLC packages from your own console: Revelations, the Armored Dracula and Dark Dracula costumes, the Relic Rune Pack",
+              "required": false,
+              "options": [
+                {
+                  "label": "Raw Xbox 360 packages (LIVE or PIRS files)",
+                  "files": [
+                    {
+                      "path": "dlc/",
+                      "note": "The game reads them in place; all four work together"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "The web installer runs in your browser and uploads nothing: give it your Xbox 360 disc (an ISO or the extracted folder) and title update, optionally DLC and your Lossless.dll for frame generation. It makes the shaders and packs the game into a zip with switch/clos2-nx/ (about 5.5 GB).",
+            "tool": {
+              "name": "clos2-nx web installer",
+              "url": "https://jetstrike94.github.io/clos2-nx-installer/"
+            }
+          },
+          "generated": [
+            {
+              "path": "clos2.toml",
+              "note": "Your settings, written at the first start; delete it to get the defaults back"
+            },
+            {
+              "path": "logs/",
+              "note": "Records of each run, for reporting problems"
+            }
+          ]
+        },
+        "steps": [
+          "Press Install for clos2-nx.nro.",
+          "On a PC, open https://jetstrike94.github.io/clos2-nx-installer/ in your browser and give it your disc's ISO or extracted folder and title update 0.0.1.4 (required); optionally DLC packages and, for frame generation, your Lossless.dll. Extract the zip it makes to the SD card's root, or drop its switch/clos2-nx folder on PortZone's upload page. The zip holds its own copy of clos2-nx.nro, the build its shaders were made for: if it differs from what Install gave you, use the zip's.",
+          "In Sphaira, select clos2-nx.nro, choose Install Forwarder with a 39-bit address space and 4-core mode, and start the game from its Home menu icon."
+        ]
+      }
+    },
     "cod-boz-arm64-nx": {
       "source": "store draft",
       "portzone": {
@@ -26491,6 +26614,10 @@
     "clayjamclassic_nx": {
       "added": 1795720066,
       "updated": 1785149979
+    },
+    "clos2-nx": {
+      "added": 1798382868,
+      "updated": 1798376643
     },
     "cod-boz-arm64-nx": {
       "added": 1795720066,
