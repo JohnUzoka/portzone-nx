@@ -13273,6 +13273,110 @@
         ]
       }
     },
+    "mf2_nx": {
+      "source": "store draft",
+      "portzone": {
+        "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+        "format": 1,
+        "description": "Mafia II (Xbox 360), statically recompiled and drawn with native deko3d functions: close to a steady 30 FPS at a CPU overclock, with separate graphics settings for handheld and docked. Tested to the start of Chapter 3. Needs your own Xbox 360 disc (Title ID 545407E6) and its title update 4.",
+        "icon": "app/icon/icon.png",
+        "platform": {
+          "original": "Xbox 360",
+          "runs_on": [
+            "switch"
+          ]
+        },
+        "install": {
+          "binary": "sdmc:/switch/mf2_nx/mf2_nx_o3_lto.nro",
+          "steps": [
+            {
+              "asset": "mf2_nx.zip",
+              "unzip": "sdmc:/switch",
+              "from": "switch/"
+            }
+          ]
+        },
+        "launch": {
+          "notes": [
+            "The first start compiles the game's shaders on the console (about 6,500 and more variants): it takes more than 20 minutes. Shaders the game needs in addition are compiled while playing and are ready at the next start.",
+            "A settings menu shows at the first start, with separate graphics settings for handheld and docked; smash the A button right after launching the homebrew to show it again.",
+            "Performance: a CPU overclock is obligatory first of all. Release 0.2.0 keeps a fairly stable 30 FPS at 1963 MHz CPU, 460 GPU, 1331 memory; the author's heaviest drop with an earlier build was 27 FPS in the first driving scene. The game was tested to the beginning of Chapter 3; after that expect heavy stuttering from runtime shader compilation.",
+            "Repack archives in the settings menu makes a .zst copy next to every .sds archive of the game and its DLC, so the game reads them without unpacking anything: it takes at least 10 minutes and about 6 GB of free space, and only archives with a copy checked as correct can be deleted afterwards.",
+            "Known: at the 30 FPS lock the frame delta can go slightly below 1/30 while moving, so animations are not smooth while world assets stream in."
+          ]
+        },
+        "game_data": {
+          "dir": "sdmc:/switch/mf2_nx",
+          "inputs": [
+            {
+              "id": "game",
+              "label": "Mafia II, Xbox 360 retail disc, Title ID 545407E6, Media ID 03DFE3C7 (English, German and Italian, or English, French and Spanish: both work), with its title update 4: the port does not work without it",
+              "options": [
+                {
+                  "label": "The disc's files with the title update's three .xexp files, in assets/",
+                  "files": [
+                    {
+                      "path": "assets/",
+                      "markers": [
+                        "default.xex",
+                        "default.xexp",
+                        "Mafia2LoaderLib.xexp",
+                        "Mafia2_ReleaseDLL.xexp",
+                        "sds/",
+                        "EDIT/",
+                        "shaders/"
+                      ],
+                      "note": "default.xex directly in assets, next to sds, EDIT and shaders ($SystemUpdate is not needed); the title update's default.xexp, Mafia2LoaderLib.xexp and Mafia2_ReleaseDLL.xexp beside it. Only English comes with the disc's sds: copy sds_de, sds_fr, sds_it or sds_spa from the other disc next to it for those languages (for Polish, Czech and Russian, see the README)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dlc",
+              "label": "DLC from your own console, each extracted so that its file content is at dlcs/<ID>/content: The Betrayal of Jimmy, Jimmy's Vendetta, Joe's Adventures, Greaser Pack, Renegade Pack, Vegas Pack, War Hero Pack",
+              "required": false,
+              "options": [
+                {
+                  "label": "Extracted DLC folders",
+                  "files": [
+                    {
+                      "path": "dlcs/",
+                      "note": "The folder names are the DLC IDs listed in the README; they already include English, German, French, Italian and Spanish"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "prepare": {
+            "where": "pc",
+            "summary": "Copy the disc's contents and the title update's files into the assets folder of the port; there is no installer. Extra languages from other releases (Polish, Czech, Russian) need the README's Python tools.",
+            "tool": {
+              "name": "MF2 NX README: Game data",
+              "url": "https://github.com/recomp-nx/mf2_nx#game-data"
+            }
+          },
+          "generated": [
+            {
+              "path": "shaders/",
+              "note": "The shader lists and the shaders compiled on your console; the author asks for mf2_variants.txt, mf2_uam_paths.txt and pipeline_list.txt from here after you have played, to improve the next release"
+            },
+            {
+              "path": "mods/hd_fonts/",
+              "note": "Oswald-Regular.ttf and EBGaramond-Regular.ttf, shipped with the release; replace them with other fonts under the same names to change the game's text"
+            }
+          ]
+        },
+        "steps": [
+          "Press Install for mf2_nx.zip. It puts the program, its shader lists and the fonts in switch/mf2_nx/.",
+          "Copy the contents of your Xbox 360 disc into sdmc:/switch/mf2_nx/assets/ so that default.xex is directly in assets, next to the folders sds, EDIT and shaders. For more languages copy sds_de, sds_fr, sds_it or sds_spa from the other disc as well.",
+          "Copy the title update 4 files default.xexp, Mafia2LoaderLib.xexp and Mafia2_ReleaseDLL.xexp into the same assets folder.",
+          "Optional: DLC, each extracted into sdmc:/switch/mf2_nx/dlcs/<ID>/ so that its file content is at dlcs/<ID>/content.",
+          "Start mf2_nx_o3_lto.nro, with your CPU overclocked, and let the first start compile the shaders."
+        ]
+      }
+    },
     "mgr-nx-deko": {
       "source": "store draft",
       "portzone": {
@@ -27580,6 +27684,10 @@
     "metroid-zero-mission-nx": {
       "added": 1795720066,
       "updated": 1795065581
+    },
+    "mf2_nx": {
+      "added": 1798383393,
+      "updated": 1798382309
     },
     "mgr-nx-deko": {
       "added": 1795720066,
