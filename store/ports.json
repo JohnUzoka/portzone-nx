@@ -1482,6 +1482,16 @@
       }
     },
     {
+      "id": "fable-nx",
+      "url": "https://github.com/ip-xc/fable-nx",
+      "title": "Fable: The Lost Chapters",
+      "author": "ip-xc",
+      "description": "Fable: The Lost Chapters, the original Xbox version, statically recompiled to run natively on Switch. Early version: you build it yourself from your own copy of the game.",
+      "platform": {
+        "original": "Xbox"
+      }
+    },
+    {
       "id": "fallout-ce-switch",
       "url": "https://github.com/ryandeering/fallout-ce-switch",
       "title": "Fallout",

@@ -1,0 +1,97 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Fable: The Lost Chapters (Xbox, 2005), statically recompiled from the Xbox executable into a native ARM64 program, with Direct3D 8 drawn on deko3d: a steady 30 FPS in handheld in Oakvale. Early version: you build the program yourself from your own copy of the game (title ID 4D5300D1, XDK 5849).",
+  "banner": "images/oakvale-native.jpg",
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/fable/fable.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Start it in title mode: hold R while starting any installed game, then pick Fable in the homebrew menu. Applet mode (the album) does not have enough memory. From a forwarder, pick the 39-bit address space: the game reserves 4 GB of addresses for the Xbox's memory.",
+      "Switch Settings is an entry of the title menu and of the pause menu (Display, Performance, Controls); the values are saved in fable-settings.toml. Hold + and - together for 3 seconds to show or hide an FPS counter.",
+      "Measured in handheld, CPU at 1785 MHz and GPU Boost on, in Oakvale: 30 FPS with the 30 FPS setting; with 60 FPS about 42 to 44. Resolution is Native (640x480) or 2x (1280x960, the default). A place seen for the first time can stutter while its shaders compile; they are kept on the SD card.",
+      "Frame generation (LSFG) is optional and off by default. It needs the Lossless.dll of your own copy of Lossless Scaling at sdmc:/switch/fable/lsfg/Lossless.dll (or sdmc:/config/lsfg/Lossless.dll); it is only read. Do not share the DLL or the shader cache made from it (lsfg/deko3d/). Turn it on under Switch Settings > Display.",
+      "Early version: tested in handheld (start, movies, loading, the first minutes in Oakvale) and in the Eden emulator. Docked mode, other regions, fights and the whole story are not tested; Xbox Live is not there."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/fable",
+    "inputs": [
+      {
+        "id": "program",
+        "label": "fable.nro, built by you from the repository and your own copy of the game: there is no release to download",
+        "options": [
+          {
+            "label": "build-switch/fable.nro from your build",
+            "files": [
+              {
+                "path": "fable.nro",
+                "note": "The recompiled game's code is made from your copy; do not share it"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "label": "The files of your own Fable: The Lost Chapters disc for the original Xbox (title ID 4D5300D1, XDK 5849), only read, never changed",
+        "options": [
+          {
+            "label": "default.xbe, Data/ and Media/ in game/",
+            "files": [
+              {
+                "path": "game/",
+                "markers": [
+                  "default.xbe",
+                  "Data/",
+                  "Media/"
+                ],
+                "note": "From your disc. An .iso in game/ is meant to work as well but is not tested with Fable yet; a FAT32 card holds files up to 4 GB only"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "On Windows, with Visual Studio Build Tools, devkitPro and Python: recompile your default.xbe into C++, then build fable.nro in devkitPro's MSYS2 shell (the README says the NRO build takes about 5 minutes with 12 jobs). Nothing made from your copy goes in the repository.",
+      "tool": {
+        "name": "fable-nx: Building (README)",
+        "url": "https://github.com/ip-xc/fable-nx#building"
+      }
+    },
+    "generated": [
+      {
+        "path": "fable-settings.toml",
+        "note": "Your settings: optional (copy switch/fable-settings.toml from the repository, or the defaults apply); saving in the game writes it anew"
+      },
+      {
+        "path": "hdd/",
+        "note": "Your saves; back it up"
+      },
+      {
+        "path": "logs/",
+        "note": "fable.log; include it when you report a problem"
+      },
+      {
+        "path": "lsfg/",
+        "note": "Only with frame generation: the shader cache made from your Lossless.dll"
+      }
+    ]
+  },
+  "steps": [
+    "There is no ready program to download: build fable.nro on a Windows PC from https://github.com/ip-xc/fable-nx with your own copy of the game, following the README's Building section (about 5 minutes for the NRO itself once the game's code is recompiled).",
+    "Copy build-switch/fable.nro, and optionally switch/fable-settings.toml, to sdmc:/switch/fable/, or drop them on PortZone's upload page.",
+    "Copy default.xbe and the Data and Media folders of your disc into sdmc:/switch/fable/game/.",
+    "Start it in title mode: hold R while starting any installed game, then pick Fable in the homebrew menu; or use a forwarder with a 39-bit address space."
+  ]
+}
