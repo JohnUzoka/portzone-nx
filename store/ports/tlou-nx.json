@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "The Last of Us Remastered (PS4), the game's x86-64 code translated to C and compiled for the first Switch, drawn through deko3d: 20 to 30 FPS in handheld at stock clocks. Work in progress: only the prologue and the start of Boston have been played on a console. Needs your own PS4 copy (CUSA00557, update 1.11), and you build the program yourself.",
+  "platform": {
+    "original": "PlayStation 4",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/tlou-nx/tlou-nx.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Work in progress: only the prologue and the beginning of Boston have been played on a real console. Expect crashes, wrong pictures and slow moments, and keep more than one save.",
+      "Start it from its own icon on the HOME menu (an NSP the build makes on your computer from your own console's prod.keys; installing it needs signature patches; never share the NSP or the keys): from it the game gets all four CPU cores, from the Homebrew Menu three, and it is slower. To use the Homebrew Menu, open it by holding R while you start a game, not from the album: the album gives a program far less memory.",
+      "Handheld at stock clocks (CPU 1020, GPU 460.8, memory 1600 MHz): 20 to 30 FPS, with drops to about 17 in the heaviest places and in crowds. TV mode has not been tried; the rest of the story has not been played through on the console.",
+      "Press L + R + Minus in the game for the port's settings menu (resolution, upscaling, anti-aliasing, shadows, density of the world, detail, motion blur, frame limit, controls); the game goes on behind it. Resolution, shadows, motion blur and frame generation change after the next start. Slow? Lower the resolution.",
+      "Frame generation is off by default. It needs files you make from your own Lossless Scaling, at sdmc:/config/lsfg/Cache/Deko3D/ (Performance/ and Quality/), shared with other ports; PortZone does not place them. Without them the menu row is grey.",
+      "Factions, the online part and the store are not planned; the port takes them out of the game's menu. After an update of the port, replace tlou-nx.nro and tlou-nx-shaders.bin, always both."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/tlou-nx",
+    "inputs": [
+      {
+        "id": "program",
+        "label": "tlou-nx.nro and tlou-nx-shaders.bin, built by you: there is no ready program to download, and they hold code and shaders made from your copy of the game",
+        "options": [
+          {
+            "label": "out/sd/switch/tlou-nx from your build",
+            "files": [
+              {
+                "path": "tlou-nx.nro",
+                "note": "The program; always replace it together with the shaders file"
+              },
+              {
+                "path": "tlou-nx-shaders.bin",
+                "note": "Its shaders, translated on your computer from the game's"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "label": "Your own copy of The Last of Us Remastered for the PS4 (disc CUSA00557, update 1.11 merged in, decrypted on your own console), packed for the Switch by the build: about 27 to 29 GB",
+        "options": [
+          {
+            "label": "The game folder of your build",
+            "files": [
+              {
+                "path": "game/",
+                "note": "Made by the build from your files; never share it"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "On a PC with Windows, Linux or macOS, 16 GB of memory and Docker, one command checks your game files, builds the program, packs the game for the Switch and translates the shaders (hours the first time, about 50 GB for the game and about 46 GB more for the build); it makes a folder to copy to the SD card. It is new and, say its docs, not yet run from start to finish by anyone.",
+      "tool": {
+        "name": "tlou-nx: Building The Last of Us for the Switch",
+        "url": "https://github.com/LoLrD/tlou-nx/blob/v0.1.0/docs/building.md"
+      }
+    },
+    "generated": [
+      {
+        "path": "tlou-nx.toml",
+        "note": "The port's settings, beside the program"
+      },
+      {
+        "path": "log.txt",
+        "note": "Include it when you report a problem, with the place in the game; never attach files of the game"
+      }
+    ]
+  },
+  "steps": [
+    "There is no ready program to download. On a PC with Docker, follow https://github.com/LoLrD/tlou-nx/blob/v0.1.0/docs/building.md: give the build the folder of your decrypted The Last of Us Remastered (disc CUSA00557 with update 1.11 in the same folder).",
+    "When it says Ready, copy out/sd/switch to the root of the SD card: tlou-nx.nro, tlou-nx-shaders.bin and game/ go in switch/tlou-nx/. You can also drop them on PortZone's upload page.",
+    "Optional: for the HOME menu icon, run the build again with your own console's prod.keys as its docs say, and install the NSP it makes; from the icon the game gets four CPU cores.",
+    "Start it from its icon, or from the Homebrew Menu opened by holding R while starting a game (not the album)."
+  ]
+}
