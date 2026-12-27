@@ -3555,6 +3555,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/68cc422a92a25b49f1374a2b4820da29.png",
     "candidates": []
   },
+  "tlou-nx": {
+    "status": "auto",
+    "game": 5246747,
+    "name": "The Last of Us Remastered",
+    "icon": "https://cdn2.steamgriddb.com/icon/7ea01f394c65b60c2e3dc164e2b1f849.png",
+    "candidates": []
+  },
   "tmc": {
     "status": "auto",
     "game": 34539,
