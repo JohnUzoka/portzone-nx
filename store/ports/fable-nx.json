@@ -59,6 +59,21 @@
             ]
           }
         ]
+      },
+      {
+        "id": "settings",
+        "label": "fable-settings.toml, optional: without it the defaults apply, and the game writes it when you save in Switch Settings",
+        "required": false,
+        "options": [
+          {
+            "label": "switch/fable-settings.toml from the repository",
+            "files": [
+              {
+                "path": "fable-settings.toml"
+              }
+            ]
+          }
+        ]
       }
     ],
     "prepare": {
@@ -72,7 +87,7 @@
     "generated": [
       {
         "path": "fable-settings.toml",
-        "note": "Your settings: optional (copy switch/fable-settings.toml from the repository, or the defaults apply); saving in the game writes it anew"
+        "note": "Your settings; saving in the game writes it anew"
       },
       {
         "path": "hdd/",
