@@ -951,6 +951,13 @@
     "icon": "https://cdn2.steamgriddb.com/icon/c2e0571e50a35b2719088134251d0aa7.png",
     "candidates": []
   },
+  "fable-nx": {
+    "status": "auto",
+    "game": 1804,
+    "name": "Fable - The Lost Chapters",
+    "icon": "https://cdn2.steamgriddb.com/icon/ca46c1b9512a7a8315fa3c5a946e8265.png",
+    "candidates": []
+  },
   "fallout-ce-switch": {
     "status": "reviewed",
     "game": 8280,
