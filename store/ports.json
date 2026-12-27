@@ -678,6 +678,16 @@
       }
     },
     {
+      "id": "clos2-nx",
+      "url": "https://github.com/jetstrike94/clos2-nx",
+      "title": "Castlevania: Lords of Shadow 2",
+      "author": "jetstrike94",
+      "description": "Castlevania: Lords of Shadow 2, the Xbox 360 version, statically recompiled to run natively on Switch. Needs your own Xbox 360 disc and title update, prepared on a PC.",
+      "platform": {
+        "original": "Xbox 360"
+      }
+    },
+    {
       "id": "cod-boz-arm64-nx",
       "url": "https://github.com/seamusduncmcgrath/cod-boz-arm64-nx",
       "title": "Call of Duty - Black Ops: Zombies",
