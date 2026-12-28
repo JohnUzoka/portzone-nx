@@ -3534,6 +3534,13 @@
     "icon": "https://cdn2.steamgriddb.com/grid/fee79fbfc607384445488460f044cca6.jpg",
     "candidates": []
   },
+  "thug2-nx": {
+    "status": "auto",
+    "game": 34243,
+    "name": "Tony Hawk's Underground 2",
+    "icon": "https://cdn2.steamgriddb.com/icon/05e51be563129e4c14ac285dee4986e8.png",
+    "candidates": []
+  },
   "thwww-switch": {
     "status": "none",
     "game": null,
