@@ -1,0 +1,110 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JohnUzoka/portzone-nx/main/store/schema/portzone.schema.json",
+  "format": 1,
+  "description": "Tony Hawk's Underground 2 (original Xbox, 2004), statically recompiled from the Xbox executable into a native ARM64 program, with Direct3D 8 drawn on deko3d. Early version, so far tried only in the Eden emulator: you build the program yourself from your own copy of the game (title ID 4156003C, XDK 5849).",
+  "platform": {
+    "original": "Xbox",
+    "runs_on": [
+      "switch"
+    ]
+  },
+  "install": {
+    "binary": "sdmc:/switch/thug2/thug2.nro"
+  },
+  "launch": {
+    "full_memory": true,
+    "notes": [
+      "Start it in title mode: hold R while starting any installed game, then pick THUG2 in the homebrew menu. Applet mode (the album) does not have enough memory. From a forwarder, pick the 39-bit address space: the game reserves 4 GB of addresses for the Xbox's memory.",
+      "Early version: tested in the Eden emulator (handheld), where it held 56 to 60 FPS most of the time, with short dips into the low 50s in the heaviest Boston scenes. It has not been measured on real hardware yet. Story mode, level loading, saving, sound and the Bink movies work in Training and Boston; online play and System Link are not there (the network is stubbed).",
+      "The CPU runs at its official 1785 MHz boost clock while the game runs (cpu_mhz = 0 in thug2-settings.toml keeps the system's clock, for sys-clk or Horizon OC); render_percent = 75 lowers the internal resolution if the GPU is the limit.",
+      "Hold + and - together for 3 seconds to show or hide an FPS counter; the game also sees both pressed, so it may pause. A/B/X/Y are mapped by position like an Xbox pad; buttons_by_name = true maps them by letter."
+    ]
+  },
+  "game_data": {
+    "dir": "sdmc:/switch/thug2",
+    "inputs": [
+      {
+        "id": "program",
+        "label": "thug2.nro, built by you from the repository and your own copy of the game: there is no release to download",
+        "options": [
+          {
+            "label": "build-switch/thug2.nro from your build",
+            "files": [
+              {
+                "path": "thug2.nro",
+                "note": "The recompiled game's code is made from your copy; do not share it"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "label": "Your own Tony Hawk's Underground 2 for the original Xbox (title ID 4156003C, XDK 5849): its default.xbe and data folder, or a disc image",
+        "options": [
+          {
+            "label": "default.xbe and data/ in game/",
+            "files": [
+              {
+                "path": "game/",
+                "markers": [
+                  "default.xbe",
+                  "data/"
+                ],
+                "note": "From your disc"
+              }
+            ]
+          },
+          {
+            "label": "A disc image in game/",
+            "files": [
+              {
+                "path": "game/",
+                "match": "*.iso"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "settings",
+        "label": "thug2-settings.toml, optional: every option is commented in the file",
+        "required": false,
+        "options": [
+          {
+            "label": "switch/thug2-settings.toml from the repository, or the one from your build",
+            "files": [
+              {
+                "path": "thug2-settings.toml"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prepare": {
+      "where": "pc",
+      "summary": "On Windows, with Visual Studio Build Tools, devkitPro and Python: recompile your default.xbe into C++, then build thug2.nro in devkitPro's MSYS2 shell (the README says the NRO build takes about 5 minutes with 12 jobs); tools\\package_switch.ps1 then gathers switch_sd\\switch\\thug2\\. Nothing made from your copy goes in the repository.",
+      "tool": {
+        "name": "thug2-nx: Building (README)",
+        "url": "https://github.com/ip-xc/thug2-nx#building"
+      }
+    },
+    "generated": [
+      {
+        "path": "hdd/",
+        "note": "Your saves (the game's in hdd/E/UDATA/4156003c); back it up"
+      },
+      {
+        "path": "logs/",
+        "note": "thug2.log; include it when you report a problem"
+      }
+    ]
+  },
+  "steps": [
+    "There is no ready program to download: build thug2.nro on a Windows PC from https://github.com/ip-xc/thug2-nx with your own copy of the game, following the README's Building section (about 5 minutes for the NRO itself once the game's code is recompiled).",
+    "Copy build-switch/thug2.nro, and thug2-settings.toml, to sdmc:/switch/thug2/, or drop them on PortZone's upload page.",
+    "Copy default.xbe and the data folder of your disc, or its .iso, into sdmc:/switch/thug2/game/.",
+    "Start it in title mode: hold R while starting any installed game, then pick THUG2 in the homebrew menu; or use a forwarder with a 39-bit address space."
+  ]
+}
