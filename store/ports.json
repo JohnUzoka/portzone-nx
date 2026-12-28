@@ -5386,6 +5386,16 @@
       }
     },
     {
+      "id": "thug2-nx",
+      "url": "https://github.com/ip-xc/thug2-nx",
+      "title": "Tony Hawk's Underground 2",
+      "author": "ip-xc",
+      "description": "Tony Hawk's Underground 2, the original Xbox version, statically recompiled to run natively on Switch. Early version: you build it yourself from your own copy of the game.",
+      "platform": {
+        "original": "Xbox"
+      }
+    },
+    {
       "id": "thwww-switch",
       "url": "https://github.com/saekaze/thWWW-switch",
       "title": "Touhou Wonderful Waking World",
